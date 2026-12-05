@@ -201,21 +201,21 @@ Final Project: *Chinese Chess*
 - **[AZ-305 — Azure Solutions Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/175fea2345b64cbc)**
 - **[SC-100 — Cybersecurity Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304)**
 - **[AZ-400 — Azure DevOps Engineer [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce)**
-- **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
 - **[MS-102 — Microsoft 365 Administrator [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411)**
-- **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
-- **[AI-300 — Machine Learning Operations Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584)**
-- **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
-- **[AI-103 — Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8ea8289f33cb583e)**
+- **[AZ-104 — Azure Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f)**
+- **[AZ-204 — Azure Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/7f88b726d3e912c3)**
 - **[AZ-500 — Azure Security Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d04bd884696ada4)**
 - **[AZ-700 — Azure Network Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99)**
-- **[GH-500 — GitHub Advanced Security](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053)**
-- **[GH-600 — Agentic AI Developer](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ab15b09480d02a35)**
+- **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
+- **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
+- **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
+- **[AI-103 — Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8ea8289f33cb583e)**
+- **[AI-200 — Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/cf63639c66f72d2b)**
+- **[AI-300 — Machine Learning Operations Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584)**
 - **[DP-300 — Azure Database Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9)**
 - **[DP-800 — SQL AI Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/1884008cab53d2e2)**
-- **[AI-200 — Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/cf63639c66f72d2b)**
-- **[AZ-204 — Azure Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/7f88b726d3e912c3)**
-- **[AZ-104 — Azure Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f)**
+- **[GH-500 — GitHub Advanced Security](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053)**
+- **[GH-600 — Agentic AI Developer](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ab15b09480d02a35)**
 - **[PL-300 — Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8007abf0a3707ebf)**
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
