@@ -10,7 +10,7 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 27 November 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 5 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
 
@@ -201,25 +201,26 @@ Final Project: *Chinese Chess*
 - **[AZ-305 — Azure Solutions Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/175fea2345b64cbc)**
 - **[SC-100 — Cybersecurity Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304)**
 - **[AZ-400 — Azure DevOps Engineer [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce)**
+- **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
 - **[MS-102 — Microsoft 365 Administrator [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411)**
-- **[AI-300 — Machine Learning Operations Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584)**
 - **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
+- **[AI-300 — Machine Learning Operations Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584)**
 - **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
 - **[AI-103 — Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8ea8289f33cb583e)**
 - **[AZ-500 — Azure Security Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d04bd884696ada4)**
 - **[AZ-700 — Azure Network Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99)**
 - **[GH-500 — GitHub Advanced Security](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053)**
 - **[GH-600 — Agentic AI Developer](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ab15b09480d02a35)**
+- **[DP-300 — Azure Database Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9)**
 - **[DP-800 — SQL AI Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/1884008cab53d2e2)**
 - **[AI-200 — Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/cf63639c66f72d2b)**
 - **[AZ-204 — Azure Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/7f88b726d3e912c3)**
 - **[AZ-104 — Azure Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f)**
-- **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
 - **[PL-300 — Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8007abf0a3707ebf)**
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 31 Microsoft certifications:**  
+**Full list of 33 Microsoft certifications:**  
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
 ---
