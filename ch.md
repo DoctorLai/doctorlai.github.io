@@ -23,6 +23,7 @@
 
 | 考试编号 | 领域 | 认证名称 | 证书链接 | 获得日期 |
 |----------|------|----------|----------|-----------|
+| DP-300 | 数据库, 云     | **Azure 数据库管理员助理(Azure Database Administrator Associate)**                                  | [43C945-67J80A](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9) | 2026年12月5日 |
 | AI-300 | M365, 云     | **M365 管理专家 (M365 Administrator Expert)**                                  | [3XB662-0B81CA](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411) | 2026年11月27日 |
 | AI-200 | 人工智能, 云     | **机器学习运维工程师(助理级) (Machine Learning Operations Engineer Associate)**                                  | [AT4358-DC631E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584) | 2026年11月24日 |
 | AI-500 | 人工智能     | **多智能体AI解决方案专家 (Multi-Agent AI Solutions Expert)**                                  | [56C309-H88156](https://learn.microsoft.com/en-us/users/zhihualai/credentials/275a755486a5615c) | 2026年11月14日 |
