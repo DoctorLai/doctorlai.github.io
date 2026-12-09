@@ -221,7 +221,7 @@ Final Project: *Chinese Chess*
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 33 Microsoft certifications:**  
+**Full list of 34 Microsoft certifications:**  
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
 ---
