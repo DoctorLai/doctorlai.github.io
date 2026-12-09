@@ -10,7 +10,7 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 5 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 9 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
 
@@ -206,6 +206,7 @@ Final Project: *Chinese Chess*
 - **[AZ-204 — Azure Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/7f88b726d3e912c3)**
 - **[AZ-500 — Azure Security Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d04bd884696ada4)**
 - **[AZ-700 — Azure Network Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99)**
+- **[SC-200 — Security Operations Analyst Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68)**
 - **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
 - **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
 - **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
