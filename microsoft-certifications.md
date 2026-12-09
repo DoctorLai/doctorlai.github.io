@@ -9,6 +9,7 @@
 
 | Code   | Domain   | Name                                                     | Certification Number | Earned-on Date     |
 |--------|----------|----------------------------------------------------------|----------------------|--------------------|
+| SC-200 | Security, Azure     | **Security Operations Analyst Associate**                                  | [A17A7F-5C0O3E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68) | December 9, 2026 |
 | DP-300 | Database, Azure     | **Azure Database Administrator Associate**                                  | [43C945-67J80A](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9) | December 5, 2026 |
 | MS-102 | M365, Azure     | **M365 Administrator Expert**                                  | [3XB662-0B81CA](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411) | November 27, 2026 |
 | AI-300 | AI     | **Machine Learning Operations Engineer Associate**                                  | [AT4358-DC631E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/4fe7a610f45e5584) | November 24, 2026 |
