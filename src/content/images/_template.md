@@ -5,8 +5,7 @@ title: Image title
 image: ./your-image.jpg
 alt: Describe what the image shows, for screen readers and search engines.
 date: 2026-12-31
-# Drafts only show up in `npm run dev`.
-draft: true
+# draft: true   # keeps the image off the published site; it still shows up in `npm run dev`
 ---
 
 Optional caption or story, in Markdown.
