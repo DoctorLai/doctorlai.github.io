@@ -190,7 +190,7 @@ Final Project: *Chinese Chess*
 
 ## HONOURS & AWARDS
 
-- **2002 — ACM National Olympiad in Informatics**, [Third Prize, Advanced Group, 8th NOIP Competition](https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/NOIP.jpg)
+- **2002 — ACM National Olympiad in Informatics**, [Third Prize, Advanced Group, 8th NOIP Competition](https://doctorlai.github.io/images/noip-2002)
 - **2009 — Marie Curie Fellowship for Transfer of Knowledge**, EU/Switzerland
 
 ---

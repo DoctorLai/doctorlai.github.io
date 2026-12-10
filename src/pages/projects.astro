@@ -1,0 +1,40 @@
+---
+import ProjectCard from '../components/ProjectCard.astro';
+import { projectCategories } from '../data/profile';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getProjects } from '../lib/content';
+
+const projects = await getProjects();
+const groups = projectCategories.map((category) => ({
+  ...category,
+  projects: projects.filter((project) => project.data.category === category.id),
+}));
+---
+
+<BaseLayout
+  title="Projects"
+  description="Open-source projects, web apps, Chrome extensions and Steem blockchain tools built by Zhihua Lai."
+>
+  <header class="page-header">
+    <h1>Projects</h1>
+    <p>
+      Side projects and open-source tools: small web apps, Chrome extensions, Steem blockchain infrastructure, and
+      developer utilities.
+    </p>
+  </header>
+
+  {
+    groups.map((group) => (
+      <section class="section" aria-labelledby={`${group.id}-projects`}>
+        <div class="section-header">
+          <h2 id={`${group.id}-projects`}>{group.label}</h2>
+        </div>
+        <ul class="card-grid">
+          {group.projects.map((project) => (
+            <ProjectCard project={project} />
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</BaseLayout>

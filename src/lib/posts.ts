@@ -1,0 +1,114 @@
+/**
+ * Helpers for the markdown-driven collections (`posts` and `images`). They work on the minimal
+ * shape they need so they can be unit-tested without Astro.
+ */
+
+export interface DatedEntry {
+  id: string;
+  data: { date: Date; draft?: boolean; tags?: string[] };
+}
+
+/** Drafts are only rendered by `npm run dev`; production builds leave them out. */
+export function isPublished(entry: DatedEntry, includeDrafts: boolean): boolean {
+  return includeDrafts || !entry.data.draft;
+}
+
+/** Newest first; entries sharing a date are ordered by id so the output is deterministic. */
+export function sortNewestFirst<T extends DatedEntry>(entries: readonly T[]): T[] {
+  return [...entries].sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
+}
+
+/** Groups entries (already sorted newest first) by UTC year, keeping their order. */
+export function groupByYear<T extends DatedEntry>(entries: readonly T[]): { year: number; entries: T[] }[] {
+  const groups: { year: number; entries: T[] }[] = [];
+  for (const entry of entries) {
+    const year = entry.data.date.getUTCFullYear();
+    const last = groups.at(-1);
+    if (last?.year === year) last.entries.push(entry);
+    else groups.push({ year, entries: [entry] });
+  }
+  return groups;
+}
+
+/** Neighbours of `id` in a newest-first list, for "newer / older" navigation. */
+export function adjacentEntries<T extends { id: string }>(sorted: readonly T[], id: string): { newer?: T; older?: T } {
+  const index = sorted.findIndex((entry) => entry.id === id);
+  if (index === -1) return {};
+  return { newer: sorted[index - 1], older: sorted[index + 1] };
+}
+
+/**
+ * Throws when an entry's URL would clash with a fixed page of its section: an entry named `index`
+ * in any folder (it would replace a list page) or one under a top-level `reserved` name (e.g. `tags`
+ * for the tag pages). Without this check Astro either fails with an unhelpful error or silently
+ * drops the entry.
+ */
+export function assertRoutableEntries(
+  section: string,
+  entries: readonly { id: string; filePath?: string }[],
+  reserved: readonly string[] = [],
+): void {
+  const clashes = entries.filter(
+    ({ id }) => id.split('/').at(-1) === 'index' || reserved.some((name) => id === name || id.startsWith(`${name}/`)),
+  );
+  if (clashes.length === 0) return;
+  const names = clashes.map(({ id, filePath }) => `${filePath ?? id} (/${section}/${id})`).join(', ');
+  const rules = ['no file can be called "index"', ...reserved.map((name) => `nothing at the top level can be called "${name}"`)];
+  throw new Error(
+    `${names}: the URL clashes with a built-in /${section}/ page (${rules.join('; ')}). Rename or move the file, or set another \`slug\` in the front matter.`,
+  );
+}
+
+/** Symbols that carry meaning in tag names, spelled out so `C`, `C++` and `C#` get different slugs. */
+const SYMBOL_WORDS: [RegExp, string][] = [
+  [/\+/g, ' plus '],
+  [/#/g, ' sharp '],
+  [/&/g, ' and '],
+];
+
+/** URL-safe tag slug that keeps non-Latin letters, e.g. `Steem Blockchain` -> `steem-blockchain`, `C++` -> `c-plus-plus`. */
+export function tagSlug(tag: string): string {
+  const text = SYMBOL_WORDS.reduce(
+    (result, [pattern, word]) => result.replace(pattern, word),
+    tag.normalize('NFKC').trim().toLowerCase(),
+  );
+  const slug = text.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
+  if (!slug) throw new Error(`Tag "${tag}" does not contain any letters or digits`);
+  if (slug === 'index') {
+    throw new Error(`Tag "${tag}" would get the URL /posts/tags/index, which is the list of all tags. Rename the tag.`);
+  }
+  return slug;
+}
+
+export interface TagSummary {
+  name: string;
+  slug: string;
+  count: number;
+}
+
+/** Tags across `entries`, most used first. Tags that only differ by case or punctuation are merged. */
+export function collectTags(entries: readonly DatedEntry[]): TagSummary[] {
+  const tags = new Map<string, TagSummary>();
+  for (const entry of entries) {
+    const seen = new Set<string>();
+    for (const name of entry.data.tags ?? []) {
+      const slug = tagSlug(name);
+      if (seen.has(slug)) continue;
+      seen.add(slug);
+      const tag = tags.get(slug);
+      if (tag) tag.count += 1;
+      else tags.set(slug, { name, slug, count: 1 });
+    }
+  }
+  return [...tags.values()].sort((a, b) => b.count - a.count || a.slug.localeCompare(b.slug));
+}
+
+const LATIN_WORD = /[\p{Script=Latin}\p{N}]+(?:['’-][\p{Script=Latin}\p{N}]+)*/gu;
+const CJK_CHARACTER = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu;
+
+/** Estimated reading time in whole minutes (at least 1), counting CJK text by character. */
+export function readingTimeMinutes(text: string): number {
+  const words = text.match(LATIN_WORD)?.length ?? 0;
+  const characters = text.match(CJK_CHARACTER)?.length ?? 0;
+  return Math.max(1, Math.round(words / 220 + characters / 400));
+}

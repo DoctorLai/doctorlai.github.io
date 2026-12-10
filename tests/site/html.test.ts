@@ -1,0 +1,125 @@
+import { beforeAll, describe, expect, it } from 'vitest';
+import { navigation } from '../../src/data/profile';
+import { adsense } from '../../src/data/site';
+import { assertBuilt, builtFiles, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
+
+beforeAll(assertBuilt);
+
+const htmlFiles = builtFiles().filter((file) => file.endsWith('.html'));
+const contentPages = htmlFiles.filter((file) => !isRedirectPage(page(file)));
+
+// Other repositories publish their own GitHub Pages sites under this origin (e.g. /sokoban-web/),
+// so links to them from projects or the navigation are external to this build.
+const projectSites = new Set(
+  [
+    ...readYaml<{ url: string; demo?: string }[]>('src/content/projects.yaml').flatMap((project) => [
+      project.url,
+      project.demo,
+    ]),
+    ...navigation.map((item) => item.href),
+  ]
+    .filter((url): url is string => url?.startsWith(`${SITE}/`) ?? false)
+    .map((url) => new URL(url).pathname.split('/')[1]),
+);
+
+/** URLs referenced by a page: links, stylesheets, scripts and images (including every srcset candidate). */
+function references(file: string): string[] {
+  const $ = page(file);
+  const refs: string[] = [];
+  $('a[href], link[href]').each((_, el) => void refs.push($(el).attr('href')!));
+  $('img[src], script[src], source[src]').each((_, el) => void refs.push($(el).attr('src')!));
+  $('img[srcset], source[srcset]').each((_, el) => {
+    for (const candidate of $(el).attr('srcset')!.split(',')) refs.push(candidate.trim().split(/\s+/)[0]);
+  });
+  return refs;
+}
+
+describe.each(htmlFiles)('%s', (file) => {
+  it('has no broken internal links (as served by GitHub Pages)', () => {
+    const broken: string[] = [];
+    for (const ref of references(file)) {
+      const url = new URL(ref, `${SITE}${file}`);
+      if (url.origin !== SITE || projectSites.has(url.pathname.split('/')[1])) continue;
+      const target = resolve(url.pathname);
+      if (!target) {
+        broken.push(`${ref} (not found)`);
+      } else if (target.redirect) {
+        broken.push(`${ref} (only works through a redirect; link to ${url.pathname}/)`);
+      } else if (url.hash.length > 1 && target.file.endsWith('.html')) {
+        const id = decodeURIComponent(url.hash.slice(1));
+        if (page(target.file)(`[id="${id}"]`).length === 0) broken.push(`${ref} (no element with id "${id}")`);
+      }
+    }
+    expect(broken).toEqual([]);
+  });
+
+  it('opens new tabs safely', () => {
+    const $ = page(file);
+    const unsafe = $('a[target="_blank"]')
+      .filter((_, link) => !($(link).attr('rel') ?? '').includes('noopener'))
+      .map((_, link) => $(link).attr('href'))
+      .get();
+    expect(unsafe).toEqual([]);
+  });
+});
+
+describe.each(contentPages)('%s', (file) => {
+  it('has a title, a description, a language and a canonical URL that serves this page', () => {
+    const $ = page(file);
+    expect($('title').text().trim()).not.toBe('');
+    expect($('meta[name="description"]').attr('content')?.trim()).toBeTruthy();
+    expect($('html').attr('lang')).toBeTruthy();
+
+    const canonical = new URL($('link[rel="canonical"]').attr('href')!);
+    expect(canonical.origin).toBe(SITE);
+    expect(resolve(canonical.pathname)).toEqual({ file, redirect: false });
+  });
+
+  it('has one h1, unique ids and alt text on every image', () => {
+    const $ = page(file);
+    expect($('h1')).toHaveLength(1);
+
+    const ids = $('[id]')
+      .map((_, el) => $(el).attr('id'))
+      .get();
+    expect(ids.filter((id, index) => ids.indexOf(id) !== index)).toEqual([]);
+
+    expect($('img:not([alt])')).toHaveLength(0);
+  });
+
+  it('loads the AdSense script in <head> when ads are on, except on the 404 page', () => {
+    const scripts = page(file)('script[src*="googlesyndication.com"]');
+    if (!adsense.enabled || file === '/404.html') {
+      expect(scripts).toHaveLength(0);
+      return;
+    }
+    expect(scripts).toHaveLength(1);
+    expect(scripts.is('head > script[async][crossorigin="anonymous"]')).toBe(true);
+    expect(scripts.attr('src')).toBe(
+      `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`,
+    );
+  });
+});
+
+describe('ads.txt', () => {
+  it.runIf(adsense.enabled)('authorises the AdSense publisher', () => {
+    const publisher = adsense.client.replace(/^ca-/, '');
+    expect(read('/ads.txt')).toMatch(new RegExp(`^google\\.com,\\s*${publisher},\\s*DIRECT\\b`, 'm'));
+  });
+});
+
+describe('sitemap', () => {
+  const sitemap = read('/sitemap-0.xml');
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+
+  it('lists the canonical URL of every page except 404', () => {
+    const canonical = contentPages
+      .filter((file) => file !== '/404.html')
+      .map((file) => page(file)('link[rel="canonical"]').attr('href'));
+    expect([...urls].sort()).toEqual([...canonical].sort());
+  });
+
+  it('only lists URLs that are served without a redirect', () => {
+    for (const url of urls) expect(resolve(new URL(url).pathname), url).toMatchObject({ redirect: false });
+  });
+});

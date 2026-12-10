@@ -1,0 +1,111 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import Pager from '../../components/Pager.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPosts } from '../../lib/content';
+import { formatDate, toIsoDate } from '../../lib/dates';
+import { adjacentEntries, readingTimeMinutes, tagSlug } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post, ...adjacentEntries(posts, post.id) },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+  newer?: CollectionEntry<'posts'>;
+  older?: CollectionEntry<'posts'>;
+}
+
+const { post, newer, older } = Astro.props;
+const { Content, headings } = await render(post);
+const sections = headings.filter((heading) => heading.depth === 2);
+const minutes = readingTimeMinutes(post.body ?? '');
+---
+
+<BaseLayout title={post.data.title} description={post.data.description} type="article">
+  <Fragment slot="head">
+    <meta property="article:published_time" content={post.data.date.toISOString()} />
+    {post.data.updated && <meta property="article:modified_time" content={post.data.updated.toISOString()} />}
+    {post.data.tags.map((tag) => <meta property="article:tag" content={tag} />)}
+  </Fragment>
+
+  <article class="article">
+    <header class="article-header">
+      <p><a href="/posts/">← All posts</a></p>
+      <h1>
+        {post.data.title}
+        {post.data.draft && <span class="badge">Draft</span>}
+      </h1>
+      <div class="post-meta">
+        <time datetime={toIsoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+        {
+          post.data.updated && (
+            <span>
+              Updated <time datetime={toIsoDate(post.data.updated)}>{formatDate(post.data.updated)}</time>
+            </span>
+          )
+        }
+        <span>{minutes} min read</span>
+        {
+          post.data.tags.length > 0 && (
+            <ul class="chips" aria-label="Tags">
+              {post.data.tags.map((tag) => (
+                <li>
+                  <a class="chip" href={`/posts/tags/${tagSlug(tag)}`}>
+                    {tag}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+    </header>
+
+    {
+      sections.length >= 3 && (
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ol>
+            {sections.map((heading) => (
+              <li>
+                <a href={`#${heading.slug}`}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )
+    }
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+
+  <Pager base="/posts" newer={newer} older={older} />
+</BaseLayout>
+
+<style>
+  .toc {
+    max-width: 48rem;
+    margin-bottom: 2rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-subtle);
+  }
+
+  .toc h2 {
+    margin: 0 0 0.4rem;
+    font-size: 0.95rem;
+  }
+
+  .toc ol {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+</style>

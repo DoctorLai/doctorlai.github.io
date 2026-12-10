@@ -1,0 +1,208 @@
+# Projects and links shown on the home page ("Projects & links") and on /projects.
+#
+# Fields
+#   id           unique identifier
+#   name         link title
+#   url          main link
+#   description  one line (taken from the project's own GitHub description where there is one)
+#   category     web | extensions | steem | tools
+#   demo         optional live demo, when `url` points at the source code
+#   source       optional source code, when `url` points at the live site
+#
+# Entries are shown in the order below.
+
+- id: steemyy
+  name: SteemYY.com
+  url: 'https://steemyy.com'
+  description: Steem blockchain tools & APIs by @justyy.
+  category: steem
+
+- id: steem-posts
+  name: Steem Posts
+  url: 'https://github.com/DoctorLai/steem-posts'
+  description: Steem posts backup.
+  category: steem
+  demo: 'https://doctorlai.github.io/steem-posts/'
+
+- id: cut-picture
+  name: Cut Picture
+  url: 'https://github.com/doctorlai-msrc/cut-picture'
+  description: Cut a picture into a grid, e.g. 3x3.
+  category: web
+  demo: 'https://doctorlai-msrc.github.io/cut-picture/'
+
+- id: sokoban-web
+  name: A Sokoban Game
+  url: 'https://github.com/DoctorLai/sokoban-web'
+  description: Sokoban web game (推箱子网页游戏).
+  category: web
+  demo: 'https://doctorlai.github.io/sokoban-web'
+
+- id: steem-proxy-cloudflare
+  name: Steem Proxy Node (Cloudflare Snippet)
+  url: 'https://github.com/DoctorLai/steem-proxy-cloudflare'
+  description: Steem proxy node via a Cloudflare Snippet.
+  category: steem
+
+- id: hex-viewer
+  name: Simple Hex Viewer
+  url: 'https://github.com/DoctorLai/hex-viewer'
+  description: Simple file viewer in hex.
+  category: web
+  demo: 'https://doctorlai.github.io/hex-viewer'
+
+- id: markdown-html-converter
+  name: Markdown to HTML Converter
+  url: 'https://github.com/doctorlai/markdown-html-converter'
+  description: A simple Markdown to HTML converter and preview tool in React.
+  category: web
+  demo: 'https://doctorlai.github.io/markdown-html-converter/'
+
+- id: rot47-converter
+  name: ROT47 Cipher Converter
+  url: 'https://github.com/doctorlai/rot47-converter'
+  description: A simple ROT47 cipher in React.
+  category: web
+  demo: 'https://doctorlai.github.io/rot47-converter/'
+
+- id: base64-converter
+  name: Base64 Converter
+  url: 'https://github.com/doctorlai/base64-converter'
+  description: Base64 encoder/decoder with file support.
+  category: web
+  demo: 'https://doctorlai.github.io/base64-converter/'
+
+- id: yaml-json-converter
+  name: YAML ↔ JSON Converter
+  url: 'https://github.com/doctorlai/yaml-json-converter'
+  description: Convert between YAML and JSON.
+  category: web
+  demo: 'https://doctorlai.github.io/yaml-json-converter/'
+
+- id: llm-telegram-bot
+  name: LLM Telegram Bot
+  url: 'https://github.com/DoctorLai/llm-telegram-bot'
+  description: Simple Telegram bot to run LLM inference.
+  category: tools
+  demo: 'https://t.me/justyy_llm_bot'
+
+- id: simple-steem-docker
+  name: Simple Steem Docker Utility
+  url: 'https://github.com/doctorlai/simple-steem-docker'
+  description: A simple Steem Docker helper utility.
+  category: steem
+
+- id: steem-load-balancer
+  name: Steem Load Balancer
+  url: 'https://github.com/DoctorLai/steem-load-balancer'
+  description: Load-balancing RPC node for the Steem blockchain.
+  category: steem
+
+- id: awesome-steem
+  name: Awesome Steem
+  url: 'https://github.com/DoctorLai/awesome-steem'
+  description: A curated list of awesome Steem resources.
+  category: steem
+
+- id: health-checks
+  name: Simple Health Check Tool
+  url: 'https://github.com/DoctorLai/health-checks'
+  description: A simple health check tool.
+  category: tools
+
+- id: similar-string
+  name: Similar Score of Sentence String
+  url: 'https://github.com/DoctorLai/SimilarString'
+  description: Compute the similarity score between two strings.
+  category: tools
+
+- id: pricefeed
+  name: Steem Witness Price Feed Publishing Tool
+  url: 'https://github.com/DoctorLai/pricefeed'
+  description: Steem witness price feed publishing tool.
+  category: steem
+
+- id: steem-witness-auto-switch
+  name: Steem Witness Auto Switch
+  url: 'https://github.com/DoctorLai/SteemWitnessAutoSwitch'
+  description: Automatically switch the Steem witness node.
+  category: steem
+
+- id: steemvbs
+  name: SteemVBS Library
+  url: 'https://github.com/DoctorLai/steemvbs'
+  description: The first Steem library written in VBScript.
+  category: steem
+
+- id: npm-libraries
+  name: NPM Libraries
+  url: 'https://www.npmjs.com/~justyy'
+  description: JavaScript packages on npm, e.g. radio propagation models (Hata, knife-edge, path loss) and Chinese text utilities.
+  category: tools
+
+- id: video-download-helper
+  name: Video Download Helper
+  url: 'https://github.com/DoctorLai/VideoDownloadHelper/'
+  description: Chrome extension that helps download videos from some video sites.
+  category: extensions
+  demo: 'https://weibomiaopai.com/download-video-parser.php'
+
+- id: snake-game
+  name: Snake Game
+  url: 'https://github.com/doctorlai/snakegame'
+  description: A simple Snake game as a Chrome extension.
+  category: extensions
+  demo: 'https://helloacm.com/static/game/snake/'
+
+- id: what-is-my-ip
+  name: What Is My IP
+  url: 'https://github.com/DoctorLai/what-is-my-ip'
+  description: Chrome extension that shows both local and public IP addresses.
+  category: extensions
+  demo: 'https://helloacm.com/what-is-my-ip/'
+
+- id: logo-turtle
+  name: LogoTurtle
+  url: 'https://github.com/DoctorLai/LogoTurtle'
+  description: Logo programming (turtle graphics) in a Chrome extension.
+  category: extensions
+  demo: 'https://steakovercooked.com/Software.Logo'
+
+- id: simplified-traditional-chinese
+  name: Simplified & Traditional Chinese Converter
+  url: 'https://github.com/DoctorLai/Simplified-and-Traditional-Chinese'
+  description: Convert between Simplified Chinese (zh-CN/GB2312) and Traditional Chinese (zh-TW/Big5).
+  category: extensions
+  demo: 'https://justyy.com/tools/chinese-converter/'
+
+- id: steemtools
+  name: SteemTools
+  url: 'https://github.com/doctorlai/steemtools'
+  description: Handy Steem tools that run as a Chrome extension.
+  category: steem
+
+- id: simple-qr-code
+  name: Simple QR Code
+  url: 'https://github.com/DoctorLai/simple-qr-code'
+  description: Offline Chrome extension that turns the current page URL or selected text into a QR code.
+  category: extensions
+
+- id: prime-factorization
+  name: Prime Factorization
+  url: 'https://github.com/doctorlai/prime-factorization'
+  description: Integer prime factorization.
+  category: web
+  demo: 'https://doctorlai.github.io/prime-factorization/'
+
+- id: cpp-coding-exercise
+  name: C++ Coding Exercises
+  url: 'https://github.com/DoctorLai/cpp-coding-exercise'
+  description: C++ coding exercises and examples (C++20/23).
+  category: tools
+
+- id: prompts
+  name: Prompts
+  url: 'https://github.com/doctorlai/prompts'
+  description: A collection of prompts for AI image generation.
+  category: tools
+  demo: 'https://doctorlai.github.io/prompts/'

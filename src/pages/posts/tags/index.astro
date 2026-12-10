@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getPosts } from '../../../lib/content';
+import { collectTags } from '../../../lib/posts';
+
+const tags = collectTags(await getPosts());
+---
+
+<BaseLayout title="Tags" description="Browse posts by tag.">
+  <header class="page-header">
+    <p><a href="/posts/">← All posts</a></p>
+    <h1>Tags</h1>
+    <p>Browse posts by topic.</p>
+  </header>
+
+  {
+    tags.length === 0 ? (
+      <p class="empty-state">No tags yet.</p>
+    ) : (
+      <ul class="chips">
+        {tags.map((tag) => (
+          <li>
+            <a class="chip" href={`/posts/tags/${tag.slug}`}>
+              {tag.name}{' '}
+              <span class="count">{tag.count}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>

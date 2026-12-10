@@ -1,0 +1,30 @@
+---
+// Renders one of the original markdown documents (the CV, notes, the Chinese page and the
+// certification table) with the GitHub markdown look they had on the old Jekyll site.
+import 'github-markdown-css/github-markdown-light.css';
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: string;
+  /** Page heading for screen readers, for documents that do not start with their own `# heading`. */
+  hiddenHeading?: string;
+}
+
+const { title, description, lang, hiddenHeading } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} lang={lang} lightOnly>
+  <article class="document markdown-body">
+    {hiddenHeading && <h1 class="visually-hidden">{hiddenHeading}</h1>}
+    {
+      /* The documents carry a Jekyll-era `.markdown-body > h1:first-of-type { display: none }`
+         rule that hid the theme's site title. Nesting the content one level deeper keeps their
+         own first heading visible, exactly as it was on the old site. */
+    }
+    <div>
+      <slot />
+    </div>
+  </article>
+</BaseLayout>

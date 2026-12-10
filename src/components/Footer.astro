@@ -1,0 +1,16 @@
+---
+import { profile, siteRepository } from '../data/profile';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© {year} {profile.fullName} · {profile.location}</p>
+    <ul>
+      <li><a href="/hello">CV</a></li>
+      <li><a href="/rss.xml">RSS</a></li>
+      <li><a href={siteRepository}>Source</a></li>
+    </ul>
+  </div>
+</footer>

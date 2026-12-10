@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import PostList from '../../../components/PostList.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getPosts } from '../../../lib/content';
+import { collectTags, tagSlug, type TagSummary } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return collectTags(posts).map((tag) => ({
+    params: { tag: tag.slug },
+    props: { tag, posts: posts.filter((post) => post.data.tags.some((name) => tagSlug(name) === tag.slug)) },
+  }));
+}
+
+interface Props {
+  tag: TagSummary;
+  posts: CollectionEntry<'posts'>[];
+}
+
+const { tag, posts } = Astro.props;
+---
+
+<BaseLayout title={`Posts tagged “${tag.name}”`} description={`Posts by Zhihua Lai tagged ${tag.name}.`}>
+  <header class="page-header">
+    <p><a href="/posts/">← All posts</a> · <a href="/posts/tags/">All tags</a></p>
+    <h1>Tagged “{tag.name}”</h1>
+    <p>{posts.length === 1 ? '1 post' : `${posts.length} posts`}</p>
+  </header>
+  <PostList posts={posts} headingLevel="h2" />
+</BaseLayout>

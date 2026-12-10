@@ -1,0 +1,89 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import { profile } from '../data/profile';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEducation } from '../lib/content';
+import { isExternalUrl } from '../lib/paths';
+
+const degrees = await getEducation();
+const academicAwards = profile.awards.filter((award) => award.academic);
+---
+
+<BaseLayout title="Education" description="Education and academic honours of Zhihua Lai: PhD and BSc in Computer Science.">
+  <header class="page-header">
+    <h1>Education</h1>
+    <p>Computer science degrees with a research focus on wireless systems and algorithms.</p>
+  </header>
+
+  <ul class="card-grid">
+    {
+      degrees.map((degree) => (
+        <li class="card" id={degree.id}>
+          <h2 class="card-title">{degree.data.degree}</h2>
+          {(degree.data.field || degree.data.honours) && (
+            <p>
+              <strong>{[degree.data.field, degree.data.honours].filter(Boolean).join(' · ')}</strong>
+            </p>
+          )}
+          <p class="card-text">
+            {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
+          </p>
+          {degree.data.thesis && (
+            <p>
+              {degree.data.thesis.label}:{' '}
+              {degree.data.thesis.url ? (
+                <ExternalLink href={degree.data.thesis.url}>
+                  <em>{degree.data.thesis.title}</em>
+                </ExternalLink>
+              ) : (
+                <em>{degree.data.thesis.title}</em>
+              )}
+            </p>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+
+  <section class="section" aria-labelledby="honours">
+    <SectionHeader id="honours" title="Academic honours" />
+    <ul class="dated-list">
+      {
+        academicAwards.map((award) => (
+          <li>
+            <span class="year">{award.year}</span>
+            <span>
+              {award.url ? (
+                isExternalUrl(award.url) ? (
+                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                ) : (
+                  <a href={award.url}>{award.title}</a>
+                )
+              ) : (
+                <strong>{award.title}</strong>
+              )}
+              <br />
+              <span class="muted">{award.detail}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="research">
+    <SectionHeader id="research" title="Research output" href="/publication" linkLabel="Publications" />
+    <p>
+      Theses, journal articles, conference papers, book chapters and patents are listed on the
+      <a href="/publication">publications</a> page.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .card-title {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+</style>

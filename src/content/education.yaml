@@ -1,0 +1,24 @@
+# Degrees shown on /education and the home page (most recent first).
+
+- id: phd
+  degree: PhD, Computer Science
+  field: Wireless & Algorithms
+  institution: University of Bedfordshire
+  location: UK
+  start: 2006
+  end: 2010
+  thesis:
+    label: Thesis
+    title: The Development of an Intelligent Ray Launching Algorithm for Wireless Network Planning
+    url: 'https://researchportal.beds.ac.uk/p/en/studenttheses/the-development-of-an-intelligent-ray-launching-algorithm-for-wir-3'
+
+- id: bsc
+  degree: BSc, Computer Science
+  honours: First Class Honours
+  institution: University of Luton
+  location: UK
+  start: 2004
+  end: 2006
+  thesis:
+    label: Final project
+    title: Chinese Chess

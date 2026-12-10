@@ -1,0 +1,51 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import PublicationItem from '../components/PublicationItem.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublications } from '../lib/content';
+import { groupPublications } from '../lib/publications';
+
+const publications = await getPublications();
+const groups = groupPublications(publications);
+---
+
+<BaseLayout
+  title="Publications"
+  description="Publications of Zhihua Lai: conference papers, journal articles, book chapters, patents, theses and talks."
+>
+  <header class="page-header">
+    <h1>Publications</h1>
+    <p>
+      {publications.length} papers, patents, theses and talks, from radio propagation modelling to 5G/6G RAN platforms.
+      Also on <ExternalLink href="https://scholar.google.com/citations?user=4eFmN7AAAAAJ">Google Scholar</ExternalLink>.
+    </p>
+    <ul class="chips" aria-label="Jump to a category">
+      {
+        groups.map((group) => (
+          <li>
+            <a class="chip" href={`#${group.type}`}>
+              {group.label}{' '}
+              <span class="count">{group.items.length}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </header>
+
+  {
+    groups.map((group) => (
+      <section class="section pub-group" id={group.type} aria-labelledby={`${group.type}-title`}>
+        <div class="section-header">
+          <h2 id={`${group.type}-title`}>{group.label}</h2>
+          <span class="muted">{group.items.length}</span>
+        </div>
+        <ol class="pub-list">
+          {group.items.map((publication) => (
+            <PublicationItem publication={publication} />
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+</BaseLayout>

@@ -1,0 +1,10 @@
+---
+// The CV, rendered from README.md exactly as written (it used to be the site's home page).
+import { Content } from '../../README.md';
+import MarkdownDocument from '../layouts/MarkdownDocument.astro';
+import { profile } from '../data/profile';
+---
+
+<MarkdownDocument title={`${profile.fullName} · CV`} description={`Curriculum vitae of ${profile.fullName}.`}>
+  <Content />
+</MarkdownDocument>
