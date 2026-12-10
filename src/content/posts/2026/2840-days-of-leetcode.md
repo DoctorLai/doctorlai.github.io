@@ -13,7 +13,7 @@ _Leetcoding Every Day_
 
 Recently, LeetCode added an **All Time Streaks** feature to the activity calendar on its user profile page, showing that my longest consecutive streak is 2,209 days.
 
-However, I actually started solving problems every day on 2 March 2019. For some reason, I missed two days on the international version of LeetCode last year, one of which was my wife’s birthday.
+However, I actually started solving problems every day on 2 March 2019. For some reason, I missed two days on the international version of LeetCode last year, one of which was my wife's birthday.
 
 Interestingly, I did solve problems on LeetCode China on both of those days. Conversely, there were two other days when I missed my check-ins on LeetCode China but completed them on the international version. So, combining the records from both platforms, I have technically maintained an uninterrupted daily problem-solving streak.
 
@@ -83,7 +83,7 @@ Several companies asked variations of LeetCode Hard problems. After completing t
 
 The power of compounding is enormous.
 
-Compared with my previous three attempts at [Google interviews](https://helloacm.com/google-finals-close-to-l5-offered-l4-and-a-big-pie-in-the-sky/), I found this year’s Google coding interview noticeably easier and received very strong feedback.
+Compared with my previous three attempts at [Google interviews](https://helloacm.com/google-finals-close-to-l5-offered-l4-and-a-big-pie-in-the-sky/), I found this year's Google coding interview noticeably easier and received very strong feedback.
 
 Perhaps, after years of consistent practice, I have gradually become a better problem solver without even realising it.
 
@@ -113,9 +113,9 @@ Keep improving a little every day, and let time and the power of compounding do 
 - LeetCode China: [justyyuk](https://leetcode.cn/u/justyyuk/)
 - Codeforces with Eric: [Eriic](https://codeforces.com/submissions/Eriic)
 - LeetCode with Eric: [eriiiic](https://leetcode.com/u/eriiiic/)
-- LeetCode with my younger son: [faceless15](https://leetcode.com/u/faceless15/)
+- LeetCode with Ryan: [faceless15](https://leetcode.com/u/faceless15/)
 
-Whiteboard programming lessons (approximately once a week, without a fixed schedule):
+Whiteboard programming lessons (approximately once a week, without a fixed schedule and video editing is way behind schedule. As of 2026-12-10, the latest episode is Day 773):
 
 - YouTube: [Teaching Kids Programming](https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A)
 - Lesson Index: [Teaching Kids Programming](https://zhihua-lai.com/teaching/ch/)
