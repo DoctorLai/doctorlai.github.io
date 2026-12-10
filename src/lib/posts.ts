@@ -37,6 +37,28 @@ export function adjacentEntries<T extends { id: string }>(sorted: readonly T[], 
   return { newer: sorted[index - 1], older: sorted[index + 1] };
 }
 
+/**
+ * Throws when an entry's URL would clash with a fixed page of its section: an entry named `index`
+ * in any folder (it would replace a list page) or one under a top-level `reserved` name (e.g. `tags`
+ * for the tag pages). Without this check Astro either fails with an unhelpful error or silently
+ * drops the entry.
+ */
+export function assertRoutableEntries(
+  section: string,
+  entries: readonly { id: string; filePath?: string }[],
+  reserved: readonly string[] = [],
+): void {
+  const clashes = entries.filter(
+    ({ id }) => id.split('/').at(-1) === 'index' || reserved.some((name) => id === name || id.startsWith(`${name}/`)),
+  );
+  if (clashes.length === 0) return;
+  const names = clashes.map(({ id, filePath }) => `${filePath ?? id} (/${section}/${id})`).join(', ');
+  const rules = ['no file can be called "index"', ...reserved.map((name) => `nothing at the top level can be called "${name}"`)];
+  throw new Error(
+    `${names}: the URL clashes with a built-in /${section}/ page (${rules.join('; ')}). Rename or move the file, or set another \`slug\` in the front matter.`,
+  );
+}
+
 /** Symbols that carry meaning in tag names, spelled out so `C`, `C++` and `C#` get different slugs. */
 const SYMBOL_WORDS: [RegExp, string][] = [
   [/\+/g, ' plus '],

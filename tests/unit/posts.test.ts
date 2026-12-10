@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   adjacentEntries,
+  assertRoutableEntries,
   collectTags,
   groupByYear,
   isPublished,
@@ -59,6 +60,24 @@ describe('adjacentEntries', () => {
 
   it('returns nothing for an unknown id', () => {
     expect(adjacentEntries(list, 'missing')).toEqual({});
+  });
+});
+
+describe('assertRoutableEntries', () => {
+  it('accepts entries in nested folders', () => {
+    expect(() =>
+      assertRoutableEntries(
+        'posts',
+        [{ id: 'hello-world' }, { id: '2027/01/new-year' }, { id: 'notes/tagsoup' }, { id: 'notes/tags/astro' }, { id: 'index/overview' }],
+        ['tags'],
+      ),
+    ).not.toThrow();
+  });
+
+  it.each([['index'], ['2027/index'], ['tags'], ['tags/release-notes']])('rejects "%s"', (id) => {
+    expect(() => assertRoutableEntries('posts', [{ id, filePath: `src/content/posts/${id}.md` }], ['tags'])).toThrow(
+      `src/content/posts/${id}.md (/posts/${id})`,
+    );
   });
 });
 

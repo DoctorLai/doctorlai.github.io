@@ -12,8 +12,9 @@ import { yamlList } from './lib/yaml-list-loader';
 const yearMonth = z.string().regex(YEAR_MONTH_PATTERN, 'Use the YYYY-MM format, e.g. 2021-07');
 const link = z.object({ label: z.string().min(1), url: z.url() });
 
-// Markdown files whose name starts with `_` (e.g. `_template.md`) are ignored.
-const markdownFiles = '**/[^_]*.md';
+// Markdown files are ignored when their name, or a folder they are in, starts with `_`
+// (e.g. `_template.md`, `_drafts/idea.md`).
+const markdownFiles = ['**/[^_]*.md', '!**/_*/**'];
 
 /** Position in the YAML file, filled in by `yamlList`. */
 const order = z.number().int();

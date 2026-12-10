@@ -67,22 +67,40 @@ message naming the file.
 
 ### Posts
 
-Copy `src/content/posts/_template.md` to `src/content/posts/<slug>.md`; it is published at
-`/posts/<slug>` and listed on `/posts/` and in the RSS feed. Posts are sorted by `date`, newest
-first, with links to the newer and older post at the bottom of each post. Each tag gets a page at
-`/posts/tags/<tag>`; symbols are spelled out in the URL so that `C`, `C++` and `C#` become `c`,
-`c-plus-plus` and `c-sharp`. Set `draft: true` to preview a post with `npm run dev` without
-publishing it. Images used in a post can sit next to it (`![Alt](./image.png)`) and are optimised
-during the build.
+Copy `src/content/posts/_template.md` to a new `.md` file under `src/content/posts/`. Posts can
+be organised in folders of any depth, and the path becomes the URL: `hello-world.md` is published
+at `/posts/hello-world` and `2027/01/new-year.md` at `/posts/2027/01/new-year` (folder and file
+names are lower-cased, and spaces become hyphens). Moving a file changes its URL, so to reorganise
+without breaking links, set `slug:` in the front matter (e.g. `slug: 2027/new-year`). That value
+is then used as the URL instead of the path.
+
+Every published post is listed on `/posts/` (grouped by year, with links to jump between years)
+and in the RSS feed, and gets links to the newer and older post at its bottom. Posts are sorted by
+`date`, not by folder. Each tag gets a page at `/posts/tags/<tag>`; symbols are spelled out in the
+URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `draft: true` to
+preview a post with `npm run dev` without publishing it. Images used in a post can sit next to it
+(`![Alt](./image.png)`) and are optimised during the build.
+
+Two names are reserved for the post list and the tag pages: no post can be called `index.md` (in
+any folder), and nothing at the top level of `src/content/posts/` can be called `tags` (`tags.md`
+or a `tags/` folder). If one is, the build stops with a message naming the file.
 
 ### Images
 
-Copy `src/content/images/_template.md` to `src/content/images/<slug>.md`, put the image next to
-it and point `image:` at it. The image is published at `/images/<slug>` and in the gallery at
-`/images/`, with resized copies generated automatically.
+Copy `src/content/images/_template.md` to a new `.md` file under `src/content/images/` (folders
+work as for posts, and `index.md` is reserved), put the image next to it and point `image:` at it.
+It is published at `/images/<path>` and in the gallery at `/images/`, with resized copies
+generated automatically.
 
-Files whose name starts with `_` are ignored, and the Posts and Images links only appear in the
-navigation once there is something published.
+Files and folders whose name starts with `_` (e.g. `_template.md` or `_drafts/`) are ignored, and
+the Posts and Images links only appear in the navigation once there is something published.
+
+### Publishing a post
+
+Add the Markdown file on a branch and open a pull request: CI builds the site and runs the tests,
+so a broken front matter field, a clashing URL or a broken link shows up as a failed check. Merge
+the pull request and the workflow builds, tests and deploys the site to GitHub Pages, usually
+within a couple of minutes. Nothing else needs updating.
 
 ## Deployment
 

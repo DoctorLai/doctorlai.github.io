@@ -14,12 +14,26 @@ const tags = collectTags(posts);
     <h1>Posts</h1>
     <p>Notes and articles, newest first. Follow along with the <a href="/rss.xml">RSS feed</a>.</p>
     {
+      years.length > 1 && (
+        <ul class="chips" aria-label="Jump to a year">
+          {years.map((group) => (
+            <li>
+              <a class="chip" href={`#year-${group.year}`}>
+                {group.year}{' '}
+                <span class="count">{group.entries.length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    {
       tags.length > 0 && (
         <ul class="chips" aria-label="Tags">
           {tags.map((tag) => (
             <li>
               <a class="chip" href={`/posts/tags/${tag.slug}`}>
-                {tag.name}
+                {tag.name}{' '}
                 <span class="count">{tag.count}</span>
               </a>
             </li>

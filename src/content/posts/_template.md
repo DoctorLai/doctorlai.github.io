@@ -1,6 +1,7 @@
 ---
-# Copy this file to `src/content/posts/<slug>.md` to publish it at /posts/<slug>.
-# Files whose name starts with `_` are ignored.
+# Copy this file anywhere under src/content/posts/ to publish it: `2027/new-year.md` becomes
+# /posts/2027/new-year. Files and folders whose name starts with `_` are ignored.
+# slug: 2027/new-year   # optional: fixes the URL, so the file can be moved without breaking links
 title: Post title
 description: One-sentence summary, shown in the post list, RSS feed and search results.
 date: 2026-12-31

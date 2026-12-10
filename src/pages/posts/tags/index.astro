@@ -21,7 +21,7 @@ const tags = collectTags(await getPosts());
         {tags.map((tag) => (
           <li>
             <a class="chip" href={`/posts/tags/${tag.slug}`}>
-              {tag.name}
+              {tag.name}{' '}
               <span class="count">{tag.count}</span>
             </a>
           </li>

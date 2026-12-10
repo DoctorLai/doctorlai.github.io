@@ -6,18 +6,20 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import certificationsMarkdown from '../../microsoft-certifications.md?raw';
 import { parseCertificationsMarkdown } from './certifications';
 import { parseYearMonth } from './dates';
-import { isPublished, sortNewestFirst } from './posts';
+import { assertRoutableEntries, isPublished, sortNewestFirst } from './posts';
 
 /** Drafts show up while running `npm run dev`, never in `npm run build`. */
 const includeDrafts = import.meta.env.DEV;
 
 export async function getPosts(): Promise<CollectionEntry<'posts'>[]> {
   const posts = await getCollection('posts');
+  assertRoutableEntries('posts', posts, ['tags']);
   return sortNewestFirst(posts.filter((post) => isPublished(post, includeDrafts)));
 }
 
 export async function getImages(): Promise<CollectionEntry<'images'>[]> {
   const images = await getCollection('images');
+  assertRoutableEntries('images', images);
   return sortNewestFirst(images.filter((image) => isPublished(image, includeDrafts)));
 }
 

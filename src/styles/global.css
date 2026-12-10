@@ -522,7 +522,7 @@ a.chip:hover {
 }
 
 .chip .count {
-  margin-left: 0.3rem;
+  margin-left: 0.1rem;
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }

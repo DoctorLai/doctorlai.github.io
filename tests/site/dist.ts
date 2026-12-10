@@ -83,11 +83,14 @@ export function readYaml<T>(path: string): T {
   return parse(readSource(path)) as T;
 }
 
-/** Markdown files of a content collection with their front matter (files starting with `_` are ignored, like the site does). */
+/**
+ * Markdown files of a content collection with their front matter, skipping files or folders whose
+ * name starts with `_`, like the site does.
+ */
 export function markdownEntries<T>(dir: string): T[] {
   const base = new URL(`${dir}/`, ROOT);
   return (readdirSync(base, { recursive: true }) as string[])
-    .filter((path) => path.endsWith('.md') && !path.split(/[\\/]/).at(-1)!.startsWith('_'))
+    .filter((path) => path.endsWith('.md') && !path.split(/[\\/]/).some((segment) => segment.startsWith('_')))
     .map((path) => {
       const match = /^---\r?\n([\s\S]*?)\r?\n---/.exec(readFileSync(new URL(path, base), 'utf8'));
       if (!match) throw new Error(`${dir}/${path} has no front matter`);
