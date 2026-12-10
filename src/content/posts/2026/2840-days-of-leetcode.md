@@ -111,8 +111,8 @@ Keep improving a little every day, and let time and the power of compounding do 
 
 - LeetCode: [justyy](https://leetcode.com/u/justyy)
 - LeetCode China: [justyyuk](https://leetcode.cn/u/justyyuk/)
-- Codeforces with my kids: [Eriic](https://codeforces.com/submissions/Eriic)
-- LeetCode with my elder son: [eriiiic](https://leetcode.com/u/eriiiic/)
+- Codeforces with Eric: [Eriic](https://codeforces.com/submissions/Eriic)
+- LeetCode with Eric: [eriiiic](https://leetcode.com/u/eriiiic/)
 - LeetCode with my younger son: [faceless15](https://leetcode.com/u/faceless15/)
 
 Whiteboard programming lessons (approximately once a week, without a fixed schedule):
