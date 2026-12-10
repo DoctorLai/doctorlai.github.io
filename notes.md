@@ -9,7 +9,7 @@ Zhihua Lai (PhD)
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **ILR(UK)**
 
 - **Version** 24-September-2026 - Not Recommend, use this instead: [https://doctorlai.github.io/](https://doctorlai.github.io/)
-- **Source** [https://github.com/DoctorLai/doctorlai.github.io/blob/main/full.md](https://github.com/DoctorLai/doctorlai.github.io/blob/main/full.md)
+- **Source** [https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md](https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md)
 - Microsoft Research Profile: [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
 - Linkedin: [https://www.linkedin.com/in/doctorlai/](https://www.linkedin.com/in/doctorlai/)
 - Github: [https://github.com/doctorlai](https://github.com/doctorlai)
@@ -167,6 +167,6 @@ Selected Publications
 
 Miscellaneous 
 -------------------
-* 2019-11 to 2019-12: I taught the course *Microbit Programming* at weekends in Chesterton Community Colleage (organised by Chinese Family Together and Hacklab Cambridge) to kids (8 yrs+). 
+* 2019-11 to 2019-12: I taught the course *Microbit Programming* at weekends in Chesterton Community College (organised by Chinese Family Together and Hacklab Cambridge) to kids (8 yrs+). 
 * I teach my sons programming (and math) for [700 days+](https://zhihua-lai.com/teaching/)
 * Full UK Driving License (14 yr+)
