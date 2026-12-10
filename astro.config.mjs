@@ -1,0 +1,48 @@
+// @ts-check
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { satteri } from '@astrojs/markdown-satteri';
+import sitemap from '@astrojs/sitemap';
+import { defineConfig } from 'astro/config';
+import { pipeRows } from './src/lib/pipe-rows';
+
+const outDir = new URL('./dist/', import.meta.url);
+/** The CV, published at /hello. */
+const cvFile = fileURLToPath(new URL('./README.md', import.meta.url));
+
+// https://docs.astro.build/en/reference/configuration-reference/
+export default defineConfig({
+  site: 'https://doctorlai.github.io',
+  outDir: fileURLToPath(outDir),
+  build: {
+    // `src/pages/hello.astro` -> `hello.html` (served at /hello and /hello.html, exactly like the
+    // old Jekyll pages), while `src/pages/posts/index.astro` -> `posts/index.html` (served at /posts/).
+    format: 'preserve',
+  },
+  integrations: [
+    sitemap({
+      // Section indexes such as `posts/index.html` are served at `/posts/`; list them with the
+      // trailing slash so crawlers do not go through GitHub Pages' redirect from `/posts`.
+      serialize(item) {
+        const { pathname } = new URL(item.url);
+        if (!pathname.endsWith('/') && existsSync(new URL(`.${pathname}/index.html`, outDir))) {
+          item.url += '/';
+        }
+        return item;
+      },
+    }),
+  ],
+  redirects: {
+    '/experience': '/experiences',
+    '/publications': '/publication',
+  },
+  markdown: {
+    processor: satteri({
+      // Keep the CV's pipe-separated headline and contact lines as tables, as Jekyll rendered them.
+      hastPlugins: [pipeRows({ files: [cvFile] })],
+    }),
+    shikiConfig: {
+      themes: { light: 'github-light', dark: 'github-dark' },
+    },
+  },
+});

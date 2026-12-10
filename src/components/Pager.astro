@@ -1,0 +1,40 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate, toIsoDate } from '../lib/dates';
+
+type Entry = CollectionEntry<'posts'> | CollectionEntry<'images'>;
+
+interface Props {
+  /** Section the entries live under, e.g. `/posts`. */
+  base: string;
+  newer?: Entry;
+  older?: Entry;
+}
+
+const { base, newer, older } = Astro.props;
+---
+
+{
+  (newer || older) && (
+    <nav class="pager" aria-label="More">
+      {newer && (
+        <a class="newer" href={`${base}/${newer.id}`} rel="prev">
+          <small>← Newer</small>
+          {newer.data.title}
+          <small>
+            <time datetime={toIsoDate(newer.data.date)}>{formatDate(newer.data.date)}</time>
+          </small>
+        </a>
+      )}
+      {older && (
+        <a class="older" href={`${base}/${older.id}`} rel="next">
+          <small>Older →</small>
+          {older.data.title}
+          <small>
+            <time datetime={toIsoDate(older.data.date)}>{formatDate(older.data.date)}</time>
+          </small>
+        </a>
+      )}
+    </nav>
+  )
+}

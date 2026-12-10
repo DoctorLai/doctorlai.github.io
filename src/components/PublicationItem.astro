@@ -1,0 +1,41 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { profile } from '../data/profile';
+import { splitAuthors } from '../lib/publications';
+import ExternalLink from './ExternalLink.astro';
+
+interface Props {
+  publication: CollectionEntry<'publications'>;
+}
+
+const { publication } = Astro.props;
+const { title, authors, venue, year, award, note, links } = publication.data;
+---
+
+<li class="pub" id={publication.id}>
+  <span class="pub-year">{year}</span>
+  <div>
+    <p class="pub-title">
+      {title}
+      {award && <span class="badge">{award}</span>}
+    </p>
+    <p class="pub-authors">
+      {splitAuthors(authors, profile.name).map((part) => (part.highlight ? <strong>{part.text}</strong> : part.text))}
+    </p>
+    <p class="pub-venue">
+      {venue}
+      {note && <span> · {note}</span>}
+    </p>
+    {
+      links.length > 0 && (
+        <p class="pub-links">
+          {links.map((link) => (
+            <ExternalLink href={link.url} aria-label={`${link.label}: ${title}`}>
+              {link.label}
+            </ExternalLink>
+          ))}
+        </p>
+      )
+    }
+  </div>
+</li>

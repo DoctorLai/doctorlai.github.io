@@ -1,0 +1,46 @@
+---
+import PostList from '../../components/PostList.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPosts } from '../../lib/content';
+import { collectTags, groupByYear } from '../../lib/posts';
+
+const posts = await getPosts();
+const years = groupByYear(posts);
+const tags = collectTags(posts);
+---
+
+<BaseLayout title="Posts" description="Posts and notes by Zhihua Lai.">
+  <header class="page-header">
+    <h1>Posts</h1>
+    <p>Notes and articles, newest first. Follow along with the <a href="/rss.xml">RSS feed</a>.</p>
+    {
+      tags.length > 0 && (
+        <ul class="chips" aria-label="Tags">
+          {tags.map((tag) => (
+            <li>
+              <a class="chip" href={`/posts/tags/${tag.slug}`}>
+                {tag.name}
+                <span class="count">{tag.count}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </header>
+
+  {
+    posts.length === 0 ? (
+      <p class="empty-state">No posts yet.</p>
+    ) : (
+      years.map((group) => (
+        <section aria-labelledby={`year-${group.year}`}>
+          <h2 class="year-heading" id={`year-${group.year}`}>
+            {group.year}
+          </h2>
+          <PostList posts={group.entries} />
+        </section>
+      ))
+    )
+  }
+</BaseLayout>

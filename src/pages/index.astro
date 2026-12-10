@@ -1,0 +1,283 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import PostList from '../components/PostList.astro';
+import PublicationItem from '../components/PublicationItem.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import { initials, profile, projectCategories } from '../data/profile';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  getCertifications,
+  getEducation,
+  getExperiences,
+  getPosts,
+  getProjects,
+  getPublications,
+} from '../lib/content';
+import { formatPeriod, fullYearsSince } from '../lib/dates';
+import { PAPER_TYPES } from '../lib/publications';
+
+const [experiences, education, publications, projects, posts] = await Promise.all([
+  getExperiences(),
+  getEducation(),
+  getPublications(),
+  getProjects(),
+  getPosts(),
+]);
+const certifications = getCertifications();
+
+const firstRole = experiences.at(-1);
+const yearsOfExperience = firstRole ? fullYearsSince(firstRole.data.start) : 0;
+const papers = publications.filter((publication) => PAPER_TYPES.includes(publication.data.type));
+const patents = publications.filter((publication) => publication.data.type === 'patent');
+const selectedPublications = publications
+  .filter((publication) => publication.data.selected)
+  .sort((a, b) => b.data.year - a.data.year);
+const expertCertifications = certifications.filter((certification) => certification.level === 'Expert');
+const projectGroups = projectCategories.map((category) => ({
+  ...category,
+  projects: projects.filter((project) => project.data.category === category.id),
+}));
+
+// Structured data so search engines can show a profile card (https://schema.org/Person).
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.name,
+  honorificSuffix: 'PhD',
+  url: new URL('/', Astro.site).href,
+  jobTitle: profile.role,
+  worksFor: { '@type': 'Organization', name: profile.employer.name, url: profile.employer.url },
+  alumniOf: education.map((degree) => ({ '@type': 'CollegeOrUniversity', name: degree.data.institution })),
+  homeLocation: { '@type': 'Place', name: profile.location },
+  knowsAbout: profile.headline,
+  sameAs: profile.links.map((link) => link.href),
+};
+// Escape `<` so no string in the data can close the script element early.
+const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
+---
+
+<BaseLayout title={`${profile.fullName} · ${profile.role}`} type="profile">
+  <script type="application/ld+json" slot="head" set:html={personJsonLd} />
+  <section class="hero" aria-labelledby="intro">
+    <div class="avatar" aria-hidden="true">{initials}</div>
+    <div>
+      <h1 id="intro">{profile.fullName}</h1>
+      <p class="lead">
+        {profile.role} at <ExternalLink href={profile.employer.url}>{profile.employer.name}</ExternalLink>
+      </p>
+      <ul class="chips" aria-label="Focus areas">
+        {profile.headline.map((area) => <li class="chip">{area}</li>)}
+      </ul>
+      <p class="meta">
+        <span>🏠 {profile.location}</span>
+        <span>📧 {profile.email}</span>
+      </p>
+      <div class="button-row">
+        <a class="button primary" href="/hello">View CV</a>
+        {
+          profile.links.map((link) => (
+            <ExternalLink class="button" href={link.href}>
+              {link.label}
+            </ExternalLink>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <ul class="stats" aria-label="At a glance">
+    <li class="stat"><strong>{yearsOfExperience}+</strong><span>years in industry</span></li>
+    <li class="stat"><strong>{papers.length}</strong><span>papers &amp; book chapters</span></li>
+    <li class="stat"><strong>{patents.length}</strong><span>patents &amp; applications</span></li>
+    <li class="stat"><strong>{certifications.length}</strong><span>Microsoft certifications</span></li>
+    <li class="stat"><strong>Top 3</strong><span>Steem witness</span></li>
+  </ul>
+
+  <section class="section" aria-labelledby="about">
+    <SectionHeader id="about" title="About" href="/hello" linkLabel="Full CV" />
+    <div class="two-col">
+      <div>
+        {profile.intro.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+      <ul class="check-list">
+        {profile.summary.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="experience">
+    <SectionHeader id="experience" title="Experience" href="/experiences" linkLabel="All experience" />
+    <ol class="timeline">
+      {
+        experiences.map((role) => (
+          <li>
+            <h3>
+              <a href={`/experiences#${role.id}`}>{role.data.role}</a> · {role.data.company}
+            </h3>
+            <p class="when">
+              {formatPeriod(role.data.start, role.data.end, 'short')} · {role.data.location}
+            </p>
+            <p>{role.data.summary}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="projects">
+    <SectionHeader id="projects" title="Projects & links" href="/projects" linkLabel="Project details" />
+    <div class="link-columns">
+      {
+        projectGroups.map((group) => (
+          <div>
+            <h3>{group.label}</h3>
+            <ul class="link-list">
+              {group.projects.map((project) => (
+                <li>
+                  <ExternalLink href={project.data.url} title={project.data.name}>
+                    {project.data.name}
+                  </ExternalLink>
+                  <span>
+                    {project.data.description}
+                    {project.data.demo && (
+                      <>
+                        {' '}
+                        <ExternalLink
+                          class="demo-link"
+                          href={project.data.demo}
+                          aria-label={`Live demo of ${project.data.name}`}
+                        >
+                          Live demo
+                        </ExternalLink>
+                      </>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="publications">
+    <SectionHeader
+      id="publications"
+      title="Selected publications"
+      href="/publication"
+      linkLabel={`All ${publications.length} publications`}
+    />
+    <ol class="pub-list">
+      {selectedPublications.map((publication) => <PublicationItem publication={publication} />)}
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="skills">
+    <SectionHeader id="skills" title="Core skills" />
+    <div class="card-grid">
+      {
+        profile.skills.map((skill) => (
+          <div class="card">
+            <h3>{skill.area}</h3>
+            <ul class="chips">
+              {skill.items.map((item) => (
+                <li class="chip">{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section class="section" aria-labelledby="education">
+      <SectionHeader id="education" title="Education" href="/education" linkLabel="Details" />
+      <ul class="plain-list">
+        {
+          education.map((degree) => (
+            <li>
+              <strong>{degree.data.degree}</strong>
+              {degree.data.honours && <span> — {degree.data.honours}</span>}
+              <br />
+              <span class="muted">
+                {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="certifications">
+      <SectionHeader id="certifications" title="Certifications" href="/certifications" linkLabel="All certifications" />
+      <p>
+        <strong>{certifications.length} Microsoft certifications</strong>, including {expertCertifications.length} at Expert
+        level:
+      </p>
+      <ul class="chips">
+        {
+          expertCertifications.map((certification) => (
+            <li>
+              <ExternalLink class="chip" href={certification.credential.url} title={certification.name}>
+                {certification.code} · {certification.name}
+              </ExternalLink>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+
+  {
+    posts.length > 0 && (
+      <section class="section" aria-labelledby="posts">
+        <SectionHeader id="posts" title="Latest posts" href="/posts/" linkLabel="All posts" />
+        <PostList posts={posts.slice(0, 3)} />
+      </section>
+    )
+  }
+
+  <div class="two-col">
+    <section class="section" aria-labelledby="awards">
+      <SectionHeader id="awards" title="Honours & awards" />
+      <ul class="dated-list">
+        {
+          profile.awards.map((award) => (
+            <li>
+              <span class="year">{award.year}</span>
+              <span>
+                {award.url ? (
+                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                ) : (
+                  <strong>{award.title}</strong>
+                )}
+                <br />
+                <span class="muted">{award.detail}</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="beyond">
+      <SectionHeader id="beyond" title="Blockchain & beyond" />
+      <ul class="check-list">
+        {profile.blockchain.map((item) => <li>{item}</li>)}
+        <li>
+          {profile.teaching.text}:{' '}
+          {
+            profile.teaching.links.map((link, index) => (
+              <>
+                {index > 0 && ' · '}
+                <ExternalLink href={link.href}>{link.label}</ExternalLink>
+              </>
+            ))
+          }
+        </li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

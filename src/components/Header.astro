@@ -1,0 +1,47 @@
+---
+import { initials, navigation, profile } from '../data/profile';
+import { getImages, getPosts } from '../lib/content';
+import { canonicalPath, isCurrentSection, isExternalUrl } from '../lib/paths';
+import ExternalLink from './ExternalLink.astro';
+
+const published = { posts: (await getPosts()).length, images: (await getImages()).length };
+const items = navigation.filter((item) => !item.collection || published[item.collection] > 0);
+const pathname = Astro.url.pathname;
+
+function current(href: string): 'page' | 'true' | undefined {
+  if (canonicalPath(pathname) === href) return 'page';
+  return isCurrentSection(pathname, href) ? 'true' : undefined;
+}
+---
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/" aria-current={current('/')}>
+      <span class="brand-mark" aria-hidden="true">{initials}</span>
+      <span>{profile.name}</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {
+          items.map((item) => (
+            <li>
+              {isExternalUrl(item.href) ? (
+                <ExternalLink href={item.href}>
+                  {item.label}
+                  <span class="external-mark" aria-hidden="true">
+                    ↗
+                  </span>
+                  <span class="visually-hidden"> (opens in a new tab)</span>
+                </ExternalLink>
+              ) : (
+                <a href={item.href} aria-current={current(item.href)}>
+                  {item.label}
+                </a>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

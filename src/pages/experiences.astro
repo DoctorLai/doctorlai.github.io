@@ -1,0 +1,64 @@
+---
+import { render } from 'astro:content';
+import ExternalLink from '../components/ExternalLink.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getExperiences } from '../lib/content';
+import { formatPeriod } from '../lib/dates';
+
+const roles = await Promise.all(
+  (await getExperiences()).map(async (role) => ({ role, Content: (await render(role)).Content })),
+);
+---
+
+<BaseLayout
+  title="Experience"
+  description="Professional experience of Zhihua Lai at Microsoft Research, Amazon Web Services, General Electric and Ranplan Wireless."
+>
+  <header class="page-header">
+    <h1>Experience</h1>
+    <p>
+      Systems, infrastructure and research engineering at Microsoft Research, Amazon Web Services, General Electric and
+      Ranplan Wireless.
+    </p>
+  </header>
+
+  {
+    roles.map(({ role, Content }) => (
+      <article class="role" id={role.id} aria-labelledby={`${role.id}-title`}>
+        <div class="role-header">
+          <h2 id={`${role.id}-title`}>{role.data.role}</h2>
+          <span class="when">{formatPeriod(role.data.start, role.data.end)}</span>
+        </div>
+        <p class="role-org">
+          <strong>
+            {role.data.companyUrl ? (
+              <ExternalLink href={role.data.companyUrl}>{role.data.company}</ExternalLink>
+            ) : (
+              role.data.company
+            )}
+          </strong>
+          {role.data.team && (
+            <span>
+              {' · '}
+              {role.data.teamUrl ? <ExternalLink href={role.data.teamUrl}>{role.data.team}</ExternalLink> : role.data.team}
+            </span>
+          )}
+          <span> · {role.data.location}</span>
+        </p>
+        <div class="prose">
+          <Content />
+        </div>
+        {role.data.tech.length > 0 && (
+          <>
+            <h3 class="subsection-title">Technical areas</h3>
+            <ul class="chips">
+              {role.data.tech.map((item) => (
+                <li class="chip">{item}</li>
+              ))}
+            </ul>
+          </>
+        )}
+      </article>
+    ))
+  }
+</BaseLayout>

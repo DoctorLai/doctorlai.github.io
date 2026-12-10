@@ -1,0 +1,536 @@
+# Publications shown on /publication (and the "Selected publications" on the home page).
+#
+# Source: https://steakovercooked.com/Profile.Publication
+#
+# Fields
+#   id        unique, URL-safe identifier (used as the #anchor on /publication)
+#   type      conference | journal | book-chapter | report | patent | thesis | presentation | software
+#   year      year of publication
+#   title, authors, venue
+#   award     optional, shown as a badge
+#   note      optional, short extra remark
+#   selected  optional, `true` to feature it on the home page
+#   links     optional list of { label, url }
+
+# ---------------------------------------------------------------- Conference papers
+- id: openran-2025-distributed-ai-platform
+  type: conference
+  year: 2025
+  title: Distributed AI Platform for the 6G RAN
+  authors: Ganesh Ananthanarayanan, Matthew Balkwill, Xenofon Foukas, Zhihua Lai, Bozidar Radunovic, Connor Settle, Yongguang Zhang
+  venue: 2nd ACM Workshop on Open and AI RAN (OpenRan '25), Hong Kong, China, November 4–8, 2025
+  selected: true
+  links:
+    - { label: arXiv, url: 'https://doi.org/10.48550/arXiv.2410.03747' }
+    - { label: PDF, url: 'https://zhihua-lai.com/pdf/2410.03747v2.pdf' }
+
+- id: mobicom-2023-5g-testbed
+  type: conference
+  year: 2023
+  title: Accelerating Open RAN Research Through an Enterprise-scale 5G Testbed
+  authors: Xenofon Foukas, Bozidar Radunovic, Matthew Balkwill, Zhihua Lai, Connor Settle, et al.
+  venue: The 29th Annual International Conference on Mobile Computing and Networking (ACM MobiCom '23), Madrid, Spain, October 2–6, 2023
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1145/3570361.3615745' }
+    - { label: PDF, url: 'https://zhihua-lai.com/pdf/5g-testbed-mobicom23.pdf' }
+
+- id: mobicom-2023-programmable-ran
+  type: conference
+  year: 2023
+  title: Programmable RAN Platform for Flexible Real-Time Control and Telemetry
+  authors: Xenofon Foukas, Bozidar Radunovic, Matthew Balkwill, Zhihua Lai, Connor Settle
+  venue: The 29th Annual International Conference on Mobile Computing and Networking (ACM MobiCom '23), Madrid, Spain, October 2–6, 2023
+  award: Best Demo Award Runner-Up
+  selected: true
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1145/3570361.3614065' }
+    - { label: Award, url: 'https://sigmobile.org/mobicom/2023/posters.html' }
+
+- id: mobicom-2023-janus
+  type: conference
+  year: 2023
+  title: Taking 5G RAN Analytics and Control to a New Level
+  authors: Xenofon Foukas, Bozidar Radunovic, Matthew Balkwill, Zhihua Lai
+  venue: The 29th Annual International Conference on Mobile Computing and Networking (ACM MobiCom '23), Madrid, Spain, October 2–6, 2023, 16 pages
+  selected: true
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1145/3570361.3592493' }
+    - { label: PDF, url: 'https://dl.acm.org/doi/pdf/10.1145/3570361.3592493' }
+
+- id: eucap-2015-mmwave
+  type: conference
+  year: 2015
+  title: Modelling the mmWave Channel Based on Intelligent Ray Launching Model
+  authors: Jialai Weng, Xiaoming Tu, Zhihua Lai, Sana Salous, Jie Zhang
+  venue: The Ninth European Conference on Antennas and Propagation (EuCAP 2015), IEEE, Lisbon, Portugal, April 12–17, 2015
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2015/eucap2015-mmwave.pdf' }
+
+- id: eucap-2015-outdoor-to-indoor
+  type: conference
+  year: 2015
+  title: Joint Ray Launching Method for Outdoor to Indoor Propagation Prediction Based on Interpolation
+  authors: Bing Xia, Zhihua Lai, Guillaume Villemaud, Jie Zhang
+  venue: The Ninth European Conference on Antennas and Propagation (EuCAP 2015), IEEE, Lisbon, Portugal, April 12–17, 2015
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2015/eucap2015-outdoor-to-indoor.pdf' }
+
+- id: eucap-2015-indoor-to-outdoor
+  type: conference
+  year: 2015
+  title: Joint Ray Launching Method for Indoor to Outdoor Propagation Prediction Based on Ray Aggregation
+  authors: Bing Xia, Zhihua Lai, Jie Zhang
+  venue: The Ninth European Conference on Antennas and Propagation (EuCAP 2015), IEEE, Lisbon, Portugal, April 12–17, 2015
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2015/eucap2015-indoor-to-outdoor.pdf' }
+
+- id: lapc-2013-dual-polarisation
+  type: conference
+  year: 2013
+  title: A Dual-Polarisation Modelling Method for Simulation-Based Propagation Models
+  authors: Jialai Weng, Zhihua Lai, Jie Zhang
+  venue: 2013 Loughborough Antennas & Propagation Conference (LAPC), IEEE, Loughborough University, UK, November 11–12, 2013, pp. 436–440
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/6711937' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2013/p436-weng.pdf' }
+
+- id: lapc-2013-mr-fdpf
+  type: conference
+  year: 2013
+  title: Performance Comparison of MR-FDPF and Ray Launching in an Indoor Office Scenario
+  authors: Xiaoming Tu, Hanye Hu, Zhihua Lai, Jean-Marie Gorce, Jie Zhang
+  venue: 2013 Loughborough Antennas & Propagation Conference (LAPC), IEEE, Loughborough University, UK, November 11–12, 2013, pp. 424–428
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/6711934' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2013/p424-tu.pdf' }
+
+- id: eucap-2012-urban-ray-launching
+  type: conference
+  year: 2012
+  title: Implementation and Validation of a 2.5D Intelligent Ray Launching Algorithm for Large Urban Scenarios
+  authors: Zhihua Lai, Hui Song, Peng Wang, Haiwang Mu, Lei Wu, Jie Zhang
+  venue: The Sixth European Conference on Antennas and Propagation (EuCAP 2012), IEEE, Prague, Czech Republic, March 26–30, 2012
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/6205808' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2012/03/eucap2012.pdf' }
+
+- id: eucap-2011-hybrid-model
+  type: conference
+  year: 2011
+  title: A New Deterministic Hybrid Model for Indoor-to-Outdoor Radio Coverage Prediction
+  authors: Dmitry Umansky, Guillaume De La Roche, Zhihua Lai, Guillaume Villemaud, Jean-Marie Gorce, Jie Zhang
+  venue: The Fifth European Conference on Antennas and Propagation (EuCAP 2011), IEEE, Rome, Italy, April 11–15, 2011, pp. 3771–3774
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2011/04/eucap2011.pdf' }
+
+- id: piers-2011-antenna-height
+  type: conference
+  year: 2011
+  title: Antenna Height Compensation for an Indoor to Outdoor Channel model based on a 2D Finite Difference Model
+  authors: Guillaume De La Roche, Dmitry Umansky, Zhihua Lai, Guillaume Villemaud, Jean-Marie Gorce, Jie Zhang
+  venue: 29th Progress In Electromagnetics Research Symposium (PIERS), Marrakesh, Morocco, March 20–23, 2011
+  links:
+    - { label: Slides, url: 'https://steakovercooked.com/files/pdf/2011/03/piers.pdf' }
+    - { label: Abstract, url: 'https://steakovercooked.com/files/pdf/2012/03/pier.pdf' }
+
+- id: icct-2010-indoor-localization
+  type: conference
+  year: 2010
+  title: A Novel Indoor Localization Scheme
+  authors: Hailiang Xiong, Hui Song, Zhihua Lai, Jie Zhang, Kechu Yi
+  venue: 2010 12th IEEE International Conference on Communication Technology (ICCT 2010), Nanjing, China, November 11–14, 2010, pp. 338–341
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1109/ICCT.2010.5689215' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/11/hlx2010.pdf' }
+
+- id: eucap-2010-geometric-finite-difference
+  type: conference
+  year: 2010
+  title: Combination of Geometric and Finite Difference Models for Radio Wave Propagation in Outdoor to Indoor Scenarios
+  authors: Guillaume De La Roche, Paul Flipo, Zhihua Lai, Guillaume Villemaud, Jie Zhang, Jean-Marie Gorce
+  venue: The Fourth European Conference on Antennas and Propagation (EuCAP 2010), IEEE, Barcelona, Spain, April 12–16, 2010
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5505802' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/04/eucap2010gui.pdf' }
+
+- id: cost2100-2010-combined-model
+  type: conference
+  year: 2010
+  title: Combined Model for Outdoor to Indoor Radio Propagation
+  authors: Guillaume De La Roche, Paul Flipo, Zhihua Lai, Guillaume Villemaud, Jie Zhang, Jean-Marie Gorce
+  venue: 10th COST2100 Management Meeting, TD(10)10045, Athens, Greece, February 3–5, 2010
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/02/cost2100athens045.pdf' }
+
+- id: eucap-2010-indoor-ray-launching
+  type: conference
+  year: 2010
+  title: On the Use of an Intelligent Ray Launching for Indoor Scenarios
+  authors: Zhihua Lai, Nik Bessis, Pierre Kuonen, Guillaume De La Roche, Jie Zhang, Gordon Clapworthy
+  venue: The Fourth European Conference on Antennas and Propagation (EuCAP 2010), IEEE, Barcelona, Spain, April 12–16, 2010
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5505857' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/04/eucap2010.pdf' }
+
+- id: plannet-2010-human-body
+  type: conference
+  year: 2010
+  title: The Characterisation of Human Body Influence on Indoor 3.5 GHz Path Loss Measurement
+  authors: Zhihua Lai, Nik Bessis, Guillaume De La Roche, Pierre Kuonen, Jie Zhang, Gordon Clapworthy
+  venue: Second International Workshop on Planning and Optimization of Wireless Communication Networks (PlanNet), IEEE WCNC Workshop, Sydney, Australia, April 18, 2010
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5487656' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/06/plannet.pdf' }
+
+- id: lapc-2009-angular-dispersion
+  type: conference
+  year: 2009
+  title: A New Approach to Solve Angular Dispersion of Discrete Ray Launching for Urban Scenarios
+  authors: Zhihua Lai, Nik Bessis, Guillaume De La Roche, Pierre Kuonen, Jie Zhang, Gordon Clapworthy
+  venue: 2009 Loughborough Antennas & Propagation Conference (LAPC), IEEE, Loughborough University, UK, November 16–17, 2009, pp. 133–136
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5352420' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2009/11/lapc2009.pdf' }
+
+- id: icwmc-2009-grid-ray-launching
+  type: conference
+  year: 2009
+  title: A Performance Evaluation of a Grid-enabled Object-Oriented Parallel Outdoor Ray Launching for Wireless Network Coverage Prediction
+  authors: Zhihua Lai, Nik Bessis, Pierre Kuonen, Guillaume De La Roche, Jie Zhang, Gordon Clapworthy
+  venue: The Fifth International Conference on Wireless and Mobile Communications (ICWMC 2009), IEEE & ACM, Cannes/La Bocca, French Riviera, France, August 23–29, 2009, pp. 38–43
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5279439' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2009/08/ICWMC2009.pdf' }
+
+- id: eucap-2009-urban-ray-launching
+  type: conference
+  year: 2009
+  title: An Intelligent Ray Launching for Urban Propagation Prediction
+  authors: Zhihua Lai, Nik Bessis, Guillaume De La Roche, Hui Song, Jie Zhang, Gordon Clapworthy
+  venue: The Third European Conference on Antennas and Propagation (EuCAP 2009), IEEE & VDE, Berlin, Germany, March 23–27, 2009, pp. 2867–2871
+  links:
+    - { label: IEEE Xplore, url: 'https://ieeexplore.ieee.org/document/5068206' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2009/06/eucap2009.pdf' }
+
+- id: iadis-2009-web-communities
+  type: conference
+  year: 2009
+  title: Sharing Experiences with using Web 2.0 and Knowledge Portals for Advancing Web Communities
+  authors: Nik Bessis, Mitul Shukla, Zhihua Lai
+  venue: IADIS International Conference e-Society, Algarve, Portugal, July 21–23, 2009, pp. 43–50
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2011/09/200913L006.pdf' }
+
+- id: iadis-2008-cultural-handling
+  type: conference
+  year: 2008
+  title: Using Next Generation Service Oriented Technologies to Assess Cultural Handling of Information Communication Technology
+  authors: Nik Bessis, Alfredo Gaitan, Mitul Shukla, Zhihua Lai, John Stephens
+  venue: IADIS International Conference on Web Based Communities, Amsterdam, Netherlands, July 24–26, 2008, pp. 261–266
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2009/05/IADIS2008.pdf' }
+
+- id: ahm-2007-grid-optimisation
+  type: conference
+  year: 2007
+  title: Some Thoughts on Adaptive Grid-enabled Optimisation Algorithms for Wireless Network Simulation and Planning
+  authors: Zhihua Lai, Nik Bessis, Jie Zhang, Gordon Clapworthy
+  venue: UK e-Science All Hands Meeting (AHM 2007), NeSC, Nottingham, UK, September 10–13, 2007, pp. 615–620
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/static/ZLai-Nottingham-811.pdf' }
+
+- id: iadis-2007-financial-decision-making
+  type: conference
+  year: 2007
+  title: Using Grid Technologies to Support Intelligence by Providing a Higher Level of Accuracy in Financial Decision Making
+  authors: Nik Bessis, Tim French, Zhihua Lai
+  venue: IADIS International Conference e-Society, Lisbon, Portugal, July 3–6, 2007, pp. 89–96
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2009/12/iadis2007zhihua.pdf' }
+
+# ---------------------------------------------------------------- Journal articles
+- id: electronics-2018-antenna-height
+  type: journal
+  year: 2018
+  title: 'The Impact of Antenna Height on 3D Channel: A Ray Launching Based Analysis'
+  authors: Qi Hong, Jiliang Zhang, Hui Zheng, Hao Li, Haonan Hui, Baoling Zhang, Zhihua Lai, Jie Zhang
+  venue: Electronics (MDPI), 2018, 7(1), 2
+  links:
+    - { label: DOI, url: 'https://doi.org/10.3390/electronics7010002' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2018/mdpi-2018.pdf' }
+
+- id: ijap-2014-massive-mimo
+  type: journal
+  year: 2014
+  title: Indoor Massive MIMO Channel Modelling Using Ray-Launching Simulation
+  authors: Jialai Weng, Xiaoming Tu, Zhihua Lai, Sana Salous, Jie Zhang
+  venue: International Journal of Antennas and Propagation, Volume 2014, Article ID 279380, 13 pages
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1155/2014/279380' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2014/indoor-mimo-2014.pdf' }
+
+- id: radioengineering-2011-indoor-ray-launching
+  type: journal
+  year: 2011
+  title: Intelligent Ray Launching Algorithm for Indoor Scenarios
+  authors: Zhihua Lai, Guillaume De La Roche, Nik Bessis, Pierre Kuonen, Gordon Clapworthy, Dibin Zhou, Jie Zhang
+  venue: 'Radioengineering, Towards EUCAP 2012: Emerging Materials, Methods, and Technologies in Antenna & Propagation, Volume 20, Number 2, 2011, pp. 398–408'
+  selected: true
+  links:
+    - { label: PDF, url: 'https://www.radioeng.cz/fulltexts/2011/11_02_398_408.pdf' }
+
+- id: ijdst-2011-parallel-ray-launching
+  type: journal
+  year: 2011
+  title: The Development of a Parallel Ray Launching Algorithm for Wireless Network Planning
+  authors: Zhihua Lai, Nik Bessis, Guillaume De La Roche, Pierre Kuonen, Jie Zhang, Gordon Clapworthy
+  venue: International Journal of Distributed Systems and Technologies (IGI Global), Volume 2, Issue 2, 2011
+  links:
+    - { label: DOI, url: 'https://doi.org/10.4018/jdst.2011040101' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2011/04/igi2011.pdf' }
+
+- id: ijwbc-2011-next-generation-portals
+  type: journal
+  year: 2011
+  title: Sharing Experiences with using Next Generation Portals for Advancing Web Communities
+  authors: Nik Bessis, Alfredo Gaitan, Mitul Shukla, Zhihua Lai
+  venue: International Journal of Web Based Communities, Volume 7, Number 3, 2011
+  links:
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2011/06/sharing.pdf' }
+
+- id: telecom-tech-2011-ibuildnet-propagation
+  type: journal
+  year: 2011
+  title: Ray Tracing/Launching Propagation Modelling in Ranplan iBuildNet
+  authors: Zhihua Lai, Chunxia Qin, Dayang Liu, Jie Zhang
+  venue: Telecommunications Technology (China), 2011, pp. 85–89
+  note: In Chinese
+
+- id: telecom-tech-2011-wlan-interference
+  type: journal
+  year: 2011
+  title: WLAN Interference Investigation using Ranplan iBuildNet
+  authors: Chunxia Qin, Dayang Liu, Zhihua Lai, Jie Zhang
+  venue: Telecommunications Technology (China), 2011, pp. 127–131
+  note: In Chinese
+
+- id: eurasip-jwcn-2010-outdoor-to-indoor
+  type: journal
+  year: 2010
+  title: Implementation and Validation of a New Combined Model for Outdoor to Indoor Radio Coverage Predictions
+  authors: Guillaume De La Roche, Paul Flipo, Zhihua Lai, Guillaume Villemaud, Jie Zhang, Jean-Marie Gorce
+  venue: 'EURASIP Journal on Wireless Communications and Networking, 2010: 215352'
+  links:
+    - { label: DOI, url: 'https://doi.org/10.1155/2010/215352' }
+    - { label: PDF, url: 'https://steakovercooked.com/files/pdf/2010/09/outdoor2indoor.pdf' }
+
+# ---------------------------------------------------------------- Book chapters
+- id: hetnet-book-2012-radio-propagation-modelling
+  type: book-chapter
+  year: 2012
+  title: Radio Propagation Modelling
+  authors: Zhihua Lai, Guillaume Villemaud, Meiling Luo, Jie Zhang
+  venue: 'Chapter 2 in "Heterogeneous Cellular Networks: Theory, Simulation and Deployment" (eds. Xiaoli Chu, David Lopez-Perez, Fredrik Gunnarsson, Yang Yang), Cambridge University Press, 2012'
+  selected: true
+  links:
+    - { label: Book, url: 'https://doi.org/10.1017/CBO9781139149709' }
+    - { label: Amazon, url: 'https://www.amazon.co.uk/dp/1107023092' }
+
+- id: lte-advanced-book-2012-outdoor-indoor-channel
+  type: book-chapter
+  year: 2012
+  title: Outdoor-Indoor Channel
+  authors: Andres Alayon Glazunov, Zhihua Lai, Jie Zhang
+  venue: 'Chapter 5 in "LTE-Advanced and Next Generation Wireless Networks: Channel Modelling and Propagation" (eds. Guillaume de la Roche, Andres Alayon Glazunov, Ben Allen), John Wiley & Sons, November 2012'
+  selected: true
+  links:
+    - { label: Book, url: 'https://doi.org/10.1002/9781118410998' }
+    - { label: Amazon, url: 'https://www.amazon.co.uk/dp/1119976707' }
+
+# ---------------------------------------------------------------- Technical reports
+- id: janus-technical-report-2022
+  type: report
+  year: 2022
+  title: Taking 5G RAN Analytics and Control to a New Level
+  authors: Xenofon Foukas, Bozidar Radunovic, Matthew Balkwill, Zhihua Lai
+  venue: Microsoft Technical Report, December 2022
+  links:
+    - { label: PDF, url: 'https://www.microsoft.com/en-us/research/uploads/prod/2022/12/JanusTechnicalReport.pdf' }
+
+# ---------------------------------------------------------------- Patents
+- id: wo2018167500-wifi-fingerprint-positioning
+  type: patent
+  year: 2018
+  title: WiFi Multi-Band Fingerprint-Based Indoor Positioning
+  authors: Hui Song, Jiming Chen, Zhihua Lai, Jie Zhang
+  venue: WO/2018/167500 (PCT/GB2018/050675), published 20 September 2018, international filing date 15 March 2018
+  links:
+    - { label: WIPO, url: 'https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2018167500' }
+    - { label: Google Patents, url: 'https://patents.google.com/patent/WO2018167500A1/en' }
+
+- id: wo2018167509-passive-intermodulation
+  type: patent
+  year: 2018
+  title: Locating Passive Intermodulation Fault Sources
+  authors: Jiming Chen, Hui Song, Zhihua Lai, Jie Zhang
+  venue: WO/2018/167509 (PCT/GB2018/050688), published 20 September 2018, international filing date 16 March 2018
+  links:
+    - { label: WIPO, url: 'https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2018167509' }
+    - { label: Google Patents, url: 'https://patents.google.com/patent/WO2018167509A1/en' }
+
+- id: pct-gb2015-053224-outdoor-field-strength
+  type: patent
+  year: 2015
+  title: Method For Predicting Outdoor Three-Dimensional Space Signal Field Strength By Extended Cost-231-Walfisch-Ikegami Propagation Model
+  authors: Zhihua Lai, Bing Xia
+  venue: 'PCT/GB2015/053224, US Patent Application No. 15/522,728, claimed filing date 27 October 2015, priority application CN 201410584361.5'
+
+- id: pct-gb2015-053223-indoor-field-strength
+  type: patent
+  year: 2015
+  title: Method For Predicting Indoor Three-Dimensional Space Signal Field Strength Using An Outdoor-To-Indoor Propagation Model
+  authors: Zhihua Lai, Bing Xia
+  venue: 'PCT/GB2015/053223, US Patent Application No. 15/522,735, claimed filing date 27 October 2015, priority application CN 201410583520.X'
+
+- id: cn104363616a-outdoor-to-indoor-3d-signal
+  type: patent
+  year: 2015
+  title: A method of predicting the outdoor to indoor 3D signal level
+  authors: Zhihua Lai, Bing Xia, Chunxia Qin
+  venue: CN104363616A (application CN201410583520.X), filed 27 October 2014, published 18 February 2015
+  note: Granted
+  links:
+    - { label: Google Patents, url: 'https://patents.google.com/patent/CN104363616A/en' }
+
+- id: ep14827519-fingerprint-database
+  type: patent
+  year: 2014
+  title: Rapid Indoor Wireless Signal Fingerprint Database Creation Through Calibration of Ray-Tracing Propagation Model
+  authors: Jie Zhang, Joyce Wu, Chunxia Qin, Zhihua Lai
+  venue: CN/24.12.13/CNA201310724675, Application No. 14827519.1-1854, date of filing 24 December 2014
+
+- id: cn103702338a-network-fault-detection
+  type: patent
+  year: 2014
+  title: Indoor wireless network fault autonomous detection and positioning method
+  authors: Jie Zhang, Chunxia Qin, Zhihua Lai, Joyce Wu
+  venue: CN103702338A (application CN201310724675.6), filed 24 December 2013, published 2 April 2014
+  links:
+    - { label: Google Patents, url: 'https://patents.google.com/patent/CN103702338A/en' }
+
+- id: cn103369549a-ray-tracing-signal-prediction
+  type: patent
+  year: 2013
+  title: Ray tracing transmission model-based indoor three dimensional space wireless signal predicting method
+  authors: Zhihua Lai, Hui Song, Jie Zhang, Joyce Wu, Dayang Liu
+  venue: CN103369549A (application CN201310244665.2), filed 19 June 2013, published 23 October 2013
+  links:
+    - { label: Google Patents, url: 'https://patents.google.com/patent/CN103369549A/en' }
+
+- id: cn103365962a-material-loss-database
+  type: patent
+  year: 2013
+  title: Building and calibrating method for construction material wireless propagation loss parameter database
+  authors: Zhihua Lai, Hui Song, Jie Zhang, Joyce Wu, Dayang Liu
+  venue: CN103365962A (application CN201310244863.9), filed 19 June 2013, published 23 October 2013
+  links:
+    - { label: Google Patents, url: 'https://patents.google.com/patent/CN103365962A/en' }
+
+# ---------------------------------------------------------------- Theses
+- id: phd-thesis-2010
+  type: thesis
+  year: 2010
+  title: The Development of an Intelligent Ray Launching Algorithm for Wireless Network Planning
+  authors: Zhihua Lai
+  venue: PhD Thesis, University of Bedfordshire, 2010
+  links:
+    - { label: Research portal, url: 'https://researchportal.beds.ac.uk/p/en/studenttheses/the-development-of-an-intelligent-ray-launching-algorithm-for-wir-3' }
+
+- id: bsc-project-2006
+  type: thesis
+  year: 2006
+  title: Chinese Chess
+  authors: Zhihua Lai
+  venue: Bachelor in Computer Science (First Class), University of Bedfordshire (Luton), 2006
+
+# ---------------------------------------------------------------- Talks & presentations
+- id: hetnet-2013-ranplan-propagation
+  type: presentation
+  year: 2013
+  title: Recent Propagation Development in Ranplan
+  authors: Zhihua Lai
+  venue: Eighth International Workshop on Small Cell and HetNet, Luton, UK, March 21–22, 2013
+  links:
+    - { label: Programme, url: 'https://steakovercooked.com/files/pdf/2013/luton5.pdf' }
+
+- id: optnet-2012-built-environments
+  type: presentation
+  year: 2012
+  title: Radio Propagation in the Built Environments
+  authors: Zhihua Lai
+  venue: Second International Workshop on Planning and Optimization of Wireless Networks (OPTNet 2012), Sheffield, UK, March 21–23, 2012
+  links:
+    - { label: Programme, url: 'https://steakovercooked.com/files/pdf/2012/03/optnet2012.pdf' }
+
+- id: optnet-2011-rrps
+  type: presentation
+  year: 2011
+  title: 'RRPS: Ranplan Radiowave Propagation Simulator'
+  authors: Zhihua Lai
+  venue: First International Workshop on Planning and Optimization of Wireless Networks, Sheffield, UK, September 14–15, 2011
+  note: Invited talk
+  links:
+    - { label: Programme, url: 'https://steakovercooked.com/files/pdf/2011/09/optnet2011.pdf' }
+
+- id: uc4g-2010-rrps-introduction
+  type: presentation
+  year: 2010
+  title: A Brief Introduction to Ranplan's Radiowave Propagation Simulator – RRPS
+  authors: Zhihua Lai
+  venue: 'UC4G Beijing Workshop 2010: Emerging Technologies for (B)4G Wireless Communication Systems, Beijing University of Posts and Telecommunications (BUPT), Beijing, China, August 23–24, 2010'
+  links:
+    - { label: Slides, url: 'https://steakovercooked.com/files/pdf/2010/09/uc4g.pdf' }
+
+- id: bridging-gaps-2010-indoor-ray-launching
+  type: presentation
+  year: 2010
+  title: On the Use of an Intelligent Ray Launching for Indoor Scenarios
+  authors: Zhihua Lai, Nik Bessis, Pierre Kuonen, Guillaume De La Roche, Jie Zhang, Gordon Clapworthy
+  venue: Bridging the Gaps, University of Bedfordshire Conference 2010, Luton, UK, July 6–7, 2010
+
+- id: bridging-gaps-2010-human-body
+  type: presentation
+  year: 2010
+  title: The Characterisation of Human Body Influence on Indoor 3.5 GHz Path Loss Measurement
+  authors: Zhihua Lai, Nik Bessis, Guillaume De La Roche, Pierre Kuonen, Jie Zhang, Gordon Clapworthy
+  venue: Bridging the Gaps, University of Bedfordshire Conference 2010, Luton, UK, July 6–7, 2010
+
+- id: icacst-2010-intelligent-ray-launching
+  type: presentation
+  year: 2010
+  title: The Development of an Intelligent Ray Launching Algorithm for Wireless Networking Planning
+  authors: Zhihua Lai, Nik Bessis, Jie Zhang, Gordon Clapworthy
+  venue: International mini-Conference on Applicable Computer Science and Technology (ICACST), Luton, UK, February 22, 2010
+  award: Best Abstract Award
+  links:
+    - { label: Abstract, url: 'https://steakovercooked.com/files/pdf/2010/02/icacst2010abstract.pdf' }
+    - { label: Certificate, url: 'https://steakovercooked.com/files/jpg/2010/02/icacst1.jpg' }
+
+# ---------------------------------------------------------------- Software
+- id: phpclasses-2007-smiley-generator
+  type: software
+  year: 2007
+  title: Smiley Generator
+  authors: Zhihua Lai
+  venue: www.phpclasses.org, June 1, 2007
+  links:
+    - { label: PHP Classes, url: 'https://www.phpclasses.org/browse/package/3916.html' }
+
+- id: phpclasses-2007-logo-interpreter
+  type: software
+  year: 2007
+  title: Logo Interpreter
+  authors: Zhihua Lai
+  venue: www.phpclasses.org, April 29, 2007
+  links:
+    - { label: PHP Classes, url: 'https://www.phpclasses.org/browse/package/3866.html' }

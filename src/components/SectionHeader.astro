@@ -1,0 +1,22 @@
+---
+interface Props {
+  title: string;
+  id: string;
+  /** Optional "view all" link to the page with the full section. */
+  href?: string;
+  linkLabel?: string;
+}
+
+const { title, id, href, linkLabel = 'View all' } = Astro.props;
+---
+
+<div class="section-header">
+  <h2 id={id}>{title}</h2>
+  {
+    href && (
+      <a href={href}>
+        {linkLabel} <span aria-hidden="true">→</span>
+      </a>
+    )
+  }
+</div>

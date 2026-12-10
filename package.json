@@ -1,0 +1,36 @@
+{
+  "name": "doctorlai.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio, CV, publications and posts of Zhihua Lai, published at https://doctorlai.github.io",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "start": "astro preview",
+    "preview": "astro preview",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.3",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "7.3.8",
+    "github-markdown-css": "^5.9.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/hast": "^3.0.5",
+    "@types/node": "^22.20.8",
+    "cheerio": "^1.2.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

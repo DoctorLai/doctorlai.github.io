@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { profile } from '../data/profile';
+import { canonicalPath } from '../lib/paths';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Language of the page content, e.g. `zh-CN` for the Chinese page. */
+  lang?: string;
+  /** Pin the light colour scheme (used by the CV and the other original markdown pages). */
+  lightOnly?: boolean;
+  type?: 'website' | 'article' | 'profile';
+}
+
+const { title, description = profile.description, lang = 'en', lightOnly = false, type = 'website' } = Astro.props;
+const path = canonicalPath(Astro.url.pathname);
+const canonicalUrl = new URL(path, Astro.site).href;
+const pageTitle = path === '/' || title.includes(profile.name) ? title : `${title} · ${profile.fullName}`;
+---
+
+<!doctype html>
+<html lang={lang} data-theme={lightOnly ? 'light' : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={profile.name} />
+    <meta name="color-scheme" content={lightOnly ? 'light' : 'light dark'} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${profile.name} · Posts`} href="/rss.xml" />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={profile.fullName} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary" />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header />
+    <main id="main" class="container">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

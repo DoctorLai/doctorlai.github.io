@@ -1,0 +1,83 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import { profile } from '../data/profile';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCertifications } from '../lib/content';
+import { formatDate, toIsoDate } from '../lib/dates';
+
+const certifications = getCertifications();
+const countByLevel = (level: string) => certifications.filter((certification) => certification.level === level).length;
+---
+
+<BaseLayout
+  title="Certifications"
+  description={`Zhihua Lai holds ${certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform.`}
+>
+  <header class="page-header">
+    <h1>Certifications</h1>
+    <p>
+      {certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform. The
+      original table is at <a href="/microsoft-certifications">/microsoft-certifications</a>.
+    </p>
+  </header>
+
+  <ul class="stats" aria-label="Summary">
+    <li class="stat"><strong>{certifications.length}</strong><span>Microsoft certifications</span></li>
+    <li class="stat"><strong>{countByLevel('Expert')}</strong><span>Expert level</span></li>
+    <li class="stat"><strong>{countByLevel('Associate')}</strong><span>Associate level</span></li>
+    <li class="stat"><strong>{profile.otherCertifications.length}</strong><span>Google Cloud</span></li>
+  </ul>
+
+  <section class="section" aria-labelledby="microsoft">
+    <div class="section-header">
+      <h2 id="microsoft">Microsoft</h2>
+      <span class="muted">Newest first</span>
+    </div>
+    <ul class="card-grid">
+      {
+        certifications.map((certification) => (
+          <li class="card" id={certification.code.toLowerCase()}>
+            <p class="muted">
+              <strong>{certification.code}</strong>
+              {certification.level && certification.level !== 'Associate' && (
+                <span class="badge">{certification.level}</span>
+              )}
+            </p>
+            <h3>{certification.name}</h3>
+            <p class="card-text">{certification.domains.join(' · ')}</p>
+            <p class="card-footer">
+              <ExternalLink href={certification.credential.url} aria-label={`Credential for ${certification.code}`}>
+                {certification.note ?? 'Credential'}
+              </ExternalLink>
+              <time class="muted" datetime={toIsoDate(certification.earned)}>
+                {formatDate(certification.earned)}
+              </time>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="other">
+    <div class="section-header">
+      <h2 id="other">Google Cloud</h2>
+    </div>
+    <ul class="card-grid">
+      {
+        profile.otherCertifications.map((certification) => (
+          <li class="card">
+            <p class="muted">
+              <strong>{certification.issuer}</strong>
+            </p>
+            <h3>{certification.name}</h3>
+            <p class="card-footer">
+              <ExternalLink href={certification.url}>Credential</ExternalLink>
+              <span class="muted">{certification.earned}</span>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

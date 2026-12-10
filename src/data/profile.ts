@@ -1,0 +1,151 @@
+/**
+ * Site-wide profile data for the portfolio pages. Everything here comes from the CV (README.md,
+ * published unchanged at /hello). Longer, frequently edited content lives in `src/content/`.
+ */
+
+export interface ProfileLink {
+  label: string;
+  href: string;
+}
+
+export interface Award {
+  year: number;
+  title: string;
+  detail: string;
+  url?: string;
+  /** Academic honours are also listed on /education. */
+  academic: boolean;
+}
+
+const awards: Award[] = [
+  { year: 2026, title: 'Spirit of Hackathon Award', detail: 'Microsoft Hackathon', academic: false },
+  { year: 2025, title: 'Societal Impact Award', detail: 'Microsoft Hackathon', academic: false },
+  {
+    year: 2023,
+    title: 'Best Demo Award Runner-Up',
+    detail: 'ACM MobiCom ’23',
+    url: 'https://sigmobile.org/mobicom/2023/posters.html',
+    academic: false,
+  },
+  {
+    year: 2009,
+    title: 'Marie Curie Fellowship for Transfer of Knowledge',
+    detail: 'EU/Switzerland',
+    academic: true,
+  },
+  {
+    year: 2002,
+    title: 'ACM National Olympiad in Informatics',
+    detail: 'Third Prize, Advanced Group, 8th NOIP Competition',
+    url: 'https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/NOIP.jpg',
+    academic: true,
+  },
+];
+
+export const profile = {
+  name: 'Zhihua Lai',
+  fullName: 'Zhihua Lai, PhD',
+  role: 'Senior Software Engineer',
+  employer: {
+    name: 'Microsoft Research Cambridge',
+    url: 'https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/',
+  },
+  headline: [
+    'Distributed Systems',
+    'Platform & DevOps Engineering',
+    'C/C++/C#',
+    'Linux & Kubernetes',
+    'Cloud & AI Infrastructure',
+  ],
+  location: 'Cambridge, UK',
+  /** Written the same way as in the CV to keep it away from naive scrapers. */
+  email: 'dr.zhihua.lai [AT] gmail.com',
+  description:
+    'Zhihua Lai, PhD — Senior Software Engineer at Microsoft Research Cambridge working across AI/ML infrastructure, high-performance systems, robotics, cloud infrastructure and 5G/6G networking.',
+  intro: [
+    'I enable researchers to move rapidly from idea to working prototype by solving the engineering, infrastructure, and tooling problems around their research. My work spans eBPF in C, performance-critical C++, C#, Android, ROS2 robotics, and Embedded Rust on ESP32.',
+    'More recently, I have focused on AI/ML tooling at Microsoft Research, building systems that simplify experiment submission, execution, and infrastructure management across Microsoft compute platforms.',
+  ],
+  summary: [
+    'Senior Software Engineer at Microsoft Research Cambridge, working across AI/ML infrastructure, high-performance systems, robotics, cloud infrastructure, and 5G/6G networking',
+    'Former AWS engineer and Day-1 contributor to Amazon S3 Object Lambda',
+    'Former General Electric Staff Software Engineer, contributing to the Smallworld GIS platform and Magik programming language',
+    'PhD in Computer Science, with research and publications in wireless systems and algorithms',
+    'Top-3 Witness (Block Producer) on the Steem blockchain',
+  ],
+  links: [
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/doctorlai' },
+    { label: 'GitHub', href: 'https://github.com/doctorlai' },
+    { label: 'GitHub (Microsoft)', href: 'https://github.com/doctorlai-msrc' },
+    { label: 'Microsoft Research', href: 'https://www.microsoft.com/en-us/research/people/zhihualai/' },
+    { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=4eFmN7AAAAAJ' },
+    { label: 'zhihua-lai.com', href: 'https://zhihua-lai.com' },
+  ] satisfies ProfileLink[],
+  skills: [
+    { area: 'Systems & Networking', items: ['C', 'C++', 'Python', 'Linux', 'eBPF', 'Low-latency systems'] },
+    { area: 'Cloud & Distributed Systems', items: ['AWS', 'Azure', 'Kubernetes', 'Cloud infrastructure'] },
+    { area: 'AI/ML Infrastructure', items: ['GPU inference', 'ML tooling', 'Compute platforms', 'Robotics'] },
+    {
+      area: 'Research & Engineering',
+      items: ['Algorithms', 'Performance optimisation', 'Rapid prototyping (0→1)'],
+    },
+    { area: 'Blockchain', items: ['Infrastructure', 'APIs', 'dApps', 'Block production'] },
+  ],
+  awards,
+  blockchain: [
+    'Top-3 Witness (Block Producer) on the Steem blockchain',
+    'Architect and operator of Steem infrastructure, APIs, explorers, and services',
+    'Maintainer of open-source blockchain tooling and load-balancing infrastructure',
+  ],
+  teaching: {
+    text: 'Teaching my sons Python, data structures, and algorithms through 700+ documented sessions since 2021',
+    links: [
+      { label: 'Teaching page', href: 'https://zhihua-lai.com/teaching/' },
+      { label: 'YouTube playlist', href: 'https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A' },
+    ] satisfies ProfileLink[],
+  },
+  otherCertifications: [
+    {
+      issuer: 'Google Cloud',
+      name: 'Generative AI Leader',
+      earned: 'March 2026',
+      url: 'https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0',
+    },
+  ],
+};
+
+export interface NavItem {
+  label: string;
+  /** Site path, or an absolute URL for another site (opened in a new tab). */
+  href: string;
+  /** Hidden from the navigation while the backing collection has no published entries. */
+  collection?: 'posts' | 'images';
+}
+
+/** Project categories (see `src/content/projects.yaml`), in display order. */
+export const projectCategories = [
+  { id: 'web', label: 'Web apps' },
+  { id: 'extensions', label: 'Chrome extensions' },
+  { id: 'steem', label: 'Steem blockchain' },
+  { id: 'tools', label: 'Tools & code' },
+] as const;
+
+export const navigation: NavItem[] = [
+  { label: 'Experience', href: '/experiences' },
+  { label: 'Education', href: '/education' },
+  { label: 'Publications', href: '/publication' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'Certifications', href: '/certifications' },
+  { label: 'Posts', href: '/posts/', collection: 'posts' },
+  { label: 'Steem Posts', href: 'https://doctorlai.github.io/steem-posts/' },
+  { label: 'Images', href: '/images/', collection: 'images' },
+  { label: 'CV', href: '/hello' },
+];
+
+/** Monogram used for the logo and the home page avatar, e.g. `ZL`. */
+export const initials = profile.name
+  .split(/\s+/)
+  .map((word) => word[0])
+  .join('');
+
+export const siteRepository = 'https://github.com/doctorlai/doctorlai.github.io';

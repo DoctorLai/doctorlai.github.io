@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getImages } from '../../lib/content';
+import { formatDate, toIsoDate } from '../../lib/dates';
+
+const images = await getImages();
+---
+
+<BaseLayout title="Images" description="Image gallery of Zhihua Lai.">
+  <header class="page-header">
+    <h1>Images</h1>
+    <p>Photos, certificates and other images, newest first.</p>
+  </header>
+
+  {
+    images.length === 0 ? (
+      <p class="empty-state">No images yet.</p>
+    ) : (
+      <ul class="gallery">
+        {images.map((entry, index) => (
+          <li>
+            <a href={`/images/${entry.id}`}>
+              <Image
+                src={entry.data.image}
+                alt={entry.data.alt}
+                widths={[320, 480, 640]}
+                sizes="(max-width: 40rem) 100vw, 20rem"
+                loading={index < 6 ? 'eager' : 'lazy'}
+              />
+              <div class="caption">
+                <strong>{entry.data.title}</strong>
+                <time datetime={toIsoDate(entry.data.date)}>{formatDate(entry.data.date)}</time>
+                {entry.data.draft && <span class="badge">Draft</span>}
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>
