@@ -86,8 +86,13 @@ describe('tagSlug', () => {
     ['Steem Blockchain', 'steem-blockchain'],
     ['  C/C++ & Rust ', 'c-c-plus-plus-and-rust'],
     ['中文 标签', '中文-标签'],
+    ['Indexing', 'indexing'],
   ])('%s -> %s', (tag, slug) => {
     expect(tagSlug(tag)).toBe(slug);
+  });
+
+  it.each(['index', 'INDEX', ' Index '])('rejects "%s", whose page would replace the list of all tags', (tag) => {
+    expect(() => tagSlug(tag)).toThrow('/posts/tags/index');
   });
 
   it('keeps tags that only differ by symbols apart', () => {

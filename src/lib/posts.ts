@@ -74,6 +74,9 @@ export function tagSlug(tag: string): string {
   );
   const slug = text.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
   if (!slug) throw new Error(`Tag "${tag}" does not contain any letters or digits`);
+  if (slug === 'index') {
+    throw new Error(`Tag "${tag}" would get the URL /posts/tags/index, which is the list of all tags. Rename the tag.`);
+  }
   return slug;
 }
 

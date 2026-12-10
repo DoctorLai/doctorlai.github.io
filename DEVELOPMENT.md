@@ -85,9 +85,10 @@ URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `dr
 preview a post with `npm run dev` without publishing it. Images used in a post can sit next to it
 (`![Alt](./image.png)`) and are optimised during the build.
 
-Two names are reserved for the post list and the tag pages: no post can be called `index.md` (in
-any folder), and nothing at the top level of `src/content/posts/` can be called `tags` (`tags.md`
-or a `tags/` folder). If one is, the build stops with a message naming the file.
+Some names are reserved for the post list and the tag pages: no post can be called `index.md` (in
+any folder), nothing at the top level of `src/content/posts/` can be called `tags` (`tags.md` or a
+`tags/` folder), and no tag can be called `index`. If one is, the build stops with a message naming
+the file or tag.
 
 ### Images
 
