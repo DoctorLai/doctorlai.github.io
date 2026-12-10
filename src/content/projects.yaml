@@ -43,6 +43,7 @@
   url: 'https://github.com/DoctorLai/steem-proxy-cloudflare'
   description: Steem proxy node via a Cloudflare Snippet.
   category: steem
+  demo: 'https://api2.steemyy.com'
 
 - id: hex-viewer
   name: Simple Hex Viewer
@@ -97,6 +98,9 @@
   url: 'https://github.com/DoctorLai/steem-load-balancer'
   description: Load-balancing RPC node for the Steem blockchain.
   category: steem
+  demo:
+    - 'https://api.steemyy.com'
+    - 'https://steem.justyy.com'
 
 - id: awesome-steem
   name: Awesome Steem
