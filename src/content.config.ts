@@ -77,7 +77,8 @@ const projects = defineCollection({
     url: z.url(),
     description: z.string(),
     category: z.enum(projectCategories.map((category) => category.id)),
-    demo: z.url().optional(),
+    /** Live demo URL, or a list of them. */
+    demo: z.union([z.url().transform((url) => [url]), z.array(z.url()).min(1)]).default([]),
     source: z.url().optional(),
   }),
 });

@@ -364,6 +364,10 @@ h3 {
   white-space: nowrap;
 }
 
+.link-list .demo-links {
+  display: inline;
+}
+
 .link-list span {
   display: block;
   color: var(--fg-muted);

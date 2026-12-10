@@ -63,6 +63,8 @@ message naming the file.
   home page.
 - **Projects & links** – `src/content/projects.yaml`, grouped by `category` (`web`, `extensions`,
   `steem`, `tools`; see `projectCategories` in `src/data/profile.ts`) and shown in file order.
+  `url` is the main link (usually the repository); `demo` adds a "Live demo" link, and can also
+  be a list of URLs, which are then labelled by host name.
 - **Profile** (headline, contact links, skills, awards, navigation) – `src/data/profile.ts`.
 - **Ads** – `adsense` in `src/data/site.ts`. While `enabled` is `true`, the Google AdSense script
   is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
