@@ -124,4 +124,4 @@ Whiteboard programming lessons (approximately once a week, without a fixed sched
 
 ---
 
-_This post was first published on [helloacm.com](https://helloacm.com/2840-days-of-leetcode-why-problem-solving-skills-still-matter-in-the-age-of-ai/)._
+_This post was first published on [helloacm.com](https://helloacm.com/2840-days-of-leetcode-why-problem-solving-skills-still-matter-in-the-age-of-ai/) and [坚持刷力扣2840天：AI时代，程序员为什么还要练习算法？](https://justyy.com/archives/73100)._
