@@ -9,7 +9,7 @@ beforeAll(assertBuilt);
 interface Project {
   name: string;
   url: string;
-  demo?: string;
+  demo?: string | string[];
   source?: string;
 }
 
@@ -29,13 +29,22 @@ describe('home page', () => {
     }
   });
 
-  it.each(projects)('lists $name and its demo in the projects section, opening in a new tab', ({ url, demo }) => {
-    for (const href of [url, demo].filter((link): link is string => Boolean(link))) {
+  it.each(projects)('lists $name and its demos in the projects section, opening in a new tab', ({ url, demo }) => {
+    for (const href of [url, demo ?? []].flat()) {
       const link = page('/')(`section[aria-labelledby="projects"] a[href="${href}"]`);
       expect(link, href).toHaveLength(1);
       expect(link.attr('target')).toBe('_blank');
       expect(link.attr('rel')).toContain('noopener');
     }
+  });
+
+  it('gives every live demo link a distinct accessible name', () => {
+    const $ = page('/');
+    const names = $('section[aria-labelledby="projects"] a.demo-link')
+      .map((_, link) => $(link).attr('aria-label'))
+      .get();
+    expect(names).toHaveLength(projects.flatMap(({ demo }) => [demo ?? []].flat()).length);
+    expect(new Set(names).size).toBe(names.length);
   });
 
   it('features the selected publications', () => {
@@ -76,7 +85,7 @@ describe('navigation', () => {
 describe('/projects', () => {
   it.each(projects)('has a card for $name with its links', ({ url, demo, source }) => {
     const $ = page('/projects');
-    for (const href of [url, demo, source].filter(Boolean)) {
+    for (const href of [url, demo ?? [], source ?? []].flat()) {
       expect($(`main a[href="${href}"]`).length, href).toBeGreaterThan(0);
     }
   });

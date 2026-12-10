@@ -12,10 +12,9 @@ const contentPages = htmlFiles.filter((file) => !isRedirectPage(page(file)));
 // so links to them from projects or the navigation are external to this build.
 const projectSites = new Set(
   [
-    ...readYaml<{ url: string; demo?: string }[]>('src/content/projects.yaml').flatMap((project) => [
-      project.url,
-      project.demo,
-    ]),
+    ...readYaml<{ url: string; demo?: string | string[] }[]>('src/content/projects.yaml').flatMap((project) =>
+      [project.url, project.demo ?? []].flat(),
+    ),
     ...navigation.map((item) => item.href),
   ]
     .filter((url): url is string => url?.startsWith(`${SITE}/`) ?? false)

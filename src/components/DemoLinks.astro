@@ -1,0 +1,34 @@
+---
+import { displayHost } from '../lib/paths';
+import ExternalLink from './ExternalLink.astro';
+
+interface Props {
+  /** Project name, used in the links' accessible names. */
+  name: string;
+  demos: readonly string[];
+}
+
+const { name, demos } = Astro.props;
+---
+
+{
+  demos.length === 1 ? (
+    <ExternalLink class="demo-link" href={demos[0]} aria-label={`Live demo of ${name}`}>
+      Live demo
+    </ExternalLink>
+  ) : (
+    demos.length > 1 && (
+      <span class="demo-links">
+        Live demos:{' '}
+        {demos.map((href, index) => (
+          <>
+            {index > 0 && ', '}
+            <ExternalLink class="demo-link" href={href} aria-label={`Live demo of ${name} at ${displayHost(href)}`}>
+              {displayHost(href)}
+            </ExternalLink>
+          </>
+        ))}
+      </span>
+    )
+  )
+}
