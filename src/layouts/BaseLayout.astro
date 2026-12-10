@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { profile } from '../data/profile';
+import { adsense } from '../data/site';
 import { canonicalPath } from '../lib/paths';
 
 interface Props {
@@ -13,12 +14,28 @@ interface Props {
   /** Pin the light colour scheme (used by the CV and the other original markdown pages). */
   lightOnly?: boolean;
   type?: 'website' | 'article' | 'profile';
+  /**
+   * Load the AdSense script when it is enabled in `src/data/site.ts`. Turn it off for pages without
+   * real content, such as the 404 page, where AdSense does not allow ads.
+   */
+  ads?: boolean;
 }
 
-const { title, description = profile.description, lang = 'en', lightOnly = false, type = 'website' } = Astro.props;
+const {
+  title,
+  description = profile.description,
+  lang = 'en',
+  lightOnly = false,
+  type = 'website',
+  ads = true,
+} = Astro.props;
 const path = canonicalPath(Astro.url.pathname);
 const canonicalUrl = new URL(path, Astro.site).href;
 const pageTitle = path === '/' || title.includes(profile.name) ? title : `${title} · ${profile.fullName}`;
+const adsenseScript =
+  ads && adsense.enabled
+    ? `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`
+    : undefined;
 ---
 
 <!doctype html>
@@ -41,6 +58,7 @@ const pageTitle = path === '/' || title.includes(profile.name) ? title : `${titl
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta name="twitter:card" content="summary" />
+    {adsenseScript && <script is:inline async src={adsenseScript} crossorigin="anonymous"></script>}
     <slot name="head" />
   </head>
   <body>

@@ -64,6 +64,10 @@ message naming the file.
 - **Projects & links** – `src/content/projects.yaml`, grouped by `category` (`web`, `extensions`,
   `steem`, `tools`; see `projectCategories` in `src/data/profile.ts`) and shown in file order.
 - **Profile** (headline, contact links, skills, awards, navigation) – `src/data/profile.ts`.
+- **Ads** – `adsense` in `src/data/site.ts`. While `enabled` is `true`, the Google AdSense script
+  is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
+  without content); set it to `false` to remove ads everywhere. `public/ads.txt` must list the
+  same publisher ID, and the tests check that it does.
 
 ### Posts
 

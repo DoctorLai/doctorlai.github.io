@@ -1,5 +1,6 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
+import { adsense } from '../../src/data/site';
 import { assertBuilt, builtFiles, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
 
 beforeAll(assertBuilt);
@@ -84,6 +85,26 @@ describe.each(contentPages)('%s', (file) => {
     expect(ids.filter((id, index) => ids.indexOf(id) !== index)).toEqual([]);
 
     expect($('img:not([alt])')).toHaveLength(0);
+  });
+
+  it('loads the AdSense script in <head> when ads are on, except on the 404 page', () => {
+    const scripts = page(file)('script[src*="googlesyndication.com"]');
+    if (!adsense.enabled || file === '/404.html') {
+      expect(scripts).toHaveLength(0);
+      return;
+    }
+    expect(scripts).toHaveLength(1);
+    expect(scripts.is('head > script[async][crossorigin="anonymous"]')).toBe(true);
+    expect(scripts.attr('src')).toBe(
+      `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`,
+    );
+  });
+});
+
+describe('ads.txt', () => {
+  it.runIf(adsense.enabled)('authorises the AdSense publisher', () => {
+    const publisher = adsense.client.replace(/^ca-/, '');
+    expect(read('/ads.txt')).toMatch(new RegExp(`^google\\.com,\\s*${publisher},\\s*DIRECT\\b`, 'm'));
   });
 });
 
