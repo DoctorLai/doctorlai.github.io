@@ -91,7 +91,7 @@ Solving one problem every day may seem insignificant. Over a day, a week or even
 
 I am now encouraging my children to develop the same habit, challenging them to think independently, analyse problems and discover solutions for themselves every day.
 
-My son will participate in the British Informatics Olympiad (BIO) next month. That will be an interesting opportunity to see how well all this practice translates into competitive performance.
+My son will participate in the [British Informatics Olympiad (BIO)](https://www.olympiad.org.uk/) next month. That will be an interesting opportunity to see how well all this practice translates into competitive performance.
 
 Of course, competition results are not the most important thing.
 
@@ -118,7 +118,7 @@ Keep improving a little every day, and let time and the power of compounding do 
 Whiteboard programming lessons (approximately once a week, without a fixed schedule and video editing is way behind schedule. As of 2026-12-10, the latest episode is Day 773):
 
 - YouTube: [Teaching Kids Programming](https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A)
-- Lesson Index: [Teaching Kids Programming](https://zhihua-lai.com/teaching/ch/)
+- Lesson Index: [Teaching Kids Programming](https://zhihua-lai.com/teaching/)
 - Twitter (X): [@doctorzlai](https://x.com/doctorzlai/)
 - Steem: [@ericandryan](https://steemit.com/@ericandryan/)
 
