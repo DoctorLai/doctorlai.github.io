@@ -12,6 +12,7 @@ export interface Award {
   year: number;
   title: string;
   detail: string;
+  /** Site path, or an absolute URL for another site (opened in a new tab). */
   url?: string;
   /** Academic honours are also listed on /education. */
   academic: boolean;
@@ -37,7 +38,7 @@ const awards: Award[] = [
     year: 2002,
     title: 'ACM National Olympiad in Informatics',
     detail: 'Third Prize, Advanced Group, 8th NOIP Competition',
-    url: 'https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/NOIP.jpg',
+    url: '/images/noip-2002',
     academic: true,
   },
 ];

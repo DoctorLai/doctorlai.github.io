@@ -14,6 +14,7 @@ import {
   getPublications,
 } from '../lib/content';
 import { formatPeriod, fullYearsSince } from '../lib/dates';
+import { isExternalUrl } from '../lib/paths';
 import { PAPER_TYPES } from '../lib/publications';
 
 const [experiences, education, publications, projects, posts] = await Promise.all([
@@ -249,7 +250,11 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
               <span class="year">{award.year}</span>
               <span>
                 {award.url ? (
-                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                  isExternalUrl(award.url) ? (
+                    <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                  ) : (
+                    <a href={award.url}>{award.title}</a>
+                  )
                 ) : (
                   <strong>{award.title}</strong>
                 )}

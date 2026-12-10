@@ -4,6 +4,7 @@ import SectionHeader from '../components/SectionHeader.astro';
 import { profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getEducation } from '../lib/content';
+import { isExternalUrl } from '../lib/paths';
 
 const degrees = await getEducation();
 const academicAwards = profile.awards.filter((award) => award.academic);
@@ -54,7 +55,11 @@ const academicAwards = profile.awards.filter((award) => award.academic);
             <span class="year">{award.year}</span>
             <span>
               {award.url ? (
-                <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                isExternalUrl(award.url) ? (
+                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
+                ) : (
+                  <a href={award.url}>{award.title}</a>
+                )
               ) : (
                 <strong>{award.title}</strong>
               )}
