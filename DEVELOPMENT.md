@@ -18,6 +18,7 @@ file is published as-is at `/hello`, so the developer notes live here.
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/*.md`                                 |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/*.md` and the images next to them    |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
+| `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
@@ -25,17 +26,28 @@ The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.ht
 
 ## Commands
 
-Requires Node.js 22.12 or newer (`engines` in `package.json`); `.nvmrc` selects Node.js 22 for nvm
+Requires Node.js 22.13 or newer (`engines` in `package.json`); `.nvmrc` selects Node.js 22 for nvm
 and CI.
 
-| Command             | What it does                                                      |
-| ------------------- | ----------------------------------------------------------------- |
-| `npm install`       | Install dependencies                                              |
-| `npm run dev`       | Live-reloading dev server at http://localhost:4321 (shows drafts) |
-| `npm run build`     | Type-check and build the static site into `dist/`                 |
-| `npm start`         | Serve the built `dist/` at http://localhost:4321                  |
-| `npm test`          | Build, then run the unit tests and the checks on the built site   |
-| `npm run test:unit` | Unit tests only (no build)                                        |
+| Command             | What it does                                                                          |
+| ------------------- | ------------------------------------------------------------------------------------- |
+| `npm ci`            | Install the exact dependencies from `package-lock.json`                               |
+| `npm run dev`       | Live-reloading dev server at http://localhost:4321 (shows drafts)                     |
+| `npm run build`     | Type-check (`astro check`) and build the static site into `dist/`                     |
+| `npm start`         | Serve the built `dist/` at http://localhost:4321                                      |
+| `npm test`          | Build, then run the unit tests and the checks on the built site                       |
+| `npm run test:unit` | Unit tests only (no build); `npm run test:watch` re-runs them on every change         |
+| `npm run coverage`  | Build, run all the tests and check that coverage of `src/lib/` is at least 80%        |
+| `npm run lint`      | ESLint on the code (`.ts`, `.mjs` and `.astro`); `npm run lint:fix` fixes what it can |
+| `npm run format`    | Format the code with Prettier; `npm run format:check` only reports                    |
+| `npm run typecheck` | Type-check without building                                                           |
+| `npm run check`     | Everything CI runs: `format:check`, `lint` and `coverage` (which builds and tests)    |
+
+Prettier leaves content alone (see `.prettierignore`): the CV and the other root pages are
+published exactly as written, and a post or an image never fails CI over formatting. Coverage is
+measured on `src/lib/`, where the logic lives (except `content.ts`, which needs Astro's
+`astro:content` module); the pages themselves are checked by the site tests. On pull requests, CI
+posts the coverage report as a comment.
 
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
@@ -111,8 +123,9 @@ within a couple of minutes. Nothing else needs updating.
 
 ## Deployment
 
-Every push to `main` runs `npm ci` and `npm test` (which builds the site) and deploys `dist/` to
-GitHub Pages; pull requests are built and tested without deploying. The repository's Pages source
+Every push to `main` runs `npm ci` and `npm run check` (which builds and tests the site) and
+deploys `dist/` to GitHub Pages; pull requests are checked the same way without deploying.
+Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).
 
 ## Notes
@@ -121,7 +134,8 @@ must be set to **GitHub Actions** (Settings → Pages).
   Node.js 22.23.4 or newer. `@astrojs/markdown-satteri` (used to configure Markdown in
   `astro.config.mjs`) is pinned to `0.4.3`, the version that Astro release depends on. Upgrade
   Node.js first, then upgrade Astro and the `@astrojs/*` packages together, e.g. with
-  `npx @astrojs/upgrade`.
+  `npx @astrojs/upgrade`. For the same reason `eslint-plugin-astro` stays on 1.x (2.0+ needs
+  Node.js 22.22.3), and Dependabot holds back these updates.
 - Astro 7 renders Markdown with Sätteri, so Markdown plugins go in
   `satteri({ hastPlugins, mdastPlugins })` in `astro.config.mjs`. The older
   `markdown.remarkPlugins`/`rehypePlugins` options only work with the `unified()` processor from
