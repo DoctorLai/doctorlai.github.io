@@ -23,7 +23,9 @@ const { tag, posts } = Astro.props;
 
 <BaseLayout title={`Posts tagged “${tag.name}”`} description={`Posts by Zhihua Lai tagged ${tag.name}.`}>
   <header class="page-header">
-    <p><a href="/posts/">← All posts</a> · <a href="/posts/tags/">All tags</a></p>
+    <p>
+      <a href="/posts/">← All posts</a> · <a href="/posts/tags/">All tags</a>
+    </p>
     <h1>Tagged “{tag.name}”</h1>
     <p>{posts.length === 1 ? '1 post' : `${posts.length} posts`}</p>
   </header>

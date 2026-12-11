@@ -68,7 +68,13 @@ describe('assertRoutableEntries', () => {
     expect(() =>
       assertRoutableEntries(
         'posts',
-        [{ id: 'hello-world' }, { id: '2027/01/new-year' }, { id: 'notes/tagsoup' }, { id: 'notes/tags/astro' }, { id: 'index/overview' }],
+        [
+          { id: 'hello-world' },
+          { id: '2027/01/new-year' },
+          { id: 'notes/tagsoup' },
+          { id: 'notes/tags/astro' },
+          { id: 'index/overview' },
+        ],
         ['tags'],
       ),
     ).not.toThrow();

@@ -1,9 +1,10 @@
-# Builds and tests the site on every pull request, and deploys it to GitHub Pages on every push to main.
+# Checks, builds and tests the site on every pull request (posting a coverage report on it), and
+# deploys it to GitHub Pages on every push to main.
 name: Build, test and deploy to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ['main']
   pull_request:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -20,6 +21,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      # Lets the coverage report action comment on pull requests.
+      pull-requests: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -31,11 +36,20 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --engine-strict
 
-      # `npm test` type-checks and builds the site into dist/ first, then runs the unit and site tests.
-      - name: Build and test
-        run: npm test
+      # Formatting, lint, type check and build into dist/, then the unit and site tests with the
+      # coverage thresholds.
+      - name: Check, build and test
+        run: npm run check
+
+      # Posts the coverage summary on the pull request and in the job summary, also when tests fail.
+      # The thresholds are enforced by `npm run check`, so problems posting the report (such as the
+      # read-only token of pull requests from forks) never fail the build.
+      - name: Report coverage
+        if: always() && hashFiles('coverage/coverage-summary.json') != ''
+        continue-on-error: true
+        uses: davelosert/vitest-coverage-report-action@v2
 
       - name: Upload site
         if: github.event_name != 'pull_request'

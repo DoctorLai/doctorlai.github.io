@@ -57,7 +57,11 @@ describe('posts', () => {
 
   it.each(published)('includes "$title" in the RSS feed', ({ title }) => {
     const $ = feed();
-    expect($('item > title').map((_, item) => $(item).text()).get()).toContain(title);
+    expect(
+      $('item > title')
+        .map((_, item) => $(item).text())
+        .get(),
+    ).toContain(title);
   });
 
   it('only links the RSS feed to pages GitHub Pages serves directly', () => {

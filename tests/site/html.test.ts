@@ -86,8 +86,9 @@ describe.each(contentPages)('%s', (file) => {
     expect($('img:not([alt])')).toHaveLength(0);
   });
 
-  it('loads the AdSense script in <head> when ads are on, except on the 404 page', () => {
-    const scripts = page(file)('script[src*="googlesyndication.com"]');
+  it('loads the AdSense script in <head> when ads are on, except on the 404 page, and links to the privacy policy', () => {
+    const $ = page(file);
+    const scripts = $('script[src*="googlesyndication.com"]');
     if (!adsense.enabled || file === '/404.html') {
       expect(scripts).toHaveLength(0);
       return;
@@ -97,6 +98,8 @@ describe.each(contentPages)('%s', (file) => {
     expect(scripts.attr('src')).toBe(
       `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`,
     );
+    // AdSense requires a privacy policy that visitors can reach.
+    expect($('footer a[href="/privacy"]')).toHaveLength(1);
   });
 });
 

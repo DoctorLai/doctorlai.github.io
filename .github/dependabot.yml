@@ -1,0 +1,44 @@
+# Weekly dependency updates, grouped so that packages which must move together arrive in one pull
+# request. Updates that need a newer Node.js than the one the site is developed with (22.20) are
+# held back; upgrade Node.js first, then these (see the notes in DEVELOPMENT.md).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore(deps)
+    groups:
+      vitest:
+        patterns: ['vitest', '@vitest/*']
+      eslint:
+        patterns: ['eslint', '@eslint/*']
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Astro 7.4+ needs Node.js 22.23.4+, and @astrojs/markdown-satteri must match Astro's version.
+      - dependency-name: astro
+      - dependency-name: '@astrojs/markdown-satteri'
+      # 3.7.5 switched to sitemap 10, which needs Node.js 22.22.1+.
+      - dependency-name: '@astrojs/sitemap'
+        versions: ['>=3.7.5']
+      # eslint-plugin-astro 2+ needs Node.js 22.22.3+.
+      - dependency-name: eslint-plugin-astro
+        update-types: ['version-update:semver-major']
+      # @astrojs/check supports TypeScript 5 and 6.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      # Matches the Node.js 22 runtime.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore(deps)
+    groups:
+      github-actions:
+        patterns: ['*']

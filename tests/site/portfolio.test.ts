@@ -52,7 +52,12 @@ describe('home page', () => {
     const featured = $('.pub')
       .map((_, item) => $(item).attr('id'))
       .get();
-    expect(featured.sort()).toEqual(publications.filter((item) => item.selected).map((item) => item.id).sort());
+    expect(featured.sort()).toEqual(
+      publications
+        .filter((item) => item.selected)
+        .map((item) => item.id)
+        .sort(),
+    );
   });
 
   it('counts certifications from microsoft-certifications.md', () => {

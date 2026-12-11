@@ -53,7 +53,10 @@ export function assertRoutableEntries(
   );
   if (clashes.length === 0) return;
   const names = clashes.map(({ id, filePath }) => `${filePath ?? id} (/${section}/${id})`).join(', ');
-  const rules = ['no file can be called "index"', ...reserved.map((name) => `nothing at the top level can be called "${name}"`)];
+  const rules = [
+    'no file can be called "index"',
+    ...reserved.map((name) => `nothing at the top level can be called "${name}"`),
+  ];
   throw new Error(
     `${names}: the URL clashes with a built-in /${section}/ page (${rules.join('; ')}). Rename or move the file, or set another \`slug\` in the front matter.`,
   );

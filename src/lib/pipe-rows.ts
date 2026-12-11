@@ -54,7 +54,14 @@ export function pipeRowToTable(paragraph: Element): Element {
   // A leading or trailing pipe (`| a | b |`) does not create an extra empty cell.
   if (trimmed.length > 1 && trimmed[0].length === 0) trimmed.shift();
   if (trimmed.length > 1 && trimmed.at(-1)!.length === 0) trimmed.pop();
-  return element('table', [element('tbody', [element('tr', trimmed.map((cell) => element('td', cell)))])]);
+  return element('table', [
+    element('tbody', [
+      element(
+        'tr',
+        trimmed.map((cell) => element('td', cell)),
+      ),
+    ]),
+  ]);
 }
 
 /**

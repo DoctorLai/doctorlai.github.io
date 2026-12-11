@@ -30,56 +30,54 @@ const minutes = readingTimeMinutes(post.body ?? '');
   <Fragment slot="head">
     <meta property="article:published_time" content={post.data.date.toISOString()} />
     {post.data.updated && <meta property="article:modified_time" content={post.data.updated.toISOString()} />}
-    {post.data.tags.map((tag) => <meta property="article:tag" content={tag} />)}
+    {post.data.tags.map((tag) => (
+      <meta property="article:tag" content={tag} />
+    ))}
   </Fragment>
 
   <article class="article">
     <header class="article-header">
-      <p><a href="/posts/">← All posts</a></p>
+      <p>
+        <a href="/posts/">← All posts</a>
+      </p>
       <h1>
         {post.data.title}
         {post.data.draft && <span class="badge">Draft</span>}
       </h1>
       <div class="post-meta">
         <time datetime={toIsoDate(post.data.date)}>{formatDate(post.data.date)}</time>
-        {
-          post.data.updated && (
-            <span>
-              Updated <time datetime={toIsoDate(post.data.updated)}>{formatDate(post.data.updated)}</time>
-            </span>
-          )
-        }
+        {post.data.updated && (
+          <span>
+            Updated <time datetime={toIsoDate(post.data.updated)}>{formatDate(post.data.updated)}</time>
+          </span>
+        )}
         <span>{minutes} min read</span>
-        {
-          post.data.tags.length > 0 && (
-            <ul class="chips" aria-label="Tags">
-              {post.data.tags.map((tag) => (
-                <li>
-                  <a class="chip" href={`/posts/tags/${tagSlug(tag)}`}>
-                    {tag}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )
-        }
+        {post.data.tags.length > 0 && (
+          <ul class="chips" aria-label="Tags">
+            {post.data.tags.map((tag) => (
+              <li>
+                <a class="chip" href={`/posts/tags/${tagSlug(tag)}`}>
+                  {tag}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </header>
 
-    {
-      sections.length >= 3 && (
-        <nav class="toc" aria-labelledby="toc-title">
-          <h2 id="toc-title">On this page</h2>
-          <ol>
-            {sections.map((heading) => (
-              <li>
-                <a href={`#${heading.slug}`}>{heading.text}</a>
-              </li>
-            ))}
-          </ol>
-        </nav>
-      )
-    }
+    {sections.length >= 3 && (
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">On this page</h2>
+        <ol>
+          {sections.map((heading) => (
+            <li>
+              <a href={`#${heading.slug}`}>{heading.text}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )}
 
     <div class="prose">
       <Content />
