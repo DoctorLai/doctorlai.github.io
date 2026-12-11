@@ -452,6 +452,8 @@
   title: Chinese Chess
   authors: Zhihua Lai
   venue: Bachelor in Computer Science (First Class), University of Bedfordshire (Luton), 2006
+  links:
+    - { label: Software, url: 'https://steakovercooked.com/Application/delphi.chess' }
 
 # ---------------------------------------------------------------- Talks & presentations
 - id: hetnet-2013-ranplan-propagation

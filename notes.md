@@ -141,7 +141,7 @@ Education and Awards
 2004-2006
 **BSc, Computer Science (First Class, Score 15.51 out of 16)**; University of Luton (UK)
     
-*Thesis title: Chinese Chess*
+*Thesis title: [Chinese Chess](https://steakovercooked.com/Application/delphi.chess)*
     
 - *2004*: National Computer Rank Programming Contest, Top 30 by National Education Examinations & China Education
 
