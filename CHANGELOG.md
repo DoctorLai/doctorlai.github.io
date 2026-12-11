@@ -6,6 +6,8 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- A post on blogging as AdSense earnings decline, with the earnings chart and links to the English and Chinese articles.
+- The UK driving licence on the homepage and a link to the teaching page alongside the YouTube playlist in the CV.
 - An ORCID profile link on the homepage, publications page and CV.
 - Direct Chrome Web Store links for all seven listed extensions on the home and projects pages.
 - An English translation of the NOIP 2002 certificate and the 1999 Zu Chongzhi Cup mathematics award, with both scans in the image gallery.
@@ -18,6 +20,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- The LeetCode post now includes the longest daily streak screenshot.
 - The code is formatted with Prettier. Content files (the CV and the other root pages, posts and data) are left exactly as written.
 
 ### Removed

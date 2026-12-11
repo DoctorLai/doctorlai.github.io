@@ -238,4 +238,4 @@ Additional Microsoft certifications include Azure, AI, security, GitHub, Power P
 
 - **Full UK driving licence** — 14+ years
 - Teaching my sons **Python, data structures, and algorithms** through **700+ documented sessions since 2021**  
-  [https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A](https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A)
+  [https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A](https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A) · [https://zhihua-lai.com/teaching/](https://zhihua-lai.com/teaching/)
