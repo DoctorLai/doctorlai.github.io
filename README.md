@@ -168,7 +168,7 @@ Thesis: *The Development of an Intelligent Ray Launching Algorithm for Wireless 
 ### **BSc, Computer Science — First Class Honours**
 **University of Luton, UK** · 2004–2006  
 
-Final Project: *Chinese Chess*
+Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.chess)*
 
 ---
 
