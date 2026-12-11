@@ -883,6 +883,16 @@ a.chip:hover {
   border-radius: 8px;
 }
 
+.prose figure {
+  margin: 1.25rem 0;
+}
+
+.prose figcaption {
+  margin-top: 0.5rem;
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
 .prose blockquote {
   margin: 1.25rem 0;
   padding: 0 1rem;

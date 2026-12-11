@@ -2,7 +2,8 @@
 title: '2,840 Days of LeetCode: Why Problem-Solving Skills Still Matter in the Age of AI'
 description: What a 2,840-day coding streak, recent interviews and Codeforces with my children taught me about why problem-solving skills still matter in the age of AI.
 date: 2026-12-10
-tags: [LeetCode, Codeforces, Algorithms, AI, Coding Interview]
+updated: 2026-12-11
+tags: [LeetCode, Codeforces, Algorithms, Competitive Programming, AI, Coding Interview]
 ---
 
 ![Three LeetCode activity calendars: the past year on LeetCode.com (3,990 submissions, 366 active days, all-time max streak 2,209), 2025 on LeetCode.com (2,561 submissions, 363 active days) and 2025 on LeetCode China (4,531 submissions, 363 active days). Red arrows mark the two days missing from each 2025 calendar.](../../images/leetcode-daily-streak.jpg)
@@ -18,6 +19,10 @@ However, I actually started solving problems every day on 2 March 2019. For some
 Interestingly, I did solve problems on LeetCode China on both of those days. Conversely, there were two other days when I missed my check-ins on LeetCode China but completed them on the international version. So, combining the records from both platforms, I have technically maintained an uninterrupted daily problem-solving streak.
 
 From 2 March 2019 to today, 9 December 2026, inclusive, that amounts to **2,840 days — approximately seven years and nine months.**
+
+![LeetCode's longest daily streak panel shows 2,384 days and 344 completed challenges above a green activity grid.](./leetcode-longest-daily-streaks.jpg)
+
+_Leetcode longest daily streaks = 2384 Days._
 
 ## Is LeetCode Still Worth Doing in the Age of AI?
 

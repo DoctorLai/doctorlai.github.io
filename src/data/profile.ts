@@ -108,8 +108,10 @@ export const profile = {
     'Architect and operator of Steem infrastructure, APIs, explorers, and services',
     'Maintainer of open-source blockchain tooling and load-balancing infrastructure',
   ],
+  drivingLicenceDuration: '14+ years',
   teaching: {
-    text: 'Teaching my sons Python, data structures, and algorithms through 700+ documented sessions since 2021',
+    topics: 'Python, data structures, and algorithms',
+    sessions: '700+ documented sessions since 2021',
     links: [
       { label: 'Teaching page', href: 'https://zhihua-lai.com/teaching/' },
       { label: 'YouTube playlist', href: 'https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A' },
