@@ -4,7 +4,7 @@ Thanks for helping! This is the personal website of Zhihua Lai, so the most usef
 
 ## Set up
 
-1. Install Node.js 22 (the version in [`.nvmrc`](.nvmrc); `nvm use` selects it) and run `npm ci`.
+1. Install Node.js 22.19 or later in the 22.x line (`nvm install` uses [`.nvmrc`](.nvmrc)) and run `npm ci`.
 2. Run `npm run dev` and open http://localhost:4321.
 
 [DEVELOPMENT.md](DEVELOPMENT.md) explains how the site is organised and how to edit each kind of content.

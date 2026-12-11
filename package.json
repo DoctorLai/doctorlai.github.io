@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Portfolio, CV, publications and posts of Zhihua Lai, published at https://doctorlai.github.io",
   "engines": {
-    "node": ">=22.13.0"
+    "node": "^22.19.0 || ^24.0.0 || >=26.0.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -29,7 +29,7 @@
   "dependencies": {
     "@astrojs/markdown-satteri": "0.4.3",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "3.7.4",
     "astro": "7.3.8",
     "github-markdown-css": "^5.9.0",
     "yaml": "^2.9.1"

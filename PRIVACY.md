@@ -21,7 +21,7 @@ The site uses [Google AdSense](https://adsense.google.com/) to show ads.
 - Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
 - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.
 - You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/) or, in Europe, at [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
-- Where the law requires it, for example in the UK, the EEA and Switzerland, you are asked for your consent before cookies are used for personalised ads, and you can change your choice at any time.
+- If Google shows you a consent message, use it to choose whether to allow personalised ads. Where the **Privacy and cookie settings** link appears at the bottom of the page, you can use it to change or withdraw consent. If you cannot find it, [contact me](#contact).
 
 Google explains how it uses information from the sites that show its ads in [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 

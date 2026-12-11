@@ -20,6 +20,9 @@ updates:
       # Astro 7.4+ needs Node.js 22.23.4+, and @astrojs/markdown-satteri must match Astro's version.
       - dependency-name: astro
       - dependency-name: '@astrojs/markdown-satteri'
+      # 3.7.5 switched to sitemap 10, which needs Node.js 22.22.1+.
+      - dependency-name: '@astrojs/sitemap'
+        versions: ['>=3.7.5']
       # eslint-plugin-astro 2+ needs Node.js 22.22.3+.
       - dependency-name: eslint-plugin-astro
         update-types: ['version-update:semver-major']

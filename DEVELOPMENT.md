@@ -26,8 +26,8 @@ The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.ht
 
 ## Commands
 
-Requires Node.js 22.13 or newer (`engines` in `package.json`); `.nvmrc` selects Node.js 22 for nvm
-and CI.
+Use Node.js 22.19 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
+The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.json`.
 
 | Command             | What it does                                                                          |
 | ------------------- | ------------------------------------------------------------------------------------- |
@@ -82,6 +82,11 @@ message naming the file.
   is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
   without content); set it to `false` to remove ads everywhere. `public/ads.txt` must list the
   same publisher ID, and the tests check that it does.
+  Before serving ads in the EEA, UK or Switzerland, publish a European regulations message in
+  AdSense under **Privacy & messaging**. From one of those regions, check on the live site that a
+  new visitor can decline and that a visitor who consented can withdraw consent using Google's
+  [Privacy and cookie settings link](https://support.google.com/adsense/answer/10959060).
+  The static build cannot check the AdSense account settings.
 
 ### Posts
 
@@ -123,7 +128,7 @@ within a couple of minutes. Nothing else needs updating.
 
 ## Deployment
 
-Every push to `main` runs `npm ci` and `npm run check` (which builds and tests the site) and
+Every push to `main` runs `npm ci --engine-strict` and `npm run check` (which builds and tests the site) and
 deploys `dist/` to GitHub Pages; pull requests are checked the same way without deploying.
 Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).
@@ -135,7 +140,8 @@ must be set to **GitHub Actions** (Settings → Pages).
   `astro.config.mjs`) is pinned to `0.4.3`, the version that Astro release depends on. Upgrade
   Node.js first, then upgrade Astro and the `@astrojs/*` packages together, e.g. with
   `npx @astrojs/upgrade`. For the same reason `eslint-plugin-astro` stays on 1.x (2.0+ needs
-  Node.js 22.22.3), and Dependabot holds back these updates.
+  Node.js 22.22.3). `@astrojs/sitemap` stays at `3.7.4`: version `3.7.5` switched to `sitemap` 10,
+  which requires Node.js 22.22.1. Dependabot holds back these updates.
 - Astro 7 renders Markdown with Sätteri, so Markdown plugins go in
   `satteri({ hastPlugins, mdastPlugins })` in `astro.config.mjs`. The older
   `markdown.remarkPlugins`/`rehypePlugins` options only work with the `unified()` processor from
