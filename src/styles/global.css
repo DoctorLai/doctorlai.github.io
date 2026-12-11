@@ -4,8 +4,9 @@
 
 :root {
   color-scheme: light dark;
-  --font-sans: system-ui, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'PingFang SC',
-    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --font-sans:
+    system-ui, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
   --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
 
   --bg: #ffffff;

@@ -8,5 +8,7 @@ export const adsense = {
 };
 
 if (adsense.enabled && !/^ca-pub-\d+$/.test(adsense.client)) {
-  throw new Error(`src/data/site.ts: adsense.client must look like "ca-pub-1234567890123456", not "${adsense.client}".`);
+  throw new Error(
+    `src/data/site.ts: adsense.client must look like "ca-pub-1234567890123456", not "${adsense.client}".`,
+  );
 }

@@ -23,18 +23,16 @@ const groups = projectCategories.map((category) => ({
     </p>
   </header>
 
-  {
-    groups.map((group) => (
-      <section class="section" aria-labelledby={`${group.id}-projects`}>
-        <div class="section-header">
-          <h2 id={`${group.id}-projects`}>{group.label}</h2>
-        </div>
-        <ul class="card-grid">
-          {group.projects.map((project) => (
-            <ProjectCard project={project} />
-          ))}
-        </ul>
-      </section>
-    ))
-  }
+  {groups.map((group) => (
+    <section class="section" aria-labelledby={`${group.id}-projects`}>
+      <div class="section-header">
+        <h2 id={`${group.id}-projects`}>{group.label}</h2>
+      </div>
+      <ul class="card-grid">
+        {group.projects.map((project) => (
+          <ProjectCard project={project} />
+        ))}
+      </ul>
+    </section>
+  ))}
 </BaseLayout>

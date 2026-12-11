@@ -10,65 +10,64 @@ const degrees = await getEducation();
 const academicAwards = profile.awards.filter((award) => award.academic);
 ---
 
-<BaseLayout title="Education" description="Education and academic honours of Zhihua Lai: PhD and BSc in Computer Science.">
+<BaseLayout
+  title="Education"
+  description="Education and academic honours of Zhihua Lai: PhD and BSc in Computer Science."
+>
   <header class="page-header">
     <h1>Education</h1>
     <p>Computer science degrees with a research focus on wireless systems and algorithms.</p>
   </header>
 
   <ul class="card-grid">
-    {
-      degrees.map((degree) => (
-        <li class="card" id={degree.id}>
-          <h2 class="card-title">{degree.data.degree}</h2>
-          {(degree.data.field || degree.data.honours) && (
-            <p>
-              <strong>{[degree.data.field, degree.data.honours].filter(Boolean).join(' · ')}</strong>
-            </p>
-          )}
-          <p class="card-text">
-            {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
+    {degrees.map((degree) => (
+      <li class="card" id={degree.id}>
+        <h2 class="card-title">{degree.data.degree}</h2>
+        {(degree.data.field || degree.data.honours) && (
+          <p>
+            <strong>{[degree.data.field, degree.data.honours].filter(Boolean).join(' · ')}</strong>
           </p>
-          {degree.data.thesis && (
-            <p>
-              {degree.data.thesis.label}:{' '}
-              {degree.data.thesis.url ? (
-                <ExternalLink href={degree.data.thesis.url}>
-                  <em>{degree.data.thesis.title}</em>
-                </ExternalLink>
-              ) : (
+        )}
+        <p class="card-text">
+          {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
+        </p>
+        {degree.data.thesis && (
+          <p>
+            {degree.data.thesis.label}:{' '}
+            {degree.data.thesis.url ? (
+              <ExternalLink href={degree.data.thesis.url}>
                 <em>{degree.data.thesis.title}</em>
-              )}
-            </p>
-          )}
-        </li>
-      ))
-    }
+              </ExternalLink>
+            ) : (
+              <em>{degree.data.thesis.title}</em>
+            )}
+          </p>
+        )}
+      </li>
+    ))}
   </ul>
 
   <section class="section" aria-labelledby="honours">
     <SectionHeader id="honours" title="Academic honours" />
     <ul class="dated-list">
-      {
-        academicAwards.map((award) => (
-          <li>
-            <span class="year">{award.year}</span>
-            <span>
-              {award.url ? (
-                isExternalUrl(award.url) ? (
-                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
-                ) : (
-                  <a href={award.url}>{award.title}</a>
-                )
+      {academicAwards.map((award) => (
+        <li>
+          <span class="year">{award.year}</span>
+          <span>
+            {award.url ? (
+              isExternalUrl(award.url) ? (
+                <ExternalLink href={award.url}>{award.title}</ExternalLink>
               ) : (
-                <strong>{award.title}</strong>
-              )}
-              <br />
-              <span class="muted">{award.detail}</span>
-            </span>
-          </li>
-        ))
-      }
+                <a href={award.url}>{award.title}</a>
+              )
+            ) : (
+              <strong>{award.title}</strong>
+            )}
+            <br />
+            <span class="muted">{award.detail}</span>
+          </span>
+        </li>
+      ))}
     </ul>
   </section>
 

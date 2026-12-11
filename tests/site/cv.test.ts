@@ -22,7 +22,11 @@ describe('/hello (CV from README.md)', () => {
     const $ = page('/hello');
     // Allows one level of parentheses inside URLs, e.g. Wikipedia's `Magik_(programming_language)`.
     const urls = [...readme.matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)].map((match) => match[1]);
-    const hrefs = new Set($('.markdown-body a').map((_, link) => $(link).attr('href')).get());
+    const hrefs = new Set(
+      $('.markdown-body a')
+        .map((_, link) => $(link).attr('href'))
+        .get(),
+    );
     expect(urls.length).toBeGreaterThan(0);
     expect(urls.filter((url) => !hrefs.has(url))).toEqual([]);
   });

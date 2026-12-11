@@ -18,11 +18,9 @@ const { title, description, lang, hiddenHeading } = Astro.props;
 <BaseLayout title={title} description={description} lang={lang} lightOnly>
   <article class="document markdown-body">
     {hiddenHeading && <h1 class="visually-hidden">{hiddenHeading}</h1>}
-    {
-      /* The documents carry a Jekyll-era `.markdown-body > h1:first-of-type { display: none }`
+    {/* The documents carry a Jekyll-era `.markdown-body > h1:first-of-type { display: none }`
          rule that hid the theme's site title. Nesting the content one level deeper keeps their
-         own first heading visible, exactly as it was on the old site. */
-    }
+         own first heading visible, exactly as it was on the old site. */}
     <div>
       <slot />
     </div>

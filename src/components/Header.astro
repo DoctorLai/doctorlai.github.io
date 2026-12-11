@@ -17,30 +17,30 @@ function current(href: string): 'page' | 'true' | undefined {
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/" aria-current={current('/')}>
-      <span class="brand-mark" aria-hidden="true">{initials}</span>
+      <span class="brand-mark" aria-hidden="true">
+        {initials}
+      </span>
       <span>{profile.name}</span>
     </a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        {
-          items.map((item) => (
-            <li>
-              {isExternalUrl(item.href) ? (
-                <ExternalLink href={item.href}>
-                  {item.label}
-                  <span class="external-mark" aria-hidden="true">
-                    ↗
-                  </span>
-                  <span class="visually-hidden"> (opens in a new tab)</span>
-                </ExternalLink>
-              ) : (
-                <a href={item.href} aria-current={current(item.href)}>
-                  {item.label}
-                </a>
-              )}
-            </li>
-          ))
-        }
+        {items.map((item) => (
+          <li>
+            {isExternalUrl(item.href) ? (
+              <ExternalLink href={item.href}>
+                {item.label}
+                <span class="external-mark" aria-hidden="true">
+                  ↗
+                </span>
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </ExternalLink>
+            ) : (
+              <a href={item.href} aria-current={current(item.href)}>
+                {item.label}
+              </a>
+            )}
+          </li>
+        ))}
       </ul>
     </nav>
   </div>

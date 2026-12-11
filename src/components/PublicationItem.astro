@@ -26,16 +26,14 @@ const { title, authors, venue, year, award, note, links } = publication.data;
       {venue}
       {note && <span> · {note}</span>}
     </p>
-    {
-      links.length > 0 && (
-        <p class="pub-links">
-          {links.map((link) => (
-            <ExternalLink href={link.url} aria-label={`${link.label}: ${title}`}>
-              {link.label}
-            </ExternalLink>
-          ))}
-        </p>
-      )
-    }
+    {links.length > 0 && (
+      <p class="pub-links">
+        {links.map((link) => (
+          <ExternalLink href={link.url} aria-label={`${link.label}: ${title}`}>
+            {link.label}
+          </ExternalLink>
+        ))}
+      </p>
+    )}
   </div>
 </li>

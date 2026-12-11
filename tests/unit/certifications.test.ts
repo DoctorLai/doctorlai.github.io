@@ -29,7 +29,9 @@ describe('parseCertificationsMarkdown', () => {
 
   it('keeps the wording around a credential link as a note', () => {
     const [certification] = parseCertificationsMarkdown(
-      table('| AI-901 | AI | Azure AI Fundamentals | Same Certificate as [AI-900](https://learn.microsoft.com/y) | May 1, 2026 |'),
+      table(
+        '| AI-901 | AI | Azure AI Fundamentals | Same Certificate as [AI-900](https://learn.microsoft.com/y) | May 1, 2026 |',
+      ),
     );
     expect(certification.note).toBe('Same Certificate as AI-900');
     expect(certification.highlighted).toBe(false);

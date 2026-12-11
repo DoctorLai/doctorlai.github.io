@@ -61,48 +61,71 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
 <BaseLayout title={`${profile.fullName} · ${profile.role}`} type="profile">
   <script type="application/ld+json" slot="head" set:html={personJsonLd} />
   <section class="hero" aria-labelledby="intro">
-    <div class="avatar" aria-hidden="true">{initials}</div>
+    <div class="avatar" aria-hidden="true">
+      {initials}
+    </div>
     <div>
       <h1 id="intro">{profile.fullName}</h1>
       <p class="lead">
         {profile.role} at <ExternalLink href={profile.employer.url}>{profile.employer.name}</ExternalLink>
       </p>
       <ul class="chips" aria-label="Focus areas">
-        {profile.headline.map((area) => <li class="chip">{area}</li>)}
+        {profile.headline.map((area) => (
+          <li class="chip">{area}</li>
+        ))}
       </ul>
       <p class="meta">
         <span>🏠 {profile.location}</span>
         <span>📧 {profile.email}</span>
       </p>
       <div class="button-row">
-        <a class="button primary" href="/hello">View CV</a>
-        {
-          profile.links.map((link) => (
-            <ExternalLink class="button" href={link.href}>
-              {link.label}
-            </ExternalLink>
-          ))
-        }
+        <a class="button primary" href="/hello">
+          View CV
+        </a>
+        {profile.links.map((link) => (
+          <ExternalLink class="button" href={link.href}>
+            {link.label}
+          </ExternalLink>
+        ))}
       </div>
     </div>
   </section>
 
   <ul class="stats" aria-label="At a glance">
-    <li class="stat"><strong>{yearsOfExperience}+</strong><span>years in industry</span></li>
-    <li class="stat"><strong>{papers.length}</strong><span>papers &amp; book chapters</span></li>
-    <li class="stat"><strong>{patents.length}</strong><span>patents &amp; applications</span></li>
-    <li class="stat"><strong>{certifications.length}</strong><span>Microsoft certifications</span></li>
-    <li class="stat"><strong>Top 3</strong><span>Steem witness</span></li>
+    <li class="stat">
+      <strong>{yearsOfExperience}+</strong>
+      <span>years in industry</span>
+    </li>
+    <li class="stat">
+      <strong>{papers.length}</strong>
+      <span>papers &amp; book chapters</span>
+    </li>
+    <li class="stat">
+      <strong>{patents.length}</strong>
+      <span>patents &amp; applications</span>
+    </li>
+    <li class="stat">
+      <strong>{certifications.length}</strong>
+      <span>Microsoft certifications</span>
+    </li>
+    <li class="stat">
+      <strong>Top 3</strong>
+      <span>Steem witness</span>
+    </li>
   </ul>
 
   <section class="section" aria-labelledby="about">
     <SectionHeader id="about" title="About" href="/hello" linkLabel="Full CV" />
     <div class="two-col">
       <div>
-        {profile.intro.map((paragraph) => <p>{paragraph}</p>)}
+        {profile.intro.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
       </div>
       <ul class="check-list">
-        {profile.summary.map((item) => <li>{item}</li>)}
+        {profile.summary.map((item) => (
+          <li>{item}</li>
+        ))}
       </ul>
     </div>
   </section>
@@ -110,50 +133,46 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
   <section class="section" aria-labelledby="experience">
     <SectionHeader id="experience" title="Experience" href="/experiences" linkLabel="All experience" />
     <ol class="timeline">
-      {
-        experiences.map((role) => (
-          <li>
-            <h3>
-              <a href={`/experiences#${role.id}`}>{role.data.role}</a> · {role.data.company}
-            </h3>
-            <p class="when">
-              {formatPeriod(role.data.start, role.data.end, 'short')} · {role.data.location}
-            </p>
-            <p>{role.data.summary}</p>
-          </li>
-        ))
-      }
+      {experiences.map((role) => (
+        <li>
+          <h3>
+            <a href={`/experiences#${role.id}`}>{role.data.role}</a> · {role.data.company}
+          </h3>
+          <p class="when">
+            {formatPeriod(role.data.start, role.data.end, 'short')} · {role.data.location}
+          </p>
+          <p>{role.data.summary}</p>
+        </li>
+      ))}
     </ol>
   </section>
 
   <section class="section" aria-labelledby="projects">
     <SectionHeader id="projects" title="Projects & links" href="/projects" linkLabel="Project details" />
     <div class="link-columns">
-      {
-        projectGroups.map((group) => (
-          <div>
-            <h3>{group.label}</h3>
-            <ul class="link-list">
-              {group.projects.map((project) => (
-                <li>
-                  <ExternalLink href={project.data.url} title={project.data.name}>
-                    {project.data.name}
-                  </ExternalLink>
-                  <span>
-                    {project.data.description}
-                    {project.data.demo.length > 0 && (
-                      <>
-                        {' '}
-                        <DemoLinks name={project.data.name} demos={project.data.demo} />
-                      </>
-                    )}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))
-      }
+      {projectGroups.map((group) => (
+        <div>
+          <h3>{group.label}</h3>
+          <ul class="link-list">
+            {group.projects.map((project) => (
+              <li>
+                <ExternalLink href={project.data.url} title={project.data.name}>
+                  {project.data.name}
+                </ExternalLink>
+                <span>
+                  {project.data.description}
+                  {project.data.demo.length > 0 && (
+                    <>
+                      {' '}
+                      <DemoLinks name={project.data.name} demos={project.data.demo} />
+                    </>
+                  )}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   </section>
 
@@ -165,25 +184,25 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
       linkLabel={`All ${publications.length} publications`}
     />
     <ol class="pub-list">
-      {selectedPublications.map((publication) => <PublicationItem publication={publication} />)}
+      {selectedPublications.map((publication) => (
+        <PublicationItem publication={publication} />
+      ))}
     </ol>
   </section>
 
   <section class="section" aria-labelledby="skills">
     <SectionHeader id="skills" title="Core skills" />
     <div class="card-grid">
-      {
-        profile.skills.map((skill) => (
-          <div class="card">
-            <h3>{skill.area}</h3>
-            <ul class="chips">
-              {skill.items.map((item) => (
-                <li class="chip">{item}</li>
-              ))}
-            </ul>
-          </div>
-        ))
-      }
+      {profile.skills.map((skill) => (
+        <div class="card">
+          <h3>{skill.area}</h3>
+          <ul class="chips">
+            {skill.items.map((item) => (
+              <li class="chip">{item}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   </section>
 
@@ -191,91 +210,83 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
     <section class="section" aria-labelledby="education">
       <SectionHeader id="education" title="Education" href="/education" linkLabel="Details" />
       <ul class="plain-list">
-        {
-          education.map((degree) => (
-            <li>
-              <strong>{degree.data.degree}</strong>
-              {degree.data.honours && <span> — {degree.data.honours}</span>}
-              <br />
-              <span class="muted">
-                {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
-              </span>
-            </li>
-          ))
-        }
+        {education.map((degree) => (
+          <li>
+            <strong>{degree.data.degree}</strong>
+            {degree.data.honours && <span> — {degree.data.honours}</span>}
+            <br />
+            <span class="muted">
+              {degree.data.institution}, {degree.data.location} · {degree.data.start}–{degree.data.end}
+            </span>
+          </li>
+        ))}
       </ul>
     </section>
 
     <section class="section" aria-labelledby="certifications">
       <SectionHeader id="certifications" title="Certifications" href="/certifications" linkLabel="All certifications" />
       <p>
-        <strong>{certifications.length} Microsoft certifications</strong>, including {expertCertifications.length} at Expert
-        level:
+        <strong>{certifications.length} Microsoft certifications</strong>, including {expertCertifications.length} at
+        Expert level:
       </p>
       <ul class="chips">
-        {
-          expertCertifications.map((certification) => (
-            <li>
-              <ExternalLink class="chip" href={certification.credential.url} title={certification.name}>
-                {certification.code} · {certification.name}
-              </ExternalLink>
-            </li>
-          ))
-        }
+        {expertCertifications.map((certification) => (
+          <li>
+            <ExternalLink class="chip" href={certification.credential.url} title={certification.name}>
+              {certification.code} · {certification.name}
+            </ExternalLink>
+          </li>
+        ))}
       </ul>
     </section>
   </div>
 
-  {
-    posts.length > 0 && (
-      <section class="section" aria-labelledby="posts">
-        <SectionHeader id="posts" title="Latest posts" href="/posts/" linkLabel="All posts" />
-        <PostList posts={posts.slice(0, 3)} />
-      </section>
-    )
-  }
+  {posts.length > 0 && (
+    <section class="section" aria-labelledby="posts">
+      <SectionHeader id="posts" title="Latest posts" href="/posts/" linkLabel="All posts" />
+      <PostList posts={posts.slice(0, 3)} />
+    </section>
+  )}
 
   <div class="two-col">
     <section class="section" aria-labelledby="awards">
       <SectionHeader id="awards" title="Honours & awards" />
       <ul class="dated-list">
-        {
-          profile.awards.map((award) => (
-            <li>
-              <span class="year">{award.year}</span>
-              <span>
-                {award.url ? (
-                  isExternalUrl(award.url) ? (
-                    <ExternalLink href={award.url}>{award.title}</ExternalLink>
-                  ) : (
-                    <a href={award.url}>{award.title}</a>
-                  )
+        {profile.awards.map((award) => (
+          <li>
+            <span class="year">{award.year}</span>
+            <span>
+              {award.url ? (
+                isExternalUrl(award.url) ? (
+                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
                 ) : (
-                  <strong>{award.title}</strong>
-                )}
-                <br />
-                <span class="muted">{award.detail}</span>
-              </span>
-            </li>
-          ))
-        }
+                  <a href={award.url}>{award.title}</a>
+                )
+              ) : (
+                <strong>{award.title}</strong>
+              )}
+              <br />
+              <span class="muted">{award.detail}</span>
+            </span>
+          </li>
+        ))}
       </ul>
     </section>
 
     <section class="section" aria-labelledby="beyond">
       <SectionHeader id="beyond" title="Blockchain & beyond" />
       <ul class="check-list">
-        {profile.blockchain.map((item) => <li>{item}</li>)}
+        {profile.blockchain.map((item) => (
+          <li>{item}</li>
+        ))}
         <li>
           {profile.teaching.text}:{' '}
-          {
-            profile.teaching.links.map((link, index) => (
-              <>
-                {index > 0 && ' · '}
-                <ExternalLink href={link.href}>{link.label}</ExternalLink>
-              </>
-            ))
-          }
+          {profile.teaching.links.map((link, index) => (
+            <>
+              {index > 0 && ' · '}
+              <ExternalLink href={link.href}>{link.label}</ExternalLink>
+            </>
+          ))}
         </li>
       </ul>
     </section>

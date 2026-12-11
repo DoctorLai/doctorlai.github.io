@@ -11,24 +11,22 @@ interface Props {
 const { name, demos } = Astro.props;
 ---
 
-{
-  demos.length === 1 ? (
-    <ExternalLink class="demo-link" href={demos[0]} aria-label={`Live demo of ${name}`}>
-      Live demo
-    </ExternalLink>
-  ) : (
-    demos.length > 1 && (
-      <span class="demo-links">
-        Live demos:{' '}
-        {demos.map((href, index) => (
-          <>
-            {index > 0 && ', '}
-            <ExternalLink class="demo-link" href={href} aria-label={`Live demo of ${name} at ${displayHost(href)}`}>
-              {displayHost(href)}
-            </ExternalLink>
-          </>
-        ))}
-      </span>
-    )
+{demos.length === 1 ? (
+  <ExternalLink class="demo-link" href={demos[0]} aria-label={`Live demo of ${name}`}>
+    Live demo
+  </ExternalLink>
+) : (
+  demos.length > 1 && (
+    <span class="demo-links">
+      Live demos:{' '}
+      {demos.map((href, index) => (
+        <>
+          {index > 0 && ', '}
+          <ExternalLink class="demo-link" href={href} aria-label={`Live demo of ${name} at ${displayHost(href)}`}>
+            {displayHost(href)}
+          </ExternalLink>
+        </>
+      ))}
+    </span>
   )
-}
+)}

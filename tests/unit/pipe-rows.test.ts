@@ -34,7 +34,11 @@ describe('isPipeRow', () => {
 describe('pipeRowToTable', () => {
   it('builds a header-less one-row table, keeping inline markup', () => {
     const table = pipeRowToTable(
-      el('p', [el('strong', [text('Senior Software Engineer')]), text(' | '), el('strong', [text('Distributed Systems')])]),
+      el('p', [
+        el('strong', [text('Senior Software Engineer')]),
+        text(' | '),
+        el('strong', [text('Distributed Systems')]),
+      ]),
     );
     expect(table.tagName).toBe('table');
     expect((table.children[0] as Element).tagName).toBe('tbody');

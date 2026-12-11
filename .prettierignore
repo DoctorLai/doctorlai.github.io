@@ -1,0 +1,14 @@
+# Generated files and dependencies
+dist/
+.astro/
+coverage/
+node_modules/
+package-lock.json
+
+# Content is kept exactly as written: the CV and the other original pages are published as they
+# are, and adding a post or an image should never fail CI over formatting.
+README.md
+notes.md
+ch.md
+microsoft-certifications.md
+src/content/

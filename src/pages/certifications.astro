@@ -22,10 +22,22 @@ const countByLevel = (level: string) => certifications.filter((certification) =>
   </header>
 
   <ul class="stats" aria-label="Summary">
-    <li class="stat"><strong>{certifications.length}</strong><span>Microsoft certifications</span></li>
-    <li class="stat"><strong>{countByLevel('Expert')}</strong><span>Expert level</span></li>
-    <li class="stat"><strong>{countByLevel('Associate')}</strong><span>Associate level</span></li>
-    <li class="stat"><strong>{profile.otherCertifications.length}</strong><span>Google Cloud</span></li>
+    <li class="stat">
+      <strong>{certifications.length}</strong>
+      <span>Microsoft certifications</span>
+    </li>
+    <li class="stat">
+      <strong>{countByLevel('Expert')}</strong>
+      <span>Expert level</span>
+    </li>
+    <li class="stat">
+      <strong>{countByLevel('Associate')}</strong>
+      <span>Associate level</span>
+    </li>
+    <li class="stat">
+      <strong>{profile.otherCertifications.length}</strong>
+      <span>Google Cloud</span>
+    </li>
   </ul>
 
   <section class="section" aria-labelledby="microsoft">
@@ -34,28 +46,26 @@ const countByLevel = (level: string) => certifications.filter((certification) =>
       <span class="muted">Newest first</span>
     </div>
     <ul class="card-grid">
-      {
-        certifications.map((certification) => (
-          <li class="card" id={certification.code.toLowerCase()}>
-            <p class="muted">
-              <strong>{certification.code}</strong>
-              {certification.level && certification.level !== 'Associate' && (
-                <span class="badge">{certification.level}</span>
-              )}
-            </p>
-            <h3>{certification.name}</h3>
-            <p class="card-text">{certification.domains.join(' · ')}</p>
-            <p class="card-footer">
-              <ExternalLink href={certification.credential.url} aria-label={`Credential for ${certification.code}`}>
-                {certification.note ?? 'Credential'}
-              </ExternalLink>
-              <time class="muted" datetime={toIsoDate(certification.earned)}>
-                {formatDate(certification.earned)}
-              </time>
-            </p>
-          </li>
-        ))
-      }
+      {certifications.map((certification) => (
+        <li class="card" id={certification.code.toLowerCase()}>
+          <p class="muted">
+            <strong>{certification.code}</strong>
+            {certification.level && certification.level !== 'Associate' && (
+              <span class="badge">{certification.level}</span>
+            )}
+          </p>
+          <h3>{certification.name}</h3>
+          <p class="card-text">{certification.domains.join(' · ')}</p>
+          <p class="card-footer">
+            <ExternalLink href={certification.credential.url} aria-label={`Credential for ${certification.code}`}>
+              {certification.note ?? 'Credential'}
+            </ExternalLink>
+            <time class="muted" datetime={toIsoDate(certification.earned)}>
+              {formatDate(certification.earned)}
+            </time>
+          </p>
+        </li>
+      ))}
     </ul>
   </section>
 
@@ -64,20 +74,18 @@ const countByLevel = (level: string) => certifications.filter((certification) =>
       <h2 id="other">Google Cloud</h2>
     </div>
     <ul class="card-grid">
-      {
-        profile.otherCertifications.map((certification) => (
-          <li class="card">
-            <p class="muted">
-              <strong>{certification.issuer}</strong>
-            </p>
-            <h3>{certification.name}</h3>
-            <p class="card-footer">
-              <ExternalLink href={certification.url}>Credential</ExternalLink>
-              <span class="muted">{certification.earned}</span>
-            </p>
-          </li>
-        ))
-      }
+      {profile.otherCertifications.map((certification) => (
+        <li class="card">
+          <p class="muted">
+            <strong>{certification.issuer}</strong>
+          </p>
+          <h3>{certification.name}</h3>
+          <p class="card-footer">
+            <ExternalLink href={certification.url}>Credential</ExternalLink>
+            <span class="muted">{certification.earned}</span>
+          </p>
+        </li>
+      ))}
     </ul>
   </section>
 </BaseLayout>

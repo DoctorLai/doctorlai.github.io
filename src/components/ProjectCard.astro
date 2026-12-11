@@ -12,17 +12,17 @@ const { name, url, description, demo, source } = Astro.props.project.data;
 ---
 
 <li class="card">
-  <h3><ExternalLink href={url}>{name}</ExternalLink></h3>
+  <h3>
+    <ExternalLink href={url}>{name}</ExternalLink>
+  </h3>
   <p class="card-text">{description}</p>
   <p class="card-footer">
     <DemoLinks name={name} demos={demo} />
-    {
-      source && (
-        <ExternalLink href={source} aria-label={`Source code of ${name}`}>
-          Source
-        </ExternalLink>
-      )
-    }
+    {source && (
+      <ExternalLink href={source} aria-label={`Source code of ${name}`}>
+        Source
+      </ExternalLink>
+    )}
     <span class="muted">{displayHost(url)}</span>
   </p>
 </li>

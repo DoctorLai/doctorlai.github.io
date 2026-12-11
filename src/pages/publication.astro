@@ -20,32 +20,27 @@ const groups = groupPublications(publications);
       Also on <ExternalLink href="https://scholar.google.com/citations?user=4eFmN7AAAAAJ">Google Scholar</ExternalLink>.
     </p>
     <ul class="chips" aria-label="Jump to a category">
-      {
-        groups.map((group) => (
-          <li>
-            <a class="chip" href={`#${group.type}`}>
-              {group.label}{' '}
-              <span class="count">{group.items.length}</span>
-            </a>
-          </li>
-        ))
-      }
+      {groups.map((group) => (
+        <li>
+          <a class="chip" href={`#${group.type}`}>
+            {group.label} <span class="count">{group.items.length}</span>
+          </a>
+        </li>
+      ))}
     </ul>
   </header>
 
-  {
-    groups.map((group) => (
-      <section class="section pub-group" id={group.type} aria-labelledby={`${group.type}-title`}>
-        <div class="section-header">
-          <h2 id={`${group.type}-title`}>{group.label}</h2>
-          <span class="muted">{group.items.length}</span>
-        </div>
-        <ol class="pub-list">
-          {group.items.map((publication) => (
-            <PublicationItem publication={publication} />
-          ))}
-        </ol>
-      </section>
-    ))
-  }
+  {groups.map((group) => (
+    <section class="section pub-group" id={group.type} aria-labelledby={`${group.type}-title`}>
+      <div class="section-header">
+        <h2 id={`${group.type}-title`}>{group.label}</h2>
+        <span class="muted">{group.items.length}</span>
+      </div>
+      <ol class="pub-list">
+        {group.items.map((publication) => (
+          <PublicationItem publication={publication} />
+        ))}
+      </ol>
+    </section>
+  ))}
 </BaseLayout>
