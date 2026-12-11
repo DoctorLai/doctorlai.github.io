@@ -1,7 +1,7 @@
 ---
-import DemoLinks from '../components/DemoLinks.astro';
 import ExternalLink from '../components/ExternalLink.astro';
 import PostList from '../components/PostList.astro';
+import ProjectLinks from '../components/ProjectLinks.astro';
 import PublicationItem from '../components/PublicationItem.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { initials, profile, projectCategories } from '../data/profile';
@@ -161,10 +161,14 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
                 </ExternalLink>
                 <span>
                   {project.data.description}
-                  {project.data.demo.length > 0 && (
+                  {(project.data.demo.length > 0 || project.data.chromeWebStore) && (
                     <>
                       {' '}
-                      <DemoLinks name={project.data.name} demos={project.data.demo} />
+                      <ProjectLinks
+                        name={project.data.name}
+                        demos={project.data.demo}
+                        chromeWebStore={project.data.chromeWebStore}
+                      />
                     </>
                   )}
                 </span>

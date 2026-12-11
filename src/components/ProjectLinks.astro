@@ -6,9 +6,10 @@ interface Props {
   /** Project name, used in the links' accessible names. */
   name: string;
   demos: readonly string[];
+  chromeWebStore?: string;
 }
 
-const { name, demos } = Astro.props;
+const { name, demos, chromeWebStore } = Astro.props;
 ---
 
 {demos.length === 1 ? (
@@ -29,4 +30,12 @@ const { name, demos } = Astro.props;
       ))}
     </span>
   )
+)}
+{chromeWebStore && (
+  <>
+    {demos.length > 0 && ' '}
+    <ExternalLink class="store-link" href={chromeWebStore} aria-label={`Chrome Web Store listing for ${name}`}>
+      Chrome Web Store
+    </ExternalLink>
+  </>
 )}

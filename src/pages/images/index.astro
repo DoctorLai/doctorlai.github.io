@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getImages } from '../../lib/content';
-import { formatDate, toIsoDate } from '../../lib/dates';
 
 const images = await getImages();
 ---
@@ -29,7 +28,7 @@ const images = await getImages();
             />
             <div class="caption">
               <strong>{entry.data.title}</strong>
-              <time datetime={toIsoDate(entry.data.date)}>{formatDate(entry.data.date)}</time>
+              <time datetime={entry.data.datetime}>{entry.data.dateLabel}</time>
               {entry.data.draft && <span class="badge">Draft</span>}
             </div>
           </a>

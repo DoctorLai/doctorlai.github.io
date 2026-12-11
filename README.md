@@ -13,6 +13,7 @@
 - **Version:** 9 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
+- **ORCID iD:** [https://orcid.org/0009-0005-6429-7194](https://orcid.org/0009-0005-6429-7194)
 
 ---
 
@@ -190,6 +191,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 ## HONOURS & AWARDS
 
+- **1999 — Zu Chongzhi Cup Mathematics Invitational**, [Second Prize, Xiamen division](https://doctorlai.github.io/images/zu-chongzhi-cup-1999)
 - **2002 — ACM National Olympiad in Informatics**, [Third Prize, Advanced Group, 8th NOIP Competition](https://doctorlai.github.io/images/noip-2002)
 - **2009 — Marie Curie Fellowship for Transfer of Knowledge**, EU/Switzerland
 

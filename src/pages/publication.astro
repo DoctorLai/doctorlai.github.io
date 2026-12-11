@@ -1,6 +1,7 @@
 ---
 import ExternalLink from '../components/ExternalLink.astro';
 import PublicationItem from '../components/PublicationItem.astro';
+import { orcidUrl } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getPublications } from '../lib/content';
 import { groupPublications } from '../lib/publications';
@@ -17,7 +18,12 @@ const groups = groupPublications(publications);
     <h1>Publications</h1>
     <p>
       {publications.length} papers, patents, theses and talks, from radio propagation modelling to 5G/6G RAN platforms.
-      Also on <ExternalLink href="https://scholar.google.com/citations?user=4eFmN7AAAAAJ">Google Scholar</ExternalLink>.
+      See also the{' '}
+      <ExternalLink href="https://steakovercooked.com/Profile.Publication">original publication list</ExternalLink>
+      {', '}
+      <ExternalLink href="https://scholar.google.com/citations?user=4eFmN7AAAAAJ">Google Scholar</ExternalLink>
+      {', and '}
+      <ExternalLink href={orcidUrl}>ORCID</ExternalLink>.
     </p>
     <ul class="chips" aria-label="Jump to a category">
       {groups.map((group) => (

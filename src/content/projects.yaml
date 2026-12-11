@@ -8,6 +8,7 @@
 #   category     web | extensions | steem | tools
 #   demo         optional live demo, when `url` points at the source code
 #   source       optional source code, when `url` points at the live site
+#   chromeWebStore  optional Chrome Web Store listing for an extension
 #
 # Entries are shown in the order below.
 
@@ -150,6 +151,7 @@
   description: Chrome extension that helps download videos from some video sites.
   category: extensions
   demo: 'https://weibomiaopai.com/download-video-parser.php'
+  chromeWebStore: 'https://chromewebstore.google.com/detail/simple-video-download-hel/ilcdiicigjaccgipndigcenjieedjohj'
 
 - id: snake-game
   name: Snake Game
@@ -157,6 +159,7 @@
   description: A simple Snake game as a Chrome extension.
   category: extensions
   demo: 'https://helloacm.com/static/game/snake/'
+  chromeWebStore: 'https://chromewebstore.google.com/detail/simple-snake-game/fbbeckekbefhhmabpfjgpjobkmnfjbec'
 
 - id: what-is-my-ip
   name: What Is My IP
@@ -164,6 +167,7 @@
   description: Chrome extension that shows both local and public IP addresses.
   category: extensions
   demo: 'https://helloacm.com/what-is-my-ip/'
+  chromeWebStore: 'https://chromewebstore.google.com/detail/show-my-ip-addresses-exte/opljiobgnagdjikipnagigiacllolpaj'
 
 - id: logo-turtle
   name: LogoTurtle
@@ -171,6 +175,7 @@
   description: Logo programming (turtle graphics) in a Chrome extension.
   category: extensions
   demo: 'https://steakovercooked.com/Software.Logo'
+  chromeWebStore: 'https://chromewebstore.google.com/detail/logo-turtle-graphics/dcoeaobaokbccdcnadncifmconllpihp'
 
 - id: simplified-traditional-chinese
   name: Simplified & Traditional Chinese Converter
@@ -178,18 +183,21 @@
   description: Convert between Simplified Chinese (zh-CN/GB2312) and Traditional Chinese (zh-TW/Big5).
   category: extensions
   demo: 'https://justyy.com/tools/chinese-converter/'
+  chromeWebStore: 'https://chromewebstore.google.com/detail/simplifiedtraditional-chi/olpihmabpjpllgmahlgiakkgaccigpfo'
 
 - id: steemtools
   name: SteemTools
   url: 'https://github.com/doctorlai/steemtools'
   description: Handy Steem tools that run as a Chrome extension.
   category: steem
+  chromeWebStore: 'https://chromewebstore.google.com/detail/steem-tools/emjfpeecopppojbhkigjjmcahbfahhbn'
 
 - id: simple-qr-code
   name: Simple QR Code
   url: 'https://github.com/DoctorLai/simple-qr-code'
   description: Offline Chrome extension that turns the current page URL or selected text into a QR code.
   category: extensions
+  chromeWebStore: 'https://chromewebstore.google.com/detail/offline-qr-code-generator/kfhbhjigpkcbpmknfomdobahejfajado'
 
 - id: prime-factorization
   name: Prime Factorization

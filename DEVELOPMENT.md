@@ -4,6 +4,9 @@ The site is a static [Astro](https://astro.build) site, published to GitHub Page
 [`.github/workflows/pages.yml`](.github/workflows/pages.yml). `README.md` is the CV itself: the
 file is published as-is at `/hello`, so the developer notes live here.
 
+The site software is released under the [MIT License](LICENSE). Third-party material, including
+the certificates shown in the gallery, retains its original rights.
+
 ## Pages
 
 | URL                                                             | Source                                                   |
@@ -76,7 +79,8 @@ message naming the file.
 - **Projects & links** – `src/content/projects.yaml`, grouped by `category` (`web`, `extensions`,
   `steem`, `tools`; see `projectCategories` in `src/data/profile.ts`) and shown in file order.
   `url` is the main link (usually the repository); `demo` adds a "Live demo" link, and can also
-  be a list of URLs, which are then labelled by host name.
+  be a list of URLs, which are then labelled by host name. For a published Chrome extension, set
+  `chromeWebStore` to its listing URL to show a separate link on the home and projects pages.
 - **Profile** (headline, contact links, skills, awards, navigation) – `src/data/profile.ts`.
 - **Ads** – `adsense` in `src/data/site.ts`. While `enabled` is `true`, the Google AdSense script
   is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
@@ -114,7 +118,8 @@ the file or tag.
 Copy `src/content/images/_template.md` to a new `.md` file under `src/content/images/` (folders
 work as for posts, and `index.md` is reserved), put the image next to it and point `image:` at it.
 It is published at `/images/<path>` and in the gallery at `/images/`, with resized copies
-generated automatically.
+generated automatically. If only the month is known, write `date: 'YYYY-MM'`; the gallery shows
+the month and year without adding a day.
 
 Files and folders whose name starts with `_` (e.g. `_template.md` or `_drafts/`) are ignored, and
 the Posts and Images links only appear in the navigation once there is something published.
