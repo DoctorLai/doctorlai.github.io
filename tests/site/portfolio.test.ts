@@ -11,6 +11,7 @@ interface Project {
   url: string;
   demo?: string | string[];
   source?: string;
+  chromeWebStore?: string;
 }
 
 interface Publication {
@@ -29,9 +30,10 @@ describe('home page', () => {
     }
   });
 
-  it.each(projects)('lists $name and its demos in the projects section, opening in a new tab', ({ url, demo }) => {
-    for (const href of [url, demo ?? []].flat()) {
-      const link = page('/')(`section[aria-labelledby="projects"] a[href="${href}"]`);
+  it.each(projects)('lists the project links for $name, opening in a new tab', ({ url, demo, chromeWebStore }) => {
+    const item = page('/')(`section[aria-labelledby="projects"] a[href="${url}"]`).closest('li');
+    for (const href of [url, demo ?? [], chromeWebStore ?? []].flat()) {
+      const link = item.find(`a[href="${href}"]`);
       expect(link, href).toHaveLength(1);
       expect(link.attr('target')).toBe('_blank');
       expect(link.attr('rel')).toContain('noopener');
@@ -88,10 +90,10 @@ describe('navigation', () => {
 });
 
 describe('/projects', () => {
-  it.each(projects)('has a card for $name with its links', ({ url, demo, source }) => {
-    const $ = page('/projects');
-    for (const href of [url, demo ?? [], source ?? []].flat()) {
-      expect($(`main a[href="${href}"]`).length, href).toBeGreaterThan(0);
+  it.each(projects)('has a card for $name with its links', ({ url, demo, source, chromeWebStore }) => {
+    const card = page('/projects')(`.card h3 a[href="${url}"]`).closest('li');
+    for (const href of [url, demo ?? [], source ?? [], chromeWebStore ?? []].flat()) {
+      expect(card.find(`a[href="${href}"]`), href).toHaveLength(1);
     }
   });
 });

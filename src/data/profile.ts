@@ -8,6 +8,8 @@ export interface ProfileLink {
   href: string;
 }
 
+export const orcidUrl = 'https://orcid.org/0009-0005-6429-7194';
+
 export interface Award {
   year: number;
   title: string;
@@ -39,6 +41,13 @@ const awards: Award[] = [
     title: 'ACM National Olympiad in Informatics',
     detail: 'Third Prize, Advanced Group, 8th NOIP Competition',
     url: '/images/noip-2002',
+    academic: true,
+  },
+  {
+    year: 1999,
+    title: 'Zu Chongzhi Cup Mathematics Invitational',
+    detail: 'Second Prize, Xiamen division',
+    url: '/images/zu-chongzhi-cup-1999',
     academic: true,
   },
 ];
@@ -80,6 +89,7 @@ export const profile = {
     { label: 'GitHub (Microsoft)', href: 'https://github.com/doctorlai-msrc' },
     { label: 'Microsoft Research', href: 'https://www.microsoft.com/en-us/research/people/zhihualai/' },
     { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=4eFmN7AAAAAJ' },
+    { label: 'ORCID', href: orcidUrl },
     { label: 'zhihua-lai.com', href: 'https://zhihua-lai.com' },
   ] satisfies ProfileLink[],
   skills: [

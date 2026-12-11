@@ -6,6 +6,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- An ORCID profile link on the homepage, publications page and CV.
+- Direct Chrome Web Store links for all seven listed extensions on the home and projects pages.
+- An English translation of the NOIP 2002 certificate and the 1999 Zu Chongzhi Cup mathematics award, with both scans in the image gallery.
+- A link to the original publication list on SteakOvercooked and an MIT licence for the site software.
 - A privacy policy at [/privacy](https://doctorlai.github.io/privacy), linked from the footer of every page. It covers GitHub Pages hosting and Google AdSense.
 - `npm run format`, `npm run lint`, `npm run coverage` (with 80% thresholds) and `npm run check`, which runs them all together with the build and the tests. CI runs `npm run check` and posts a coverage report on every pull request.
 - Dependabot updates for npm packages and GitHub Actions.
@@ -15,6 +19,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Changed
 
 - The code is formatted with Prettier. Content files (the CV and the other root pages, posts and data) are left exactly as written.
+
+### Removed
+
+- The Software section and its two entries from the publications page.
 
 ## 2026-12-10
 

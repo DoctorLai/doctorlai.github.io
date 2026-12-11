@@ -1,5 +1,6 @@
 import { load } from 'cheerio';
 import { beforeAll, describe, expect, it } from 'vitest';
+import { formatYearMonth, YEAR_MONTH_PATTERN } from '../../src/lib/dates';
 import { tagSlug } from '../../src/lib/posts';
 import { assertBuilt, markdownEntries, page, read, resolve, SITE } from './dist';
 
@@ -14,6 +15,7 @@ interface Post {
 interface Image {
   title: string;
   alt: string;
+  date: string;
   draft?: boolean;
 }
 
@@ -93,13 +95,18 @@ describe('posts', () => {
 describe('images', () => {
   const published = images.filter((image) => !image.draft);
 
-  it.each(published)('publishes "$title" with an optimised, described image', ({ title, alt }) => {
+  it.each(published)('publishes "$title" with an optimised, described image', ({ title, alt, date }) => {
     const $ = linkedPage('/images/', '.gallery a', title, '.caption strong');
     const image = $('figure img');
     expect(image.attr('alt')).toBe(alt);
     expect(image.attr('srcset')).toBeTruthy();
     expect(image.attr('width')).toBeTruthy();
     expect(image.attr('height')).toBeTruthy();
+    if (YEAR_MONTH_PATTERN.test(date)) {
+      const time = $('.article-header time');
+      expect(time.attr('datetime')).toBe(date);
+      expect(time.text()).toBe(formatYearMonth(date));
+    }
   });
 
   it('shows every published image in the gallery', () => {

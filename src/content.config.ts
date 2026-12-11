@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { projectCategories } from './data/profile';
-import { YEAR_MONTH_PATTERN } from './lib/dates';
+import { formatDate, formatYearMonth, toIsoDate, YEAR_MONTH_PATTERN } from './lib/dates';
 import { PUBLICATION_TYPES } from './lib/publications';
 import { yamlList } from './lib/yaml-list-loader';
 
@@ -80,6 +80,7 @@ const projects = defineCollection({
     /** Live demo URL, or a list of them. */
     demo: z.union([z.url().transform((url) => [url]), z.array(z.url()).min(1)]).default([]),
     source: z.url().optional(),
+    chromeWebStore: z.url({ protocol: /^https$/, hostname: /^chromewebstore\.google\.com$/ }).optional(),
   }),
 });
 
@@ -101,14 +102,22 @@ const posts = defineCollection({
 const images = defineCollection({
   loader: glob({ pattern: markdownFiles, base: './src/content/images' }),
   schema: ({ image }) =>
-    z.object({
-      title: z.string(),
-      /** Path to the image, relative to the markdown file, e.g. `./photo.jpg`. */
-      image: image(),
-      alt: z.string().min(1),
-      date: z.coerce.date(),
-      draft: z.boolean().default(false),
-    }),
+    z
+      .object({
+        title: z.string(),
+        /** Path to the image, relative to the markdown file, e.g. `./photo.jpg`. */
+        image: image(),
+        alt: z.string().min(1),
+        date: z.union([yearMonth, z.coerce.date()]),
+        draft: z.boolean().default(false),
+      })
+      .transform(({ date, ...entry }) => ({
+        ...entry,
+        // Sort month-only dates with the other images without displaying an invented day.
+        date: typeof date === 'string' ? new Date(`${date}-01T00:00:00Z`) : date,
+        datetime: typeof date === 'string' ? date : toIsoDate(date),
+        dateLabel: typeof date === 'string' ? formatYearMonth(date) : formatDate(date),
+      })),
 });
 
 export const collections = { experiences, education, publications, projects, posts, images };

@@ -1,14 +1,14 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { displayHost } from '../lib/paths';
-import DemoLinks from './DemoLinks.astro';
 import ExternalLink from './ExternalLink.astro';
+import ProjectLinks from './ProjectLinks.astro';
 
 interface Props {
   project: CollectionEntry<'projects'>;
 }
 
-const { name, url, description, demo, source } = Astro.props.project.data;
+const { name, url, description, demo, source, chromeWebStore } = Astro.props.project.data;
 ---
 
 <li class="card">
@@ -17,7 +17,7 @@ const { name, url, description, demo, source } = Astro.props.project.data;
   </h3>
   <p class="card-text">{description}</p>
   <p class="card-footer">
-    <DemoLinks name={name} demos={demo} />
+    <ProjectLinks name={name} demos={demo} chromeWebStore={chromeWebStore} />
     {source && (
       <ExternalLink href={source} aria-label={`Source code of ${name}`}>
         Source

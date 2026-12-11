@@ -2,6 +2,7 @@
   "name": "doctorlai.github.io",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Portfolio, CV, publications and posts of Zhihua Lai, published at https://doctorlai.github.io",
   "engines": {

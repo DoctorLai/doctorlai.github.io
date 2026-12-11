@@ -4,7 +4,6 @@ import { render, type CollectionEntry } from 'astro:content';
 import Pager from '../../components/Pager.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getImages } from '../../lib/content';
-import { formatDate, toIsoDate } from '../../lib/dates';
 import { adjacentEntries } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -37,7 +36,7 @@ const { image } = entry.data;
         {entry.data.draft && <span class="badge">Draft</span>}
       </h1>
       <div class="post-meta">
-        <time datetime={toIsoDate(entry.data.date)}>{formatDate(entry.data.date)}</time>
+        <time datetime={entry.data.datetime}>{entry.data.dateLabel}</time>
       </div>
     </header>
 
