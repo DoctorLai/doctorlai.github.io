@@ -2,6 +2,19 @@
 
 Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site is deployed from `main` whenever a pull request is merged, so changes are listed by date instead of by version. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## Unreleased
+
+### Added
+
+- The Picture Cutter post, with a locally hosted screenshot shared with the image gallery and links to the English and Chinese originals.
+- Seven redacted degree certificates and transcript scans in the gallery, linked from their degrees on the Education page.
+- Dates, research group, and a link to the host university for the 2009 Marie Curie Fellowship.
+
+### Fixed
+
+- Portfolio summaries and the CV now distinguish 34 Microsoft exam records from 33 distinct credentials. Both exams for the shared credential remain listed.
+- Production builds omit draft-only media as well as draft pages. Unknown content fields, reserved index filenames, and duplicate post or gallery URLs now fail the build.
+
 ## 2026-12-11
 
 ### Added

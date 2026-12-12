@@ -193,7 +193,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 - **1999 — Zu Chongzhi Cup Mathematics Invitational**, [Second Prize, Xiamen division](https://doctorlai.github.io/images/zu-chongzhi-cup-1999)
 - **2002 — ACM National Olympiad in Informatics**, [Third Prize, Advanced Group, 8th NOIP Competition](https://doctorlai.github.io/images/noip-2002)
-- **2009 — Marie Curie Fellowship for Transfer of Knowledge**, EU/Switzerland
+- **2009 — Marie Curie Fellowship for Transfer of Knowledge**, EU/Switzerland · Feb/2009~Dec/2009 · EIA-FR Grid Group @ [University of Applied Sciences of Western Switzerland, Fribourg](https://www.heia-fr.ch/)
 
 ---
 
@@ -223,7 +223,8 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 34 Microsoft certifications:**  
+**Full list of 33 distinct Microsoft certifications from 34 exam records:**
+
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
 ---

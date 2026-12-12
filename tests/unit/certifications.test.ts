@@ -1,6 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { certificationLevel, parseCertificationsMarkdown, parseEarnedDate } from '../../src/lib/certifications';
+import {
+  certificationLevel,
+  distinctCredentials,
+  parseCertificationsMarkdown,
+  parseEarnedDate,
+} from '../../src/lib/certifications';
 
 const table = (...rows: string[]) =>
   [
@@ -80,5 +85,16 @@ describe('certificationLevel', () => {
     expect(certificationLevel('Azure AI Engineer Associate')).toBe('Associate');
     expect(certificationLevel('Power Platform Fundamentals')).toBe('Fundamentals');
     expect(certificationLevel('Github Advanced Security')).toBeNull();
+  });
+
+  it('retains the newest exam for a shared credential without merging different credentials by name', () => {
+    const exams = parseCertificationsMarkdown(
+      table(
+        '| AI-900 | AI | Fundamentals | [Original](https://a.example/one) | January 1, 2025 |',
+        '| AI-901 | AI | Fundamentals | [Renewed](https://a.example/one) | March 1, 2026 |',
+        '| AZ-900 | Cloud | Fundamentals | [Separate](https://a.example/two) | February 1, 2026 |',
+      ),
+    );
+    expect(distinctCredentials(exams).map(({ code }) => code)).toEqual(['AI-901', 'AZ-900']);
   });
 });

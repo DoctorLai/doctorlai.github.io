@@ -5,7 +5,7 @@ title: Image title
 image: ./your-image.jpg
 alt: Describe what the image shows, for screen readers and search engines.
 date: 2026-12-31
-# draft: true   # keeps the image off the published site; it still shows up in `npm run dev`
+# draft: true   # preview locally; media used only by this draft is left out of the site build
 ---
 
-Optional caption or story, in Markdown.
+Optional caption or story, in Markdown. Redact private details in the source image before committing it.

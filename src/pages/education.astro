@@ -1,12 +1,22 @@
 ---
+import AwardList from '../components/AwardList.astro';
 import ExternalLink from '../components/ExternalLink.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getEducation } from '../lib/content';
-import { isExternalUrl } from '../lib/paths';
+import { getEducation, getImages } from '../lib/content';
 
-const degrees = await getEducation();
+const [education, images] = await Promise.all([getEducation(), getImages()]);
+const imagesById = new Map(images.map((image) => [image.id, image]));
+const degrees = education.map(({ id, data }) => ({
+  id,
+  data,
+  documents: data.documents.map((reference) => {
+    const image = imagesById.get(reference.id);
+    if (!image) throw new Error(`Degree "${id}" refers to a missing or unpublished gallery image: ${reference.id}`);
+    return image;
+  }),
+}));
 const academicAwards = profile.awards.filter((award) => award.academic);
 ---
 
@@ -43,32 +53,25 @@ const academicAwards = profile.awards.filter((award) => award.academic);
             )}
           </p>
         )}
+        {degree.documents.length > 0 && (
+          <>
+            <h3>Supporting documents</h3>
+            <ul class="link-list">
+              {degree.documents.map((image) => (
+                <li>
+                  <a href={`/images/${image.id}`}>{image.data.title}</a>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </li>
     ))}
   </ul>
 
   <section class="section" aria-labelledby="honours">
     <SectionHeader id="honours" title="Academic honours" />
-    <ul class="dated-list">
-      {academicAwards.map((award) => (
-        <li>
-          <span class="year">{award.year}</span>
-          <span>
-            {award.url ? (
-              isExternalUrl(award.url) ? (
-                <ExternalLink href={award.url}>{award.title}</ExternalLink>
-              ) : (
-                <a href={award.url}>{award.title}</a>
-              )
-            ) : (
-              <strong>{award.title}</strong>
-            )}
-            <br />
-            <span class="muted">{award.detail}</span>
-          </span>
-        </li>
-      ))}
-    </ul>
+    <AwardList awards={academicAwards} />
   </section>
 
   <section class="section" aria-labelledby="research">

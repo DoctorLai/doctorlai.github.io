@@ -33,11 +33,12 @@ export function yamlList(path: string): Loader {
         const ids = new Set<string>();
         const entries = [];
         for (const [order, item] of items.entries()) {
-          const id = item?.id == null ? '' : String(item.id);
+          const { id: sourceId, ...fields } = item ?? {};
+          const id = sourceId == null ? '' : String(sourceId);
           if (!id) throw new Error(`Item ${order + 1} in ${relativePath} has no id`);
           if (ids.has(id)) throw new Error(`Duplicate id "${id}" in ${relativePath}`);
           ids.add(id);
-          entries.push({ id, data: await parseData({ id, data: { ...item, order }, filePath }) });
+          entries.push({ id, data: await parseData({ id, data: { ...fields, order }, filePath }) });
         }
 
         // Only replace the entries once the whole file is valid.

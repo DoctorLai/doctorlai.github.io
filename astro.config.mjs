@@ -13,6 +13,7 @@ const cvFile = fileURLToPath(new URL('./README.md', import.meta.url));
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
   site: 'https://doctorlai.github.io',
+  prerenderConflictBehavior: 'error',
   outDir: fileURLToPath(outDir),
   build: {
     // `src/pages/hello.astro` -> `hello.html` (served at /hello and /hello.html, exactly like the

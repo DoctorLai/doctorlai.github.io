@@ -36,8 +36,8 @@ async function loadYaml(contents: string) {
 describe('yamlList', () => {
   it('stores every item under its id, with its position in the file as `order`', async () => {
     expect(await loadYaml('- id: b\n  name: B\n- id: a\n  name: A\n')).toEqual([
-      { id: 'b', data: { id: 'b', name: 'B', order: 0 }, filePath: 'list.yaml' },
-      { id: 'a', data: { id: 'a', name: 'A', order: 1 }, filePath: 'list.yaml' },
+      { id: 'b', data: { name: 'B', order: 0 }, filePath: 'list.yaml' },
+      { id: 'a', data: { name: 'A', order: 1 }, filePath: 'list.yaml' },
     ]);
   });
 

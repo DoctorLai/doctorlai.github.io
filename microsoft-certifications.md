@@ -7,6 +7,8 @@
 # Microsoft Certified
 [← Back to Home🏠](https://doctorlai.github.io/)
 
+Each row records an exam. AI-900 and AI-901 count towards the same Azure AI Fundamentals credential.
+
 | Code   | Domain   | Name                                                     | Certification Number | Earned-on Date     |
 |--------|----------|----------------------------------------------------------|----------------------|--------------------|
 | SC-200 | Security, Azure     | **Security Operations Analyst Associate**                                  | [A17A7F-5C0O3E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68) | December 9, 2026 |

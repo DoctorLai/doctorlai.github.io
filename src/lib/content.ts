@@ -1,6 +1,6 @@
 /**
- * Data access for pages. Keeps sorting and draft filtering in one place so every page and the
- * navigation agree on what is published.
+ * Sorted data for pages and navigation. The Markdown loader excludes production drafts before
+ * asset processing; these helpers keep page visibility consistent during preview.
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
 import certificationsMarkdown from '../../microsoft-certifications.md?raw';

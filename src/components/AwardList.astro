@@ -1,0 +1,40 @@
+---
+import type { Award } from '../data/profile';
+import { isExternalUrl } from '../lib/paths';
+import ExternalLink from './ExternalLink.astro';
+
+interface Props {
+  awards: Award[];
+}
+
+const { awards } = Astro.props;
+---
+
+<ul class="dated-list">
+  {awards.map(({ year, title, detail, url, host }) => (
+    <li>
+      <span class="year">{year}</span>
+      <span>
+        {url ? (
+          isExternalUrl(url) ? (
+            <ExternalLink href={url}>{title}</ExternalLink>
+          ) : (
+            <a href={url}>{title}</a>
+          )
+        ) : (
+          <strong>{title}</strong>
+        )}
+        <br />
+        <span class="muted">
+          {detail}
+          {host && (
+            <>
+              {' @ '}
+              <ExternalLink href={host.href}>{host.label}</ExternalLink>
+            </>
+          )}
+        </span>
+      </span>
+    </li>
+  ))}
+</ul>

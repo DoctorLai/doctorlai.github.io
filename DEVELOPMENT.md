@@ -13,13 +13,13 @@ the certificates shown in the gallery, retains its original rights.
 | --------------------------------------------------------------- | -------------------------------------------------------- |
 | `/`                                                             | `src/pages/index.astro` (portfolio home)                 |
 | `/hello`                                                        | `README.md` (the CV, rendered as on the old Jekyll site) |
-| `/experiences`                                                  | `src/content/experiences/*.md`                           |
+| `/experiences`                                                  | `src/content/experiences/**/*.md`                        |
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
 | `/certifications`                                               | `microsoft-certifications.md` (parsed table)             |
-| `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/*.md`                                 |
-| `/images/`, `/images/<slug>`                                    | `src/content/images/*.md` and the images next to them    |
+| `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
+| `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
@@ -55,24 +55,28 @@ posts the coverage report as a comment.
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
 `README.md`, every project, publication, certification, post and image is published, the RSS feed
-only links to existing pages, and each page has one `h1`, a title, a description and a canonical
-URL listed in the sitemap.
+only links to existing pages, and each content page has one `h1`, a title, a description and a
+canonical URL. The sitemap omits redirects and the 404 page.
 
 ## Editing content
 
-Front matter and YAML are validated when the site builds, so a typo fails `npm run build` with a
-message naming the file.
+Unknown front matter and YAML fields fail the build, including a misspelling of an optional field
+such as `draf`. The build also checks the source filenames and resolved URLs of posts and images
+before Astro adds them to its collections.
 
 - **CV** – edit `README.md`. Single-line paragraphs containing `|` (the headline and contact
   lines) are shown as table rows, exactly as Jekyll did.
-- **Certifications** – add a row to the table in `microsoft-certifications.md`; `/certifications`
-  and the counts on the home page update automatically. The certification count and list in
-  `README.md` and the table in `ch.md` are separate copies: update them by hand.
+- **Certifications** – add one row per exam in `microsoft-certifications.md`. The portfolio counts
+  unique credential URLs, but `/certifications` shows every exam row: AI-900 and AI-901 share a
+  credential. Update the totals and selected credentials in `README.md` and the exam table in
+  `ch.md` by hand.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
   optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (leave it out for
   the current role). The body holds the highlights.
-- **Education** – `src/content/education.yaml`, shown in file order (most recent first).
+- **Education** – `src/content/education.yaml`, shown in file order (most recent first). A degree's
+  optional `documents` list links to published gallery entries by ID (e.g. `education/phd-certificate`).
+  `/education` uses their gallery titles and keeps the documents in the order listed.
 - **Publications** – `src/content/publications.yaml`, grouped by `type` on the page. Each entry
   needs a unique `id` (its `#anchor` on `/publication`); set `selected: true` to feature it on the
   home page.
@@ -108,10 +112,10 @@ URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `dr
 preview a post with `npm run dev` without publishing it. Images used in a post can sit next to it
 (`![Alt](./image.png)`) and are optimised during the build.
 
-Some names are reserved for the post list and the tag pages: no post can be called `index.md` (in
-any folder), nothing at the top level of `src/content/posts/` can be called `tags` (`tags.md` or a
-`tags/` folder), and no tag can be called `index`. If one is, the build stops with a message naming
-the file or tag.
+No post or gallery source file may be named `index.md`, even with a `slug:` override. The resolved
+entry ID must not end in an `index` segment, post IDs must not be `tags` or start with `tags/`,
+and no tag may resolve to `index`. Within a collection, two files must not resolve to the same ID,
+whether it comes from their names or explicit `slug:` fields.
 
 ### Images
 
@@ -121,13 +125,22 @@ It is published at `/images/<path>` and in the gallery at `/images/`, with resiz
 generated automatically. If only the month is known, write `date: 'YYYY-MM'`; the gallery shows
 the month and year without adding a day.
 
+Embedding an image in a post does not list it in the gallery. To use one file in both places,
+keep the asset beside its gallery entry and reference it from the post (for example,
+`../../images/cut-picture-open-source-tools.png` from a post in `2026/`).
+
+Production builds exclude `draft: true` posts and gallery entries before collecting their images.
+Media used by a **published** entry still ships, as does anything in `public/`. Drafts are not
+private storage: files committed to a public repository remain public. Redact personal details
+in the source image before adding it; the gallery's **Full size** link serves that file.
+
 Files and folders whose name starts with `_` (e.g. `_template.md` or `_drafts/`) are ignored, and
 the Posts and Images links only appear in the navigation once there is something published.
 
 ### Publishing a post
 
 Add the Markdown file on a branch and open a pull request: CI builds the site and runs the tests,
-so a broken front matter field, a clashing URL or a broken link shows up as a failed check. Merge
+so an invalid front matter field, a clashing URL or a broken internal link shows up as a failed check. Merge
 the pull request and the workflow builds, tests and deploys the site to GitHub Pages, usually
 within a couple of minutes. Nothing else needs updating.
 
@@ -142,8 +155,10 @@ must be set to **GitHub Actions** (Settings → Pages).
 
 - `astro` is pinned to `7.3.8`, the newest release that runs on Node.js 22.20; Astro 7.4+ needs
   Node.js 22.23.4 or newer. `@astrojs/markdown-satteri` (used to configure Markdown in
-  `astro.config.mjs`) is pinned to `0.4.3`, the version that Astro release depends on. Upgrade
-  Node.js first, then upgrade Astro and the `@astrojs/*` packages together, e.g. with
+  `astro.config.mjs`) is pinned to `0.4.3`, the version that Astro release depends on. The
+  Markdown loader uses Astro's exact `@astrojs/internal-helpers` version so both read the same
+  front matter when deciding whether a file is a draft. Upgrade Node.js first, then upgrade
+  Astro and the `@astrojs/*` packages together, e.g. with
   `npx @astrojs/upgrade`. For the same reason `eslint-plugin-astro` stays on 1.x (2.0+ needs
   Node.js 22.22.3). `@astrojs/sitemap` stays at `3.7.4`: version `3.7.5` switched to `sitemap` 10,
   which requires Node.js 22.22.1. Dependabot holds back these updates.

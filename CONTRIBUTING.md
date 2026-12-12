@@ -20,7 +20,7 @@ Run `npm run check`. It runs everything CI checks:
 | `npm run build`        | Types (`astro check`) and the build into `dist/`                  |
 | `npm run coverage`     | The unit and site tests, with at least 80% coverage of `src/lib/` |
 
-Content files (the CV and the other pages at the root, and the posts, images and data in `src/content/`) are never reformatted, so a new post only needs valid front matter.
+Prettier skips the CV, the other legacy Markdown pages, and `src/content/`. The build still checks front matter fields and routes, and the site tests check internal links. Redact private information before adding a scan: the gallery links to the full-size source file.
 
 ## Pull requests
 

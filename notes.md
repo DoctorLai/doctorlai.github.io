@@ -136,7 +136,7 @@ Education and Awards
 
 *Thesis title: The Development of an Intelligent Ray Launching Algorithm for Wireless Network Planning*
      
-- *2009*: Marie Curie Fellowship for Transfer of Knowledge by University of Applied Sciences of Western Switzerland
+- *Feb/2009~Dec/2009*: Marie Curie Fellowship for Transfer of Knowledge, EIA-FR Grid Group @ [University of Applied Sciences of Western Switzerland, Fribourg](https://www.heia-fr.ch/)
 
 2004-2006
 **BSc, Computer Science (First Class, Score 15.51 out of 16)**; University of Luton (UK)
