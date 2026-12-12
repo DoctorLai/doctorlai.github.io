@@ -21,6 +21,8 @@
 微软证书
 --------------------
 
+每行记录一门考试。AI-900 和 AI-901 对应同一个 Azure AI Fundamentals 证书。
+
 | 考试编号 | 领域 | 认证名称 | 证书链接 | 获得日期 |
 |----------|------|----------|----------|-----------|
 | SC-200 | 安全, 云     | **安全运营分析师(助理级) (Security Operations Analyst Associate)**                                  | [A17A7F-5C0O3E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68) | 2026年12月9日 |

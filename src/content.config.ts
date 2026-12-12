@@ -1,8 +1,9 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { projectCategories } from './data/profile';
 import { formatDate, formatYearMonth, toIsoDate, YEAR_MONTH_PATTERN } from './lib/dates';
+import { markdownFiles, markdownLoader } from './lib/markdown-loader';
 import { PUBLICATION_TYPES } from './lib/publications';
 import { yamlList } from './lib/yaml-list-loader';
 
@@ -10,11 +11,8 @@ import { yamlList } from './lib/yaml-list-loader';
 // `npm run build` with a message pointing at the offending file instead of shipping a broken page.
 
 const yearMonth = z.string().regex(YEAR_MONTH_PATTERN, 'Use the YYYY-MM format, e.g. 2021-07');
-const link = z.object({ label: z.string().min(1), url: z.url() });
-
-// Markdown files are ignored when their name, or a folder they are in, starts with `_`
-// (e.g. `_template.md`, `_drafts/idea.md`).
-const markdownFiles = ['**/[^_]*.md', '!**/_*/**'];
+const link = z.strictObject({ label: z.string().min(1), url: z.url() });
+const slug = z.string().min(1).optional();
 
 /** Position in the YAML file, filled in by `yamlList`. */
 const order = z.number().int();
@@ -22,7 +20,8 @@ const order = z.number().int();
 /** One markdown file per role: front matter for the facts, body for the highlights. */
 const experiences = defineCollection({
   loader: glob({ pattern: markdownFiles, base: './src/content/experiences' }),
-  schema: z.object({
+  schema: z.strictObject({
+    slug,
     company: z.string(),
     companyUrl: z.url().optional(),
     role: z.string(),
@@ -40,7 +39,7 @@ const experiences = defineCollection({
 
 const education = defineCollection({
   loader: yamlList('./src/content/education.yaml'),
-  schema: z.object({
+  schema: z.strictObject({
     order,
     degree: z.string(),
     field: z.string().optional(),
@@ -49,13 +48,14 @@ const education = defineCollection({
     location: z.string(),
     start: z.number().int(),
     end: z.number().int(),
-    thesis: z.object({ label: z.string(), title: z.string(), url: z.url().optional() }).optional(),
+    thesis: z.strictObject({ label: z.string(), title: z.string(), url: z.url().optional() }).optional(),
+    documents: z.array(reference('images')).default([]),
   }),
 });
 
 const publications = defineCollection({
   loader: yamlList('./src/content/publications.yaml'),
-  schema: z.object({
+  schema: z.strictObject({
     order,
     type: z.enum(PUBLICATION_TYPES),
     year: z.number().int().min(1990).max(2100),
@@ -71,7 +71,7 @@ const publications = defineCollection({
 
 const projects = defineCollection({
   loader: yamlList('./src/content/projects.yaml'),
-  schema: z.object({
+  schema: z.strictObject({
     order,
     name: z.string(),
     url: z.url(),
@@ -86,8 +86,9 @@ const projects = defineCollection({
 
 /** Blog posts: `src/content/posts/<slug>.md` is published at `/posts/<slug>`. */
 const posts = defineCollection({
-  loader: glob({ pattern: markdownFiles, base: './src/content/posts' }),
-  schema: z.object({
+  loader: markdownLoader('posts'),
+  schema: z.strictObject({
+    slug,
     title: z.string(),
     description: z.string(),
     date: z.coerce.date(),
@@ -100,10 +101,11 @@ const posts = defineCollection({
 
 /** Image gallery: `src/content/images/<slug>.md` (plus the image next to it) is published at `/images/<slug>`. */
 const images = defineCollection({
-  loader: glob({ pattern: markdownFiles, base: './src/content/images' }),
+  loader: markdownLoader('images'),
   schema: ({ image }) =>
     z
-      .object({
+      .strictObject({
+        slug,
         title: z.string(),
         /** Path to the image, relative to the markdown file, e.g. `./photo.jpg`. */
         image: image(),

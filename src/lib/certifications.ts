@@ -3,7 +3,8 @@
  *
  * That markdown file stays the single source of truth: it is still published unchanged at
  * `/microsoft-certifications`, and the portfolio pages derive their counts and cards from it, so
- * adding a row to the table is all it takes to update the whole site.
+ * each exam stays visible even when two exams share a credential. The CV and Chinese table are
+ * maintained separately.
  */
 
 export type CertificationLevel = 'Expert' | 'Associate' | 'Fundamentals';
@@ -23,6 +24,16 @@ export interface Certification {
   /** Extra wording around the credential link, e.g. `Same Certificate as AI-900`. */
   note?: string;
   earned: Date;
+}
+
+/** Keep the newest exam record for each credential in the already date-sorted table. */
+export function distinctCredentials(exams: readonly Certification[]): Certification[] {
+  const seen = new Set<string>();
+  return exams.filter(({ credential }) => {
+    if (seen.has(credential.url)) return false;
+    seen.add(credential.url);
+    return true;
+  });
 }
 
 const CODE_PATTERN = /^[A-Z]{2,3}-\d{3}$/;

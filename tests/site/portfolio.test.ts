@@ -62,11 +62,18 @@ describe('home page', () => {
     );
   });
 
-  it('counts certifications from microsoft-certifications.md', () => {
+  it('counts distinct credentials rather than exam rows', () => {
     const $ = page('/');
-    const count = parseCertificationsMarkdown(readSource('microsoft-certifications.md')).length;
+    const exams = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));
+    const count = new Set(exams.map((exam) => exam.credential.url)).size;
     const stat = $('.stat').filter((_, item) => $(item).find('span').text() === 'Microsoft certifications');
     expect(stat.find('strong').text()).toBe(String(count));
+    expect(page('/certifications')('.page-header p').text()).toContain(
+      `${count} distinct Microsoft certifications from ${exams.length} exam records`,
+    );
+    expect(page('/hello')('.markdown-body').text()).toContain(
+      `${count} distinct Microsoft certifications from ${exams.length} exam records`,
+    );
   });
 
   it('describes the site owner with valid structured data', () => {
@@ -86,6 +93,20 @@ describe('navigation', () => {
       expect(link.attr('target')).toBe('_blank');
       expect(link.text()).toContain('(opens in a new tab)');
     }
+  });
+});
+
+describe('/education', () => {
+  const degrees = readYaml<{ id: string; documents?: string[] }[]>('src/content/education.yaml');
+
+  it.each(degrees)('links the gallery documents for $id in order, using their titles', ({ id, documents = [] }) => {
+    const $ = page('/education');
+    const links = $(`[id="${id}"] a[href^="/images/"]`);
+    const paths = documents.map((document) => `/images/${document}`);
+    expect(links.map((_, link) => $(link).attr('href')).get()).toEqual(paths);
+    paths.forEach((path, index) => {
+      expect(links.eq(index).text()).toBe(page(path)('h1').text().trim());
+    });
   });
 });
 
@@ -112,8 +133,8 @@ describe('/certifications', () => {
     const certifications = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));
     const shown = $('section[aria-labelledby="microsoft"] .card');
     expect(shown).toHaveLength(certifications.length);
-    for (const { credential } of certifications) {
-      expect($(`a[href="${credential.url}"]`).length, credential.url).toBeGreaterThan(0);
+    for (const { code, credential } of certifications) {
+      expect($(`#${code.toLowerCase()} a[href="${credential.url}"]`), code).toHaveLength(1);
     }
   });
 });

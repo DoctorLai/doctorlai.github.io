@@ -1,4 +1,5 @@
 ---
+import AwardList from '../components/AwardList.astro';
 import ExternalLink from '../components/ExternalLink.astro';
 import PostList from '../components/PostList.astro';
 import ProjectLinks from '../components/ProjectLinks.astro';
@@ -6,6 +7,7 @@ import PublicationItem from '../components/PublicationItem.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { initials, profile, projectCategories } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { distinctCredentials } from '../lib/certifications';
 import {
   getCertifications,
   getEducation,
@@ -15,7 +17,6 @@ import {
   getPublications,
 } from '../lib/content';
 import { formatPeriod, fullYearsSince } from '../lib/dates';
-import { isExternalUrl } from '../lib/paths';
 import { PAPER_TYPES } from '../lib/publications';
 
 const [experiences, education, publications, projects, posts] = await Promise.all([
@@ -25,7 +26,8 @@ const [experiences, education, publications, projects, posts] = await Promise.al
   getProjects(),
   getPosts(),
 ]);
-const certifications = getCertifications();
+const exams = getCertifications();
+const certifications = distinctCredentials(exams);
 
 const firstRole = experiences.at(-1);
 const yearsOfExperience = firstRole ? fullYearsSince(firstRole.data.start) : 0;
@@ -230,8 +232,8 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
     <section class="section" aria-labelledby="certifications">
       <SectionHeader id="certifications" title="Certifications" href="/certifications" linkLabel="All certifications" />
       <p>
-        <strong>{certifications.length} Microsoft certifications</strong>, including {expertCertifications.length} at
-        Expert level:
+        <strong>{certifications.length} distinct Microsoft certifications</strong> from {exams.length} exam records,
+        including {expertCertifications.length} at Expert level:
       </p>
       <ul class="chips">
         {expertCertifications.map((certification) => (
@@ -255,26 +257,7 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
   <div class="two-col">
     <section class="section" aria-labelledby="awards">
       <SectionHeader id="awards" title="Honours & awards" />
-      <ul class="dated-list">
-        {profile.awards.map((award) => (
-          <li>
-            <span class="year">{award.year}</span>
-            <span>
-              {award.url ? (
-                isExternalUrl(award.url) ? (
-                  <ExternalLink href={award.url}>{award.title}</ExternalLink>
-                ) : (
-                  <a href={award.url}>{award.title}</a>
-                )
-              ) : (
-                <strong>{award.title}</strong>
-              )}
-              <br />
-              <span class="muted">{award.detail}</span>
-            </span>
-          </li>
-        ))}
-      </ul>
+      <AwardList awards={profile.awards} />
     </section>
 
     <section class="section" aria-labelledby="beyond">

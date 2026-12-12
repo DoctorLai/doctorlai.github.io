@@ -7,7 +7,7 @@ description: One-sentence summary, shown in the post list, RSS feed and search r
 date: 2026-12-31
 # updated: 2027-01-15
 tags: [notes]
-# draft: true   # keeps the post off the published site; it still shows up in `npm run dev`
+# draft: true   # preview locally; the post and its draft-only media are omitted from the site build
 ---
 
 Write the post in Markdown. Put images next to the post and reference them relatively, e.g.

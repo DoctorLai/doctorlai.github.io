@@ -20,6 +20,8 @@ updates:
       # Astro 7.4+ needs Node.js 22.23.4+, and @astrojs/markdown-satteri must match Astro's version.
       - dependency-name: astro
       - dependency-name: '@astrojs/markdown-satteri'
+      # Use the same front matter parser as Astro when excluding drafts from production.
+      - dependency-name: '@astrojs/internal-helpers'
       # 3.7.5 switched to sitemap 10, which needs Node.js 22.22.1+.
       - dependency-name: '@astrojs/sitemap'
         versions: ['>=3.7.5']

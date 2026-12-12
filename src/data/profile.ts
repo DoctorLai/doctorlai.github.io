@@ -14,6 +14,7 @@ export interface Award {
   year: number;
   title: string;
   detail: string;
+  host?: ProfileLink;
   /** Site path, or an absolute URL for another site (opened in a new tab). */
   url?: string;
   /** Academic honours are also listed on /education. */
@@ -33,7 +34,8 @@ const awards: Award[] = [
   {
     year: 2009,
     title: 'Marie Curie Fellowship for Transfer of Knowledge',
-    detail: 'EU/Switzerland',
+    detail: 'EU/Switzerland · Feb/2009~Dec/2009 · EIA-FR Grid Group',
+    host: { label: 'University of Applied Sciences of Western Switzerland, Fribourg', href: 'https://www.heia-fr.ch/' },
     academic: true,
   },
   {

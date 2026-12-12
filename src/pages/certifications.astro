@@ -2,11 +2,14 @@
 import ExternalLink from '../components/ExternalLink.astro';
 import { profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { distinctCredentials, type CertificationLevel } from '../lib/certifications';
 import { getCertifications } from '../lib/content';
 import { formatDate, toIsoDate } from '../lib/dates';
 
-const certifications = getCertifications();
-const countByLevel = (level: string) => certifications.filter((certification) => certification.level === level).length;
+const exams = getCertifications();
+const certifications = distinctCredentials(exams);
+const countByLevel = (level: CertificationLevel) =>
+  certifications.filter((certification) => certification.level === level).length;
 ---
 
 <BaseLayout
@@ -16,8 +19,9 @@ const countByLevel = (level: string) => certifications.filter((certification) =>
   <header class="page-header">
     <h1>Certifications</h1>
     <p>
-      {certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform. The
-      original table is at <a href="/microsoft-certifications">/microsoft-certifications</a>.
+      {certifications.length} distinct Microsoft certifications from {exams.length} exam records across Azure, AI,
+      security, GitHub, data and Power Platform. The original table is at{' '}
+      <a href="/microsoft-certifications">/microsoft-certifications</a>.
     </p>
   </header>
 
@@ -46,7 +50,7 @@ const countByLevel = (level: string) => certifications.filter((certification) =>
       <span class="muted">Newest first</span>
     </div>
     <ul class="card-grid">
-      {certifications.map((certification) => (
+      {exams.map((certification) => (
         <li class="card" id={certification.code.toLowerCase()}>
           <p class="muted">
             <strong>{certification.code}</strong>
