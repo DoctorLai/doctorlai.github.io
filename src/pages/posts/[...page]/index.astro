@@ -1,0 +1,73 @@
+---
+import Pagination from '../../../components/Pagination.astro';
+import PostList from '../../../components/PostList.astro';
+import { itemsPerPage } from '../../../data/site';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getPosts } from '../../../lib/content';
+import { listingPages, listingUrl } from '../../../lib/pagination';
+import { collectTags, groupByYear } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const pages = listingPages('/posts/', 'Posts', posts, itemsPerPage.posts);
+  const tags = collectTags(posts);
+  let offset = 0;
+  const years = groupByYear(posts).map(({ year, entries }) => {
+    const firstPage = 1 + Math.floor(offset / itemsPerPage.posts);
+    offset += entries.length;
+    return { year, count: entries.length, firstPage };
+  });
+  return pages.map(({ params, props }) => ({ params, props: { ...props, years, tags } }));
+}
+
+const { items: posts, pagination, title, years, tags } = Astro.props;
+---
+
+<BaseLayout title={title} description="Posts and notes by Zhihua Lai.">
+  <header class="page-header">
+    <h1>Posts</h1>
+    <p>
+      Notes and articles, newest first. Follow along with the <a href="/rss.xml">RSS feed</a>.
+    </p>
+    {years.length > 1 && (
+      <ul class="chips" aria-label="Jump to a year">
+        {years.map(({ year, count, firstPage }) => (
+          <li>
+            <a
+              class="chip"
+              href={`${listingUrl('/posts/', firstPage)}#year-${year}`}
+              id={pagination.current === 1 && firstPage > 1 ? `year-${year}` : undefined}
+            >
+              {year} <span class="count">{count}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+    {tags.length > 0 && (
+      <ul class="chips" aria-label="Tags">
+        {tags.map((tag) => (
+          <li>
+            <a class="chip" href={`/posts/tags/${tag.slug}`}>
+              {tag.name} <span class="count">{tag.count}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </header>
+
+  {posts.length === 0 ? (
+    <p class="empty-state">No posts yet.</p>
+  ) : (
+    groupByYear(posts).map((group) => (
+      <section aria-labelledby={`year-${group.year}`}>
+        <h2 class="year-heading" id={`year-${group.year}`}>
+          {group.year}
+        </h2>
+        <PostList posts={group.entries} />
+      </section>
+    ))
+  )}
+  <Pagination {...pagination} />
+</BaseLayout>

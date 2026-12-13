@@ -50,12 +50,14 @@ export function assertRoutableEntries(
     ({ id, filePath }) =>
       /(?:^|[/\\])index\.md$/i.test(filePath ?? '') ||
       id.split('/').at(-1) === 'index' ||
+      /^page\/(?:[2-9]|[1-9]\d+)$/.test(id) ||
       reserved.some((name) => id === name || id.startsWith(`${name}/`)),
   );
   if (clashes.length) {
     const names = clashes.map(({ id, filePath }) => `${filePath ?? id} (/${section}/${id})`).join(', ');
     const rules = [
       'no index.md files or index slugs',
+      'page/2 and subsequent page numbers are reserved for pagination',
       ...reserved.map((name) => `"${name}" is reserved at the top level`),
     ];
     throw new Error(`${names}: reserved /${section}/ route (${rules.join('; ')}).`);

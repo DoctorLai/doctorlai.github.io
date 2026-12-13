@@ -27,6 +27,12 @@ the certificates shown in the gallery, retains its original rights.
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
 `/experience` and `/publications` redirect to `/experiences` and `/publication`.
 
+The post, image and tag listings are split into pages. `itemsPerPage` in
+[`src/data/site.ts`](src/data/site.ts) sets each page size (a positive integer, `20` by default):
+`posts` for `/posts/` and `/posts/tags/<tag>`, `images` for `/images/`, and `tags` for
+`/posts/tags/`. Page one keeps its URL; later pages add `page/2`, `page/3` and so on (e.g.
+`/posts/page/2/` and `/posts/tags/ai/page/2`).
+
 ## Commands
 
 Use Node.js 22.19 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
@@ -105,7 +111,7 @@ names are lower-cased, and spaces become hyphens). Moving a file changes its URL
 without breaking links, set `slug:` in the front matter (e.g. `slug: 2027/new-year`). That value
 is then used as the URL instead of the path.
 
-Every published post is listed on `/posts/` (grouped by year, with links to jump between years)
+Every published post is listed under `/posts/` (grouped by year, with links to jump between years)
 and in the RSS feed, and gets links to the newer and older post at its bottom. Posts are sorted by
 `date`, not by folder. Each tag gets a page at `/posts/tags/<tag>`; symbols are spelled out in the
 URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `draft: true` to
@@ -113,9 +119,9 @@ preview a post with `npm run dev` without publishing it. Images used in a post c
 (`![Alt](./image.png)`) and are optimised during the build.
 
 No post or gallery source file may be named `index.md`, even with a `slug:` override. The resolved
-entry ID must not end in an `index` segment, post IDs must not be `tags` or start with `tags/`,
-and no tag may resolve to `index`. Within a collection, two files must not resolve to the same ID,
-whether it comes from their names or explicit `slug:` fields.
+entry ID must not end in an `index` segment or be a page path such as `page/2`, post IDs must not
+be `tags` or start with `tags/`, and no tag may resolve to `index`. Within a collection, two files
+must not resolve to the same ID, whether it comes from their names or explicit `slug:` fields.
 
 ### Images
 
@@ -167,5 +173,5 @@ must be set to **GitHub Actions** (Settings → Pages).
   `markdown.remarkPlugins`/`rehypePlugins` options only work with the `unified()` processor from
   `@astrojs/markdown-remark`, which this site does not use.
 - Pages are built with `build.format: 'preserve'`: `src/pages/hello.astro` becomes `hello.html`
-  (served at `/hello`), while `src/pages/posts/index.astro` becomes `posts/index.html` (served at
-  `/posts/`). Link to section indexes with the trailing slash.
+  (served at `/hello`), while the posts index becomes `posts/index.html` (served at `/posts/`).
+  Link to section indexes with the trailing slash.

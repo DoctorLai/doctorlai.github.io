@@ -9,6 +9,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - The Picture Cutter post, with a locally hosted screenshot shared with the image gallery and links to the English and Chinese originals.
 - Seven redacted degree certificates and transcript scans in the gallery, linked from their degrees on the Education page.
 - Dates, research group, and a link to the host university for the 2009 Marie Curie Fellowship.
+- Pages of 20 items for the post archive, each tag's posts, the tag list and the image gallery. The first page keeps its URL, and `itemsPerPage` in `src/data/site.ts` sets the page sizes.
 
 ### Fixed
 

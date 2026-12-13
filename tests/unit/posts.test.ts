@@ -74,17 +74,22 @@ describe('assertRoutableEntries', () => {
           { id: 'notes/tagsoup' },
           { id: 'notes/tags/astro' },
           { id: 'index/overview' },
+          { id: '2' },
+          { id: 'page/notes' },
         ],
         ['tags'],
       ),
     ).not.toThrow();
   });
 
-  it.each([['index'], ['2027/index'], ['tags'], ['tags/release-notes']])('rejects "%s"', (id) => {
-    expect(() => assertRoutableEntries('posts', [{ id, filePath: `src/content/posts/${id}.md` }], ['tags'])).toThrow(
-      `src/content/posts/${id}.md (/posts/${id})`,
-    );
-  });
+  it.each([['index'], ['2027/index'], ['tags'], ['tags/release-notes'], ['page/2'], ['page/10']])(
+    'rejects "%s"',
+    (id) => {
+      expect(() => assertRoutableEntries('posts', [{ id, filePath: `src/content/posts/${id}.md` }], ['tags'])).toThrow(
+        `src/content/posts/${id}.md (/posts/${id})`,
+      );
+    },
+  );
 });
 
 describe('tagSlug', () => {

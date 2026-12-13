@@ -17,7 +17,7 @@ export default defineConfig({
   outDir: fileURLToPath(outDir),
   build: {
     // `src/pages/hello.astro` -> `hello.html` (served at /hello and /hello.html, exactly like the
-    // old Jekyll pages), while `src/pages/posts/index.astro` -> `posts/index.html` (served at /posts/).
+    // old Jekyll pages), while section indexes such as `posts/index.html` are served at `/posts/`.
     format: 'preserve',
   },
   integrations: [

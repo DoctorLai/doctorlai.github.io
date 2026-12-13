@@ -1,0 +1,33 @@
+---
+import Pagination from '../../../../components/Pagination.astro';
+import PostList from '../../../../components/PostList.astro';
+import { itemsPerPage } from '../../../../data/site';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import { getPosts } from '../../../../lib/content';
+import { listingPages } from '../../../../lib/pagination';
+import { collectTags, tagSlug } from '../../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return collectTags(posts).flatMap((tag) => {
+    const tagged = posts.filter((post) => post.data.tags.some((name) => tagSlug(name) === tag.slug));
+    return listingPages(`/posts/tags/${tag.slug}`, `Posts tagged “${tag.name}”`, tagged, itemsPerPage.posts).map(
+      ({ params, props }) => ({ params: { tag: tag.slug, ...params }, props: { tag, ...props } }),
+    );
+  });
+}
+
+const { tag, items: posts, pagination, title } = Astro.props;
+---
+
+<BaseLayout title={title} description={`Posts by Zhihua Lai tagged ${tag.name}.`}>
+  <header class="page-header">
+    <p>
+      <a href="/posts/">← All posts</a> · <a href="/posts/tags/">All tags</a>
+    </p>
+    <h1>Tagged “{tag.name}”</h1>
+    <p>{tag.count === 1 ? '1 post' : `${tag.count} posts`}</p>
+  </header>
+  <PostList posts={posts} headingLevel="h2" />
+  <Pagination {...pagination} />
+</BaseLayout>
