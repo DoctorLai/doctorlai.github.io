@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { assertBuilt, page, readSource } from './dist';
+import { assertBuilt, page, read, readSource } from './dist';
 
 beforeAll(assertBuilt);
 
@@ -7,6 +7,8 @@ beforeAll(assertBuilt);
 describe('/hello (CV from README.md)', () => {
   const readme = readSource('README.md');
   const normalise = (text: string) => text.replace(/\*\*/g, '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim();
+  // Allows one level of parentheses inside URLs, e.g. Wikipedia's `Magik_(programming_language)`.
+  const urls = [...readme.matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)].map((match) => match[1]);
 
   it('keeps every heading of README.md, in order', () => {
     const $ = page('/hello');
@@ -20,8 +22,6 @@ describe('/hello (CV from README.md)', () => {
 
   it('keeps every link of README.md', () => {
     const $ = page('/hello');
-    // Allows one level of parentheses inside URLs, e.g. Wikipedia's `Magik_(programming_language)`.
-    const urls = [...readme.matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)].map((match) => match[1]);
     const hrefs = new Set(
       $('.markdown-body a')
         .map((_, link) => $(link).attr('href'))
@@ -29,6 +29,18 @@ describe('/hello (CV from README.md)', () => {
     );
     expect(urls.length).toBeGreaterThan(0);
     expect(urls.filter((url) => !hrefs.has(url))).toEqual([]);
+  });
+
+  it('is printed to /hello.pdf with every link of README.md still clickable', () => {
+    const pdf = read('/hello.pdf');
+    // Link targets are PDF strings, which escape `(`, `)` and `\` with a backslash.
+    const targets = new Set(
+      [...pdf.matchAll(/\/URI\s*\(((?:\\.|[^\\)])*)\)/g)].map(
+        (match) => new URL(match[1].replace(/\\(.)/g, '$1')).href,
+      ),
+    );
+    expect(pdf.startsWith('%PDF-')).toBe(true);
+    expect(urls.filter((url) => !targets.has(new URL(url).href))).toEqual([]);
   });
 
   it('shows the name heading that the Jekyll-era `.markdown-body > h1:first-of-type` rule would hide', () => {

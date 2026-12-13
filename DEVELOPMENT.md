@@ -12,7 +12,7 @@ the certificates shown in the gallery, retains its original rights.
 | URL                                                             | Source                                                   |
 | --------------------------------------------------------------- | -------------------------------------------------------- |
 | `/`                                                             | `src/pages/index.astro` (portfolio home)                 |
-| `/hello`                                                        | `README.md` (the CV, rendered as on the old Jekyll site) |
+| `/hello`, `/hello/pdf`                                          | `README.md` (the CV, rendered as on the old Jekyll site) |
 | `/experiences`                                                  | `src/content/experiences/**/*.md`                        |
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
@@ -26,6 +26,8 @@ the certificates shown in the gallery, retains its original rights.
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
 `/experience` and `/publications` redirect to `/experiences` and `/publication`.
+`/hello/pdf` redirects to `/hello.pdf`, which the build prints from `/hello`. GitHub Pages serves
+files without an extension as downloads, so the PDF itself needs the `.pdf` name.
 
 The post, image and tag listings are split into pages. `itemsPerPage` in
 [`src/data/site.ts`](src/data/site.ts) sets each page size (a positive integer, `20` by default):
@@ -37,6 +39,12 @@ The post, image and tag listings are split into pages. `itemsPerPage` in
 
 Use Node.js 22.19 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
 The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.json`.
+
+The build prints the CV with Playwright's headless Chromium. Install it once, and again after
+`playwright-core` is updated, with `npx playwright-core install --only-shell chromium`. On Debian
+or Ubuntu, add `--with-deps` to install the system libraries and an emoji font, or the contact
+line's emoji print as boxes. Pull request checks upload the PDF that CI printed as the `hello.pdf`
+artifact.
 
 | Command             | What it does                                                                          |
 | ------------------- | ------------------------------------------------------------------------------------- |
@@ -152,7 +160,7 @@ within a couple of minutes. Nothing else needs updating.
 
 ## Deployment
 
-Every push to `main` runs `npm ci --engine-strict` and `npm run check` (which builds and tests the site) and
+Every push to `main` runs `npm ci --engine-strict`, installs Chromium, runs `npm run check` (which builds and tests the site) and
 deploys `dist/` to GitHub Pages; pull requests are checked the same way without deploying.
 Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).

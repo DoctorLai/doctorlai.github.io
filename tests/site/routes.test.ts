@@ -34,6 +34,7 @@ describe('routes', () => {
   it.each([
     ['/experience', '/experiences'],
     ['/publications', '/publication'],
+    ['/hello/pdf', '/hello.pdf'],
   ])('redirects %s to %s', (from, to) => {
     expect(page(from)('meta[http-equiv="refresh"]').attr('content')).toBe(`0;url=${to}`);
   });
