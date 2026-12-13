@@ -1,5 +1,12 @@
 /** Site-wide settings that are not part of the CV. */
 
+/** Items per page of each listing. Page one keeps the listing's original URL. */
+export const itemsPerPage = {
+  posts: 20, // /posts/ and each /posts/tags/<tag>
+  images: 20, // /images/
+  tags: 20, // /posts/tags/
+};
+
 export const adsense = {
   /** Loads the Google AdSense script in the `<head>` of every page except the 404 page. */
   enabled: true,

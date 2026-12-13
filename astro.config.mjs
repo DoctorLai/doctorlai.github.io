@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import { cvPdf } from './src/integrations/cv-pdf';
 import { pipeRows } from './src/lib/pipe-rows';
 
 const outDir = new URL('./dist/', import.meta.url);
@@ -17,7 +18,7 @@ export default defineConfig({
   outDir: fileURLToPath(outDir),
   build: {
     // `src/pages/hello.astro` -> `hello.html` (served at /hello and /hello.html, exactly like the
-    // old Jekyll pages), while `src/pages/posts/index.astro` -> `posts/index.html` (served at /posts/).
+    // old Jekyll pages), while section indexes such as `posts/index.html` are served at `/posts/`.
     format: 'preserve',
   },
   integrations: [
@@ -32,10 +33,13 @@ export default defineConfig({
         return item;
       },
     }),
+    cvPdf(),
   ],
   redirects: {
     '/experience': '/experiences',
     '/publications': '/publication',
+    // GitHub Pages serves files without an extension as binary downloads, so the PDF needs one.
+    '/hello/pdf': '/hello.pdf',
   },
   markdown: {
     processor: satteri({

@@ -1,12 +1,19 @@
 ---
 import { Image } from 'astro:assets';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getImages } from '../../lib/content';
+import Pagination from '../../../components/Pagination.astro';
+import { itemsPerPage } from '../../../data/site';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getImages } from '../../../lib/content';
+import { listingPages } from '../../../lib/pagination';
 
-const images = await getImages();
+export async function getStaticPaths() {
+  return listingPages('/images/', 'Images', await getImages(), itemsPerPage.images);
+}
+
+const { items: images, pagination, title } = Astro.props;
 ---
 
-<BaseLayout title="Images" description="Image gallery of Zhihua Lai.">
+<BaseLayout title={title} description="Image gallery of Zhihua Lai.">
   <header class="page-header">
     <h1>Images</h1>
     <p>Photos, certificates and other images, newest first.</p>
@@ -36,4 +43,5 @@ const images = await getImages();
       ))}
     </ul>
   )}
+  <Pagination {...pagination} />
 </BaseLayout>
