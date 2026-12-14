@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { navigation } from '../../src/data/profile';
+import { navigation, siteRepository } from '../../src/data/profile';
 import { parseCertificationsMarkdown } from '../../src/lib/certifications';
 import { isExternalUrl } from '../../src/lib/paths';
 import { assertBuilt, page, readSource, readYaml, SITE } from './dist';
@@ -85,6 +85,15 @@ describe('home page', () => {
 });
 
 describe('navigation', () => {
+  it('places Source immediately before the CV PDF and links to the changelog in the footer', () => {
+    const $ = page('/');
+    const source = $(`footer a[href="${siteRepository}"]`);
+    expect(source).toHaveLength(1);
+    expect(source.text()).toBe('Source');
+    expect(source.closest('li').next().find('a').attr('href')).toBe('/hello.pdf');
+    expect($('footer a[href="/changes"]').text()).toBe('CHANGES');
+  });
+
   // Posts and Images are only listed once something is published, so they are not checked here.
   it.each(navigation.filter((item) => !item.collection))('links to $label', ({ href }) => {
     const link = page('/')(`.site-nav a[href="${href}"]`);

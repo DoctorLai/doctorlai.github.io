@@ -11,5 +11,5 @@
 ## Checklist
 
 - [ ] `npm run check` passes (CI runs it too)
-- [ ] Changed pages look right in `npm run dev`
+- [ ] Changed pages look right in `npm run dev` (for the PDF, use `npm start` after `npm run build`)
 - [ ] User-visible changes are in `CHANGELOG.md`
