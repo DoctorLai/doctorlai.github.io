@@ -279,6 +279,16 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
             </>
           ))}
         </li>
+        <li>
+          <strong>Problem solver</strong>, solving algorithm problems{' '}
+          <a href={profile.problemSolving.post}>every day since {profile.problemSolving.since}</a>:{' '}
+          {profile.problemSolving.links.map((link, index) => (
+            <>
+              {index > 0 && ' · '}
+              <ExternalLink href={link.href}>{link.label}</ExternalLink>
+            </>
+          ))}
+        </li>
       </ul>
     </section>
   </div>

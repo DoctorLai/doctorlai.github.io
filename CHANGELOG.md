@@ -12,6 +12,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - Pages of 20 items for the post archive, each tag's posts, the tag list and the image gallery. The first page keeps its URL, and `itemsPerPage` in `src/data/site.ts` sets the page sizes.
 - A PDF of the CV at [/hello/pdf](https://doctorlai.github.io/hello/pdf), linked from the footer of every page and printed from `/hello` on every build. Pull request checks attach the printed PDF.
 - A post on five and a half years at Microsoft and my first anniversary crystal, with the photo shared with the image gallery and links to the English and Chinese originals.
+- LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
 
 ### Fixed
 
