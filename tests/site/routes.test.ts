@@ -7,6 +7,7 @@ describe('routes', () => {
   it.each([
     '/',
     '/hello',
+    '/changes',
     '/experiences',
     '/education',
     '/publication',

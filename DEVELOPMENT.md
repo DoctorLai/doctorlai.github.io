@@ -21,6 +21,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
+| `/changes`                                                      | `CHANGELOG.md`                                           |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
 
