@@ -27,8 +27,9 @@ the certificates shown in the gallery, retains its original rights.
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
 `/experience` and `/publications` redirect to `/experiences` and `/publication`.
-`/hello/pdf` redirects to `/hello.pdf`, which the build prints from `/hello`. GitHub Pages serves
-files without an extension as downloads, so the PDF itself needs the `.pdf` name.
+`/hello/pdf` is an HTML redirect to `/hello.pdf`, which the build prints from `/hello`. The
+footer links directly to the PDF. GitHub Pages serves files without an extension as downloads,
+so the PDF itself needs the `.pdf` name.
 
 The post, image and tag listings are split into pages. `itemsPerPage` in
 [`src/data/site.ts`](src/data/site.ts) sets each page size (a positive integer, `20` by default):
@@ -43,9 +44,9 @@ The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.j
 
 The build prints the CV with Playwright's headless Chromium. Install it once, and again after
 `playwright-core` is updated, with `npx playwright-core install --only-shell chromium`. On Debian
-or Ubuntu, add `--with-deps` to install the system libraries and an emoji font, or the contact
-line's emoji print as boxes. Pull request checks upload the PDF that CI printed as the `hello.pdf`
-artifact.
+or Ubuntu, add `--with-deps` to install the system libraries and an emoji font. `npm run dev`
+serves the HTML CV but not the generated PDF. To check `/hello/pdf` locally, run `npm run build`
+and then `npm start`. Pull request checks upload the printed PDF as the `hello.pdf` artifact.
 
 | Command             | What it does                                                                          |
 | ------------------- | ------------------------------------------------------------------------------------- |
@@ -59,13 +60,12 @@ artifact.
 | `npm run lint`      | ESLint on the code (`.ts`, `.mjs` and `.astro`); `npm run lint:fix` fixes what it can |
 | `npm run format`    | Format the code with Prettier; `npm run format:check` only reports                    |
 | `npm run typecheck` | Type-check without building                                                           |
-| `npm run check`     | Everything CI runs: `format:check`, `lint` and `coverage` (which builds and tests)    |
+| `npm run check`     | CI checks: `format:check`, `lint` and `coverage` (includes build and tests)           |
 
-Prettier leaves content alone (see `.prettierignore`): the CV and the other root pages are
-published exactly as written, and a post or an image never fails CI over formatting. Coverage is
-measured on `src/lib/`, where the logic lives (except `content.ts`, which needs Astro's
-`astro:content` module); the pages themselves are checked by the site tests. On pull requests, CI
-posts the coverage report as a comment.
+Prettier skips the four legacy Markdown pages and `src/content/` (see [`.prettierignore`](.prettierignore)).
+It still checks `CHANGELOG.md` and `PRIVACY.md`. Coverage is measured on `src/lib/`, except `content.ts`,
+which needs Astro's `astro:content` module. The site tests check the built pages. CI posts the
+coverage report as a pull request comment when permissions allow.
 
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
@@ -154,15 +154,15 @@ the Posts and Images links only appear in the navigation once there is something
 
 ### Publishing a post
 
-Add the Markdown file on a branch and open a pull request: CI builds the site and runs the tests,
-so an invalid front matter field, a clashing URL or a broken internal link shows up as a failed check. Merge
-the pull request and the workflow builds, tests and deploys the site to GitHub Pages, usually
-within a couple of minutes. Nothing else needs updating.
+Add the Markdown file and a [changelog entry](CHANGELOG.md) on a branch and open a pull request.
+CI builds the site and runs the tests, so an invalid front matter field, a clashing URL or a broken
+internal link shows up as a failed check. After a successful build on `main`, the workflow deploys
+the site to GitHub Pages. The post archive, tag listings and RSS feed update automatically.
 
 ## Deployment
 
-Every push to `main` runs `npm ci --engine-strict`, installs Chromium, runs `npm run check` (which builds and tests the site) and
-deploys `dist/` to GitHub Pages; pull requests are checked the same way without deploying.
+On pull requests and pushes to `main`, CI runs `npm ci --engine-strict`, installs Chromium and
+runs `npm run check`. Only a successful build of `main` deploys `dist/` to GitHub Pages.
 Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).
 

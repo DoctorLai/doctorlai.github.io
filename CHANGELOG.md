@@ -1,21 +1,36 @@
 # Changelog
 
-Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site is deployed from `main` whenever a pull request is merged, so changes are listed by date instead of by version. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site deploys from `main` after checks pass. The current update is listed first; earlier changes are grouped by their deployment date (UTC). The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## Unreleased
+## Latest changes
 
 ### Added
 
-- The Picture Cutter post, with a locally hosted screenshot shared with the image gallery and links to the English and Chinese originals.
-- Seven redacted degree certificates and transcript scans in the gallery, linked from their degrees on the Education page.
-- Dates, research group, and a link to the host university for the 2009 Marie Curie Fellowship.
+- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
+
+## 2026-12-14
+
+### Added
+
+- LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
+- [The Microsoft service awards dinner at Gonville & Caius](https://doctorlai.github.io/posts/2026/five-years-at-microsoft-dinner-at-caius), with the illustrated selfie, printed menu and all three courses shared with the image gallery.
+- [Apple's “goto fail” bug and CI checks for similar mistakes](https://doctorlai.github.io/posts/2026/apple-goto-fail), with a C example and an illustration shared with the gallery.
+
+## 2026-12-13
+
+### Added
+
 - Pages of 20 items for the post archive, each tag's posts, the tag list and the image gallery. The first page keeps its URL, and `itemsPerPage` in `src/data/site.ts` sets the page sizes.
 - A PDF of the CV at [/hello/pdf](https://doctorlai.github.io/hello/pdf), linked from the footer of every page and printed from `/hello` on every build. Pull request checks attach the printed PDF.
-- A post on five and a half years at Microsoft and my first anniversary crystal, with the photo shared with the image gallery and links to the English and Chinese originals.
-- LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
-- A short account of the Microsoft service awards dinner at Gonville & Caius, with the illustrated selfie, printed menu and all three courses shared with the image gallery.
-- A short post on Apple's “goto fail” bug and CI checks for similar mistakes, with a C example and an illustration shared with the gallery.
-- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
+- [Five and a Half Years at Microsoft, and My First Anniversary Crystal](https://doctorlai.github.io/posts/2026/five-and-a-half-years-at-microsoft), with the photo shared with the image gallery and links to the English and Chinese originals.
+
+## 2026-12-12
+
+### Added
+
+- [The Picture Cutter post](https://doctorlai.github.io/posts/2026/code-is-becoming-cheaper), with a locally hosted screenshot shared with the image gallery and links to the English and Chinese originals.
+- Seven redacted degree certificates and transcript scans in the gallery, linked from their degrees on the Education page.
+- Dates, research group, and a link to the host university for the 2009 Marie Curie Fellowship.
 
 ### Fixed
 
@@ -36,7 +51,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - `npm run format`, `npm run lint`, `npm run coverage` (with 80% thresholds) and `npm run check`, which runs them all together with the build and the tests. CI runs `npm run check` and posts a coverage report on every pull request.
 - Dependabot updates for npm packages and GitHub Actions.
 - A security policy, contributing and support guides, a code of conduct, and pull request and issue templates.
-- A link from the BSc final project, Chinese Chess, to its download page (#6).
+- A link from the BSc final project, Chinese Chess, to its download page ([#6](https://github.com/DoctorLai/doctorlai.github.io/pull/6)).
 
 ### Changed
 
@@ -51,14 +66,14 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- Live demo links for the Steem Cloudflare proxy and the Steem load balancer (#3).
+- Live demo links for the Steem Cloudflare proxy and the Steem load balancer ([#3](https://github.com/DoctorLai/doctorlai.github.io/pull/3)).
 - The post "2,840 Days of LeetCode: Why Problem-Solving Skills Still Matter in the Age of AI".
 - Google AdSense on every page except the 404 page, switchable in `src/data/site.ts`.
 
 ### Changed
 
-- Rebuilt the site with Astro (#2): a portfolio home page with experience, education, publications, projects and certifications pages, the CV moved unchanged to [/hello](https://doctorlai.github.io/hello), Markdown posts (in folders of any depth, with tags and an RSS feed) and an image gallery. GitHub Actions builds and tests every pull request and deploys `main` to GitHub Pages.
-- Wording fixes in the LeetCode post (#4, #5).
+- Rebuilt the site with Astro ([#2](https://github.com/DoctorLai/doctorlai.github.io/pull/2)): a portfolio home page with experience, education, publications, projects and certifications pages, the CV moved unchanged to [/hello](https://doctorlai.github.io/hello), Markdown posts (in folders of any depth, with tags and an RSS feed) and an image gallery. GitHub Actions builds and tests every pull request and deploys `main` to GitHub Pages.
+- Wording fixes in the LeetCode post ([#4](https://github.com/DoctorLai/doctorlai.github.io/pull/4), [#5](https://github.com/DoctorLai/doctorlai.github.io/pull/5)).
 
 ### Fixed
 

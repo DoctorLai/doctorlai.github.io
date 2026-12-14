@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { assertBuilt, page, resolve } from './dist';
+import { assertBuilt, page, readSource, resolve } from './dist';
 
 beforeAll(assertBuilt);
 
@@ -24,6 +24,16 @@ describe('routes', () => {
     '/favicon.svg',
   ])('publishes %s', (path) => {
     expect(resolve(path)).toMatchObject({ redirect: false });
+  });
+
+  it('publishes the sections of CHANGELOG.md in order at /changes', () => {
+    const headings = [...readSource('CHANGELOG.md').matchAll(/^## (.+)$/gm)].map((match) => match[1].trim());
+    const $ = page('/changes');
+    expect(
+      $('main h2')
+        .map((_, heading) => $(heading).text())
+        .get(),
+    ).toEqual(headings);
   });
 
   // The old Jekyll site served these pages both with and without `.html`; links to either keep working.

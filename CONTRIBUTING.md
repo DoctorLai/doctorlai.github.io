@@ -11,7 +11,9 @@ Thanks for helping! This is the personal website of Zhihua Lai, so the most usef
 
 ## Before opening a pull request
 
-Run `npm run check`. It runs everything CI checks:
+After `npm ci` on a fresh checkout, run `npx playwright-core install --only-shell chromium`. The build uses it to print the CV. Repeat this step after updating `playwright-core`; see [Commands](DEVELOPMENT.md#commands) for Linux dependencies and PDF preview instructions.
+
+Then run `npm run check`. It runs the same checks as CI:
 
 | Command                | Checks                                                            |
 | ---------------------- | ----------------------------------------------------------------- |
@@ -26,7 +28,7 @@ Prettier skips the CV, the other legacy Markdown pages, and `src/content/`. The 
 
 - Keep each pull request to one change, and fill in the template.
 - Write commit messages in the [Conventional Commits](https://www.conventionalcommits.org/) style, for example `feat(posts): add a post about X` or `fix: broken link on /projects`.
-- Add user-visible changes to [CHANGELOG.md](CHANGELOG.md), under the date they go live.
-- CI builds and tests every pull request and comments with a coverage report. Merging into `main` deploys the site.
+- Add user-visible changes to [CHANGELOG.md](CHANGELOG.md) under **Latest changes**. When adding a new update, move entries that are already live under the UTC date of their successful `main` Pages deployment.
+- CI builds and tests every pull request. It comments with a coverage report when permissions allow. A successful build on `main` deploys the site.
 
 Please follow the [code of conduct](CODE_OF_CONDUCT.md). Security problems go to the [security policy](SECURITY.md), not to issues.
