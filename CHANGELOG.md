@@ -13,7 +13,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - A PDF of the CV at [/hello/pdf](https://doctorlai.github.io/hello/pdf), linked from the footer of every page and printed from `/hello` on every build. Pull request checks attach the printed PDF.
 - A post on five and a half years at Microsoft and my first anniversary crystal, with the photo shared with the image gallery and links to the English and Chinese originals.
 - LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
-- A short account of the Microsoft service awards dinner at Gonville & Caius, with the illustrated selfie, printed menu and all three courses.
+- A short account of the Microsoft service awards dinner at Gonville & Caius, with the illustrated selfie, printed menu and all three courses shared with the image gallery.
 
 ### Fixed
 
