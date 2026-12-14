@@ -14,7 +14,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - A post on five and a half years at Microsoft and my first anniversary crystal, with the photo shared with the image gallery and links to the English and Chinese originals.
 - LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
 - A short account of the Microsoft service awards dinner at Gonville & Caius, with the illustrated selfie, printed menu and all three courses shared with the image gallery.
-- A short post on Apple's “goto fail” bug, its effect on TLS authentication, and CI checks for similar mistakes.
+- A short post on Apple's “goto fail” bug and CI checks for similar mistakes, with a C example and an illustration shared with the gallery.
 
 ### Fixed
 
