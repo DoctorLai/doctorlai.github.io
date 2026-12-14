@@ -119,6 +119,16 @@ export const profile = {
       { label: 'YouTube playlist', href: 'https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A' },
     ] satisfies ProfileLink[],
   },
+  problemSolving: {
+    /** First day of the daily streak; the post tells the story. */
+    since: '2 March 2019',
+    post: '/posts/2026/2840-days-of-leetcode',
+    links: [
+      { label: 'LeetCode', href: 'https://leetcode.com/u/justyy/' },
+      { label: 'LeetCode China', href: 'https://leetcode.cn/u/justyyuk/' },
+      { label: 'Codeforces', href: 'https://codeforces.com/submissions/DoctorLai' },
+    ] satisfies ProfileLink[],
+  },
   otherCertifications: [
     {
       issuer: 'Google Cloud',
