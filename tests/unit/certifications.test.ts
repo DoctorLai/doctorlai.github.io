@@ -84,7 +84,7 @@ describe('certificationLevel', () => {
     expect(certificationLevel('M365 Administrator Expert')).toBe('Expert');
     expect(certificationLevel('Azure AI Engineer Associate')).toBe('Associate');
     expect(certificationLevel('Power Platform Fundamentals')).toBe('Fundamentals');
-    expect(certificationLevel('Github Advanced Security')).toBeNull();
+    expect(certificationLevel('GitHub Advanced Security')).toBeNull();
   });
 
   it('retains the newest exam for a shared credential without merging different credentials by name', () => {

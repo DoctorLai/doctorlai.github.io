@@ -1,4 +1,5 @@
-# Certification IDs are exam codes in microsoft-certifications.md, which supplies the original pass.
+# List each exam code from microsoft-certifications.md once; that table supplies its name and first
+# pass. Other learning events use a unique id, `date: 'YYYY-MM-DD'` and `title`.
 - id: SC-100
   renewals: ['2026-11-26']
 

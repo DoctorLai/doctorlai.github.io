@@ -54,8 +54,9 @@ const images = await getCollection('images');
 {posts.map(({id,Content}) => <article id={id}><Content /></article>)}
 {images.map(image => <a id={image.id} href={image.data.image.src}>{image.data.title}</a>)}`,
   );
-  for (const path of ['src/lib', 'src/data', 'src/content.config.ts'])
+  for (const path of ['src/lib', 'src/data', 'src/content.config.ts']) {
     cpSync(join(repo, path), join(root, path), { recursive: true });
+  }
   for (const name of ['education', 'cpd', 'projects', 'publications']) write(`src/content/${name}.yaml`, '[]');
   for (const [file, colour] of [
     ['posts/post-only.svg', 'red'],

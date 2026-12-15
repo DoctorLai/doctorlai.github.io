@@ -27,14 +27,14 @@ Each row records an exam. AI-900 and AI-901 count towards the same Azure AI Fund
 | AZ-500 | Security      | **Azure Security Engineer Associate**                          | [6318AC-1F9DEE](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d04bd884696ada4) | May 22, 2026 |
 | SC-100 | Security      | **Cybersecurity Architect Expert**                          | [7EE065-8C3CBW](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304) | May 8, 2026 |
 | SC-300 | Security      | **Identity and Access Administrator Associate**                          | [580B52-T0A5BD](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc) | May 8, 2026 |
-| GH-500 | Git      | **Github Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | May 8, 2026 |
+| GH-500 | Git      | **GitHub Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | May 8, 2026 |
 | AI-901 | AI      | Azure AI Fundamentals                        | Same Certificate as [AI-900](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18) | May 1, 2026 |
-| GH-100 | Git      | **Github Administration**                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | April 29, 2026 |
+| GH-100 | Git      | **GitHub Administration**                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | April 29, 2026 |
 | AZ-400 | DevOps      | **DevOps Engineer Expert**                               | [692747-12AEA4](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce) | April 17, 2026 |
-| GH-300 | Git      | Github Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | April 17, 2026 |
+| GH-300 | Git      | GitHub Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | April 17, 2026 |
 | AZ-700 | Network      | **Azure Network Engineer Associate**                         | [53E66B-4XA079](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99) | April 10, 2026 |
-| GH-200 | Git      | Github Action                          | [11F89A-3CC7A3](https://learn.microsoft.com/en-us/users/zhihualai/credentials/10d70f27fd78d5b6) | April 6, 2026 |
-| GH-900 | Git      | Github Foundation                          | [7C1674-5CE607](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ebb5c097da38dbc6) | March 30, 2026 |
+| GH-200 | Git      | GitHub Actions                         | [11F89A-3CC7A3](https://learn.microsoft.com/en-us/users/zhihualai/credentials/10d70f27fd78d5b6) | April 6, 2026 |
+| GH-900 | Git      | GitHub Foundations                         | [7C1674-5CE607](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ebb5c097da38dbc6) | March 30, 2026 |
 | AZ-305 | Cloud      | **Azure Solutions Architect Expert**                          | [E45B62-19NE7E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/175fea2345b64cbc) | March 27, 2026 |
 | AZ-104 | Cloud      | **Azure Administrator Associate**                          | [CBE3B7-4911PC](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f) | March 13, 2026 |
 | AB-731 | AI, Business       | AI Transformation Leader                            | [BNBA25-32A1F8](https://learn.microsoft.com/en-us/users/zhihualai/credentials/68AEE089F7B64A49) | March 13, 2026 |

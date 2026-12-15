@@ -41,14 +41,14 @@
 | AZ-500 | 安全      | **Azure安全工程师副认证 (Azure Security Engineer Associate)**                          | [6318AC-1F9DEE](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d04bd884696ada4) | 2026年5月22日 |
 | SC-100 | 安全      | **网络安全架构专家 (Cybersecurity Architect Expert)**                          | [7EE065-8C3CBW](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304) | 2026年5月8日 |
 | SC-300 | 安全      | **Identity and Access Administrator Associate**                          | [580B52-T0A5BD](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc) | 2026年5月8日 |
-| GH-500 | Git      | **Github Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | 2026年5月8日 |
+| GH-500 | Git      | **GitHub Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | 2026年5月8日 |
 | AI-901 | 人工智能      | Azure AI Fundamentals                        | 考过了和[AI-900](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18)一样的证 | 2026年5月1日 |
-| GH-100 | Git      | Github Administration                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | 2026年4月29日 |
-| AZ-400 | 开发/运维      | **Azure运维工程师专家 (Azure DevOps Engineer Expert)**                         | [692747-12AEA4](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce) | 2026年4月17日 |
-| GH-300 | Git      | Github Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | 2026年4月17日 |
+| GH-100 | Git      | GitHub Administration                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | 2026年4月29日 |
+| AZ-400 | 开发/运维      | **运维工程师专家 (DevOps Engineer Expert)**                         | [692747-12AEA4](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce) | 2026年4月17日 |
+| GH-300 | Git      | GitHub Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | 2026年4月17日 |
 | AZ-700 | 网络      | **Azure网络工程师副认证 (Azure Network Engineer Associate)**                         | [53E66B-4XA079](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99) | 2026年4月10日 |
-| GH-200 | Git      | Github Action                          | [11F89A-3CC7A3](https://learn.microsoft.com/en-us/users/zhihualai/credentials/10d70f27fd78d5b6) | 2026年4月6日 |
-| GH-900 | Git      | Github Foundation                          | [7C1674-5CE607](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ebb5c097da38dbc6) | 2026年3月30日 |
+| GH-200 | Git      | GitHub Actions                         | [11F89A-3CC7A3](https://learn.microsoft.com/en-us/users/zhihualai/credentials/10d70f27fd78d5b6) | 2026年4月6日 |
+| GH-900 | Git      | GitHub Foundations                         | [7C1674-5CE607](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ebb5c097da38dbc6) | 2026年3月30日 |
 | AZ-305 | 云计算      | **Azure解决方案架构专家 (Azure Solutions Architect Expert)**                          | [E45B62-19NE7E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/175fea2345b64cbc) | 2026年3月27日 |
 | AZ-104 | 云计算      | **Azure管理副认证 (Azure Administrator Associate)**                          | [CBE3B7-4911PC](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f) | 2026年3月13日 |
 | AB-731 | 人工智能, 商业       | 人工智能转型领导者 (AI Transformation Leader)                            | [BNBA25-32A1F8](https://learn.microsoft.com/en-us/users/zhihualai/credentials/68AEE089F7B64A49) | 2026年3月13日 |
@@ -89,9 +89,9 @@ Google云认证
 ----------------------------------------
 * 我博士期间研发的传播模型IRLA在书 "Femtocells - Technologies and Deployment", John Wiley & Sons, 328 pages里被引用, Jan. 2010, ISBN: 978-0-470-74298-3. 
 * 区块链:
-     * 我在STEEM区块链上开了第一家银行。股东们通过代理STEEM POWER给 [\@justyy](https://steemd.com/@justyy) 就能获得年利率8%到10%的利息（每日发放），同时我的机器人24/7将对股东的文章进行相应比例的点赞。
+     * 我在STEEM区块链上开了第一家银行。股东们通过代理STEEM POWER给 [\@justyy](https://steemit.com/@justyy) 就能获得年利率8%到10%的利息（每日发放），同时我的机器人24/7将对股东的文章进行相应比例的点赞。
      * 我是STEEM区块链上第7代理人数多的帐号，当前有300多次代理。 [https://steemyy.com/list-of-top-delegations-by-count/](https://steemyy.com/list-of-top-delegations-by-count/)
-     * 同时我创建的 [\@dailychina](https://steemd.com/@dailychina) 将每日从中文区（机器+算法）选出10佳文章进行相应的奖赏鼓励，很受欢迎。
+     * 同时我创建的 [\@dailychina](https://steemit.com/@dailychina) 将每日从中文区（机器+算法）选出10佳文章进行相应的奖赏鼓励，很受欢迎。
      * 我在区块链上开发了 [\@fairlottery 彩票](https://steemit.com/fairlottery/@fairlottery/readme) 和 [\@witnesstools 赌场游戏](https://steemit.com/busy/@witnesstools/let-s-guess-transactionnum)
 * 我的CHROME扩展: [视频下载利器](https://chrome.google.com/webstore/detail/simple-video-download-hel/ilcdiicigjaccgipndigcenjieedjohj) 有2万多用户了。
 * 我开发和维护在波场Shasta/Nile测试网上的发币水龙头(TRX, USDC, USDT, USDD测试币)

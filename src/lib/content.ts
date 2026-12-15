@@ -82,8 +82,9 @@ export async function getCpdEvents() {
     const href = `/certifications#${exam.code.toLowerCase()}`;
     events.push({ date: passed, title: `Passed ${name}`, href });
     for (const date of data.renewals) {
-      if (date < passed)
+      if (date < passed) {
         throw new Error(`src/content/cpd.yaml: ${id} renewal ${date} predates its first pass ${passed}`);
+      }
       events.push({ date, title: `Renewed ${name}`, href });
     }
   }

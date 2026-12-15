@@ -13,4 +13,7 @@ export default defineConfig(
   { languageOptions: { globals: globals.node } },
   // Formatting is Prettier's job: turn off the rules that would conflict with it.
   prettier,
+  // Require braces once a body wraps onto its own line, so a second indented statement cannot
+  // look conditional (Apple's "goto fail" bug). Prettier never removes braces, so this is safe.
+  { rules: { curly: ['error', 'multi-line'] } },
 );

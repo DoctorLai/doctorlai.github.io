@@ -9,6 +9,11 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - A [Continuous Professional Development timeline](https://doctorlai.github.io/cpd), linked from Certifications and Education, with the original passes and renewals of six Microsoft certifications.
 - Live demo links for [SteemVBS](https://doctorlai.github.io/steemvbs/) and [Awesome Steem](https://doctorlai.github.io/awesome-steem/) on the homepage and Projects page.
 
+### Fixed
+
+- AZ-400 and the five GitHub certifications use Microsoft's current names, such as DevOps Engineer Expert and GitHub Actions, on the certification pages, the CV and the Chinese page.
+- Two Steem account links on the Chinese page pointed to the defunct steemd.com explorer. They now open the accounts on steemit.com.
+
 ## 2026-12-14
 
 ### Added

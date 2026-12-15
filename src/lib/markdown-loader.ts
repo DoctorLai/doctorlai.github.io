@@ -13,8 +13,9 @@ export const markdownFiles = ['**/[^_]*.md', '!**/_*/**'];
 
 function entryId(entry: string, data: Record<string, unknown>): string {
   if (data.slug !== undefined) {
-    if (typeof data.slug !== 'string' || !data.slug.trim())
+    if (typeof data.slug !== 'string' || !data.slug.trim()) {
       throw new Error(`${entry}: slug must be a non-empty string`);
+    }
     return data.slug;
   }
   return entry
