@@ -58,7 +58,10 @@ const cpd = defineCollection({
   schema: z.union([
     z.strictObject({
       order,
-      renewals: z.array(z.iso.date()).refine((dates) => new Set(dates).size === dates.length, 'Duplicate renewal date'),
+      renewals: z
+        .array(z.iso.date())
+        .min(1)
+        .refine((dates) => new Set(dates).size === dates.length, 'Duplicate renewal date'),
     }),
     z.strictObject({ order, date: z.iso.date(), title: z.string().min(1) }),
   ]),

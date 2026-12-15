@@ -1,5 +1,6 @@
-# List each exam code from microsoft-certifications.md once; that table supplies its name and first
-# pass. Other learning events use a unique id, `date: 'YYYY-MM-DD'` and `title`.
+# /cpd lists every certification pass automatically. Record renewals here: each exam code from
+# microsoft-certifications.md once, with all its renewal dates. Other learning events use a unique
+# id, `date: 'YYYY-MM-DD'` and `title`.
 - id: SC-100
   renewals: ['2026-11-26']
 

@@ -6,7 +6,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- A [Continuous Professional Development timeline](https://doctorlai.github.io/cpd), linked from Certifications and Education, with the original passes and renewals of six Microsoft certifications.
+- A [Continuous Professional Development timeline](https://doctorlai.github.io/cpd), linked from Certifications and Education, with every certification pass, including Google Cloud, and the renewals of six Microsoft certifications.
 - Live demo links for [SteemVBS](https://doctorlai.github.io/steemvbs/) and [Awesome Steem](https://doctorlai.github.io/awesome-steem/) on the homepage and Projects page.
 
 ### Fixed

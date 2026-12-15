@@ -2,6 +2,7 @@
  * Site-wide profile data for the portfolio pages. Everything here comes from the CV (README.md,
  * published unchanged at /hello). Longer, frequently edited content lives in `src/content/`.
  */
+import { toIsoDate } from '../lib/dates';
 
 export interface ProfileLink {
   label: string;
@@ -133,11 +134,19 @@ export const profile = {
     {
       issuer: 'Google Cloud',
       name: 'Generative AI Leader',
-      earned: 'March 2026',
+      /** Issue date on the credential, as `YYYY-MM-DD`. */
+      earned: '2026-03-27',
       url: 'https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0',
     },
   ],
 };
+
+for (const { name, earned } of profile.otherCertifications) {
+  const date = new Date(earned);
+  if (Number.isNaN(date.getTime()) || toIsoDate(date) !== earned) {
+    throw new Error(`src/data/profile.ts: the earned date of ${name} must be a YYYY-MM-DD date, not "${earned}".`);
+  }
+}
 
 export interface NavItem {
   label: string;

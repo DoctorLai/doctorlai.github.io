@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { navigation, siteRepository } from '../../src/data/profile';
+import { navigation, profile, siteRepository } from '../../src/data/profile';
 import { parseCertificationsMarkdown } from '../../src/lib/certifications';
 import { isExternalUrl } from '../../src/lib/paths';
 import { assertBuilt, page, readSource, readYaml, SITE } from './dist';
@@ -153,7 +153,7 @@ describe('/cpd', () => {
     expect(page(path)('main a[href="/cpd"]')).toHaveLength(1);
   });
 
-  it('lists first passes, renewals and other learning events separately, newest first', () => {
+  it('lists every certification pass, each renewal and other learning events, newest first', () => {
     const records =
       readYaml<({ id: string; renewals: string[] } | { date: string; title: string })[]>('src/content/cpd.yaml');
     const certifications = page('/certifications');
@@ -168,22 +168,29 @@ describe('/cpd', () => {
       .get();
     expect(dates).toEqual([...dates].sort().reverse());
 
-    const expected = records.flatMap((record) => {
-      if ('title' in record) return [`${record.date} ${record.title}`];
-      const anchor = `#${record.id.toLowerCase()}`;
-      const card = certifications(anchor);
-      const name = `${record.id} ${card.find('h3').text()}`;
-      expect(rows.find(`a[href="/certifications${anchor}"]`)).toHaveLength(1 + record.renewals.length);
-      return [
-        `${card.find('time').attr('datetime')} Passed ${name}`,
-        ...record.renewals.map((date) => `${date} Renewed ${name}`),
-      ];
-    });
+    const examName = (code: string) => `${code} ${certifications(`#${code.toLowerCase()}`).find('h3').text()}`;
+    const passes = certifications('section[aria-labelledby="microsoft"] .card')
+      .map((_, card) => {
+        const code = certifications(card).attr('id')!.toUpperCase();
+        expect(rows.find(`a[href="/certifications#${code.toLowerCase()}"]`).length, code).toBeGreaterThan(0);
+        return `${certifications(card).find('time').attr('datetime')} Passed ${examName(code)}`;
+      })
+      .get();
+    const otherPasses = profile.otherCertifications.map(
+      ({ issuer, name, earned }) => `${earned} Passed ${issuer} ${name}`,
+    );
+    const later = records.flatMap((record) =>
+      'title' in record
+        ? [`${record.date} ${record.title}`]
+        : record.renewals.map((date) => `${date} Renewed ${examName(record.id)}`),
+    );
+    expect(passes.length).toBeGreaterThan(0);
+    expect(otherPasses.length).toBeGreaterThan(0);
     expect(
       rows
         .map((_, row) => $(row).text().trim().replace(/\s+/g, ' '))
         .get()
         .sort(),
-    ).toEqual(expected.sort());
+    ).toEqual([...passes, ...otherPasses, ...later].sort());
   });
 });

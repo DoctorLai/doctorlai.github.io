@@ -18,7 +18,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
 | `/certifications`                                               | `microsoft-certifications.md` (parsed table)             |
-| `/cpd`                                                          | `src/content/cpd.yaml` and `microsoft-certifications.md` |
+| `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
@@ -86,11 +86,13 @@ before Astro adds them to its collections.
   on Microsoft Learn. The portfolio counts unique credential URLs, but `/certifications` shows every
   exam row: AI-900 and AI-901 share a credential. Update the totals and selected credentials in
   `README.md` and the exam table in `ch.md` by hand. Certifications from other issuers (currently
-  Google Cloud) are `otherCertifications` in `src/data/profile.ts`.
-- **Continuous Professional Development** – in `src/content/cpd.yaml`, use an exam code as the
-  `id` (once per exam) and list all its `renewals` as `YYYY-MM-DD` dates (or `[]` for just the first pass). `/cpd`
-  takes the name and original pass date from the certification table. For other learning events,
-  use a unique `id`, `date` and `title`. All events appear in one timeline, newest first.
+  Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
+  `YYYY-MM-DD` issue date.
+- **Continuous Professional Development** – `/cpd` lists every certification pass automatically,
+  from both of those sources. To record renewals, add the exam code as an `id` in
+  `src/content/cpd.yaml` (once per exam) with all its `renewals` as `YYYY-MM-DD` dates. For other
+  learning events, use a unique `id`, `date` and `title`. All events appear in one timeline,
+  newest first.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
   optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (leave it out for

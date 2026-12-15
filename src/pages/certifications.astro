@@ -87,7 +87,9 @@ const countByLevel = (level: CertificationLevel) =>
           <h3>{certification.name}</h3>
           <p class="card-footer">
             <ExternalLink href={certification.url}>Credential</ExternalLink>
-            <span class="muted">{certification.earned}</span>
+            <time class="muted" datetime={certification.earned}>
+              {formatDate(new Date(certification.earned))}
+            </time>
           </p>
         </li>
       ))}
