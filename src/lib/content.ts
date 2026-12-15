@@ -66,6 +66,17 @@ export function getCertifications() {
   return certifications;
 }
 
+/** Exam retirement dates (`YYYY-MM-DD`) from `certification-retirements.yaml`, keyed by exam code. */
+export async function getRetirements(): Promise<Map<string, string>> {
+  const codes = new Set(getCertifications().map((exam) => exam.code));
+  const retirements = new Map<string, string>();
+  for (const { id, data } of await getCollection('retirements')) {
+    if (!codes.has(id)) throw new Error(`src/content/certification-retirements.yaml: unknown exam code "${id}"`);
+    retirements.set(id, data.date);
+  }
+  return retirements;
+}
+
 /** Every certification pass, plus the renewals and other learning events in `cpd.yaml`, newest first. */
 export async function getCpdEvents() {
   const exams = getCertifications();

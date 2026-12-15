@@ -2,12 +2,14 @@
 import ExternalLink from '../components/ExternalLink.astro';
 import { profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { distinctCredentials, type CertificationLevel } from '../lib/certifications';
-import { getCertifications } from '../lib/content';
+import { distinctCredentials, retirementLabel, type CertificationLevel } from '../lib/certifications';
+import { getCertifications, getRetirements } from '../lib/content';
 import { formatDate, toIsoDate } from '../lib/dates';
 
 const exams = getCertifications();
 const certifications = distinctCredentials(exams);
+const retirements = await getRetirements();
+const today = toIsoDate(new Date());
 const countByLevel = (level: CertificationLevel) =>
   certifications.filter((certification) => certification.level === level).length;
 ---
@@ -22,7 +24,12 @@ const countByLevel = (level: CertificationLevel) =>
       {certifications.length} distinct Microsoft certifications from {exams.length} exam records across Azure, AI,
       security, GitHub, data and Power Platform. The original table is at{' '}
       <a href="/microsoft-certifications">/microsoft-certifications</a>. See my{' '}
-      <a href="/cpd">Continuous Professional Development (CPD) log</a> for dated passes and renewals.
+      <a href="/cpd">Continuous Professional Development (CPD) log</a> for dated passes and renewals. Retiring and
+      Retired labels show Microsoft's{' '}
+      <ExternalLink href="https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams">
+        exam retirement dates
+      </ExternalLink>
+      .
     </p>
   </header>
 
@@ -51,26 +58,35 @@ const countByLevel = (level: CertificationLevel) =>
       <span class="muted">Newest first</span>
     </div>
     <ul class="card-grid">
-      {exams.map((certification) => (
-        <li class="card" id={certification.code.toLowerCase()}>
-          <p class="muted">
-            <strong>{certification.code}</strong>
-            {certification.level && certification.level !== 'Associate' && (
-              <span class="badge">{certification.level}</span>
-            )}
-          </p>
-          <h3>{certification.name}</h3>
-          <p class="card-text">{certification.domains.join(' · ')}</p>
-          <p class="card-footer">
-            <ExternalLink href={certification.credential.url} aria-label={`Credential for ${certification.code}`}>
-              {certification.note ?? 'Credential'}
-            </ExternalLink>
-            <time class="muted" datetime={toIsoDate(certification.earned)}>
-              {formatDate(certification.earned)}
-            </time>
-          </p>
-        </li>
-      ))}
+      {exams.map((certification) => {
+        const retires = retirements.get(certification.code);
+        const status = retires && retirementLabel(retires, today);
+        return (
+          <li class="card" id={certification.code.toLowerCase()}>
+            <p class="muted">
+              <strong>{certification.code}</strong>
+              {certification.level && certification.level !== 'Associate' && (
+                <span class="badge">{certification.level}</span>
+              )}
+              {retires && (
+                <span class:list={['badge', { retired: status === 'Retired' }]}>
+                  {status} <time datetime={retires}>{formatDate(new Date(retires))}</time>
+                </span>
+              )}
+            </p>
+            <h3>{certification.name}</h3>
+            <p class="card-text">{certification.domains.join(' · ')}</p>
+            <p class="card-footer">
+              <ExternalLink href={certification.credential.url} aria-label={`Credential for ${certification.code}`}>
+                {certification.note ?? 'Credential'}
+              </ExternalLink>
+              <time class="muted" datetime={toIsoDate(certification.earned)}>
+                {formatDate(certification.earned)}
+              </time>
+            </p>
+          </li>
+        );
+      })}
     </ul>
   </section>
 

@@ -17,7 +17,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
-| `/certifications`                                               | `microsoft-certifications.md` (parsed table)             |
+| `/certifications`                                               | `microsoft-certifications.md` and retirement dates       |
 | `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
@@ -87,12 +87,15 @@ before Astro adds them to its collections.
   exam row: AI-900 and AI-901 share a credential. Update the totals and selected credentials in
   `README.md` and the exam table in `ch.md` by hand. Certifications from other issuers (currently
   Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
-  `YYYY-MM-DD` issue date.
+  `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
+  [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),
+  add the exam code and date to `src/content/certification-retirements.yaml`. `/certifications`
+  labels the exam Retiring until that date and Retired from then on.
 - **Continuous Professional Development** – `/cpd` lists every certification pass automatically,
   from both of those sources. To record renewals, add the exam code as an `id` in
   `src/content/cpd.yaml` (once per exam) with all its `renewals` as `YYYY-MM-DD` dates. For other
-  learning events, use a unique `id`, `date` and `title`. All events appear in one timeline,
-  newest first.
+  learning events, use a unique `id`, `date` and `title`. Events are grouped by year, newest
+  first.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
   optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (leave it out for
@@ -171,7 +174,9 @@ the site to GitHub Pages. The post archive, tag listings and RSS feed update aut
 ## Deployment
 
 On pull requests and pushes to `main`, CI runs `npm ci --engine-strict`, installs Chromium and
-runs `npm run check`. Only a successful build of `main` deploys `dist/` to GitHub Pages.
+runs `npm run check`. Only a successful build of `main` deploys `dist/` to GitHub Pages. A
+scheduled run rebuilds `main` every Monday, so date-based content such as the Retiring and
+Retired labels on `/certifications` stays current between merges.
 Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).
 

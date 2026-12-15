@@ -137,6 +137,31 @@ describe('/publication', () => {
 });
 
 describe('/certifications', () => {
+  it('labels the exams Microsoft has retired or will retire, with the date', () => {
+    const $ = page('/certifications');
+    const retirements = new Map(
+      readYaml<{ id: string; date: string }[]>('src/content/certification-retirements.yaml').map(({ id, date }) => [
+        id,
+        date,
+      ]),
+    );
+    const today = new Date().toISOString().slice(0, 10);
+    expect(retirements.size).toBeGreaterThan(0);
+    for (const code of retirements.keys()) expect($(`#${code.toLowerCase()}`), code).toHaveLength(1);
+    $('section[aria-labelledby="microsoft"] .card').each((_, card) => {
+      const code = $(card).attr('id')!.toUpperCase();
+      const label = $(card)
+        .find('.badge')
+        .filter((_, badge) => /^Retir/.test($(badge).text().trim()));
+      const date = retirements.get(code);
+      if (!date) {
+        expect(label, code).toHaveLength(0);
+        return;
+      }
+      expect(label.find('time').attr('datetime'), code).toBe(date);
+      expect(label.text().trim().split(/\s/)[0], code).toBe(date <= today ? 'Retired' : 'Retiring');
+    });
+  });
   it('shows a card for every row of microsoft-certifications.md', () => {
     const $ = page('/certifications');
     const certifications = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));
@@ -151,6 +176,24 @@ describe('/certifications', () => {
 describe('/cpd', () => {
   it.each(['/certifications', '/education'])('is linked from %s', (path) => {
     expect(page(path)('main a[href="/cpd"]')).toHaveLength(1);
+  });
+
+  it('groups the timeline into one section per year, newest first', () => {
+    const $ = page('/cpd');
+    const sections = $('main section');
+    const years = sections.map((_, section) => $(section).find('h2').text().trim()).get();
+    expect(years.length).toBeGreaterThan(1);
+    expect(years).toEqual([...new Set(years)].sort().reverse());
+    sections.each((_, section) => {
+      const heading = $(section).find('h2');
+      expect($(section).attr('aria-labelledby')).toBe(heading.attr('id'));
+      const dates = $(section)
+        .find('time')
+        .map((_, time) => $(time).attr('datetime'))
+        .get();
+      expect(dates.length).toBeGreaterThan(0);
+      for (const date of dates) expect(date.startsWith(`${heading.text().trim()}-`), date).toBe(true);
+    });
   });
 
   it('lists every certification pass, each renewal and other learning events, newest first', () => {
@@ -173,7 +216,7 @@ describe('/cpd', () => {
       .map((_, card) => {
         const code = certifications(card).attr('id')!.toUpperCase();
         expect(rows.find(`a[href="/certifications#${code.toLowerCase()}"]`).length, code).toBeGreaterThan(0);
-        return `${certifications(card).find('time').attr('datetime')} Passed ${examName(code)}`;
+        return `${certifications(card).find('.card-footer time').attr('datetime')} Passed ${examName(code)}`;
       })
       .get();
     const otherPasses = profile.otherCertifications.map(
