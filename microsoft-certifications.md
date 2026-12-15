@@ -7,7 +7,7 @@
 # Microsoft Certified
 [← Back to Home🏠](https://doctorlai.github.io/)
 
-Each row records an exam. AI-900 and AI-901 count towards the same Azure AI Fundamentals credential.
+Each exam code counts separately. AI-900 and AI-901 have different pass dates but share a Microsoft Learn link.
 
 | Code   | Domain   | Name                                                     | Certification Number | Earned-on Date     |
 |--------|----------|----------------------------------------------------------|----------------------|--------------------|
@@ -29,7 +29,7 @@ Each row records an exam. AI-900 and AI-901 count towards the same Azure AI Fund
 | SC-100 | Security      | **Cybersecurity Architect Expert**                          | [7EE065-8C3CBW](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304) | May 8, 2026 |
 | SC-300 | Security      | **Identity and Access Administrator Associate**                          | [580B52-T0A5BD](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc) | May 8, 2026 |
 | GH-500 | Git      | **GitHub Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | May 8, 2026 |
-| AI-901 | AI      | Azure AI Fundamentals                        | Same Certificate as [AI-900](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18) | May 1, 2026 |
+| AI-901 | AI      | Azure AI Fundamentals                        | [7Z9DA9-388866](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18) | May 1, 2026 |
 | GH-100 | Git      | **GitHub Administration**                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | April 29, 2026 |
 | AZ-400 | DevOps      | **DevOps Engineer Expert**                               | [692747-12AEA4](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce) | April 17, 2026 |
 | GH-300 | Git      | GitHub Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | April 17, 2026 |

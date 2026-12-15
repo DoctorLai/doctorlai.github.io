@@ -2,9 +2,8 @@
  * Parses the certification table in `microsoft-certifications.md`.
  *
  * That markdown file stays the single source of truth: it is still published unchanged at
- * `/microsoft-certifications`, and the portfolio pages derive their counts and cards from it, so
- * each exam stays visible even when two exams share a credential. The CV and Chinese table are
- * maintained separately.
+ * `/microsoft-certifications`. Count one certification per exam code, even when two codes share
+ * a credential URL. The CV and Chinese table are maintained separately.
  */
 
 export type CertificationLevel = 'Expert' | 'Associate' | 'Fundamentals';
@@ -21,19 +20,9 @@ export interface Certification {
   /** Whether the name is bold in the source table. */
   highlighted: boolean;
   credential: { label: string; url: string };
-  /** Extra wording around the credential link, e.g. `Same Certificate as AI-900`. */
+  /** Extra wording around the credential link, if present. */
   note?: string;
   earned: Date;
-}
-
-/** Keep the newest exam record for each credential in the already date-sorted table. */
-export function distinctCredentials(exams: readonly Certification[]): Certification[] {
-  const seen = new Set<string>();
-  return exams.filter(({ credential }) => {
-    if (seen.has(credential.url)) return false;
-    seen.add(credential.url);
-    return true;
-  });
 }
 
 /** `Retiring` before an exam's retirement date and `Retired` from that day on (both `YYYY-MM-DD`). */

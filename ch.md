@@ -21,7 +21,7 @@
 微软证书
 --------------------
 
-每行记录一门考试。AI-900 和 AI-901 对应同一个 Azure AI Fundamentals 证书。
+按考试编号分别统计。AI-900 和 AI-901 的通过日期不同，但共用一个 Microsoft Learn 证书链接。
 
 | 考试编号 | 领域 | 认证名称 | 证书链接 | 获得日期 |
 |----------|------|----------|----------|-----------|
@@ -43,7 +43,7 @@
 | SC-100 | 安全      | **网络安全架构专家 (Cybersecurity Architect Expert)**                          | [7EE065-8C3CBW](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304) | 2026年5月8日 |
 | SC-300 | 安全      | **Identity and Access Administrator Associate**                          | [580B52-T0A5BD](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc) | 2026年5月8日 |
 | GH-500 | Git      | **GitHub Advanced Security**                          | [50295R-7F754](https://learn.microsoft.com/en-us/users/zhihualai/credentials/d69bc092596eb053) | 2026年5月8日 |
-| AI-901 | 人工智能      | Azure AI Fundamentals                        | 考过了和[AI-900](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18)一样的证 | 2026年5月1日 |
+| AI-901 | 人工智能      | Azure AI 基础认证 (Azure AI Fundamentals) | [7Z9DA9-388866](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6aa7beda646a1c18) | 2026年5月1日 |
 | GH-100 | Git      | GitHub Administration                          | [BF44B3-48M622](https://learn.microsoft.com/en-us/users/zhihualai/credentials/413a714cbacaa2b2) | 2026年4月29日 |
 | AZ-400 | 开发/运维      | **运维工程师专家 (DevOps Engineer Expert)**                         | [692747-12AEA4](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce) | 2026年4月17日 |
 | GH-300 | Git      | GitHub Copilot                          | [DCJD08-DF0F44](https://learn.microsoft.com/en-us/users/zhihualai/credentials/a7fd499d22b98aed) | 2026年4月17日 |

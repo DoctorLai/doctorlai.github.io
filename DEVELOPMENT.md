@@ -82,9 +82,9 @@ before Astro adds them to its collections.
 
 - **CV** – edit `README.md`. Single-line paragraphs containing `|` (the headline and contact
   lines) are shown as table rows, exactly as Jekyll did.
-- **Certifications** – add one row per exam in `microsoft-certifications.md`, using the name shown
-  on Microsoft Learn. The portfolio counts unique credential URLs, but `/certifications` shows every
-  exam row: AI-900 and AI-901 share a credential. Update the totals and selected credentials in
+- **Certifications** – add one row per exam code in `microsoft-certifications.md`, using the name shown
+  on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
+  AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
   `README.md` and the exam table in `ch.md` by hand. Certifications from other issuers (currently
   Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
   `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
