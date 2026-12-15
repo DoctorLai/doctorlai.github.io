@@ -4,8 +4,9 @@
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
 import certificationsMarkdown from '../../microsoft-certifications.md?raw';
-import { parseCertificationsMarkdown } from './certifications';
-import { parseYearMonth } from './dates';
+import { profile } from '../data/profile';
+import { parseCertificationsMarkdown, type Certification } from './certifications';
+import { parseYearMonth, toIsoDate } from './dates';
 import { assertRoutableEntries, isPublished, sortNewestFirst } from './posts';
 
 /** Drafts show up while running `npm run dev`, never in `npm run build`. */
@@ -63,4 +64,51 @@ export function getCertifications() {
     throw new Error(`microsoft-certifications.md: ${error instanceof Error ? error.message : error}`, { cause: error });
   }
   return certifications;
+}
+
+/** Exam retirement dates (`YYYY-MM-DD`) from `certification-retirements.yaml`, keyed by exam code. */
+export async function getRetirements(): Promise<Map<string, string>> {
+  const codes = new Set(getCertifications().map((exam) => exam.code));
+  const retirements = new Map<string, string>();
+  for (const { id, data } of await getCollection('retirements')) {
+    if (!codes.has(id)) throw new Error(`src/content/certification-retirements.yaml: unknown exam code "${id}"`);
+    retirements.set(id, data.date);
+  }
+  return retirements;
+}
+
+/** Every certification pass, plus the renewals and other learning events in `cpd.yaml`, newest first. */
+export async function getCpdEvents() {
+  const exams = getCertifications();
+  const byCode = new Map(exams.map((exam) => [exam.code, exam]));
+  const examEvent = (action: 'Passed' | 'Renewed', exam: Certification, date: string) => ({
+    date,
+    title: `${action} ${exam.code} ${exam.name}`,
+    href: `/certifications#${exam.code.toLowerCase()}`,
+  });
+  const events: { date: string; title: string; href?: string }[] = [
+    ...exams.map((exam) => examEvent('Passed', exam, toIsoDate(exam.earned))),
+    ...profile.otherCertifications.map(({ issuer, name, earned }) => ({
+      date: earned,
+      title: `Passed ${issuer} ${name}`,
+      href: '/certifications#other',
+    })),
+  ];
+  for (const { id, data } of await getCollection('cpd')) {
+    if ('title' in data) {
+      events.push({ date: data.date, title: data.title });
+      continue;
+    }
+
+    const exam = byCode.get(id);
+    if (!exam) throw new Error(`src/content/cpd.yaml: unknown exam code "${id}"`);
+    const passed = toIsoDate(exam.earned);
+    for (const date of data.renewals) {
+      if (date < passed) {
+        throw new Error(`src/content/cpd.yaml: ${id} renewal ${date} predates its first pass ${passed}`);
+      }
+      events.push(examEvent('Renewed', exam, date));
+    }
+  }
+  return events.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 }

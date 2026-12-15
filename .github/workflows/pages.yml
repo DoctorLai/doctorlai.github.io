@@ -1,11 +1,15 @@
 # Checks, builds and tests the site on every pull request (posting a coverage report on it), and
-# deploys it to GitHub Pages on every push to main.
+# deploys it to GitHub Pages on every push to main and every Monday.
 name: Build, test and deploy to GitHub Pages
 
 on:
   push:
     branches: ['main']
   pull_request:
+  # Rebuilds main weekly so date-based content stays current between merges, e.g. an exam's label
+  # on /certifications changes from Retiring to Retired within a week of its retirement date.
+  schedule:
+    - cron: '17 4 * * 1'
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 

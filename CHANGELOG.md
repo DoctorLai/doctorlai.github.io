@@ -6,7 +6,14 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
+- A [Continuous Professional Development timeline](https://doctorlai.github.io/cpd), grouped by year and linked from Certifications and Education, with every certification pass, including Google Cloud, and the renewals of six Microsoft certifications.
+- Live demo links for [SteemVBS](https://doctorlai.github.io/steemvbs/) and [Awesome Steem](https://doctorlai.github.io/awesome-steem/) on the homepage and Projects page.
+- Retiring and Retired labels, with dates, on the [Certifications](https://doctorlai.github.io/certifications) page for the six exams Microsoft has retired or plans to retire. The site now rebuilds every Monday, so a label changes within a week of its date.
+
+### Fixed
+
+- AZ-400 and the five GitHub certifications use Microsoft's current names, such as DevOps Engineer Expert and GitHub Actions, on the certification pages, the CV and the Chinese page.
+- Two Steem account links on the Chinese page pointed to the defunct steemd.com explorer. They now open the accounts on steemit.com.
 
 ## 2026-12-14
 
@@ -15,6 +22,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
 - [The Microsoft service awards dinner at Gonville & Caius](https://doctorlai.github.io/posts/2026/five-years-at-microsoft-dinner-at-caius), with the illustrated selfie, printed menu and all three courses shared with the image gallery.
 - [Apple's “goto fail” bug and CI checks for similar mistakes](https://doctorlai.github.io/posts/2026/apple-goto-fail), with a C example and an illustration shared with the gallery.
+- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
 
 ## 2026-12-13
 

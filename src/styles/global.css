@@ -548,6 +548,12 @@ a.chip:hover {
   white-space: nowrap;
 }
 
+/* An exam Microsoft has retired: kept for the record, without the attention colour. */
+.badge.retired {
+  background: var(--bg-subtle);
+  color: var(--fg-muted);
+}
+
 .plain-list {
   margin: 0;
   padding: 0;

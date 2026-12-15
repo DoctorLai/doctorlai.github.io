@@ -108,6 +108,7 @@
   url: 'https://github.com/DoctorLai/awesome-steem'
   description: A curated list of awesome Steem resources.
   category: steem
+  demo: 'https://doctorlai.github.io/awesome-steem/'
 
 - id: health-checks
   name: Simple Health Check Tool
@@ -138,6 +139,7 @@
   url: 'https://github.com/DoctorLai/steemvbs'
   description: The first Steem library written in VBScript.
   category: steem
+  demo: 'https://doctorlai.github.io/steemvbs/'
 
 - id: npm-libraries
   name: NPM Libraries

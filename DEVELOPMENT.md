@@ -17,7 +17,8 @@ the certificates shown in the gallery, retains its original rights.
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
-| `/certifications`                                               | `microsoft-certifications.md` (parsed table)             |
+| `/certifications`                                               | `microsoft-certifications.md` and retirement dates       |
+| `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
@@ -69,7 +70,7 @@ coverage report as a pull request comment when permissions allow.
 
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
-`README.md`, every project, publication, certification, post and image is published, the RSS feed
+`README.md`, every project, publication, certification, CPD event, post and image is published, the RSS feed
 only links to existing pages, and each content page has one `h1`, a title, a description and a
 canonical URL. The sitemap omits redirects and the 404 page.
 
@@ -81,10 +82,20 @@ before Astro adds them to its collections.
 
 - **CV** – edit `README.md`. Single-line paragraphs containing `|` (the headline and contact
   lines) are shown as table rows, exactly as Jekyll did.
-- **Certifications** – add one row per exam in `microsoft-certifications.md`. The portfolio counts
-  unique credential URLs, but `/certifications` shows every exam row: AI-900 and AI-901 share a
-  credential. Update the totals and selected credentials in `README.md` and the exam table in
-  `ch.md` by hand.
+- **Certifications** – add one row per exam in `microsoft-certifications.md`, using the name shown
+  on Microsoft Learn. The portfolio counts unique credential URLs, but `/certifications` shows every
+  exam row: AI-900 and AI-901 share a credential. Update the totals and selected credentials in
+  `README.md` and the exam table in `ch.md` by hand. Certifications from other issuers (currently
+  Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
+  `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
+  [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),
+  add the exam code and date to `src/content/certification-retirements.yaml`. `/certifications`
+  labels the exam Retiring until that date and Retired from then on.
+- **Continuous Professional Development** – `/cpd` lists every certification pass automatically,
+  from both of those sources. To record renewals, add the exam code as an `id` in
+  `src/content/cpd.yaml` (once per exam) with all its `renewals` as `YYYY-MM-DD` dates. For other
+  learning events, use a unique `id`, `date` and `title`. Events are grouped by year, newest
+  first.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
   optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (leave it out for
@@ -100,7 +111,8 @@ before Astro adds them to its collections.
   `url` is the main link (usually the repository); `demo` adds a "Live demo" link, and can also
   be a list of URLs, which are then labelled by host name. For a published Chrome extension, set
   `chromeWebStore` to its listing URL to show a separate link on the home and projects pages.
-- **Profile** (headline, contact links, skills, awards, navigation) – `src/data/profile.ts`.
+- **Profile** (headline, contact links, skills, awards, teaching and problem-solving links,
+  navigation) – `src/data/profile.ts`.
 - **Ads** – `adsense` in `src/data/site.ts`. While `enabled` is `true`, the Google AdSense script
   is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
   without content); set it to `false` to remove ads everywhere. `public/ads.txt` must list the
@@ -162,7 +174,9 @@ the site to GitHub Pages. The post archive, tag listings and RSS feed update aut
 ## Deployment
 
 On pull requests and pushes to `main`, CI runs `npm ci --engine-strict`, installs Chromium and
-runs `npm run check`. Only a successful build of `main` deploys `dist/` to GitHub Pages.
+runs `npm run check`. Only a successful build of `main` deploys `dist/` to GitHub Pages. A
+scheduled run rebuilds `main` every Monday, so date-based content such as the Retiring and
+Retired labels on `/certifications` stays current between merges.
 Dependabot proposes dependency updates every week (`.github/dependabot.yml`). The repository's Pages source
 must be set to **GitHub Actions** (Settings → Pages).
 

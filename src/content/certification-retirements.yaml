@@ -1,0 +1,21 @@
+# Exam retirement dates announced by Microsoft, for exams in microsoft-certifications.md. Check
+# https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams when adding an
+# exam. /certifications labels an exam Retiring before its date and Retired from that day on.
+- id: AZ-400
+  date: '2027-02-01'
+
+- id: MS-102
+  date: '2026-11-30'
+
+- id: AZ-500
+  date: '2026-08-31'
+
+- id: AZ-204
+  date: '2026-07-31'
+
+- id: AI-102
+  date: '2026-06-30'
+
+# Replaced by AI-901, which leads to the same Azure AI Fundamentals certification.
+- id: AI-900
+  date: '2026-06-30'

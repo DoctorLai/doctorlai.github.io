@@ -36,6 +36,11 @@ export function distinctCredentials(exams: readonly Certification[]): Certificat
   });
 }
 
+/** `Retiring` before an exam's retirement date and `Retired` from that day on (both `YYYY-MM-DD`). */
+export function retirementLabel(retires: string, today: string): 'Retiring' | 'Retired' {
+  return retires <= today ? 'Retired' : 'Retiring';
+}
+
 const CODE_PATTERN = /^[A-Z]{2,3}-\d{3}$/;
 const LINK_PATTERN = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/;
 const DATE_PATTERN = /^([A-Za-z]+)\.?\s+(\d{1,2}),\s*(\d{4})$/;

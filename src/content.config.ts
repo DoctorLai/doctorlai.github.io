@@ -53,6 +53,26 @@ const education = defineCollection({
   }),
 });
 
+const cpd = defineCollection({
+  loader: yamlList('./src/content/cpd.yaml'),
+  schema: z.union([
+    z.strictObject({
+      order,
+      renewals: z
+        .array(z.iso.date())
+        .min(1)
+        .refine((dates) => new Set(dates).size === dates.length, 'Duplicate renewal date'),
+    }),
+    z.strictObject({ order, date: z.iso.date(), title: z.string().min(1) }),
+  ]),
+});
+
+/** Microsoft exam retirement dates, keyed by exam code. */
+const retirements = defineCollection({
+  loader: yamlList('./src/content/certification-retirements.yaml'),
+  schema: z.strictObject({ order, date: z.iso.date() }),
+});
+
 const publications = defineCollection({
   loader: yamlList('./src/content/publications.yaml'),
   schema: z.strictObject({
@@ -122,4 +142,4 @@ const images = defineCollection({
       })),
 });
 
-export const collections = { experiences, education, publications, projects, posts, images };
+export const collections = { experiences, education, cpd, retirements, publications, projects, posts, images };

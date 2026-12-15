@@ -5,6 +5,7 @@ import {
   distinctCredentials,
   parseCertificationsMarkdown,
   parseEarnedDate,
+  retirementLabel,
 } from '../../src/lib/certifications';
 
 const table = (...rows: string[]) =>
@@ -84,7 +85,7 @@ describe('certificationLevel', () => {
     expect(certificationLevel('M365 Administrator Expert')).toBe('Expert');
     expect(certificationLevel('Azure AI Engineer Associate')).toBe('Associate');
     expect(certificationLevel('Power Platform Fundamentals')).toBe('Fundamentals');
-    expect(certificationLevel('Github Advanced Security')).toBeNull();
+    expect(certificationLevel('GitHub Advanced Security')).toBeNull();
   });
 
   it('retains the newest exam for a shared credential without merging different credentials by name', () => {
@@ -96,5 +97,13 @@ describe('certificationLevel', () => {
       ),
     );
     expect(distinctCredentials(exams).map(({ code }) => code)).toEqual(['AI-901', 'AZ-900']);
+  });
+});
+
+describe('retirementLabel', () => {
+  it('is Retiring before the retirement date and Retired from that day on', () => {
+    expect(retirementLabel('2027-02-01', '2027-01-31')).toBe('Retiring');
+    expect(retirementLabel('2027-02-01', '2027-02-01')).toBe('Retired');
+    expect(retirementLabel('2026-06-30', '2026-12-15')).toBe('Retired');
   });
 });

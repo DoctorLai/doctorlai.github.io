@@ -13,6 +13,7 @@ describe('routes', () => {
     '/publication',
     '/projects',
     '/certifications',
+    '/cpd',
     '/posts/',
     '/posts/tags/',
     '/images/',

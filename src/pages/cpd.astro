@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCpdEvents } from '../lib/content';
+
+// Events are newest first, so the groups are too.
+const years = [...Map.groupBy(await getCpdEvents(), (event) => event.date.slice(0, 4))];
+---
+
+<BaseLayout
+  title="Continuous Professional Development (CPD)"
+  description="Zhihua Lai's learning timeline: every certification pass and renewal, newest first."
+>
+  <header class="page-header">
+    <h1>Continuous Professional Development (CPD)</h1>
+    <p>
+      My learning record, newest first: every certification pass, with each renewal as a separate event. Credentials are
+      on the <a href="/certifications">Certifications</a> page.
+    </p>
+  </header>
+
+  {years.length === 0 ? (
+    <p class="empty-state">No learning events yet.</p>
+  ) : (
+    years.map(([year, events]) => (
+      <section aria-labelledby={`year-${year}`}>
+        <h2 class="year-heading" id={`year-${year}`}>
+          {year}
+        </h2>
+        <ol class="timeline">
+          {events.map(({ date, title, href }) => (
+            <li>
+              <time class="when" datetime={date}>
+                {date}
+              </time>{' '}
+              {href ? <a href={href}>{title}</a> : title}
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  )}
+</BaseLayout>
+
+<style>
+  section + section {
+    margin-top: 2.5rem;
+  }
+
+  .year-heading {
+    margin-bottom: 0.75rem;
+  }
+</style>
