@@ -10,7 +10,7 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 9 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 15 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
 - **ORCID iD:** [https://orcid.org/0009-0005-6429-7194](https://orcid.org/0009-0005-6429-7194)
@@ -210,6 +210,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 - **[AZ-700 — Azure Network Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/75eeb643b0d98a99)**
 - **[SC-200 — Security Operations Analyst Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68)**
 - **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
+- **[SC-500 — Cloud and AI Security Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2f6f5b37a9effda3)**
 - **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
 - **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
 - **[AI-103 — Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8ea8289f33cb583e)**
@@ -223,7 +224,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 33 distinct Microsoft certifications from 34 exam records:**
+**Full list of 34 distinct Microsoft certifications from 35 exam records:**
 
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 

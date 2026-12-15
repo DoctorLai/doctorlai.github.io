@@ -6,7 +6,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [Is 1,000,003 Prime? Trial Division with 6k ± 1](https://doctorlai.github.io/posts/2026/optimising-prime-testing), with a Python example, a comparison of four divisor counts and a [gallery illustration](https://doctorlai.github.io/images/optimising-prime-testing).
+- [SC-500 — Cloud and AI Security Engineer Associate](https://doctorlai.github.io/certifications#sc-500), earned on 15 December 2026.
 
 ## 2026-12-15
 
@@ -16,6 +16,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - Live demo links for [SteemVBS](https://doctorlai.github.io/steemvbs/) and [Awesome Steem](https://doctorlai.github.io/awesome-steem/) on the homepage and Projects page.
 - Retiring and Retired labels, with dates, on the [Certifications](https://doctorlai.github.io/certifications) page for the six exams Microsoft has retired or plans to retire. The site now rebuilds every Monday, so a label changes within a week of its date.
 - An English translation of [my account of teaching micro:bit programming at Chesterton Community College](https://doctorlai.github.io/posts/2026/teaching-microbit-at-chesterton), with a [classroom photo](https://doctorlai.github.io/images/microbit-at-chesterton) in the gallery and links from the CV and homepage.
+- [Is 1,000,003 Prime? Trial Division with 6k ± 1](https://doctorlai.github.io/posts/2026/optimising-prime-testing), with a Python example, a comparison of four divisor counts and a [gallery illustration](https://doctorlai.github.io/images/optimising-prime-testing).
 
 ### Fixed
 

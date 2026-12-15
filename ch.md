@@ -25,6 +25,7 @@
 
 | 考试编号 | 领域 | 认证名称 | 证书链接 | 获得日期 |
 |----------|------|----------|----------|-----------|
+| SC-500 | 安全, 云, 人工智能 | **云和 AI 安全工程师助理 (Cloud and AI Security Engineer Associate)** | [7E4DXA-9F5FBC](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2f6f5b37a9effda3) | 2026年12月15日 |
 | SC-200 | 安全, 云     | **安全运营分析师(助理级) (Security Operations Analyst Associate)**                                  | [A17A7F-5C0O3E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68) | 2026年12月9日 |
 | DP-300 | 数据库, 云     | **Azure 数据库管理员助理(Azure Database Administrator Associate)**                                  | [43C945-67J80A](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9) | 2026年12月5日 |
 | MS-102 | M365, 云     | **M365 管理专家 (M365 Administrator Expert)**                                  | [3XB662-0B81CA](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411) | 2026年11月27日 |
