@@ -6,7 +6,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- An English translation of [my account of teaching micro:bit programming at Chesterton Community College](https://doctorlai.github.io/posts/2026/teaching-microbit-at-chesterton), with a [classroom photo](https://doctorlai.github.io/images/microbit-at-chesterton) in the gallery and a link from the CV.
+- An English translation of [my account of teaching micro:bit programming at Chesterton Community College](https://doctorlai.github.io/posts/2026/teaching-microbit-at-chesterton), with a [classroom photo](https://doctorlai.github.io/images/microbit-at-chesterton) in the gallery and links from the CV and homepage.
 
 ## 2026-12-15
 

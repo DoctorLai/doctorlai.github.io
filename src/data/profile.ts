@@ -115,6 +115,7 @@ export const profile = {
   teaching: {
     topics: 'Python, data structures, and algorithms',
     sessions: '700+ documented sessions since 2021',
+    chestertonPost: '/posts/2026/teaching-microbit-at-chesterton',
     links: [
       { label: 'Teaching page', href: 'https://zhihua-lai.com/teaching/' },
       { label: 'YouTube playlist', href: 'https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A' },
