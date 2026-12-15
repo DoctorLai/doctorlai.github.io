@@ -62,18 +62,21 @@ describe('home page', () => {
     );
   });
 
-  it('counts distinct credentials rather than exam rows', () => {
-    const $ = page('/');
+  it('counts each Microsoft exam code even when two exams share a credential link', () => {
     const exams = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));
-    const count = new Set(exams.map((exam) => exam.credential.url)).size;
-    const stat = $('.stat').filter((_, item) => $(item).find('span').text() === 'Microsoft certifications');
-    expect(stat.find('strong').text()).toBe(String(count));
-    expect(page('/certifications')('.page-header p').text()).toContain(
-      `${count} distinct Microsoft certifications from ${exams.length} exam records`,
+    const count = new Set(exams.map((exam) => exam.code)).size;
+    for (const path of ['/', '/certifications']) {
+      const $ = page(path);
+      const stat = $('.stat').filter((_, item) => $(item).find('span').text() === 'Microsoft certifications');
+      expect(stat.find('strong').text(), path).toBe(String(count));
+    }
+    const total = `${count} Microsoft certifications`;
+    const experts = exams.filter((exam) => exam.level === 'Expert').length;
+    expect(page('/')('section[aria-labelledby="certifications"] p').text()).toContain(
+      `${total} by exam code, including ${experts} at Expert level`,
     );
-    expect(page('/hello')('.markdown-body').text()).toContain(
-      `${count} distinct Microsoft certifications from ${exams.length} exam records`,
-    );
+    expect(page('/certifications')('.page-header p').text()).toContain(total);
+    expect(page('/hello')('.markdown-body').text()).toContain(total);
   });
 
   it('describes the site owner with valid structured data', () => {

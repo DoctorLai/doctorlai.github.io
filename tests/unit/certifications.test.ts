@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   certificationLevel,
-  distinctCredentials,
   parseCertificationsMarkdown,
   parseEarnedDate,
   retirementLabel,
@@ -35,11 +34,9 @@ describe('parseCertificationsMarkdown', () => {
 
   it('keeps the wording around a credential link as a note', () => {
     const [certification] = parseCertificationsMarkdown(
-      table(
-        '| AI-901 | AI | Azure AI Fundamentals | Same Certificate as [AI-900](https://learn.microsoft.com/y) | May 1, 2026 |',
-      ),
+      table('| AI-901 | AI | Azure AI Fundamentals | View [credential](https://learn.microsoft.com/y) | May 1, 2026 |'),
     );
-    expect(certification.note).toBe('Same Certificate as AI-900');
+    expect(certification.note).toBe('View credential');
     expect(certification.highlighted).toBe(false);
   });
 
@@ -86,17 +83,6 @@ describe('certificationLevel', () => {
     expect(certificationLevel('Azure AI Engineer Associate')).toBe('Associate');
     expect(certificationLevel('Power Platform Fundamentals')).toBe('Fundamentals');
     expect(certificationLevel('GitHub Advanced Security')).toBeNull();
-  });
-
-  it('retains the newest exam for a shared credential without merging different credentials by name', () => {
-    const exams = parseCertificationsMarkdown(
-      table(
-        '| AI-900 | AI | Fundamentals | [Original](https://a.example/one) | January 1, 2025 |',
-        '| AI-901 | AI | Fundamentals | [Renewed](https://a.example/one) | March 1, 2026 |',
-        '| AZ-900 | Cloud | Fundamentals | [Separate](https://a.example/two) | February 1, 2026 |',
-      ),
-    );
-    expect(distinctCredentials(exams).map(({ code }) => code)).toEqual(['AI-901', 'AZ-900']);
   });
 });
 

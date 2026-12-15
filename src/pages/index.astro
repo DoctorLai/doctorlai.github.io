@@ -7,7 +7,6 @@ import PublicationItem from '../components/PublicationItem.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { initials, profile, projectCategories } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { distinctCredentials } from '../lib/certifications';
 import {
   getCertifications,
   getEducation,
@@ -26,8 +25,7 @@ const [experiences, education, publications, projects, posts] = await Promise.al
   getProjects(),
   getPosts(),
 ]);
-const exams = getCertifications();
-const certifications = distinctCredentials(exams);
+const certifications = getCertifications();
 
 const firstRole = experiences.at(-1);
 const yearsOfExperience = firstRole ? fullYearsSince(firstRole.data.start) : 0;
@@ -232,8 +230,8 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
     <section class="section" aria-labelledby="certifications">
       <SectionHeader id="certifications" title="Certifications" href="/certifications" linkLabel="All certifications" />
       <p>
-        <strong>{certifications.length} distinct Microsoft certifications</strong> from {exams.length} exam records,
-        including {expertCertifications.length} at Expert level:
+        <strong>{certifications.length} Microsoft certifications</strong> by exam code, including{' '}
+        {expertCertifications.length} at Expert level:
       </p>
       <ul class="chips">
         {expertCertifications.map((certification) => (

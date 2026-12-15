@@ -2,12 +2,11 @@
 import ExternalLink from '../components/ExternalLink.astro';
 import { profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { distinctCredentials, retirementLabel, type CertificationLevel } from '../lib/certifications';
+import { retirementLabel, type CertificationLevel } from '../lib/certifications';
 import { getCertifications, getRetirements } from '../lib/content';
 import { formatDate, toIsoDate } from '../lib/dates';
 
-const exams = getCertifications();
-const certifications = distinctCredentials(exams);
+const certifications = getCertifications();
 const retirements = await getRetirements();
 const today = toIsoDate(new Date());
 const countByLevel = (level: CertificationLevel) =>
@@ -16,13 +15,13 @@ const countByLevel = (level: CertificationLevel) =>
 
 <BaseLayout
   title="Certifications"
-  description={`Zhihua Lai holds ${certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform.`}
+  description={`Zhihua Lai's ${certifications.length} Microsoft certifications by exam code across Azure, AI, security, GitHub, data and Power Platform.`}
 >
   <header class="page-header">
     <h1>Certifications</h1>
     <p>
-      {certifications.length} distinct Microsoft certifications from {exams.length} exam records across Azure, AI,
-      security, GitHub, data and Power Platform. The original table is at{' '}
+      {certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform. Each
+      exam code counts separately, including AI-900 and AI-901. The original table is at{' '}
       <a href="/microsoft-certifications">/microsoft-certifications</a>. See my{' '}
       <a href="/cpd">Continuous Professional Development (CPD) log</a> for dated passes and renewals. Retiring and
       Retired labels show Microsoft's{' '}
@@ -58,7 +57,7 @@ const countByLevel = (level: CertificationLevel) =>
       <span class="muted">Newest first</span>
     </div>
     <ul class="card-grid">
-      {exams.map((certification) => {
+      {certifications.map((certification) => {
         const retires = retirements.get(certification.code);
         const status = retires && retirementLabel(retires, today);
         return (

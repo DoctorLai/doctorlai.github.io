@@ -224,7 +224,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 34 distinct Microsoft certifications from 35 exam records:**
+**Full list of 35 Microsoft certifications (by exam code):**
 
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
