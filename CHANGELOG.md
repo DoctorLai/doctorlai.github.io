@@ -6,7 +6,8 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
+- A [Continuous Professional Development timeline](https://doctorlai.github.io/cpd), linked from Certifications and Education, with the original passes and renewals of six Microsoft certifications.
+- Live demo links for [SteemVBS](https://doctorlai.github.io/steemvbs/) and [Awesome Steem](https://doctorlai.github.io/awesome-steem/) on the homepage and Projects page.
 
 ## 2026-12-14
 
@@ -15,6 +16,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - LeetCode, LeetCode China and Codeforces profile links on the homepage, with the daily problem-solving streak since 2 March 2019.
 - [The Microsoft service awards dinner at Gonville & Caius](https://doctorlai.github.io/posts/2026/five-years-at-microsoft-dinner-at-caius), with the illustrated selfie, printed menu and all three courses shared with the image gallery.
 - [Apple's “goto fail” bug and CI checks for similar mistakes](https://doctorlai.github.io/posts/2026/apple-goto-fail), with a C example and an illustration shared with the gallery.
+- The footer links to [the changelog](https://doctorlai.github.io/changes) and places the Source link immediately before CV (PDF).
 
 ## 2026-12-13
 

@@ -5,7 +5,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import certificationsMarkdown from '../../microsoft-certifications.md?raw';
 import { parseCertificationsMarkdown } from './certifications';
-import { parseYearMonth } from './dates';
+import { parseYearMonth, toIsoDate } from './dates';
 import { assertRoutableEntries, isPublished, sortNewestFirst } from './posts';
 
 /** Drafts show up while running `npm run dev`, never in `npm run build`. */
@@ -63,4 +63,29 @@ export function getCertifications() {
     throw new Error(`microsoft-certifications.md: ${error instanceof Error ? error.message : error}`, { cause: error });
   }
   return certifications;
+}
+
+/** Combine learning notes with the first pass and all renewals of each tracked exam. */
+export async function getCpdEvents() {
+  const exams = new Map(getCertifications().map((exam) => [exam.code, exam]));
+  const events: { date: string; title: string; href?: string }[] = [];
+  for (const { id, data } of await getCollection('cpd')) {
+    if ('title' in data) {
+      events.push({ date: data.date, title: data.title });
+      continue;
+    }
+
+    const exam = exams.get(id);
+    if (!exam) throw new Error(`src/content/cpd.yaml: unknown exam code "${id}"`);
+    const passed = toIsoDate(exam.earned);
+    const name = `${exam.code} ${exam.name}`;
+    const href = `/certifications#${exam.code.toLowerCase()}`;
+    events.push({ date: passed, title: `Passed ${name}`, href });
+    for (const date of data.renewals) {
+      if (date < passed)
+        throw new Error(`src/content/cpd.yaml: ${id} renewal ${date} predates its first pass ${passed}`);
+      events.push({ date, title: `Renewed ${name}`, href });
+    }
+  }
+  return events.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 }

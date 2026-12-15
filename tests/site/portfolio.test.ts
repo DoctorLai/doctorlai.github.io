@@ -147,3 +147,43 @@ describe('/certifications', () => {
     }
   });
 });
+
+describe('/cpd', () => {
+  it.each(['/certifications', '/education'])('is linked from %s', (path) => {
+    expect(page(path)('main a[href="/cpd"]')).toHaveLength(1);
+  });
+
+  it('lists first passes, renewals and other learning events separately, newest first', () => {
+    const records =
+      readYaml<({ id: string; renewals: string[] } | { date: string; title: string })[]>('src/content/cpd.yaml');
+    const certifications = page('/certifications');
+    const $ = page('/cpd');
+    const rows = $('.timeline > li');
+    const dates = rows
+      .find('time')
+      .map((_, time) => {
+        expect($(time).attr('datetime')).toBe($(time).text());
+        return $(time).text();
+      })
+      .get();
+    expect(dates).toEqual([...dates].sort().reverse());
+
+    const expected = records.flatMap((record) => {
+      if ('title' in record) return [`${record.date} ${record.title}`];
+      const anchor = `#${record.id.toLowerCase()}`;
+      const card = certifications(anchor);
+      const name = `${record.id} ${card.find('h3').text()}`;
+      expect(rows.find(`a[href="/certifications${anchor}"]`)).toHaveLength(1 + record.renewals.length);
+      return [
+        `${card.find('time').attr('datetime')} Passed ${name}`,
+        ...record.renewals.map((date) => `${date} Renewed ${name}`),
+      ];
+    });
+    expect(
+      rows
+        .map((_, row) => $(row).text().trim().replace(/\s+/g, ' '))
+        .get()
+        .sort(),
+    ).toEqual(expected.sort());
+  });
+});

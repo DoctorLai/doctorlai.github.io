@@ -56,7 +56,7 @@ const images = await getCollection('images');
   );
   for (const path of ['src/lib', 'src/data', 'src/content.config.ts'])
     cpSync(join(repo, path), join(root, path), { recursive: true });
-  for (const name of ['education', 'projects', 'publications']) write(`src/content/${name}.yaml`, '[]');
+  for (const name of ['education', 'cpd', 'projects', 'publications']) write(`src/content/${name}.yaml`, '[]');
   for (const [file, colour] of [
     ['posts/post-only.svg', 'red'],
     ['images/gallery-only.svg', 'blue'],

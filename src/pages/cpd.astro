@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCpdEvents } from '../lib/content';
+
+const events = await getCpdEvents();
+---
+
+<BaseLayout
+  title="Continuous Professional Development (CPD)"
+  description="Zhihua Lai's learning timeline, including original Microsoft certification passes and later renewals."
+>
+  <header class="page-header">
+    <h1>Continuous Professional Development (CPD)</h1>
+    <p>
+      My learning record, newest first. An exam pass and each later renewal are separate events. See{' '}
+      <a href="/certifications">Certifications</a> for my full exam list.
+    </p>
+  </header>
+
+  {events.length === 0 ? (
+    <p class="empty-state">No learning events yet.</p>
+  ) : (
+    <ol class="timeline" aria-label="Learning events">
+      {events.map(({ date, title, href }) => (
+        <li>
+          <time class="when" datetime={date}>
+            {date}
+          </time>{' '}
+          {href ? <a href={href}>{title}</a> : title}
+        </li>
+      ))}
+    </ol>
+  )}
+</BaseLayout>
