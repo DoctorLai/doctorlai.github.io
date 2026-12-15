@@ -14,6 +14,7 @@ export default defineConfig(
   // Formatting is Prettier's job: turn off the rules that would conflict with it.
   prettier,
   // Require braces once a body wraps onto its own line, so a second indented statement cannot
-  // look conditional (Apple's "goto fail" bug). Prettier never removes braces, so this is safe.
+  // look conditional (Apple's "goto fail" bug). If Prettier wraps a long one-line `if`, run
+  // `npm run lint:fix` and then `npm run format`; Prettier keeps the braces.
   { rules: { curly: ['error', 'multi-line'] } },
 );

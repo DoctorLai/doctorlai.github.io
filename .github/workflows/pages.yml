@@ -7,7 +7,7 @@ on:
     branches: ['main']
   pull_request:
   # Rebuilds main weekly so date-based content stays current between merges, e.g. an exam's label
-  # on /certifications changes from Retiring to Retired on its retirement date.
+  # on /certifications changes from Retiring to Retired within a week of its retirement date.
   schedule:
     - cron: '17 4 * * 1'
   # Allows you to run this workflow manually from the Actions tab
