@@ -7,6 +7,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Changed
 
 - Disabled Google AdSense across the site and updated the [privacy policy](https://doctorlai.github.io/privacy).
+- Removed Steem Posts from the top menu. Its project listing and live demo remain available.
 
 ## 2026-12-15
 

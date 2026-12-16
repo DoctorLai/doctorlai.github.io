@@ -172,7 +172,6 @@ export const navigation: NavItem[] = [
   { label: 'Projects', href: '/projects' },
   { label: 'Certifications', href: '/certifications' },
   { label: 'Posts', href: '/posts/', collection: 'posts' },
-  { label: 'Steem Posts', href: 'https://doctorlai.github.io/steem-posts/' },
   { label: 'Images', href: '/images/', collection: 'images' },
   { label: 'CV', href: '/hello' },
 ];
