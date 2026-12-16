@@ -2,7 +2,8 @@
 title: 'Is 1,000,003 Prime? Trial Division with 6k ± 1'
 description: How a Python primality test can get the same answer with 334 remainder checks instead of 1,000,001, and why 49 is a useful test case.
 date: 2026-12-15
-tags: [Algorithms, Number Theory, Prime Numbers, Python, Competitive Programming]
+updated: 2026-12-16
+tags: [Algorithms, Number Theory, Prime Numbers, Python, Competitive Programming, LeetCode, Teaching]
 ---
 
 Yes, **1,000,003 is prime**. That makes it a useful example for counting how much work a primality test does. If I try dividing by every integer from 2 to 1,000,002, I never find a divisor that lets me stop early.
@@ -54,6 +55,16 @@ For 1,000,003, the integer square root is 1,000. The last pair we try is (995, 9
 The square-root bound cuts the worst-case number of divisions from **O(n) to O(√n)**. Skipping multiples of 2 and 3 reduces the constant factor. The table counts `%` operations, not elapsed time.
 
 This is a small example of *wheel factorisation*. If we also check 5 up front, only eight candidates out of every 30 remain. For lots of queries below a known limit, I'd build a Sieve of Eratosthenes instead. For a single very large integer, I'd consider Miller–Rabin.
+
+## Teaching Kids Programming: Day 774
+
+On 13 December 2026, the kids and I worked through [LeetCode 3770: Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/). We added consecutive primes starting at 2 and tested each running sum for primality. For `n = 20`, the largest prime sum is `2 + 3 + 5 + 7 = 17`. Adding the next prime, 11, gives 28, which exceeds the limit.
+
+[![Whiteboard labelled Day 774 and LC-3770, with 6k + 1 and 6k + 5 circled and the other four cases crossed out in red.](../../images/teaching-kids-programming-day-774.jpg)](/images/teaching-kids-programming-day-774)
+
+On the left of the board, we crossed out the forms divisible by 2 or 3. That left `6k + 1` and `6k + 5`. The second is one less than the next multiple of six: `6k + 5 = 6(k + 1) − 1`. That's where the **6k ± 1** in trial division comes from.
+
+As of 16 December 2026, the latest episode in my [Teaching Kids Programming playlist on YouTube](https://www.youtube.com/watch?v=uMD-9jdqxOA&list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A) was [Day 711, on the halting problem](https://www.youtube.com/watch?v=le6cyVQzXfg). We recorded that lesson on 22 June 2025, so my uploads were 63 episodes (about 18 months) behind schedule.
 
 _Adapted from the original articles. Text, code and illustration: [HelloACM](https://helloacm.com/about/), [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/)._
 
