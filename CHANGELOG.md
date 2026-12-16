@@ -6,9 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft), adapted from my 2021 LinkedIn post, with a [Ghibli-style illustration of my first day](https://doctorlai.github.io/images/first-day-at-microsoft).
+- The [Day 774 whiteboard photo](https://doctorlai.github.io/images/teaching-kids-programming-day-774) and a [worked example from LeetCode 3770](https://doctorlai.github.io/posts/2026/optimising-prime-testing#teaching-kids-programming-day-774) in the prime testing post.
 
 ## 2026-12-16
+
+### Added
+
+- [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft), adapted from my 2021 LinkedIn post, with a [Ghibli-style illustration of my first day](https://doctorlai.github.io/images/first-day-at-microsoft).
 
 ### Changed
 
