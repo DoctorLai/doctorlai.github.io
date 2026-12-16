@@ -113,10 +113,9 @@ before Astro adds them to its collections.
   `chromeWebStore` to its listing URL to show a separate link on the home and projects pages.
 - **Profile** (headline, contact links, skills, awards, teaching and problem-solving links,
   navigation) – `src/data/profile.ts`.
-- **Ads** – `adsense` in `src/data/site.ts`. While `enabled` is `true`, the Google AdSense script
-  is loaded in the `<head>` of every page except the 404 page (AdSense does not allow ads on pages
-  without content); set it to `false` to remove ads everywhere. `public/ads.txt` must list the
-  same publisher ID, and the tests check that it does.
+- **Ads** – `adsense.enabled` in `src/data/site.ts` is `false`. Before re-enabling Google AdSense,
+  update [the privacy policy](PRIVACY.md). When enabled, the site loads the script on every page
+  except the 404 page and the tests check that `public/ads.txt` lists the configured publisher ID.
   Before serving ads in the EEA, UK or Switzerland, publish a European regulations message in
   AdSense under **Privacy & messaging**. From one of those regions, check on the live site that a
   new visitor can decline and that a visitor who consented can withdraw consent using Google's

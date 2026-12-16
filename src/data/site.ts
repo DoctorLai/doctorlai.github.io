@@ -8,8 +8,8 @@ export const itemsPerPage = {
 };
 
 export const adsense = {
-  /** Loads the Google AdSense script in the `<head>` of every page except the 404 page. */
-  enabled: true,
+  /** When enabled, loads the Google AdSense script on every page except the 404 page. */
+  enabled: false,
   /** Publisher ID (`ca-pub-` and digits). `public/ads.txt` must list the same ID, as `pub-…`. */
   client: 'ca-pub-5311181282559050',
 };
