@@ -4,6 +4,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft), adapted from my 2021 LinkedIn post, with a [Ghibli-style illustration of my first day](https://doctorlai.github.io/images/first-day-at-microsoft).
+
+## 2026-12-16
+
 ### Changed
 
 - Disabled Google AdSense across the site and updated the [privacy policy](https://doctorlai.github.io/privacy).
