@@ -6,6 +6,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- [ChatGPT's Dot vs Meta's Muse: When AI Starts the Conversation](https://doctorlai.github.io/posts/2026/chatgpt-dot-vs-meta-muse), with [Dot's messages](https://doctorlai.github.io/images/chatgpt-dot/messages), the [plugin directory](https://doctorlai.github.io/images/chatgpt-dot/plugin-directory) and [permission settings](https://doctorlai.github.io/images/chatgpt-dot/permissions).
+
+## 2026-12-17
+
+### Added
+
 - [30 Days of Codeforces: Will I Ever Run Out of Problems?](https://doctorlai.github.io/posts/2026/30-days-of-codeforces), with my [activity calendar](https://doctorlai.github.io/images/codeforces-daily-streak) and a [“Happy New Year!” verdict](https://doctorlai.github.io/images/codeforces-happy-new-year).
 
 ## 2026-12-16
