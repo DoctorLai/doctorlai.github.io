@@ -213,6 +213,7 @@
   url: 'https://github.com/DoctorLai/cpp-coding-exercise'
   description: C++ coding exercises and examples (C++20/23).
   category: tools
+  demo: 'https://doctorlai.github.io/cpp-coding-exercise/'
 
 - id: prompts
   name: Prompts
