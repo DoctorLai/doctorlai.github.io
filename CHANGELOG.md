@@ -6,12 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- The [Day 774 whiteboard photo](https://doctorlai.github.io/images/teaching-kids-programming-day-774) and a [worked example from LeetCode 3770](https://doctorlai.github.io/posts/2026/optimising-prime-testing#teaching-kids-programming-day-774) in the prime testing post.
+- [30 Days of Codeforces: Will I Ever Run Out of Problems?](https://doctorlai.github.io/posts/2026/30-days-of-codeforces), with my [activity calendar](https://doctorlai.github.io/images/codeforces-daily-streak) and a [“Happy New Year!” verdict](https://doctorlai.github.io/images/codeforces-happy-new-year).
 
 ## 2026-12-16
 
 ### Added
 
+- The [Day 774 whiteboard photo](https://doctorlai.github.io/images/teaching-kids-programming-day-774) and a [worked example from LeetCode 3770](https://doctorlai.github.io/posts/2026/optimising-prime-testing#teaching-kids-programming-day-774) in the prime testing post.
 - [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft), adapted from my 2021 LinkedIn post, with a [Ghibli-style illustration of my first day](https://doctorlai.github.io/images/first-day-at-microsoft).
 
 ### Changed
