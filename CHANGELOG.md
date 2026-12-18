@@ -6,6 +6,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- Google Analytics on every page, loaded from [/ga.js](https://doctorlai.github.io/ga.js) so that my other sites can use the same tag. The [privacy policy](https://doctorlai.github.io/privacy) explains what it collects and how to opt out.
+
+## 2026-12-18
+
+### Added
+
 - Links from [30 Days of Codeforces](https://doctorlai.github.io/posts/2026/30-days-of-codeforces) and [ChatGPT's Dot vs Meta's Muse](https://doctorlai.github.io/posts/2026/chatgpt-dot-vs-meta-muse) to their English and Chinese versions, and from [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft) to my Chinese account of how I joined Microsoft Research Cambridge.
 
 ## 2026-12-17

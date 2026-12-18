@@ -1,3 +1,4 @@
+import { runInNewContext } from 'node:vm';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
 import { adsense } from '../../src/data/site';
@@ -99,6 +100,39 @@ describe.each(contentPages)('%s', (file) => {
     expect(scripts.attr('src')).toBe(
       `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`,
     );
+  });
+
+  it('loads Google Analytics once, asynchronously, from /ga.js in <head>', () => {
+    const scripts = page(file)('script[src="/ga.js"]');
+    expect(scripts).toHaveLength(1);
+    expect(scripts.is('head > script[async]')).toBe(true);
+  });
+});
+
+describe('ga.js', () => {
+  /** Runs the published script on a page at `url`; returns the scripts it adds and the gtag queue. */
+  function run(url: string) {
+    const added: object[] = [];
+    const window: Record<string, unknown> = {
+      location: new URL(url),
+      document: { createElement: () => ({}), head: { appendChild: (script: object) => added.push(script) } },
+    };
+    window.window = window;
+    runInNewContext(read('/ga.js'), window);
+    return { added, queue: window.dataLayer as ArrayLike<unknown>[] };
+  }
+
+  it('loads the Google tag on the live site, with gtag commands queued as arguments objects', () => {
+    const { added, queue } = run('https://doctorlai.github.io/posts/');
+    expect(added).toEqual([{ async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-NXB4B4HT' }]);
+    expect(queue.map((command) => Object.prototype.toString.call(command))).toEqual(['[object Arguments]']);
+    expect(queue[0][0]).toBe('js');
+  });
+
+  it('does not count local copies served over HTTP, but still accepts gtag commands', () => {
+    const { added, queue } = run('http://localhost:4321/');
+    expect(added).toEqual([]);
+    expect(queue).toHaveLength(1);
   });
 });
 

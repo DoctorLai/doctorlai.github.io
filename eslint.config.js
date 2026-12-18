@@ -11,6 +11,8 @@ export default defineConfig(
   tseslint.configs.recommended,
   astro.configs.recommended,
   { languageOptions: { globals: globals.node } },
+  // Files in public/ are served as they are and run in the browser.
+  { files: ['public/**/*.js'], languageOptions: { globals: globals.browser } },
   // Formatting is Prettier's job: turn off the rules that would conflict with it.
   prettier,
   // Require braces once a body wraps onto its own line, so a second indented statement cannot
