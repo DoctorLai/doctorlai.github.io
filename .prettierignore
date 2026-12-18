@@ -12,3 +12,6 @@ notes.md
 ch.md
 microsoft-certifications.md
 src/content/
+
+# Verification files must keep the exact content that the search engine issued.
+public/google*.html

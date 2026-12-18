@@ -23,6 +23,8 @@ describe('routes', () => {
     '/robots.txt',
     '/ads.txt',
     '/favicon.svg',
+    // Verifies the site in Google Search Console.
+    '/google45f1879d899dba0e.html',
   ])('publishes %s', (path) => {
     expect(resolve(path)).toMatchObject({ redirect: false });
   });

@@ -56,6 +56,11 @@ export function read(file: string): string {
   return readFileSync(join(DIST, file), 'utf8');
 }
 
+/** True for a built file copied unchanged from `public/`, such as a search engine's verification file. */
+export function isPublicFile(file: string): boolean {
+  return isFile(fileURLToPath(new URL(`public${file}`, ROOT)));
+}
+
 const pages = new Map<string, CheerioAPI>();
 
 /** Parsed HTML of the page served at `urlPath` (or of a built file such as `/404.html`). */
