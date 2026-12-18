@@ -38,3 +38,5 @@ At 12:20 today I submitted my Python solution to [510A, Fox And Snake](https://c
 Hang on, where's “Merry Christmas”? Don't they celebrate Christmas in Russia?
 
 Only joking. [Russian Orthodox Christmas](https://en.wikipedia.org/wiki/Christmas_in_Russia) falls on 7 January, so New Year *does* come first. The sorting bug was mine.
+
+_This post was also published on [helloacm.com](https://helloacm.com/30-days-of-codeforces-will-i-ever-run-out-of-problems/) and [坚持刷 Codeforces 30 天，我会有把题目刷完的那一天吗？](https://justyy.com/archives/73216)._

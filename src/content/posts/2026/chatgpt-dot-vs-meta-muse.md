@@ -52,3 +52,5 @@ Meta lets you choose a personality for Muse. What gives Dot a personality, for m
 In the UK, Muse is free for adults to use, with optional subscriptions for higher usage.
 
 I can ask my calendar to remind me about a workshop I've booked. How do I ask it to remind me about one I didn't know existed?
+
+_This post was also published on [helloacm.com](https://helloacm.com/chatgpts-dot-vs-metas-muse-when-ai-starts-the-conversation/) and [ChatGPT 的 Dot 对比 Meta 的 Muse：当 AI 开始主动找你聊天](https://justyy.com/archives/73199)._
