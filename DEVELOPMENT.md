@@ -24,6 +24,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
 | `/changes`                                                      | `CHANGELOG.md`                                           |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
+| `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
@@ -121,6 +122,15 @@ before Astro adds them to its collections.
   new visitor can decline and that a visitor who consented can withdraw consent using Google's
   [Privacy and cookie settings link](https://support.google.com/adsense/answer/10959060).
   The static build cannot check the AdSense account settings.
+- **Analytics** – every page loads [`public/ga.js`](public/ga.js), which loads the Google tag
+  `GTM-NXB4B4HT` (Google Analytics). It skips pages served over plain HTTP, so `npm run dev` and
+  `npm start` are not counted. Other sites can load the same tag with
+  `<script async src="https://doctorlai.github.io/ga.js"></script>`. UK law allows analytics
+  cookies without consent only if they are used solely for statistics that help improve the site
+  and visitors can opt out, so keep Google signals, links to Google Ads and Google's data sharing
+  settings off in Google Analytics, and keep [the privacy policy](PRIVACY.md) up to date. In the
+  EEA, analytics cookies generally need consent first; a consent banner can be added in Google Tag
+  Manager without changing this repository.
 
 ### Posts
 
