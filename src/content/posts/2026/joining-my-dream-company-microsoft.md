@@ -24,6 +24,8 @@ That's 640 KB of conventional memory. The Surface Pro 7 on the left of my desk a
 
 _Adapted from my 5 July 2021 LinkedIn post, "Joining my Dream Company - Microsoft!" You can [view the saved screenshot](https://justyy.com/wp-content/uploads/2021/08/joining-microsoft.jpg) if the [original LinkedIn article](https://www.linkedin.com/pulse/joining-my-dream-company-microsoft-zhihua-lai/) is unavailable._
 
+_In August 2021, I wrote a longer account in Chinese of how I joined Microsoft Research Cambridge: [我是怎么加入微软剑桥研究院成为一名高级软件工程师的](https://justyy.com/archives/45631)._
+
 ## Update: 16 December 2026
 
 I've decided to accept Microsoft's generous Voluntary Exit Offer (VEO). My last day at Microsoft will be 31 December 2026.
