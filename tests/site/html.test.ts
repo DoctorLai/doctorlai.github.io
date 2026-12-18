@@ -2,11 +2,12 @@ import { runInNewContext } from 'node:vm';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
 import { adsense } from '../../src/data/site';
-import { assertBuilt, builtFiles, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
+import { assertBuilt, builtFiles, isPublicFile, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
 
 beforeAll(assertBuilt);
 
-const htmlFiles = builtFiles().filter((file) => file.endsWith('.html'));
+// HTML files copied unchanged from public/, such as Google's verification file, are not pages.
+const htmlFiles = builtFiles().filter((file) => file.endsWith('.html') && !isPublicFile(file));
 const contentPages = htmlFiles.filter((file) => !isRedirectPage(page(file)));
 
 // Other repositories publish their own GitHub Pages sites under this origin (e.g. /sokoban-web/),

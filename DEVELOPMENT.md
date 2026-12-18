@@ -25,6 +25,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/changes`                                                      | `CHANGELOG.md`                                           |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
+| `/google45f1879d899dba0e.html`                                  | `public/` (verifies the site in Google Search Console)   |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
