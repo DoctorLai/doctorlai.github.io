@@ -2,10 +2,11 @@
 company: Microsoft Research Cambridge
 companyUrl: https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/
 role: Senior Software Engineer
-team: Intelligent Network Systems (formerly Azure for Operators)
+team: Intelligent Networked Systems (formerly Azure for Operators)
 teamUrl: https://www.microsoft.com/en-us/research/group/ins/
 location: Cambridge, UK
 start: '2021-07'
+end: '2026-12'
 summary: AI/ML tooling, GPU inference infrastructure, robotics, eBPF and 5G/6G research platforms for Microsoft Research.
 tech:
   - C

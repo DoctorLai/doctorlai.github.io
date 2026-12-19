@@ -27,10 +27,10 @@
 
 - id: cut-picture
   name: Cut Picture
-  url: 'https://github.com/doctorlai-msrc/cut-picture'
+  url: 'https://github.com/doctorlai/cut-picture'
   description: Cut a picture into a grid, e.g. 3x3.
   category: web
-  demo: 'https://doctorlai-msrc.github.io/cut-picture/'
+  demo: 'https://doctorlai.github.io/cut-picture/'
 
 - id: sokoban-web
   name: A Sokoban Game

@@ -10,7 +10,7 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 15 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 19 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
 - **ORCID iD:** [https://orcid.org/0009-0005-6429-7194](https://orcid.org/0009-0005-6429-7194)
@@ -42,9 +42,9 @@ Proven track record of delivering **low-latency, production-grade systems** acro
 ## PROFESSIONAL EXPERIENCE
 
 ### **Microsoft Research Cambridge — Senior Software Engineer**
-**Intelligent Network Systems (formerly Azure for Operators)**  
+**Intelligent Networked Systems (formerly Azure for Operators)**\
 [https://www.microsoft.com/en-us/research/group/ins/](https://www.microsoft.com/en-us/research/group/ins/)  
-*July 2021 – Present*
+*July 2021 – December 2026*
 
 - Contribute to **AI tooling and standardised development images for Microsoft Research**, enabling researchers to build, run, and experiment with AI workloads more efficiently.
 - Build and improve the **ML Proxy**, a core infrastructure component for **load balancing and routing inference requests across GPU backends**, improving scalability and accelerator utilisation.

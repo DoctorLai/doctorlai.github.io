@@ -60,7 +60,7 @@ and then `npm start`. Pull request checks upload the printed PDF as the `hello.p
 | `npm test`          | Build, then run the unit tests and the checks on the built site                       |
 | `npm run test:unit` | Unit tests only (no build); `npm run test:watch` re-runs them on every change         |
 | `npm run coverage`  | Build, run all the tests and check that coverage of `src/lib/` is at least 80%        |
-| `npm run lint`      | ESLint on the code (`.ts`, `.mjs` and `.astro`); `npm run lint:fix` fixes what it can |
+| `npm run lint`      | Run ESLint on `.ts`, `.js`, `.mjs` and `.astro`; `npm run lint:fix` fixes what it can |
 | `npm run format`    | Format the code with Prettier; `npm run format:check` only reports                    |
 | `npm run typecheck` | Type-check without building                                                           |
 | `npm run check`     | CI checks: `format:check`, `lint` and `coverage` (includes build and tests)           |
@@ -100,8 +100,9 @@ before Astro adds them to its collections.
   first.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
-  optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (leave it out for
-  the current role). The body holds the highlights.
+  optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (`'YYYY-MM'`;
+  omit it to show "Present"). The body holds the highlights. Keep the dates in `README.md` and
+  `notes.md` in sync by hand.
 - **Education** – `src/content/education.yaml`, shown in file order (most recent first). A degree's
   optional `documents` list links to published gallery entries by ID (e.g. `education/phd-certificate`).
   `/education` uses their gallery titles and keeps the documents in the order listed.

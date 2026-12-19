@@ -7,7 +7,7 @@ tags: [AI, Vibe Coding, Software Engineering, GitHub Pages, Open Source]
 
 I wanted to take one photo and publish it as nine pictures on WeChat Moments. In the right order, the nine squares look like the original photo. I'd already written about [doing this with an iPhone shortcut](https://helloacm.com/split-a-photo-into-a-3x3-grid-with-iphone-shortcuts-build-install-share-and-recreate-it-in-python/). This time I wanted a tool I could open in a browser, without installing a shortcut or sending my photo to a website.
 
-A few rounds of describing the job to an AI coding agent gave me a working [Cut Picture](https://doctorlai-msrc.github.io/cut-picture/). Getting from an idea to something I could try was quick. The more interesting part came once I had it in front of me: what would make this useful enough to keep, and where should I stop?
+A few rounds of describing the job to an AI coding agent gave me a working [Cut Picture](https://doctorlai.github.io/cut-picture/). Getting from an idea to something I could try was quick. The more interesting part came once I had it in front of me: what would make this useful enough to keep, and where should I stop?
 
 ## What happens to the photo?
 
@@ -22,7 +22,7 @@ Drop a picture onto the page, or choose one from disk. Set the number of rows an
 
 Those widths are a useful check on the result. If you divide 1,024 by three and round down to 341 for *every* column, the tiles will look fine in a thumbnail. Put them back together and you'll have only 1,023 pixels. The extra pixel in the middle tile belongs there. That's the sort of detail I want to be able to check for myself, whoever wrote the code.
 
-GitHub Pages serves the app; the browser reads the file and produces the downloads. There's no image-processing server to pay for, no database, and no copy of somebody's photo for me to look after. The interface comes in 25 languages, has light and dark themes, and remembers preferences in the same browser. The [source code is on GitHub](https://github.com/doctorlai-msrc/cut-picture) under the MIT license.
+GitHub Pages serves the app; the browser reads the file and produces the downloads. There's no image-processing server to pay for, no database, and no copy of somebody's photo for me to look after. The interface comes in 25 languages, has light and dark themes, and remembers preferences in the same browser. The [source code is on GitHub](https://github.com/doctorlai/cut-picture) under the MIT license.
 
 ## The feature I left out
 
