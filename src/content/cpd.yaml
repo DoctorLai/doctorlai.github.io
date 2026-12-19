@@ -1,6 +1,9 @@
 # /cpd lists every certification pass automatically. Record renewals here: each exam code from
 # microsoft-certifications.md once, with all its renewal dates. Other learning events use a unique
 # id, `date: 'YYYY-MM-DD'` and `title`.
+- id: PL-300
+  renewals: ['2026-12-19']
+
 - id: SC-100
   renewals: ['2026-11-26']
 
