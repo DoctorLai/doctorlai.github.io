@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-163-dynamic-programming-greedy-to-compute-the-min-change
+title: "Dynamic Programming / Greedy to Compute the Min Change"
+description: "Does taking the largest available coin always minimise the count?"
+date: 2021-05-01
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 163
+  titleZh: "最少零钱贪心算法"
+  seconds: 1446
+  youtube: "IiFM8vKj9_Q"
+  bilibili: https://www.bilibili.com/video/BV1oK4y1o7BH/
+  helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-or-greedy-algorithm-to-compute-the-min-change/
+  practice: https://leetcode.com/problems/coin-change/
+---
+
+Does taking the largest available coin always minimise the count?
+
+For 41 cents with American coins, take 25, 10, 5 and 1. Division and remainder give the number of each denomination without subtracting one coin at a time.
+
+Now change the denominations to 1, 3 and 4. Making 6 greedily takes three coins, whereas two 3s suffice. The coin system matters.

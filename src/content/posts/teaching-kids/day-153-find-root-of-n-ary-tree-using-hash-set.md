@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-153-find-root-of-n-ary-tree-using-hash-set
+title: "Find Root of N-Ary Tree using Hash Set"
+description: "A tree's root is the only node that nobody lists as a child."
+date: 2021-04-21
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 153
+  titleZh: "用哈希集合找出N叉树根节点的算法"
+  seconds: 774
+  youtube: "-pNmqoFUtGQ"
+  bilibili: https://www.bilibili.com/video/BV1Mi4y1P7Ru/
+  helloacm: https://helloacm.com/teaching-kids-programming-find-root-of-n-ary-tree-using-hash-set/
+  practice: https://leetcode.com/problems/find-root-of-n-ary-tree/
+---
+
+A tree's root is the only node that nobody lists as a child.
+
+Suppose A lists B and C, and C lists D. Start with all four nodes as candidates and remove every child reference. Only A remains.
+
+Use node identity if values can repeat. Finding two candidates would tell us that the input cannot be a single connected tree.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-657-largest-substring-between-two-equal-characters-brute-force-find-index
+title: "Largest Substring Between Two Equal Characters (Brute Force, Find/Index)"
+description: "What is the most useful partner for a character near the start of a string?"
+date: 2024-01-05
+tags: [Teaching Kids Programming, Strings]
+lesson:
+  day: 657
+  titleZh: "两个相等字符之间的最大子串(穷举/查找索引)"
+  seconds: 536
+  youtube: "NXoE19A0N6Q"
+  bilibili: https://www.bilibili.com/video/BV1Pk4y1X7TD/
+  xigua: https://www.ixigua.com/7324481518351417867
+  helloacm: https://helloacm.com/teaching-kids-programming-largest-substring-between-two-equal-characters-brute-force-find-index/
+  leetcode: https://leetcode.com/problems/largest-substring-between-two-equal-characters/
+---
+
+What is the most useful partner for a character near the start of a string?
+
+For each index, find the last occurrence of that character. In `cbzxyc`, the outer c's enclose four characters. Searching for an earlier partner could only reduce the length.
+
+Repeated `rfind` calls make a straightforward reference solution. Compare it with storing the first and last positions in one pass.

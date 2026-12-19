@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-377-longest-even-value-path-in-binary-tree-using-recursive-depth-first-search-algorithm
+title: "Longest Even Value Path in Binary Tree using Recursive Depth First Search Algorithm"
+description: "The longest all-even path can bend at a node without reaching the root."
+date: 2022-01-05
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 377
+  titleZh: "递归深度优先搜索算法在二叉树中的最长偶数值路径"
+  seconds: 1058
+  youtube: "0lp2ocZ8WKg"
+  bilibili: https://www.bilibili.com/video/BV1aF411q7N7/
+  xigua: https://www.ixigua.com/7049851929475842591
+  helloacm: https://helloacm.com/teaching-kids-programming-longest-even-value-path-in-binary-tree-using-recursive-depth-first-search-algorithm/
+  practice: https://leetcode.com/problems/longest-univalue-path/
+---
+
+The longest all-even path can bend at a node without reaching the root.
+
+An even node with downward even chains of lengths two and three can join them into a path of six nodes including itself. A parent can extend only the longer arm, not the full bend.
+
+Return one arm to the caller and update a separate best path. An odd node breaks an arm but its children still need checking.

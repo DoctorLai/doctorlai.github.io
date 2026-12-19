@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-89-recursive-algorithm-to-compute-the-square-root
+title: "Recursive Algorithm to Compute the Square Root"
+description: "How can a recursive call make the square-root problem smaller?"
+date: 2021-02-16
+tags: [Teaching Kids Programming, Recursion]
+lesson:
+  day: 89
+  titleZh: "连分数计算开平方算法"
+  seconds: 1187
+  youtube: "jk3qxz9D-Pw"
+  bilibili: https://www.bilibili.com/video/BV1PA411M7n2/
+  helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-compute-the-square-root/
+  practice: https://leetcode.com/problems/sqrtx/
+---
+
+How can a recursive call make the square-root problem smaller?
+
+For a nonnegative integer, first find the integer square root of `n // 4`. Doubling that answer leaves just two candidates: the doubled value and its successor.
+
+For 27 the smaller problem is 6, whose integer root is 2. Compare 5 squared with 27 to choose between 4 and 5. Stop directly at 0 and 1.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-625-count-servers-that-communicate-hash-map-counter
+title: "Count Servers that Communicate (Hash Map - Counter)"
+description: "A server communicates if another server shares its row or column."
+date: 2023-08-25
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 625
+  titleZh: "对通信的服务器进行计数(哈希表 - 计数器)"
+  seconds: 1070
+  youtube: "MZuSkZSmc2w"
+  bilibili: https://www.bilibili.com/video/BV1zp4y177pJ/
+  xigua: https://www.ixigua.com/7275043133857989183
+  helloacm: https://helloacm.com/teaching-kids-programming-count-servers-that-communicate-hash-map-counter/
+  leetcode: https://leetcode.com/problems/count-servers-that-communicate/
+---
+
+A server communicates if another server shares its row or column.
+
+In the grid with rows `110`, `000` and `001`, the top pair can communicate, but the bottom server is alone. Count the occupied cells per row and per column first.
+
+On a second pass, count a server when either total is greater than one. If both are greater, it still contributes just once.

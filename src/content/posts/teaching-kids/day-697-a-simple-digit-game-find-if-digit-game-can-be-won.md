@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-697-a-simple-digit-game-find-if-digit-game-can-be-won
+title: "A Simple Digit Game: Find if Digit Game Can Be Won"
+description: "Which pile should we choose when the rule separates one-digit numbers from two-digit numbers?"
+date: 2024-07-28
+tags: [Teaching Kids Programming, Game theory]
+lesson:
+  day: 697
+  titleZh: "一个简单的数字游戏"
+  seconds: 390
+  youtube: "ZNcdHekm8Mg"
+  bilibili: https://www.bilibili.com/video/BV1F81wYcESq/
+  xigua: https://www.ixigua.com/7429078008729715254
+  weibo: https://weibo.com/1858482220/OCUn5gzBs
+  helloacm: https://helloacm.com/teaching-kids-programming-find-if-digit-game-can-be-won/
+  leetcode: https://leetcode.com/problems/find-if-digit-game-can-be-won/
+---
+
+Which pile should we choose when the rule separates one-digit numbers from two-digit numbers?
+
+For `[3, 8, 12]`, the small numbers total 11 and the other group totals 12. Choosing the two-digit group wins. Add a 1 to the first group and neither choice wins outright.
+
+Because we can choose either group, the important test is whether the two sums differ, not which group has more entries.

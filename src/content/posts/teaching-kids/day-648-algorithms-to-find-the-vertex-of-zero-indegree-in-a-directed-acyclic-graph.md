@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-648-algorithms-to-find-the-vertex-of-zero-indegree-in-a-directed-acyclic-graph
+title: "Algorithms to Find the Vertex of Zero Indegree in a Directed Acyclic Graph"
+description: "In a complete set of match results, which team has no incoming defeat?"
+date: 2023-11-17
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 648
+  titleZh: "在有向无环图中查找零入度顶点的算法"
+  seconds: 1788
+  youtube: "ou12Zt3zD7g"
+  bilibili: https://www.bilibili.com/video/BV1jQ4y1V7tV/
+  xigua: https://www.ixigua.com/7309632206757069348
+  helloacm: https://helloacm.com/teaching-kids-programming-find-the-vertex-of-zero-indegree-in-a-directed-acyclic-graph/
+  leetcode: https://leetcode.com/problems/find-champion-i/
+---
+
+In a complete set of match results, which team has no incoming defeat?
+
+Draw an arrow from each winner to the team it beat. If A beats B and C and B beats C, only A has indegree zero. In the results matrix this corresponds to checking each candidate's column.
+
+Ignore the diagonal. A team's entry against itself is not a victory or a loss.

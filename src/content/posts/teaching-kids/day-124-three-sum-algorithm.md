@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-124-three-sum-algorithm
+title: "Three Sum Algorithm"
+description: "Fixing one member of a triple turns Three Sum into a pair search."
+date: 2021-03-23
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 124
+  titleZh: "数组三和算法"
+  seconds: 756
+  youtube: "nC_6Gk-xSNo"
+  bilibili: https://www.bilibili.com/video/BV1ii4y1P7FC/
+  helloacm: https://helloacm.com/teaching-kids-programming-three-sum-algorithm/
+  practice: https://leetcode.com/problems/3sum/
+---
+
+Fixing one member of a triple turns Three Sum into a pair search.
+
+Sort `[-1, 0, 1, 2, -1, -4]`. With the first -1 fixed, the remaining pair must add to 1. Both `(-1, 2)` and `(0, 1)` work.
+
+Move past repeated values after a match. Skipping an equal starting value also prevents discovering the same triple a second time.

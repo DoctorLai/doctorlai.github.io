@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-56-binary-search-algorithm-to-find-first-bad-version
+title: "Binary Search Algorithm to Find First Bad Version"
+description: "We need the earliest bad version, not just any bad version."
+date: 2021-01-14
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 56
+  titleZh: "二分搜索算法查找第一个坏的版本"
+  seconds: 984
+  youtube: "Byy7_-xliyM"
+  bilibili: https://www.bilibili.com/video/BV1Sy4y1H778/
+  helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-find-first-bad-version/
+  leetcode: https://leetcode.com/problems/first-bad-version/
+---
+
+We need the earliest bad version, not just any bad version.
+
+Suppose versions 1 through 3 work and 4 through 8 fail. A failed test at 4 rules out everything after 4, but 4 itself must stay in the search range.
+
+Keep the midpoint as the upper bound after failure and skip it after success. Try the case where the very first version fails.

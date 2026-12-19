@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-461-all-elements-in-two-binary-search-trees-parallel-iterative-inorder-traversal-algorithm
+title: "All Elements in Two Binary Search Trees (Parallel Iterative Inorder Traversal Algorithm)"
+description: "Two search trees can supply their numbers as two sorted streams."
+date: 2022-05-01
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 461
+  titleZh: "两二叉搜索树的所有元素(并行中序遍例算法)"
+  seconds: 1034
+  youtube: "LEwvUO7xYoA"
+  bilibili: https://www.bilibili.com/video/BV1ZY411w7BJ/
+  xigua: https://www.ixigua.com/7092850127097987615
+  helloacm: https://helloacm.com/teaching-kids-programming-all-elements-in-two-binary-search-trees-parallel-iterative-inorder-traversal-algorithm/
+  leetcode: https://leetcode.com/problems/all-elements-in-two-binary-search-trees/
+---
+
+Two search trees can supply their numbers as two sorted streams.
+
+Keep a stack of pending inorder visits for each tree. If their next values are 3 and 5, emit 3 and advance only that traversal. The 5 stays available for the next comparison.
+
+Once one stack is exhausted, drain the other. This avoids building two complete intermediate lists before merging.

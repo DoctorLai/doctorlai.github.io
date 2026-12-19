@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-647-algorithms-to-find-the-lexicographically-smallest-palindrome
+title: "Algorithms to Find the Lexicographically Smallest Palindrome"
+description: "How do we choose the smallest palindrome among all minimum-change repairs?"
+date: 2023-11-12
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 647
+  titleZh: "查找字典顺序最小回文字符串的算法"
+  seconds: 899
+  youtube: "rWwN3xPUcJk"
+  bilibili: https://www.bilibili.com/video/BV1rc411q7Hb/
+  xigua: https://www.ixigua.com/7308032786085413414
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-lexicographically-smallest-palindrome/
+  leetcode: https://leetcode.com/problems/lexicographically-smallest-palindrome/
+---
+
+How do we choose the smallest palindrome among all minimum-change repairs?
+
+In `egcfe`, the outer e's already agree. The inner g and f require one replacement. Changing g to f gives `efcfe`, which is smaller than changing f to g.
+
+For each mismatched pair one edit is unavoidable. Copy the smaller character to both positions, leaving matching pairs and any middle character untouched.

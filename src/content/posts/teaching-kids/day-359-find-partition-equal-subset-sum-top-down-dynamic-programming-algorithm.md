@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-359-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm
+title: "Find Partition Equal Subset Sum (Top Down Dynamic Programming Algorithm)"
+description: "An equal partition asks whether some subset reaches half the total."
+date: 2021-12-13
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 359
+  titleZh: "数组分成和相等的两个子序列 (自顶向下动态规划算法)"
+  seconds: 861
+  youtube: "2ikhS9NNbmc"
+  bilibili: https://www.bilibili.com/video/BV1Sr4y1D7Kp/
+  xigua: https://www.ixigua.com/7041277947424014885
+  helloacm: https://helloacm.com/teaching-kids-programming-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm/
+  leetcode: https://leetcode.com/problems/partition-equal-subset-sum/
+---
+
+An equal partition asks whether some subset reaches half the total.
+
+For `[1, 5, 11, 5]` the target is 11. Either the single 11 or the other three items make it. At each index, recurse with the item skipped or with its value subtracted from the target.
+
+Cache the index and remaining sum together. The same remaining sum with fewer choices is a different question.

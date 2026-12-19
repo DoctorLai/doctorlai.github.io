@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-35-binary-and-decimal-conversion-algorithms
+title: "Binary and Decimal Conversion Algorithms"
+description: "Why do the remainders in decimal-to-binary conversion come out backwards?"
+date: 2020-12-24
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 35
+  titleZh: "二进制和十进制数字的转换算法"
+  seconds: 872
+  youtube: "is-D9U5dTIk"
+  bilibili: https://www.bilibili.com/video/BV1qV411b7F3/
+  helloacm: https://helloacm.com/teaching-kids-programming-binary-and-decimal-conversion-algorithms/
+  practice: https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/
+---
+
+Why do the remainders in decimal-to-binary conversion come out backwards?
+
+Divide 13 repeatedly by 2. The remainders are 1, 0, 1, 1, starting with the units bit. Reverse them to get `1101`.
+
+Read those bits from left to right, doubling the running value before adding each bit. The intermediate values 1, 3, 6 and 13 recover the starting number.

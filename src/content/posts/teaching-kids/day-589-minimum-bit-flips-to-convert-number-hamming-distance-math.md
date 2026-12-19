@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-589-minimum-bit-flips-to-convert-number-hamming-distance-math
+title: "Minimum Bit Flips to Convert Number (Hamming Distance, Math)"
+description: "Which bit positions need to change to turn 10 into 7?"
+date: 2023-04-30
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 589
+  titleZh: "转换数字的最小位翻转(汉明距离)"
+  seconds: 1065
+  youtube: "aRQEQyTuZHg"
+  bilibili: https://www.bilibili.com/video/BV1pz4y1h77s/
+  xigua: https://www.ixigua.com/7229087985877123636
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-bit-flips-to-convert-number-hamming-distance/
+  leetcode: https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+---
+
+Which bit positions need to change to turn 10 into 7?
+
+In binary the numbers are `1010` and `0111`. Their XOR is `1101`, with three set bits. Each one marks a disagreement that needs at least one flip.
+
+Flipping each marked position once reaches the target, so the lower bound is achievable. Try numbers with different binary lengths by padding the shorter one with zeroes.

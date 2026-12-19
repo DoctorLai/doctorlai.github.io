@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-127-palindrome-count-algorithm
+title: "Palindrome Count Algorithm"
+description: "How many length-five palindromes can we build from just a and b if letters may repeat?"
+date: 2021-03-26
+tags: [Teaching Kids Programming, Combinatorics]
+lesson:
+  day: 127
+  titleZh: "通过指定字符串构造回文字符串算法"
+  seconds: 1038
+  youtube: "r_2JQ3jh6jI"
+  bilibili: https://www.bilibili.com/video/BV1ry4y1t7Pv/
+  helloacm: https://helloacm.com/teaching-kids-programming-palindrome-count-algorithm/
+  practice: https://leetcode.com/problems/palindrome-permutation/
+---
+
+How many length-five palindromes can we build from just a and b if letters may repeat?
+
+Choose the first two letters and the middle letter freely. The last two positions are forced by the mirror rule. There are `2³ = 8` choices, including `ababa`.
+
+For an even length there is no independent centre. Count distinct letters in the alphabet, not their occurrences in the input.

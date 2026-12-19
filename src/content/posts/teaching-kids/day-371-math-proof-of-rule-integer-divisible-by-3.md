@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-371-math-proof-of-rule-integer-divisible-by-3
+title: "Math Proof of Rule: Integer Divisible By 3"
+description: "Why do the digits of a multiple of three also sum to a multiple of three?"
+date: 2021-12-25
+tags: [Teaching Kids Programming, Number theory]
+lesson:
+  day: 371
+  titleZh: "整数能被3整除公式的数学证明"
+  seconds: 538
+  youtube: "xCsURQEh9kg"
+  bilibili: https://www.bilibili.com/video/BV14m4y197Zw/
+  xigua: https://www.ixigua.com/7045733651392233997
+  helloacm: https://helloacm.com/teaching-kids-programming-proof-of-rule-integer-divisible-by-3/
+  practice: https://leetcode.com/problems/add-digits/
+---
+
+Why do the digits of a multiple of three also sum to a multiple of three?
+
+Expand 324 as `3 × 100 + 2 × 10 + 4`. Both 100 and 10 leave remainder one on division by three. Replacing them with one preserves the remainder, leaving `3 + 2 + 4 = 9`.
+
+The same reasoning works for every power of ten. Which other divisor of 9 gives a similar test?

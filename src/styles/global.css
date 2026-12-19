@@ -801,6 +801,23 @@ a.chip:hover {
 
 /* ---------------------------------------------------------------- posts & prose */
 
+@font-face {
+  font-family: 'Lesson Chinese';
+  src: url('/fonts/teaching-zh.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+.lesson-zh {
+  font-family: var(--font-sans), 'Lesson Chinese';
+}
+
+.article-header,
+.post-list,
+.pager {
+  overflow-wrap: anywhere;
+}
+
 .post-list {
   margin: 0;
   padding: 0;
@@ -984,6 +1001,16 @@ a.chip:hover {
 .pager .older {
   grid-column: 2;
   text-align: right;
+}
+
+@media (max-width: 600px) {
+  .pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pager .older {
+    grid-column: 1;
+  }
 }
 
 /* ---------------------------------------------------------------- image gallery */

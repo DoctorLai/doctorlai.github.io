@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-508-distance-between-bus-stops-floyd-warshall-shortest-path-algorithm-in-simple-undirected-weighted-regular-graph
+title: "Distance Between Bus Stops (Floyd Warshall Shortest Path Algorithm in Simple Undirected Weighted Regular Graph)"
+description: "What would an all-pairs algorithm do on a bus loop?"
+date: 2022-08-06
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 508
+  titleZh: "公共汽车站之间的距离(简单无向加权正则图中的 Floyd Warshall 多源最短路径算法)"
+  seconds: 677
+  youtube: "TQCrwL-MZGI"
+  bilibili: https://www.bilibili.com/video/BV19G4y1v7ZN/
+  xigua: https://www.ixigua.com/7129072078061306404
+  helloacm: https://helloacm.com/teaching-kids-programming-distance-between-bus-stops-floyd-warshal-shortest-path-in-simple-undirected-weighted-regular-graph/
+  leetcode: https://leetcode.com/problems/distance-between-bus-stops/
+---
+
+What would an all-pairs algorithm do on a bus loop?
+
+For four stops, put the adjacent distances in both directions of a four-by-four table. Set the diagonal to zero and initially mark non-neighbours unreachable. Allow each stop in turn as an intermediate.
+
+Compare the result for opposite stops with the two direct sums around the loop. The general algorithm works, but the circular structure permits a simpler calculation.

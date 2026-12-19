@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-102-compute-longest-palindromic-subsequence-by-dynamic-programming
+title: "Compute Longest Palindromic Subsequence by Dynamic Programming"
+description: "A subsequence may skip letters, but it must preserve their order."
+date: 2021-03-01
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 102
+  titleZh: "动态规划算法求解最长回文字符子序列"
+  seconds: 1624
+  youtube: "KOuRYKf2des"
+  bilibili: https://www.bilibili.com/video/BV1xX4y1V7wt/
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-longest-palindromic-subsequence-via-dynamic-programming-algorithm/
+  practice: https://leetcode.com/problems/longest-palindromic-subsequence/
+---
+
+A subsequence may skip letters, but it must preserve their order.
+
+In `bbbab`, skipping the a leaves four b's. For matching endpoints, put both around a best palindrome from the interior. For unequal endpoints, try dropping each end separately and keep the better length.
+
+A one-letter interval has length one. What length should an empty interval contribute when two adjacent letters match?

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-506-a-light-talk-on-breadth-first-search-uniform-cost-search-and-dijkstra-shortest-path-graph-algorithms
+title: "A Light Talk on Breadth First Search, Uniform Cost Search and Dijkstra Shortest Path Graph Algorithms"
+description: "Choosing the next vertex depends on what a step costs."
+date: 2022-08-03
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 506
+  titleZh: "浅谈广度优先搜索BFS, 统一成本搜索UCS和 Dijkstra 最短路径算法(图论)"
+  seconds: 499
+  youtube: "Ovr7iZZuALk"
+  bilibili: https://www.bilibili.com/video/BV1nV4y1x712/
+  xigua: https://www.ixigua.com/7128022928129851911
+  helloacm: https://helloacm.com/teaching-kids-programming-a-light-talk-on-breadth-first-search-uniform-cost-search-and-dijkstra-shortest-path-graph-algorithms/
+  practice: https://leetcode.com/problems/network-delay-time/
+---
+
+Choosing the next vertex depends on what a step costs.
+
+With unit edges, a queue processes vertices in increasing distance. Give one direct edge cost 10 and a two-edge alternative cost 4, and the route with fewer edges is no longer cheapest.
+
+Uniform-cost search orders work by accumulated cost and can stop when the goal is settled. Continuing the same process gives Dijkstra distances to the other reachable vertices.

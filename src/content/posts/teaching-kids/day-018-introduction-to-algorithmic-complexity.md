@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-18-introduction-to-algorithmic-complexity
+title: "Introduction to Algorithmic Complexity"
+description: "Counting comparisons makes growth rates visible without a stopwatch."
+date: 2020-12-08
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 18
+  titleZh: "算法复杂度初探"
+  seconds: 1262
+  youtube: "Kcy37ktk2Rg"
+  bilibili: https://www.bilibili.com/video/BV1zV41187VC/
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithmic-runtime-and-space-complexity/
+  practice: https://leetcode.com/problems/search-insert-position/
+---
+
+Counting comparisons makes growth rates visible without a stopwatch.
+
+On a sorted list of 16 entries, a scan might inspect all 16. A binary search that keeps halving its range needs at most five probes. Double the length: the scan budget doubles, but the binary search budget goes up by one.
+
+Draw both counts for sizes 8, 16, 32 and 64. What assumption about the input pays for each halving?

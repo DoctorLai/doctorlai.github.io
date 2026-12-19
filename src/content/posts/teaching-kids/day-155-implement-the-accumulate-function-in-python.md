@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-155-implement-the-accumulate-function-in-python
+title: "Implement the Accumulate Function in Python"
+description: "What does an accumulating iterator remember between yields?"
+date: 2021-04-23
+tags: [Teaching Kids Programming, Python]
+lesson:
+  day: 155
+  titleZh: "Python的accumulate函数的实现"
+  seconds: 1210
+  youtube: "a2GStfm1hL0"
+  bilibili: https://www.bilibili.com/video/BV1A64y1i7Sq/
+  helloacm: https://helloacm.com/teaching-kids-programming-implement-the-accumulate-function-in-python/
+  practice: https://leetcode.com/problems/running-sum-of-1d-array/
+---
+
+What does an accumulating iterator remember between yields?
+
+Feed it 4, 1 and 6. It should yield 4, 5 and 11. Each new output combines just the previous total and the incoming value, so the whole prefix need not be stored.
+
+Replace addition with `max`. The outputs now describe the largest value seen up to each position.

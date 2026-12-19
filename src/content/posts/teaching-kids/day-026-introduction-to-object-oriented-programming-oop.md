@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-26-introduction-to-object-oriented-programming-oop
+title: "Introduction to Object Oriented Programming (OOP)"
+description: "What belongs inside an object, and what should a caller be allowed to change?"
+date: 2020-12-16
+tags: [Teaching Kids Programming, Python]
+lesson:
+  day: 26
+  titleZh: "面向对象编程简介 OOP"
+  seconds: 554
+  youtube: "9K1HLlau8zI"
+  bilibili: https://www.bilibili.com/video/BV1jV411h7Ed/
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-object-oriented-programming/
+  practice: https://leetcode.com/problems/design-parking-system/
+---
+
+What belongs inside an object, and what should a caller be allowed to change?
+
+Give a parking space counter a capacity of two. The first two calls to `park()` can reduce the remaining capacity, but a third must return failure without making the count negative.
+
+Construct a second counter and park a car there. If both counters change, check whether the state belongs to the class or to each instance.

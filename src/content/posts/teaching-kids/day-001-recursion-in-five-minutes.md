@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-1-recursion-in-five-minutes
+title: "Recursion in Five Minutes"
+description: "What does a recursive call leave unfinished?"
+date: 2020-11-22
+tags: [Teaching Kids Programming, Recursion]
+lesson:
+  day: 1
+  titleZh: "五分钟讲递归"
+  seconds: 294
+  youtube: "uMD-9jdqxOA"
+  bilibili: https://www.bilibili.com/video/BV1Va411F7qT/
+  helloacm: https://helloacm.com/teaching-kids-programming-recursion-in-five-minutes/
+  practice: https://leetcode.com/problems/reverse-linked-list/
+---
+
+What does a recursive call leave unfinished?
+
+To add the numbers from 1 to 4, write `total(4) = 4 + total(3)`. Each call puts one addition on hold. At `total(0)` we can finally return zero, and the waiting additions give 1, 3, 6 and 10.
+
+Draw the four waiting calls. What happens if the argument starts at -1 and the only stopping test is equality with zero?

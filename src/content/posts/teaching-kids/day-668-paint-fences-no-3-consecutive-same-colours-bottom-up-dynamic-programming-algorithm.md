@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-668-paint-fences-no-3-consecutive-same-colours-bottom-up-dynamic-programming-algorithm
+title: "Paint Fences (No 3 Consecutive Same Colours) - Bottom Up Dynamic Programming Algorithm"
+description: "A valid fence can end with either one or two posts of its final colour."
+date: 2024-02-25
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 668
+  titleZh: "给栅栏涂油漆(不能3个连续相同颜色)由下自上动态规划算法"
+  seconds: 623
+  youtube: "0SU338crFUY"
+  bilibili: https://www.bilibili.com/video/BV1j6421c7h2/
+  xigua: https://www.ixigua.com/7344362752611516968
+  helloacm: https://helloacm.com/teaching-kids-programming-paint-fences-no-3-consecutive-same-colours-bottom-up-dynamic-programming-algorithm/
+  leetcode: https://leetcode.com/problems/paint-fence/
+---
+
+A valid fence can end with either one or two posts of its final colour.
+
+For `k` colours, let `F(n)` count valid paintings. A final run of one contributes `(k - 1)F(n-1)` and a run of two contributes `(k - 1)F(n-2)` for `n ≥ 3`.
+
+Start with `F(1) = k` and `F(2) = k²`. With two colours the next counts are 6 and 10.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-162-sum-of-four-numbers-using-depth-first-search-algorithm
+title: "Sum of Four Numbers using Depth First Search Algorithm"
+description: "Four Sum can be explored as a sequence of four decisions."
+date: 2021-04-30
+tags: [Teaching Kids Programming, Backtracking]
+lesson:
+  day: 162
+  titleZh: "深度优先算法找四数之和"
+  seconds: 778
+  youtube: "nC2ibj1zVuM"
+  bilibili: https://www.bilibili.com/video/BV1Zv411L7dm/
+  helloacm: https://helloacm.com/teaching-kids-programming-sum-of-four-numbers-using-depth-first-search-algorithm/
+  practice: https://leetcode.com/problems/4sum/
+---
+
+Four Sum can be explored as a sequence of four decisions.
+
+For target 10 and values `[1, 2, 3, 4, 8]`, choosing 1 then 2 leaves two slots and a remaining target of 7. The pair 3 and 4 completes the path.
+
+Start the next search after the chosen index. Stop when there are fewer remaining positions than slots, even if the remaining target looks promising.

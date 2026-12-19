@@ -1,9 +1,10 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
+import LessonLinks from '../../components/LessonLinks.astro';
 import Pager from '../../components/Pager.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPosts } from '../../lib/content';
-import { formatDate, toIsoDate } from '../../lib/dates';
+import { formatDate, formatDuration, toIsoDate } from '../../lib/dates';
 import { adjacentEntries, readingTimeMinutes, tagSlug } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -21,12 +22,14 @@ interface Props {
 }
 
 const { post, newer, older } = Astro.props;
+const { lesson } = post.data;
+const title = lesson ? `Day ${lesson.day}: ${post.data.title}` : post.data.title;
 const { Content, headings } = await render(post);
 const sections = headings.filter((heading) => heading.depth === 2);
 const minutes = readingTimeMinutes(post.body ?? '');
 ---
 
-<BaseLayout title={post.data.title} description={post.data.description} type="article">
+<BaseLayout title={title} description={post.data.description} type="article">
   <Fragment slot="head">
     <meta property="article:published_time" content={post.data.date.toISOString()} />
     {post.data.updated && <meta property="article:modified_time" content={post.data.updated.toISOString()} />}
@@ -39,11 +42,22 @@ const minutes = readingTimeMinutes(post.body ?? '');
     <header class="article-header">
       <p>
         <a href="/posts/">← All posts</a>
+        {lesson && (
+          <>
+            {' '}
+            · <a href={`/teaching-kids#day-${lesson.day}`}>Teaching Kids Programming</a>
+          </>
+        )}
       </p>
       <h1>
-        {post.data.title}
+        {title}
         {post.data.draft && <span class="badge">Draft</span>}
       </h1>
+      {lesson && (
+        <p lang="zh-CN" class="muted lesson-zh">
+          {lesson.titleZh}
+        </p>
+      )}
       <div class="post-meta">
         <time datetime={toIsoDate(post.data.date)}>{formatDate(post.data.date)}</time>
         {post.data.updated && (
@@ -52,6 +66,7 @@ const minutes = readingTimeMinutes(post.body ?? '');
           </span>
         )}
         <span>{minutes} min read</span>
+        {lesson && <span>{formatDuration(lesson.seconds)} video</span>}
         {post.data.tags.length > 0 && (
           <ul class="chips" aria-label="Tags">
             {post.data.tags.map((tag) => (
@@ -79,15 +94,44 @@ const minutes = readingTimeMinutes(post.body ?? '');
       </nav>
     )}
 
+    {lesson && <iframe
+      title={`Teaching Kids Programming, ${title}`}
+      src={`https://www.youtube-nocookie.com/embed/${lesson.youtube}`}
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="encrypted-media; picture-in-picture; fullscreen"
+      allowfullscreen
+    ></iframe>}
+
     <div class="prose">
       <Content />
     </div>
+    {lesson && (
+      <footer>
+        <LessonLinks lesson={lesson} />
+      </footer>
+    )}
   </article>
 
   <Pager base="/posts" newer={newer} older={older} />
 </BaseLayout>
 
 <style>
+  iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: var(--radius);
+    margin-bottom: 1.5rem;
+  }
+
+  article footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
   .toc {
     max-width: 48rem;
     margin-bottom: 2rem;

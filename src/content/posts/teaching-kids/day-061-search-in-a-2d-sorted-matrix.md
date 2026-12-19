@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-61-search-in-a-2d-sorted-matrix
+title: "Search in a 2D Sorted Matrix"
+description: "When can a matrix be searched as if it were a single sorted list?"
+date: 2021-01-19
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 61
+  titleZh: "有序矩阵里搜索算法"
+  seconds: 941
+  youtube: "tQfvaMALYf0"
+  bilibili: https://www.bilibili.com/video/BV16K4y1W7Rv/
+  helloacm: https://helloacm.com/teaching-kids-programming-search-in-a-2d-sorted-matrix/
+  practice: https://leetcode.com/problems/search-a-2d-matrix/
+---
+
+When can a matrix be searched as if it were a single sorted list?
+
+Take two rows `[1, 4, 6]` and `[8, 9, 11]`. The order continues across the row break, so virtual index 4 is at `divmod(4, 3) = (1, 1)` and holds 9.
+
+Use that conversion for each midpoint. What goes wrong if the second row starts at 5 instead?

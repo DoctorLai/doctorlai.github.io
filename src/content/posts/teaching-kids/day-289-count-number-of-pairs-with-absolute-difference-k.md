@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-289-count-number-of-pairs-with-absolute-difference-k
+title: "Count Number of Pairs With Absolute Difference K"
+description: "How many earlier numbers can pair with the current number at distance k?"
+date: 2021-09-19
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 289
+  titleZh: "绝对差值为K的数组对"
+  seconds: 761
+  youtube: "ksiDzheXHkQ"
+  bilibili: https://www.bilibili.com/video/BV1Xf4y1c7cA/
+  helloacm: https://helloacm.com/teaching-kids-programming-count-number-of-pairs-with-absolute-difference-k/
+  leetcode: https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/
+---
+
+How many earlier numbers can pair with the current number at distance k?
+
+For `[1, 3, 3, 5]` and `k = 2`, each 3 pairs with 1. The final 5 pairs with both threes, bringing the total to four.
+
+Look up both `x - k` and `x + k` before incrementing the frequency of x. If adapting the method to zero distance, these two lookups coincide.

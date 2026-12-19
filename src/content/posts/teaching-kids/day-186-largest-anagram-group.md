@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-186-largest-anagram-group
+title: "Largest Anagram Group"
+description: "An anagram group needs a name that ignores letter order but remembers multiplicity."
+date: 2021-05-24
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 186
+  titleZh: "最大的Anagram组的字符串数"
+  seconds: 1071
+  youtube: "osI8ViUY3Ic"
+  bilibili: https://www.bilibili.com/video/BV19o4y117Jj/
+  helloacm: https://helloacm.com/teaching-kids-programming-largest-anagram-group/
+  practice: https://leetcode.com/problems/group-anagrams/
+---
+
+An anagram group needs a name that ignores letter order but remembers multiplicity.
+
+The words `tea`, `ate` and `eat` all sort to `aet`. The word `teat` has a different key because of the extra t. Count how often each key occurs and keep the largest count.
+
+For a small fixed alphabet, try a tuple of letter counts instead of sorting every word.

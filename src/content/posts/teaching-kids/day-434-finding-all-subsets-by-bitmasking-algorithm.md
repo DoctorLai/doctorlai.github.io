@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-434-finding-all-subsets-by-bitmasking-algorithm
+title: "Finding All Subsets by Bitmasking Algorithm"
+description: "What does a binary counter have to do with subsets?"
+date: 2022-03-29
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 434
+  titleZh: "通过位掩码算法查找所有子集"
+  seconds: 652
+  youtube: "v0TpNb4_GEg"
+  bilibili: https://www.bilibili.com/video/BV1Fq4y1e73S/
+  xigua: https://www.ixigua.com/7080640974908555789
+  helloacm: https://helloacm.com/teaching-kids-programming-finding-all-subsets-by-bitmasking-algorithm/
+  leetcode: https://leetcode.com/problems/subsets/
+---
+
+What does a binary counter have to do with subsets?
+
+Label the bits from right to left with a, b and c. Mask `101` selects a and c; `000` selects nothing. Counting from 0 to 7 visits every choice exactly once.
+
+For `n` items there are `2ⁿ` masks. Reading all `n` bits per mask explains the work involved in constructing the actual lists.

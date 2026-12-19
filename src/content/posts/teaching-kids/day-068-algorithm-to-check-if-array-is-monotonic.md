@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-68-algorithm-to-check-if-array-is-monotonic
+title: "Algorithm to Check If Array is Monotonic"
+description: "Equal neighbours tell us nothing about the direction of a sequence."
+date: 2021-01-26
+tags: [Teaching Kids Programming, Arrays]
+lesson:
+  day: 68
+  titleZh: "单调数组的两种算法"
+  seconds: 873
+  youtube: "-OD_IihyxCc"
+  bilibili: https://www.bilibili.com/video/BV1AK4y1s7VT/
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-check-if-array-is-monotonic/
+  practice: https://leetcode.com/problems/monotonic-array/
+---
+
+Equal neighbours tell us nothing about the direction of a sequence.
+
+In `[4, 4, 2, 2, 1]` the first change is down and every later change agrees. Append 3 and we now have evidence of both a decrease and an increase.
+
+Track those two facts separately. As soon as both are true the list cannot be monotonic, regardless of what follows.

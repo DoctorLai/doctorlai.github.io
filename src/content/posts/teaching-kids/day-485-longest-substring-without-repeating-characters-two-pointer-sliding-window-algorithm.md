@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-485-longest-substring-without-repeating-characters-two-pointer-sliding-window-algorithm
+title: "Longest Substring Without Repeating Characters (Two Pointer / Sliding Window Algorithm)"
+description: "What has to leave a window when a repeated letter arrives?"
+date: 2022-06-12
+tags: [Teaching Kids Programming, Sliding window]
+lesson:
+  day: 485
+  titleZh: "不重复字符的最长子串(双指针/滑动窗口算法)"
+  seconds: 788
+  youtube: "jP5AuQ-e7Lk"
+  bilibili: https://www.bilibili.com/video/BV1AN4y137Bn/
+  xigua: https://www.ixigua.com/7109220389498126855
+  helloacm: https://helloacm.com/teaching-kids-programming-longest-substring-without-repeating-characters-two-pointer-sliding-window-algorithm/
+  leetcode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+---
+
+What has to leave a window when a repeated letter arrives?
+
+Read `abcba`. The first three letters are distinct. On the second b, remove a and then the earlier b before admitting the new one. The surviving `cb` can grow to `cba`.
+
+A set records the current characters. Each end of the window moves only forwards, even though one new letter may trigger several removals.

@@ -1,0 +1,250 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import LessonLinks from '../components/LessonLinks.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPosts } from '../lib/content';
+import { formatDate, formatDuration, toIsoDate } from '../lib/dates';
+
+const lessons = (await getPosts())
+  .flatMap(({ id, data: { title, lesson, date, tags } }) =>
+    lesson ? [{ id, title, lesson, date, topics: tags.filter((tag) => tag !== 'Teaching Kids Programming') }] : [],
+  )
+  .sort((a, b) => b.lesson.day - a.lesson.day);
+const topics = [...new Set(lessons.flatMap(({ topics }) => topics))].sort();
+const minutes = Math.floor(lessons.reduce((total, { lesson }) => total + lesson.seconds, 0) / 60);
+const first = lessons.at(-1);
+---
+
+<BaseLayout
+  title="Teaching Kids Programming"
+  description="Explore my programming lessons with my sons by day and topic, with English and Chinese titles, videos, worked examples and practice problems."
+>
+  <header class="page-header">
+    <h1>Teaching Kids Programming</h1>
+    <p>
+      {lessons.length} videos · {Math.floor(minutes / 60)} h {minutes % 60} min
+    </p>
+    <p>I teach my sons programming, maths and algorithms. Choose a title for the video and a worked example.</p>
+    <p>
+      {first && (
+        <>
+          <a class="jump" href={`#day-${first.lesson.day}`}>
+            Jump to Day {first.lesson.day}
+          </a>{' '}
+          ·{' '}
+        </>
+      )}
+      <ExternalLink href="https://zhihua-lai.com/teaching/ch/">Original video archive</ExternalLink>
+    </p>
+  </header>
+
+  <div class="filters" hidden>
+    <label>
+      Search lessons
+      <input type="search" placeholder="Day, English or Chinese title" />
+    </label>
+    <label>
+      Topic
+      <select>
+        <option value="">All topics</option>
+        {topics.map((topic) => (
+          <option>{topic}</option>
+        ))}
+      </select>
+    </label>
+    <output aria-live="polite"></output>
+  </div>
+
+  <ol class="lessons" reversed>
+    {lessons.map(({ id, title, lesson, date, topics }) => (
+      <li id={`day-${lesson.day}`} data-day={lesson.day} data-topics={topics.join('|')}>
+        <div class="day">
+          <strong>Day {lesson.day}</strong>
+          <time datetime={`PT${lesson.seconds}S`} title="Video length (minutes:seconds)">
+            {formatDuration(lesson.seconds)}
+          </time>
+        </div>
+        <div>
+          <h2>
+            <a href={`/posts/${id}`}>
+              {title}
+              <span lang="zh-CN" class="lesson-zh">
+                {lesson.titleZh}
+              </span>
+            </a>
+          </h2>
+          <div class="meta">
+            <time datetime={toIsoDate(date)}>{formatDate(date)}</time>
+            {topics.map((topic) => (
+              <span class="chip">{topic}</span>
+            ))}
+          </div>
+        </div>
+        <LessonLinks lesson={lesson} />
+      </li>
+    ))}
+  </ol>
+</BaseLayout>
+
+<script>
+  const filters = document.querySelector<HTMLElement>('.filters')!;
+  const search = filters.querySelector('input')!;
+  const topic = filters.querySelector('select')!;
+  const count = filters.querySelector('output')!;
+  const rows = Array.from(document.querySelectorAll<HTMLLIElement>('.lessons li'), (item) => ({
+    item,
+    title: item.querySelector('h2')!.textContent.toLowerCase(),
+    topics: item.dataset.topics!.split('|'),
+  }));
+
+  function filterLessons() {
+    const query = search.value.trim().toLowerCase();
+    const day = /^(?:day\s*)?0*(\d+)$/.exec(query)?.[1];
+    let shown = 0;
+    for (const { item, title, topics } of rows) {
+      const matches = day ? item.dataset.day === day : title.includes(query);
+      item.hidden = !matches || (topic.value !== '' && !topics.includes(topic.value));
+      if (!item.hidden) shown++;
+    }
+    count.textContent = shown ? `${shown} of ${rows.length} lessons` : 'No matching lessons';
+  }
+
+  search.addEventListener('input', filterLessons);
+  topic.addEventListener('change', filterLessons);
+  document.querySelector('.jump')?.addEventListener('click', () => {
+    search.value = '';
+    topic.value = '';
+    filterLessons();
+  });
+  filterLessons();
+  filters.hidden = false;
+</script>
+
+<style>
+  .page-header p + p {
+    margin-top: 0.75rem;
+  }
+
+  .filters:not([hidden]) {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+  }
+
+  .page-header {
+    margin-bottom: 1.5rem;
+  }
+
+  label {
+    flex: 1 1 14rem;
+    min-width: 0;
+    font-weight: 600;
+  }
+
+  label:first-child {
+    flex-grow: 2;
+  }
+
+  input,
+  select {
+    display: block;
+    margin-top: 0.3rem;
+    width: 100%;
+    height: 2.75rem;
+    padding: 0.5rem;
+    font: 1rem var(--font-sans);
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+
+  output {
+    min-width: 10rem;
+    align-self: center;
+    color: var(--fg-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lessons {
+    list-style: none;
+    padding: 0;
+  }
+
+  li:not([hidden]) {
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr) 40%;
+    gap: 1.4rem;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  li:target {
+    background: var(--highlight-soft);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    overflow-wrap: anywhere;
+  }
+
+  h2 a {
+    text-decoration: none;
+  }
+
+  h2 a:hover {
+    text-decoration: underline;
+  }
+
+  h2 span {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--fg);
+  }
+
+  .day,
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    color: var(--fg-muted);
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .day {
+    flex-direction: column;
+  }
+
+  .day strong {
+    color: var(--fg);
+    font-size: 1rem;
+  }
+
+  .meta {
+    margin-top: 0.65rem;
+    align-items: center;
+  }
+
+  @media (max-width: 800px) {
+    li:not([hidden]) {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.7rem;
+    }
+
+    .day {
+      flex-direction: row;
+      align-items: baseline;
+    }
+  }
+</style>

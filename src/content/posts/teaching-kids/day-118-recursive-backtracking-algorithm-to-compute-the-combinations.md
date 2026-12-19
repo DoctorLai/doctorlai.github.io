@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations
+title: "Recursive Backtracking Algorithm to Compute the Combinations"
+description: "How do we generate combinations without generating their rearrangements too?"
+date: 2021-03-17
+tags: [Teaching Kids Programming, Backtracking]
+lesson:
+  day: 118
+  titleZh: "递归组合算法"
+  seconds: 1006
+  youtube: "S4bXLpou9CE"
+  bilibili: https://www.bilibili.com/video/BV115411P7D5/
+  helloacm: https://helloacm.com/teaching-kids-programming-recursive-backtracking-algorithm-to-compute-the-combinations/
+  practice: https://leetcode.com/problems/combinations/
+---
+
+How do we generate combinations without generating their rearrangements too?
+
+To choose two numbers from 1 through 4, choose 2 first and restrict the next choice to 3 or 4. The pair `(1, 2)` has already appeared under the branch that started at 1.
+
+Passing the next allowed start index keeps every path increasing. Stop a branch if it has fewer candidates left than places to fill.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-507-depth-first-limit-search-and-iterative-deepening-search-algorithm-on-unweighted-graph
+title: "Depth First/Limit Search and Iterative Deepening Search Algorithm on Unweighted Graph"
+description: "A depth limit can make a depth-first search answer a shortest-path question."
+date: 2022-08-05
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 507
+  titleZh: "未加权图上的深度优先/极限搜索和迭代深化搜索算法"
+  seconds: 730
+  youtube: "L6jQIiqV3b0"
+  bilibili: https://www.bilibili.com/video/BV1Be4y1D7PD/
+  xigua: https://www.ixigua.com/7128833269507817998
+  helloacm: https://helloacm.com/teaching-kids-programming-depth-first-limit-search-and-iterative-deepening-search-algorithm-on-unweighted-graph/
+  practice: https://leetcode.com/problems/word-ladder/
+---
+
+A depth limit can make a depth-first search answer a shortest-path question.
+
+Try reaching D from A with limits zero, one and two. If the route `A → C → D` first succeeds at two edges, the failed shallower searches prove there is no shorter route.
+
+Track the current path to avoid cycles. Reaching a vertex with more depth remaining can make it worth exploring again.

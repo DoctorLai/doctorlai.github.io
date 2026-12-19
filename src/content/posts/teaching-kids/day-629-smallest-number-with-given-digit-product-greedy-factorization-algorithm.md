@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-629-smallest-number-with-given-digit-product-greedy-factorization-algorithm
+title: "Smallest Number With Given Digit Product (Greedy Factorization Algorithm)"
+description: "How small a decimal number can we make if its digits must multiply to 36?"
+date: 2023-09-08
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 629
+  titleZh: "给定数字乘积的最小数(贪心因子分解算法)"
+  seconds: 1470
+  youtube: "3fLJkx0cgDU"
+  bilibili: https://www.bilibili.com/video/BV1P94y1p7Pk/
+  xigua: https://www.ixigua.com/7280251161536365071
+  helloacm: https://helloacm.com/teaching-kids-programming-smallest-number-with-given-digit-product-greedy-factorization-algorithm/
+  leetcode: https://leetcode.com/problems/smallest-number-with-given-digit-product/
+---
+
+How small a decimal number can we make if its digits must multiply to 36?
+
+The digits 4 and 9 work, as do 6 and 6. Both use fewer positions than 2, 2 and 9, and 49 is smaller than 66.
+
+For the digit-product puzzle, divide by fitting digits from 9 down to 2 and read the collected digits in ascending order. A leftover factor above one means the requested digits cannot exist.

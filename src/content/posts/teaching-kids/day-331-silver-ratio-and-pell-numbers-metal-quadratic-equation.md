@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-331-silver-ratio-and-pell-numbers-metal-quadratic-equation
+title: "Silver Ratio and Pell Numbers (Metal Quadratic Equation)"
+description: "What changes when we double the most recent term in a Fibonacci-style rule?"
+date: 2021-11-13
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 331
+  titleZh: "白银比例和佩尔数列(贵金属分割)"
+  seconds: 1982
+  youtube: "vQrwpoLXKY8"
+  bilibili: https://www.bilibili.com/video/BV1k3411874q/
+  xigua: https://www.ixigua.com/7030322286276117029
+  helloacm: https://helloacm.com/teaching-kids-programming-silver-ratio-and-pell-numbers-metal-quadratic-equation/
+  practice: https://leetcode.com/problems/fibonacci-number/
+---
+
+What changes when we double the most recent term in a Fibonacci-style rule?
+
+Starting with 0 and 1, the rule `P(n) = 2P(n-1) + P(n-2)` gives 2, 5, 12 and 29. The ratios `5/2`, `12/5` and `29/12` approach the silver ratio.
+
+A limiting ratio must satisfy `r = 2 + 1/r`. Its positive solution is `1 + √2`.

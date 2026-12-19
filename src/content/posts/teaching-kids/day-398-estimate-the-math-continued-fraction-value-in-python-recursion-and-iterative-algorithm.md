@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-398-estimate-the-math-continued-fraction-value-in-python-recursion-and-iterative-algorithm
+title: "Estimate the Math Continued Fraction Value in Python (Recursion and Iterative Algorithm)"
+description: "A continued fraction can be evaluated from the deepest denominator upwards."
+date: 2022-02-02
+tags: [Teaching Kids Programming, Recursion]
+lesson:
+  day: 398
+  titleZh: "数学连分数的求值算法(递归和迭代)"
+  seconds: 1223
+  youtube: "--IwdQuxMxQ"
+  bilibili: https://www.bilibili.com/video/BV1KU4y1F7wL/
+  xigua: https://www.ixigua.com/7060238081521254925
+  helloacm: https://helloacm.com/teaching-kids-programming-estimate-the-continued-fraction-value-in-python-recursion-and-iterative-algorithm/
+  practice: https://leetcode.cn/problems/deep-dark-fraction/
+---
+
+A continued fraction can be evaluated from the deepest denominator upwards.
+
+Start with 1 and replace the current value `x` by `1 + 1/x`. The first results are 2, 1.5 and about 1.667. Each iteration adds another layer to the fraction.
+
+Write a recursive version with a fixed depth and compare the two answers. An infinite expression still needs a stopping rule in a program.

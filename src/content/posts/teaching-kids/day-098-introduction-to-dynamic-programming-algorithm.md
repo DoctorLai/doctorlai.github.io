@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-98-introduction-to-dynamic-programming-algorithm
+title: "Introduction to Dynamic Programming Algorithm"
+description: "Why does remembering a Fibonacci answer change the running time so much?"
+date: 2021-02-25
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 98
+  titleZh: "动态规划算法简介"
+  seconds: 1300
+  youtube: "y01I9QSyLR4"
+  bilibili: https://www.bilibili.com/video/BV1XU4y1W7XZ/
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-dynamic-programming-algorithm/
+  leetcode: https://leetcode.com/problems/fibonacci-number/
+---
+
+Why does remembering a Fibonacci answer change the running time so much?
+
+Both branches of `F(6)` eventually request `F(3)`. A memo table lets the first request compute it and later requests reuse the value. Only the arguments 0 through 6 need entries.
+
+A bottom-up loop fills those entries in dependency order. Cross out each value after its last use and count how many slots you really need.

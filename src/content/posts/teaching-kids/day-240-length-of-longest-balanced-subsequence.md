@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-240-length-of-longest-balanced-subsequence
+title: "Length of Longest Balanced Subsequence"
+description: "How long a balanced bracket sequence can we keep if we may skip characters?"
+date: 2021-07-17
+tags: [Teaching Kids Programming, Stacks and queues]
+lesson:
+  day: 240
+  titleZh: "最长平衡子序列的长度"
+  seconds: 590
+  youtube: "gWn_GTyxePs"
+  bilibili: https://www.bilibili.com/video/BV1864y1X78A/
+  helloacm: https://helloacm.com/teaching-kids-programming-length-of-longest-balanced-subsequence/
+  practice: https://leetcode.com/problems/longest-valid-parentheses/
+---
+
+How long a balanced bracket sequence can we keep if we may skip characters?
+
+In `())(()`, match each closing parenthesis to an unused earlier opening one whenever possible. Two matches give a subsequence of length four. An unmatched close cannot be rescued by a later open.
+
+A counter of available opens is enough here. Compare the result with the longest contiguous valid substring, where skipping is forbidden.

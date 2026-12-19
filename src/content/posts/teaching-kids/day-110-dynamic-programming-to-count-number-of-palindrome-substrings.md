@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-110-dynamic-programming-to-count-number-of-palindrome-substrings
+title: "Dynamic Programming to Count Number of Palindrome Substrings"
+description: "How many palindromes are in aaa if different positions count separately?"
+date: 2021-03-09
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 110
+  titleZh: "动态规划算法数回文子字符串"
+  seconds: 1483
+  youtube: "0sKovGCqDTc"
+  bilibili: https://www.bilibili.com/video/BV15h411Q74g/
+  helloacm: https://helloacm.com/teaching-kids-programming-using-dynamic-programming-to-count-the-number-of-palindrome-substrings/
+  leetcode: https://leetcode.com/problems/palindromic-substrings/
+---
+
+How many palindromes are in `aaa` if different positions count separately?
+
+There are three single letters, two length-two intervals and the whole string. All six occurrences count even though only three different strings appear.
+
+Mark an interval when its ends match and its interior is already palindromic. Fill shorter intervals first, treating lengths one and two as special starting cases.

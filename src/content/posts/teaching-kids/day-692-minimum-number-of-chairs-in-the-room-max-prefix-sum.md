@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-692-minimum-number-of-chairs-in-the-room-max-prefix-sum
+title: "Minimum Number of Chairs in the Room (Max Prefix Sum)"
+description: "How many chairs must be available if we know the order of entries and exits?"
+date: 2024-06-16
+tags: [Teaching Kids Programming, Prefix sums]
+lesson:
+  day: 692
+  titleZh: "房间内最少椅子数量(最大前缀总和)"
+  seconds: 890
+  youtube: "F-ot5tguwhU"
+  bilibili: https://www.bilibili.com/video/BV1fmHveVEEi/
+  xigua: https://www.ixigua.com/7409634300637512207
+  weibo: https://weibo.com/1858482220/OuPOTBvDU
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-number-of-chairs-in-the-room-prefix-sum/
+  leetcode: https://leetcode.com/problems/minimum-number-of-chairs-in-a-waiting-room/
+---
+
+How many chairs must be available if we know the order of entries and exits?
+
+For `EELELL`, the successive room counts are 1, 2, 1, 2, 1 and 0. Two chairs are enough even though three people entered over the whole period.
+
+Add one for each entry, subtract one for each exit and record the greatest prefix sum. The final occupancy answers a different question.

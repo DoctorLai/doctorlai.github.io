@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-177-beer-bottle-exchange-algorithm-via-simulation
+title: "Beer Bottle Exchange Algorithm via Simulation"
+description: "An exchanged bottle eventually becomes another empty bottle."
+date: 2021-05-15
+tags: [Teaching Kids Programming, Simulation]
+lesson:
+  day: 177
+  titleZh: "换酒瓶算法"
+  seconds: 577
+  youtube: "WqWfKXj5LGU"
+  bilibili: https://www.bilibili.com/video/BV1Ty4y1W7cg/
+  helloacm: https://helloacm.com/teaching-kids-programming-beer-bottle-exchange-algorithm-via-simulation/
+  justyy: https://justyy.com/archives/44607
+  practice: https://leetcode.com/problems/water-bottles/
+---
+
+An exchanged bottle eventually becomes another empty bottle.
+
+Start with nine full bottles and exchange three empties for one full bottle. Drink nine, exchange the empties for three, then exchange those three empties for one more. That gives thirteen drinks.
+
+For a starting quantity of ten, keep the unused empty after the first exchange. Discarding remainders can change a later round.

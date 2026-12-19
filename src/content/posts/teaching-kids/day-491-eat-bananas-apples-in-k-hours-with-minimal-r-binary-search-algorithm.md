@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-491-eat-bananas-apples-in-k-hours-with-minimal-r-binary-search-algorithm
+title: "Eat Bananas/Apples in K Hours with Minimal R (Binary Search Algorithm)"
+description: "Why does the required time decrease as the eating speed increases?"
+date: 2022-06-23
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 491
+  titleZh: "在K小时内用最小R吃香蕉/苹果(二分搜索算法)"
+  seconds: 862
+  youtube: "6KQR2BZpo5w"
+  bilibili: https://www.bilibili.com/video/BV1NS4y1p79M/
+  xigua: https://www.ixigua.com/7113151841449607688
+  helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-eat-bananas-apples-in-k-hours/
+  leetcode: https://leetcode.com/problems/koko-eating-bananas/
+---
+
+Why does the required time decrease as the eating speed increases?
+
+At speed 3, piles of 3, 6, 7 and 11 take 1, 2, 3 and 4 hours. At speed 4 they take 1, 2, 2 and 3. An eight-hour limit therefore makes 4 feasible and 3 too slow.
+
+Round each pile's time up separately. Binary search the first speed whose total fits.

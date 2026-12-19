@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-503-valid-square-algorithm-by-four-points-in-cartesian-coordinate-system-math-hashmap
+title: "Valid Square Algorithm by Four Points in Cartesian Coordinate System (Math, Hashmap)"
+description: "Can we recognise a square without knowing the order of its four corners?"
+date: 2022-07-28
+tags: [Teaching Kids Programming, Geometry]
+lesson:
+  day: 503
+  titleZh: "判断平面上四个顶点是否可以组成正方形(笛卡尔坐标系, 数学, 哈希表)"
+  seconds: 495
+  youtube: "R3MPrv9sQJs"
+  bilibili: https://www.bilibili.com/video/BV1bt4y1V7WG/
+  xigua: https://www.ixigua.com/7125752861589406245
+  helloacm: https://helloacm.com/teaching-kids-programming-valid-square-algorithm-by-four-points-in-cartesian-coordinate-system/
+  leetcode: https://leetcode.com/problems/valid-square/
+---
+
+Can we recognise a square without knowing the order of its four corners?
+
+Measure all six squared distances. For `(0, 1)`, `(1, 0)`, `(2, 1)` and `(1, 2)` there are four distances squared of 2 and two of 4.
+
+Require four equal positive sides and two equal diagonals whose squared lengths are twice the side length squared. The positivity check rules out four identical points.

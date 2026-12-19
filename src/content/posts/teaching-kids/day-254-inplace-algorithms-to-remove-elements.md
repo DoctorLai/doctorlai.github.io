@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-254-inplace-algorithms-to-remove-elements
+title: "Inplace Algorithms to Remove Elements"
+description: "Removing a value in place does not require shifting the tail after every match."
+date: 2021-08-07
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 254
+  titleZh: "原地移除目标元素"
+  seconds: 876
+  youtube: "B6PClrgsanw"
+  bilibili: https://www.bilibili.com/video/BV1dQ4y1f7k4/
+  helloacm: https://helloacm.com/teaching-kids-programming-inplace-algorithms-to-remove-elements/
+  leetcode: https://leetcode.com/problems/remove-element/
+---
+
+Removing a value in place does not require shifting the tail after every match.
+
+For `[3, 2, 2, 3]`, scan with one index and write survivors with another. Only the two 2s advance the write position, so the first two slots form the answer.
+
+The returned length tells the caller which prefix matters. Try removing a value that occurs in every position.

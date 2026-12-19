@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-444-transform-matrix-to-one-connected-component-using-recursive-depth-first-search-algorithm
+title: "Transform Matrix to One Connected Component using Recursive Depth First Search Algorithm"
+description: "Which colour should stay when each connected patch can be recoloured only once?"
+date: 2022-04-10
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 444
+  titleZh: "使用递归深度优先搜索算法将矩阵转换为一个连通分量"
+  seconds: 794
+  youtube: "PKQU2Zoogfo"
+  bilibili: https://www.bilibili.com/video/BV1qa411i7Zc/
+  xigua: https://www.ixigua.com/7085090903773151757
+  helloacm: https://helloacm.com/teaching-kids-programming-transform-matrix-to-one-connected-component-using-recursive-depth-first-search-algorithm/
+  practice: https://leetcode.com/problems/flood-fill/
+---
+
+Which colour should stay when each connected patch can be recoloured only once?
+
+Label each four-connected patch with a depth-first flood fill. If blue has three separate patches and red has two, keeping blue lets us recolour just the two red patches.
+
+The number of cells in each patch does not affect the cost. One enormous patch still needs only one operation, just like a single isolated pixel.

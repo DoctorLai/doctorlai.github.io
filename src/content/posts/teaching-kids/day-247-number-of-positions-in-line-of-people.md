@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-247-number-of-positions-in-line-of-people
+title: "Number of Positions in Line of People"
+description: "How much can we learn about a position from counts in front and behind?"
+date: 2021-07-24
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 247
+  titleZh: "计算队列中满足两条件的可能位置数"
+  seconds: 804
+  youtube: "11iBMvgKhrg"
+  bilibili: https://www.bilibili.com/video/BV1dy4y1j77W/
+  helloacm: https://helloacm.com/teaching-kids-programming-line-of-people/
+  practice: https://leetcode.com/problems/queue-reconstruction-by-height/
+---
+
+How much can we learn about a position from counts in front and behind?
+
+In a line of eight, at least three people ahead means position 4 or later. At most two people behind means position 6 or later. Both conditions hold at positions 6, 7 and 8.
+
+Using one-based positions, take the larger lower bound and count up to the line length. Check the case where the bounds leave just one option.

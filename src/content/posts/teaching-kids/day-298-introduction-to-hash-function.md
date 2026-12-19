@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-298-introduction-to-hash-function
+title: "Introduction to Hash Function"
+description: "How does a dictionary decide where to look for a key?"
+date: 2021-10-03
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 298
+  titleZh: "哈希函数简介"
+  seconds: 1205
+  youtube: "m6q7Ig8U4Hg"
+  bilibili: https://www.bilibili.com/video/BV1fq4y1o7aP/
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-hashing-function/
+  practice: https://leetcode.com/problems/design-hashmap/
+---
+
+How does a dictionary decide where to look for a key?
+
+Imagine ten numbered buckets and place integer key 23 in bucket `23 % 10 = 3`. Key 43 also belongs there, so a bucket number alone cannot identify the stored entry.
+
+Keep the original key alongside its value and check equality inside the bucket. Try updating 23 without disturbing the value stored for 43.

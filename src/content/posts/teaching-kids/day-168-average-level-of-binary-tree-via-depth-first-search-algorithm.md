@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-168-average-level-of-binary-tree-via-depth-first-search-algorithm
+title: "Average Level of Binary Tree via Depth First Search Algorithm"
+description: "How can we average a level when a traversal visits its nodes far apart?"
+date: 2021-05-06
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 168
+  titleZh: "深度优先算法计算二叉树每层的平均值"
+  seconds: 1021
+  youtube: "WTvGcjZJu1o"
+  bilibili: https://www.bilibili.com/video/BV1x64y127g2/
+  helloacm: https://helloacm.com/teaching-kids-programming-average-level-of-binary-tree-via-depth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/average-of-levels-in-binary-tree/
+---
+
+How can we average a level when a traversal visits its nodes far apart?
+
+Keep a sum and a count at every depth. Seeing 4 at depth two changes that pair to `(4, 1)`. Later a 10 at the same depth changes it to `(14, 2)`.
+
+Compute the averages after traversal. Averaging two subtree averages directly would give the wrong weight to a subtree containing more nodes.

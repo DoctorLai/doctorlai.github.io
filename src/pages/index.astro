@@ -268,7 +268,7 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
           <strong>Full UK driving licence</strong> — {profile.drivingLicenceDuration}
         </li>
         <li>
-          Teaching my sons <strong>{profile.teaching.topics}</strong> through{' '}
+          <a href="/teaching-kids">Teaching my sons</a> <strong>{profile.teaching.topics}</strong> through{' '}
           <strong>{profile.teaching.sessions}</strong>:{' '}
           {profile.teaching.links.map((link, index) => (
             <>

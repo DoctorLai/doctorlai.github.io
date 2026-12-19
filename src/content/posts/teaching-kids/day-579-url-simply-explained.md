@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-579-url-simply-explained
+title: "URL Simply Explained"
+description: "Which piece of a web address tells the browser where to jump on the page?"
+date: 2023-03-25
+tags: [Teaching Kids Programming, Data formats]
+lesson:
+  day: 579
+  titleZh: "URL简介"
+  seconds: 1144
+  youtube: "X2EodlUpFVM"
+  bilibili: https://www.bilibili.com/video/BV1qX4y1R7oU/
+  xigua: https://www.ixigua.com/7216036997981274676
+  helloacm: https://helloacm.com/teaching-kids-programming-url-simply-explained/
+  practice: https://leetcode.com/problems/encode-and-decode-tinyurl/
+---
+
+Which piece of a web address tells the browser where to jump on the page?
+
+In `https://example.org/lessons?day=5#notes`, the scheme is HTTPS, the host is `example.org`, the path is `/lessons` and the query supplies the day. The fragment `notes` identifies a position in the resulting document.
+
+Change just the fragment. The browser can often move to another heading without requesting another page.

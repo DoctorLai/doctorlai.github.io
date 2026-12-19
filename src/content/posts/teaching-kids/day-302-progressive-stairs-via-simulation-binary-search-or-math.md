@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-math
+title: "Progressive Stairs via Simulation - Binary Search or Math"
+description: "How many complete staircase rows can eight coins fill?"
+date: 2021-10-09
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 302
+  titleZh: "搭建自然数阶梯的仿真, 二分, 和数学算法"
+  seconds: 1264
+  youtube: "mzwtxqn082o"
+  bilibili: https://www.bilibili.com/video/BV1TT4y1o7mh
+  xigua: https://www.ixigua.com/7017210703975023141
+  helloacm: https://helloacm.com/teaching-kids-programming-build-progressive-stairs-row-by-row-via-simulation-binary-search-or-math-algorithm/
+  leetcode: https://leetcode.com/problems/arranging-coins/
+---
+
+How many complete staircase rows can eight coins fill?
+
+Rows of length 1, 2 and 3 consume six coins. The two left over cannot finish row four. The answer is the largest `k` with `k(k + 1) / 2` no greater than the supply.
+
+Try subtracting successive row lengths, then binary searching the same inequality. Test exactly six coins and one fewer.

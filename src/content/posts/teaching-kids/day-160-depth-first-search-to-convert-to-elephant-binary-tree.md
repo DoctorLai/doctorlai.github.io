@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-160-depth-first-search-to-convert-to-elephant-binary-tree
+title: "Depth First Search to Convert to Elephant Binary Tree"
+description: "How can each tree node remember the weight of everything below it?"
+date: 2021-04-28
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 160
+  titleZh: "深度优先算法转换成大象二叉树"
+  seconds: 675
+  youtube: "ARx0vL51L7M"
+  bilibili: https://www.bilibili.com/video/BV1PV411n7dk/
+  helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-convert-to-elephant-binary-tree/
+  practice: https://leetcode.com/problems/most-frequent-subtree-sum/
+---
+
+How can each tree node remember the weight of everything below it?
+
+In an elephant tree, each new value is the original sum of its subtree. A root 3 above leaves 2 and 5 becomes 10, while the leaves stay unchanged.
+
+Perform the updates after visiting the children. Their new values are already the complete sums we need, so adding the grandchildren separately would count them twice.

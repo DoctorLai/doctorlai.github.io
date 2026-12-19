@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-658-check-if-bitwise-or-has-trailing-zeros-binary
+title: "Check if Bitwise OR Has Trailing Zeros (Binary)"
+description: "When does combining several integers with bitwise OR leave a zero at the end?"
+date: 2024-01-07
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 658
+  titleZh: "数组是否有两个数进行或位操作后有末尾零(二进制)"
+  seconds: 496
+  youtube: "hP2oJZLss50"
+  bilibili: https://www.bilibili.com/video/BV1Ei4y1W7zc/
+  xigua: https://www.ixigua.com/7326254432780288521
+  helloacm: https://helloacm.com/teaching-kids-programming-check-if-bitwise-or-has-trailing-zeros-binary/
+  leetcode: https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros/
+---
+
+When does combining several integers with bitwise OR leave a zero at the end?
+
+The final bit stays zero only if every chosen number is even. For `[3, 4, 6]`, the pair 4 and 6 works: `100 OR 110` gives `110`.
+
+Since at least two items are required, stop after finding two even entries. A single even value surrounded by odd ones cannot work.

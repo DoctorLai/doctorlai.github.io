@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-or-bisect-right
+title: "Find Insertion Point in Sorted List via bisect_left or bisect_right"
+description: "What can two insertion positions tell us about duplicate values?"
+date: 2021-11-01
+tags: [Teaching Kids Programming, Binary search]
+lesson:
+  day: 321
+  titleZh: "用bisect_left或bisect_right二分查找算法在有序列表中找到插入位置"
+  seconds: 1194
+  youtube: "Z_gAGvv2zcs"
+  bilibili: https://www.bilibili.com/video/BV1ev411T7Bm/
+  xigua: https://www.ixigua.com/7025645457728602632
+  helloacm: https://helloacm.com/teaching-kids-programming-find-insertion-point-in-sorted-list-via-bisect_left-or-bisect_right/
+  practice: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+---
+
+What can two insertion positions tell us about duplicate values?
+
+In `[1, 2, 2, 2, 4]`, `bisect_left` places another 2 at index 1 while `bisect_right` places it at index 4. The difference is the number of copies already present.
+
+Search for 3 instead. Both boundaries now agree, giving an empty range without a special absence test.

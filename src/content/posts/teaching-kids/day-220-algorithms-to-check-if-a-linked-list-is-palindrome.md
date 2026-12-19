@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-220-algorithms-to-check-if-a-linked-list-is-palindrome
+title: "Algorithms to Check if a Linked List is Palindrome"
+description: "How can we compare the ends of a singly linked list when there are no backward links?"
+date: 2021-06-27
+tags: [Teaching Kids Programming, Linked lists]
+lesson:
+  day: 220
+  titleZh: "4种算法判断回文单向链表"
+  seconds: 2554
+  youtube: "lo5E3NXZwFs"
+  bilibili: https://www.bilibili.com/video/BV1Wh411Y7U2/
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-if-a-linked-list-is-palindrome/
+  leetcode: https://leetcode.com/problems/palindrome-linked-list/
+---
+
+How can we compare the ends of a singly linked list when there are no backward links?
+
+Find the middle with two speeds, reverse the second half and walk the two halves together. For `1 → 2 → 3 → 2 → 1`, the central 3 does not need a partner.
+
+After comparing, reverse the half again if the caller expects the original list to remain intact.

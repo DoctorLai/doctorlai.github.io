@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-268-all-paths-from-source-to-target-in-dag-via-bfs-algorithm
+title: "All Paths from Source to Target in DAG via BFS Algorithm"
+description: "What goes into the queue when we want all paths, not just the next vertex?"
+date: 2021-08-25
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 268
+  titleZh: "图: 通过广度优先搜索算法寻找从源到目地的所有路径"
+  seconds: 1243
+  youtube: "eM1XlyFITLY"
+  bilibili: https://www.bilibili.com/video/BV1T3411B7eL/
+  helloacm: https://helloacm.com/teaching-kids-programming-finding-all-paths-from-source-to-target-in-a-directed-acyclic-graph-dag-using-breadth-first-search-algorithm/
+  practice: https://leetcode.com/problems/all-paths-from-source-to-target/
+---
+
+What goes into the queue when we want all paths, not just the next vertex?
+
+Start with the path `[A]`. If A has edges to B and C, enqueue `[A, B]` and `[A, C]`. Each can later produce a separate route to D.
+
+Queue entries now include their histories. This makes the output easy to collect, but a branching graph can produce many more paths than vertices.

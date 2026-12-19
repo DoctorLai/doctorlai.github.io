@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-206-depth-first-search-algorithm-to-find-bottom-left-tree-value
+title: "Depth First Search Algorithm to Find Bottom Left Tree Value"
+description: "A left-first walk can find the deepest leftmost node without keeping a queue."
+date: 2021-06-13
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 206
+  titleZh: "深度优先算法求二叉树左下角值"
+  seconds: 852
+  youtube: "dw2H80dC6Oc"
+  bilibili: https://www.bilibili.com/video/BV1zb4y1d7Jv/
+  helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-find-bottom-left-tree-value/
+  practice: https://leetcode.com/problems/find-bottom-left-tree-value/
+---
+
+A left-first walk can find the deepest leftmost node without keeping a queue.
+
+Record a node whenever its depth exceeds the largest depth seen. Visiting the left subtree first ensures that the first visit to a new depth is also its leftmost visit.
+
+The comparison must be strict. Replacing a saved node on an equal depth would let a later right-hand node steal its place.

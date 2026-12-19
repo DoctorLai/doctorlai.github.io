@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-490-count-nodes-equal-to-average-of-subtree-via-recursive-depth-first-search-algorithm
+title: "Count Nodes Equal to Average of Subtree via Recursive Depth First Search Algorithm"
+description: "A node belongs to its own subtree when we compute the average."
+date: 2022-06-22
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 490
+  titleZh: "递归深度优先搜索算法数节点等于子树平均值"
+  seconds: 539
+  youtube: "HMh7-ZOzx3w"
+  bilibili: https://www.bilibili.com/video/BV1Rr4y1u7zv/
+  xigua: https://www.ixigua.com/7112393692807168525
+  helloacm: https://helloacm.com/teaching-kids-programming-count-nodes-equal-to-average-of-subtree-via-recursive-depth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/
+---
+
+A node belongs to its own subtree when we compute the average.
+
+For a root worth 4 and two leaves worth 3 and 7, the sum is 14 and the count is three. The integer average is 4, so the root qualifies. Each leaf qualifies as well.
+
+Return a sum and a count from the recursive call. Combining rounded child averages would throw away information.

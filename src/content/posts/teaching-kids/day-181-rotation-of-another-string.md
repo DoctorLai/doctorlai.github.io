@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-181-rotation-of-another-string
+title: "Rotation of Another String"
+description: "Where does the cut go when we rotate a string?"
+date: 2021-05-19
+tags: [Teaching Kids Programming, Strings]
+lesson:
+  day: 181
+  titleZh: "判断两字符串是否是旋转相等"
+  seconds: 602
+  youtube: "UHYCeOXpu2w"
+  bilibili: https://www.bilibili.com/video/BV1xy4y1g7pa/
+  helloacm: https://helloacm.com/teaching-kids-programming-rotation-of-another-string/
+  practice: https://leetcode.com/problems/rotate-string/
+---
+
+Where does the cut go when we rotate a string?
+
+Cut `abcde` after `ab` and the result is `cdeab`. Put two copies of the original together and that rotation appears as a window starting at index 2.
+
+Every possible cut gives one such window. Check the lengths first, since a shorter substring of the doubled word need not be a rotation.

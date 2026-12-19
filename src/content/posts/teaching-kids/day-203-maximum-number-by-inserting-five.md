@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-203-maximum-number-by-inserting-five
+title: "Maximum Number by Inserting Five"
+description: "Inserting a digit into a negative number reverses the choice we want to make."
+date: 2021-06-10
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 203
+  titleZh: "插入5后的最大数值"
+  seconds: 629
+  youtube: "PyZawYHF77c"
+  bilibili: https://www.bilibili.com/video/BV18v411p7ki/
+  helloacm: https://helloacm.com/teaching-kids-programming-maximum-number-by-inserting-five/
+  practice: https://leetcode.com/problems/maximum-value-after-insertion/
+---
+
+Inserting a digit into a negative number reverses the choice we want to make.
+
+To maximise 923 after inserting 5, put it before the first smaller digit to get 9523. For -923, reducing the magnitude is better, so put it before 9 to get -5923.
+
+Equal digits can be skipped. Append the 5 if no earlier position improves the number.

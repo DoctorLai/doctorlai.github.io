@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-585-form-smallest-number-from-two-digit-arrays-set-intersection
+title: "Form Smallest Number From Two Digit Arrays (Set Intersection)"
+description: "A shared digit beats every possible two-digit answer."
+date: 2023-04-14
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 585
+  titleZh: "从两位数数组中形成最小数(集合交集)"
+  seconds: 970
+  youtube: "2SRUsFxIDsU"
+  bilibili: https://www.bilibili.com/video/BV1ZL411e7Fq/
+  xigua: https://www.ixigua.com/7224261870490747426
+  helloacm: https://helloacm.com/teaching-kids-programming-form-smallest-number-from-two-digit-arrays/
+  leetcode: https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/
+---
+
+A shared digit beats every possible two-digit answer.
+
+If one list contains 2, 4 and 7 and another contains 4 and 8, their smallest common digit is 4. With no intersection, take the minimum from each list and put the smaller digit first.
+
+For `[5, 7]` and `[2, 9]`, that makes 25 rather than 52. The exercise uses digits from 1 to 9.

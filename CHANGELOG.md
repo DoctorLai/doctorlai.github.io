@@ -6,9 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- The [CPD timeline](https://doctorlai.github.io/cpd) now lists my 19 December 2026 renewal of [PL-300 — Power BI Data Analyst Associate](https://doctorlai.github.io/certifications#pl-300).
+- [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids), a searchable index of 711 videos with English and Chinese titles. Each lesson has its own post with a YouTube player, a worked example, practice links and other places to watch.
 
 ## 2026-12-19
+
+### Added
+
+- The [CPD timeline](https://doctorlai.github.io/cpd) now lists my 19 December 2026 renewal of [PL-300 — Power BI Data Analyst Associate](https://doctorlai.github.io/certifications#pl-300).
 
 ### Changed
 

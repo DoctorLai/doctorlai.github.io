@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-511-four-algorithms-to-validate-a-binary-search-tree
+title: "Four Algorithms to Validate a Binary Search Tree"
+description: "Different search-tree validators must enforce the same global order."
+date: 2022-08-16
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 511
+  titleZh: "判别二叉搜索树的四种算法"
+  seconds: 967
+  youtube: "dZZFwD8qQLo"
+  bilibili: https://www.bilibili.com/video/BV1ZV4y1s79t/
+  xigua: https://www.ixigua.com/7133318134076801550
+  helloacm: https://helloacm.com/teaching-kids-programming-four-algorithms-to-validate-a-binary-search-tree/
+  leetcode: https://leetcode.com/problems/validate-binary-search-tree/
+---
+
+Different search-tree validators must enforce the same global order.
+
+A node worth 12 below the left child of 10 is invalid even when its own parent is 5. A bounds check catches the inherited upper limit. An inorder list exposes a decrease.
+
+Try a recursive range check, a subtree minimum-and-maximum check, a full inorder list and a streaming inorder comparison. Include equal keys when testing strict ordering.

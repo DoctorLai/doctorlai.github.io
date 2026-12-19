@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-292-remove-consecutive-duplicates
+title: "Remove Consecutive Duplicates"
+description: "How many characters must go before every pair of neighbours is different?"
+date: 2021-09-25
+tags: [Teaching Kids Programming, Strings]
+lesson:
+  day: 292
+  titleZh: "删掉相邻重复字符"
+  seconds: 653
+  youtube: "S9GHbz010so"
+  bilibili: https://www.bilibili.com/video/BV1xU4y1A7JS/
+  helloacm: https://helloacm.com/teaching-kids-programming-remove-consecutive-duplicates/
+  practice: https://leetcode.com/problems/delete-characters-to-make-fancy-string/
+---
+
+How many characters must go before every pair of neighbours is different?
+
+Split `XXXYYX` into runs `XXX`, `YY` and `X`. Keep one from each to obtain `XYX`. Keeping two from a single run would leave identical neighbours.
+
+A one-pass solution appends a character only when it differs from the last kept one. The original length minus the result length gives the deletion count.

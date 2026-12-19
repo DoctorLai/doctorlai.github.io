@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-525-introduction-to-xml-data-format
+title: "Introduction to XML Data Format"
+description: "An XML document describes a hierarchy using opening and closing tags."
+date: 2022-10-01
+tags: [Teaching Kids Programming, Data formats]
+lesson:
+  day: 525
+  titleZh: "XML数据格式简介"
+  seconds: 779
+  youtube: "sZNGQeO6TOc"
+  bilibili: https://www.bilibili.com/video/BV1hT411K7xT/
+  xigua: https://www.ixigua.com/7150671318306783755
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-xml-data-format/
+  practice: https://leetcode.com/problems/tag-validator/
+---
+
+An XML document describes a hierarchy using opening and closing tags.
+
+In `<lesson><day>525</day></lesson>`, the day belongs inside the lesson. The closing tag must match the most recently opened element that is still waiting.
+
+Draw the element tree and compare it with a stack of open names. Crossing the two closing tags keeps the counts equal but makes the document malformed.

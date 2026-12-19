@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-372-0-1-knapsack-problem-via-top-down-dynamic-programming-algorithm
+title: "0/1 Knapsack Problem via Top Down Dynamic Programming Algorithm"
+description: "A 0/1 knapsack decision uses each item at most once."
+date: 2021-12-27
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 372
+  titleZh: "0/1背包问题(自上而下的动态规划算法)"
+  seconds: 969
+  youtube: "rdO3NInZ8NA"
+  bilibili: https://www.bilibili.com/video/BV1Bq4y1m72b/
+  xigua: https://www.ixigua.com/7046458026055696926
+  helloacm: https://helloacm.com/teaching-kids-programming-0-1-knapsack-problem-via-top-down-dynamic-programming-algorithm/
+  practice: https://leetcode.com/problems/ones-and-zeroes/
+---
+
+A 0/1 knapsack decision uses each item at most once.
+
+For capacity 5, consider items of weight 2 and 3 worth 4 and 5. Taking both earns 9. A single item of weight 5 worth 8 looks attractive but loses to that pair.
+
+Cache the best result by next item and remaining capacity. Advance to the next item whether the current choice is taken or skipped.

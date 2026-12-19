@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-557-how-to-design-a-random-sudoku-algorithm-to-design-a-random-sudoku
+title: "How to Design a Random Sudoku? Algorithm to Design a Random Sudoku"
+description: "Making a Sudoku puzzle involves two different questions: can it be solved, and is the solution unique?"
+date: 2023-01-16
+tags: [Teaching Kids Programming, Backtracking]
+lesson:
+  day: 557
+  titleZh: "数独随机生成算法"
+  seconds: 757
+  youtube: "Bt4c3le2ZMw"
+  bilibili: https://www.bilibili.com/video/BV1ox4y1T7Xc/
+  xigua: https://www.ixigua.com/7190730195052003872
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-design-a-random-sudoku/
+  leetcode: https://leetcode.com/problems/sudoku-solver/
+---
+
+Making a Sudoku puzzle involves two different questions: can it be solved, and is the solution unique?
+
+Begin with a valid completed board. Erase one entry and count solutions, stopping after finding two. Keep the deletion only if exactly one completion remains.
+
+Shuffle the order of candidate deletions for variety. A solver that stops at the first solution cannot make the uniqueness check.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-606-algorithms-to-count-houses-in-a-circular-street
+title: "Algorithms to Count Houses in a Circular Street"
+description: "How can we count the houses on a circular street without seeing any house numbers?"
+date: 2023-06-23
+tags: [Teaching Kids Programming, Simulation]
+lesson:
+  day: 606
+  titleZh: "计算环形街道上房屋数的算法设计"
+  seconds: 746
+  youtube: "4gZTIGhFclU"
+  bilibili: https://www.bilibili.com/video/BV1Lu411h7QX/
+  xigua: https://www.ixigua.com/7250077730169946685
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-houses-in-a-circular-street/
+  leetcode: https://leetcode.com/problems/count-houses-in-a-circular-street/
+---
+
+How can we count the houses on a circular street without seeing any house numbers?
+
+If we can open and close doors and know an upper bound `k`, walk `k` steps closing every door encountered. Even if we go around more than once, all doors are now closed.
+
+Open the current door as a marker. Move at least once, then count the steps to the next open door. It must be our marker.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome
+title: "Different Approaches to Check if a String is Palindrome"
+description: "How can we recognise a palindrome without copying the word?"
+date: 2020-11-28
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 8
+  titleZh: "回文数算法"
+  seconds: 818
+  youtube: "e1BFmrJjwCo"
+  bilibili: https://www.bilibili.com/video/BV1oa4y1p79g/
+  helloacm: https://helloacm.com/teaching-kids-programming-different-algorithms-to-check-if-a-string-is-palindrome/
+  practice: https://leetcode.com/problems/valid-palindrome/
+---
+
+How can we recognise a palindrome without copying the word?
+
+Reversing `level` gives an easy comparison. Two pointers can do less work: compare the two l's, then the two e's, and stop at the centre. On `lever` the very first pair disagrees.
+
+Try a phrase containing spaces and mixed case. Decide which characters count before moving either pointer.

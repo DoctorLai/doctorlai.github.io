@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-443-top-k-frequent-elements-heap-and-counter
+title: "Top K Frequent Elements (Heap and Counter)"
+description: "A frequent item and a large item need not be the same thing."
+date: 2022-04-09
+tags: [Teaching Kids Programming, Heaps]
+lesson:
+  day: 443
+  titleZh: "K个出现频率最多的元素(堆和计数器)"
+  seconds: 920
+  youtube: "7QBJPVasFWw"
+  bilibili: https://www.bilibili.com/video/BV1YY411E7sZ/
+  xigua: https://www.ixigua.com/7084720307839336990
+  helloacm: https://helloacm.com/teaching-kids-programming-top-k-frequent-elements-heap-and-counter/
+  leetcode: https://leetcode.com/problems/top-k-frequent-elements/
+---
+
+A frequent item and a large item need not be the same thing.
+
+In `[9, 1, 1, 2, 2, 2]`, a frequency table puts 2 first and 1 second. To keep only two winners, store frequency-value pairs in a min-heap and discard the smallest frequency whenever its size exceeds two.
+
+For many distinct values and small `k`, this avoids sorting all the counts.

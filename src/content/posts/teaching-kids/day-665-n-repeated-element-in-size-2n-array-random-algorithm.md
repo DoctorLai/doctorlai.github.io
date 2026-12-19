@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-665-n-repeated-element-in-size-2n-array-random-algorithm
+title: "N-Repeated Element in Size 2N Array (Random Algorithm)"
+description: "How often will two randomly chosen positions show the same repeated value?"
+date: 2024-02-11
+tags: [Teaching Kids Programming, Probability]
+lesson:
+  day: 665
+  titleZh: "大小为2N的数组中的N重复元素(随机算法)"
+  seconds: 670
+  youtube: "k1cHtcyqN2M"
+  bilibili: https://www.bilibili.com/video/BV1Gt421b7qU/
+  xigua: https://www.ixigua.com/7337275368287502859
+  helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-random-algorithm/
+  leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+---
+
+How often will two randomly chosen positions show the same repeated value?
+
+For six entries with three copies of 8, the first random position shows 8 with probability `3/6`. The second distinct position then shows 8 with probability `2/5`. The success probability is one fifth per trial.
+
+A successful match is conclusive, but random trials have no fixed finishing time. Compare with a deterministic scan.

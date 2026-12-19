@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-622-find-the-k-th-lucky-number-complete-binary-tree-algorithm
+title: "Find The K-th Lucky Number (Complete Binary Tree Algorithm)"
+description: "A complete binary tree gives the lucky numbers in the right order."
+date: 2023-08-18
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 622
+  titleZh: "找到第 K 个幸运数字(完全二叉树算法)"
+  seconds: 683
+  youtube: "zbC6LBilFjo"
+  bilibili: https://www.bilibili.com/video/BV1sp4y1K78G/
+  xigua: https://www.ixigua.com/7269520208329441844
+  helloacm: https://helloacm.com/teaching-kids-programming-find-the-k-th-lucky-number-complete-binary-tree-algorithm/
+  leetcode: https://leetcode.com/problems/find-the-k-th-lucky-number/
+---
+
+A complete binary tree gives the lucky numbers in the right order.
+
+Start with an empty root. Each left child appends 7 and each right child appends 8. Reading level by level gives the one-digit numbers, then all four two-digit numbers, then eight three-digit numbers.
+
+Instead of building the entire tree, trace a node's route to the root and reverse the recorded left and right choices.

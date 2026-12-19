@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-523-concatenation-of-consecutive-binary-numbers
+title: "Concatenation of Consecutive Binary Numbers"
+description: "Appending a binary number shifts the existing digits by the width of the new one."
+date: 2022-09-25
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 523
+  titleZh: "计算连续二进制数的串联的值"
+  seconds: 2114
+  youtube: "4gLDKpDwAuw"
+  bilibili: https://www.bilibili.com/video/BV1zG411J7AZ/
+  xigua: https://www.ixigua.com/7148594308906648103
+  helloacm: https://helloacm.com/teaching-kids-programming-concatenation-of-consecutive-binary-numbers/
+  leetcode: https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/
+---
+
+Appending a binary number shifts the existing digits by the width of the new one.
+
+Starting with `1`, append `10` and then `11`. The combined bits are `11011`, or 27. Numerically the last step is `6 × 4 + 3`.
+
+Increase the shift width when the next integer reaches a power of two. Taking the required remainder after each append keeps the intermediate value small.

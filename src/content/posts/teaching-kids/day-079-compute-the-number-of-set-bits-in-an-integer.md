@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-79-compute-the-number-of-set-bits-in-an-integer
+title: "Compute the Number of Set Bits in an Integer"
+description: "How can we count the ones in a binary number without examining all its zeroes?"
+date: 2021-02-06
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 79
+  titleZh: "整数二进制表示中1的数量"
+  seconds: 946
+  youtube: "DIBuAd6fbTQ"
+  bilibili: https://www.bilibili.com/video/BV1cU4y1x7G3/
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-set-bits-in-an-integer/
+  practice: https://leetcode.com/problems/number-of-1-bits/
+---
+
+How can we count the ones in a binary number without examining all its zeroes?
+
+For 20 the bits are `10100`. Applying `n & (n - 1)` clears the lowest one, giving `10000`. Repeat once to reach zero.
+
+The loop took two iterations, one per set bit. Compare that with shifting a nonnegative number right until its highest bit is gone.

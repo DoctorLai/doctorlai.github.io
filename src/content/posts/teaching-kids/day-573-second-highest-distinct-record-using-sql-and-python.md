@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-573-second-highest-distinct-record-using-sql-and-python
+title: "Second Highest Distinct Record using SQL and Python"
+description: "What does “second highest” mean if the top salary occurs twice?"
+date: 2023-03-02
+tags: [Teaching Kids Programming, SQL]
+lesson:
+  day: 573
+  titleZh: "SQL/Python找数据库中第二高的记录"
+  seconds: 712
+  youtube: "nBH1yvM3xwM"
+  bilibili: https://www.bilibili.com/video/BV1e8411c7Vn/
+  xigua: https://www.ixigua.com/7208607340424233530
+  helloacm: https://helloacm.com/teaching-kids-programming-second-highest-distinct-record-using-sql/
+  leetcode: https://leetcode.com/problems/second-highest-salary/
+---
+
+What does “second highest” mean if the top salary occurs twice?
+
+For `[90, 90, 75, 60]`, the second row after sorting still holds 90. The second distinct value is 75. In SQL remove duplicates before skipping the first row; in Python sort a set or track two distinct leaders.
+
+If every salary is equal, the result should indicate a missing value rather than repeat the maximum.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-77-depth-first-search-to-check-if-leaves-same-level-in-binary-tree
+title: "Depth First Search to Check If Leaves Same Level in Binary Tree"
+description: "The first leaf we meet gives every later leaf a depth to match."
+date: 2021-02-04
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 77
+  titleZh: "深度优先算法检查二叉树的叶子节点是否为同一层"
+  seconds: 1165
+  youtube: "XTQ-ZX4-BAQ"
+  bilibili: https://www.bilibili.com/video/BV19t4y1B7ea/
+  helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-check-if-leaves-are-same-level-in-binary-tree/
+  practice: https://leetcode.com/problems/minimum-depth-of-binary-tree/
+---
+
+The first leaf we meet gives every later leaf a depth to match.
+
+Start at depth zero and add one for each edge. A leaf at depth 2 sets the reference. Finding one at depth 3 is enough to stop the search.
+
+An absent child is not a leaf. Check a chain of three nodes: there is only one actual leaf, so all leaves have the same depth.

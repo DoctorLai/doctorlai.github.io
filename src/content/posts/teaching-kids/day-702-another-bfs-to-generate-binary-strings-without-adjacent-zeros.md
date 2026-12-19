@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-702-another-bfs-to-generate-binary-strings-without-adjacent-zeros
+title: "Another BFS to Generate Binary Strings Without Adjacent Zeros"
+description: "Do we need to carry a full string in every queue entry?"
+date: 2024-09-20
+tags: [Teaching Kids Programming, Stacks and queues]
+lesson:
+  day: 702
+  titleZh: "生成不带相邻零的二进制字符串: 另一种广度优先搜索算法BFS"
+  seconds: 631
+  youtube: "3fgbgRbarso"
+  bilibili: https://www.bilibili.com/video/BV14ZPbehEw2/
+  weibo: https://weibo.com/1858482220/PffvN7mTt
+  helloacm: https://helloacm.com/teaching-kids-programming-another-bfs-to-generate-binary-strings-without-adjacent-zeros/
+  leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+---
+
+Do we need to carry a full string in every queue entry?
+
+A binary prefix can be stored as an integer together with its length. Append a bit by doubling the value and adding that bit. After a nonempty prefix ending in zero, permit only a one.
+
+The length is essential: `01` and `1` have the same numeric value. Restore the leading zeroes when printing the completed strings.

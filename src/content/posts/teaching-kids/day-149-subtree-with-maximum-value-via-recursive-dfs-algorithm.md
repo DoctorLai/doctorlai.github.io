@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-149-subtree-with-maximum-value-via-recursive-dfs-algorithm
+title: "Subtree with Maximum Value via Recursive DFS Algorithm"
+description: "The sum returned to a parent is different from the best subtree sum seen so far."
+date: 2021-04-17
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 149
+  titleZh: "递归深度优先计算二叉树最大子树节点之和"
+  seconds: 776
+  youtube: "cCE_U2Wvb0k"
+  bilibili: https://www.bilibili.com/video/BV1Bo4y1f7Pk/
+  helloacm: https://helloacm.com/teaching-kids-programming-subtree-with-maximum-value-via-recursive-depth-first-search-algorithm/
+  practice: https://leetcode.com/problems/maximum-average-subtree/
+---
+
+The sum returned to a parent is different from the best subtree sum seen so far.
+
+For root -8 with children 5 and 2, the whole subtree totals -1. The subtree rooted at 5 is better, but the parent calculation still needs both child sums.
+
+Visit children first, compute the complete sum and update a separate maximum. Initialise it so an all-negative tree cannot accidentally choose an empty subtree.

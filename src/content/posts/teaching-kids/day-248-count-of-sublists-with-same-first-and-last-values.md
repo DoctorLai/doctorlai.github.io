@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-248-count-of-sublists-with-same-first-and-last-values
+title: "Count of Sublists with Same First and Last Values"
+description: "Each new occurrence can close several sublists with matching ends."
+date: 2021-07-25
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 248
+  titleZh: "首尾相同字列表数"
+  seconds: 533
+  youtube: "iSyUsykWmhU"
+  bilibili: https://www.bilibili.com/video/BV1pU4y1H73F/
+  helloacm: https://helloacm.com/teaching-kids-programming-count-of-sublists-with-same-first-and-last-values/
+  practice: https://leetcode.com/problems/number-of-good-pairs/
+---
+
+Each new occurrence can close several sublists with matching ends.
+
+In `[2, 1, 2]`, the last 2 can end a sublist starting at either 2, including itself. The first two positions each contributed one singleton, so the total is four.
+
+For a value occurring `k` times the contributions are `1 + 2 + … + k`. A frequency table accumulates them in one pass.

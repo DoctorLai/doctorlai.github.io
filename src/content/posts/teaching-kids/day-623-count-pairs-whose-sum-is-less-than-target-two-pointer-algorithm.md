@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-623-count-pairs-whose-sum-is-less-than-target-two-pointer-algorithm
+title: "Count Pairs Whose Sum is Less than Target (Two Pointer Algorithm)"
+description: "A sorted pair below the threshold tells us about many smaller pairs too."
+date: 2023-08-21
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 623
+  titleZh: "数数组中两数和小于目标值的数对(双指针算法)"
+  seconds: 722
+  youtube: "ZytX-tHhjFM"
+  bilibili: https://www.bilibili.com/video/BV1Gp4y1E7t7/
+  xigua: https://www.ixigua.com/7270475957357445687
+  helloacm: https://helloacm.com/teaching-kids-programming-count-pairs-whose-sum-is-less-than-target-two-pointer-algorithm/
+  leetcode: https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+---
+
+A sorted pair below the threshold tells us about many smaller pairs too.
+
+Sort `[-1, 1, 2, 3]` and use target 3. The two ends total 2, so -1 works with every other entry. Count three pairs at once and advance the left pointer.
+
+The remaining smallest pair totals exactly 3. The condition is strict, so those remaining pairs contribute nothing.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-281-longest-substring-with-2-distinct-characters-by-sliding-window
+title: "Longest Substring with 2 Distinct Characters by Sliding Window"
+description: "How far can a window grow if it may contain only two different letters?"
+date: 2021-09-09
+tags: [Teaching Kids Programming, Sliding window]
+lesson:
+  day: 281
+  titleZh: "通过滑动窗口算法求具有最多2个不同字符的最长子串"
+  seconds: 900
+  youtube: "0bz-j4PY1dk"
+  bilibili: https://www.bilibili.com/video/BV1Gf4y1P7fF/
+  helloacm: https://helloacm.com/teaching-kids-programming-longest-substring-with-2-distinct-characters-by-sliding-window-algorithm/
+  practice: https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/
+---
+
+How far can a window grow if it may contain only two different letters?
+
+In `abccb`, adding c to `ab` creates a third letter. Remove the a and continue growing. The suffix `bccb` has length four and uses only b and c.
+
+Count occurrences within the window. Removing one c does not remove c from the set of active letters until its count reaches zero.

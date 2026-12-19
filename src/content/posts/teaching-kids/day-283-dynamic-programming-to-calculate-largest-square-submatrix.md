@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-283-dynamic-programming-to-calculate-largest-square-submatrix
+title: "Dynamic Programming to Calculate Largest Square Submatrix"
+description: "A large all-one square needs support from three neighbouring squares."
+date: 2021-09-12
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 283
+  titleZh: "计算最大子正方矩阵的动态规划算法"
+  seconds: 1022
+  youtube: "DrQC6_Q3c64"
+  bilibili: https://www.bilibili.com/video/BV1vq4y1N7wz/
+  helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-calculate-largest-square-submatrix/
+  practice: https://leetcode.com/problems/maximal-square/
+---
+
+A large all-one square needs support from three neighbouring squares.
+
+If a cell is one, look above, left and diagonally above-left. Side lengths 3, 2 and 3 allow a square of side `1 + min(3, 2, 3) = 3` ending here.
+
+A zero resets the side length to zero. Remember to square the best side if the question asks for area.

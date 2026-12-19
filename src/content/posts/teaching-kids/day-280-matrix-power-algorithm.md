@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-280-matrix-power-algorithm
+title: "Matrix Power Algorithm"
+description: "A matrix power applies the same transformation repeatedly."
+date: 2021-09-09
+tags: [Teaching Kids Programming, Matrices]
+lesson:
+  day: 280
+  titleZh: "矩阵的N次方算法"
+  seconds: 994
+  youtube: "uPfNdd5Tnsc"
+  bilibili: https://www.bilibili.com/video/BV11Q4y1y737/
+  helloacm: https://helloacm.com/teaching-kids-programming-matrix-power-algorithm/
+  practice: https://leetcode.com/problems/fibonacci-number/
+---
+
+A matrix power applies the same transformation repeatedly.
+
+The matrix with rows `[1, 1]` and `[1, 0]` sends a column `(a, b)` to `(a + b, a)`. Starting at `(1, 0)`, three applications yield `(3, 2)`.
+
+Compute the fourth power by squaring the square. The identity matrix plays the role of 1 when the exponent is zero.

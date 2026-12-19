@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-471-breadth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree
+title: "Breadth First Search Algorithm to Find the Sum of Deepest Leaves in a Binary Tree"
+description: "Why does the last nonempty queue batch contain exactly the deepest leaves?"
+date: 2022-05-16
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 471
+  titleZh: "广度优先搜索算法在二叉树中找到最深叶子的总和"
+  seconds: 534
+  youtube: "ynhO5Y4MQfY"
+  bilibili: https://www.bilibili.com/video/BV1h54y1Z7Tw/
+  xigua: https://www.ixigua.com/7098448216135303716
+  helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree/
+  leetcode: https://leetcode.com/problems/deepest-leaves-sum/
+---
+
+Why does the last nonempty queue batch contain exactly the deepest leaves?
+
+Breadth-first search visits a complete level before the next one. If any node in the last batch had a child, there would be another batch. So every node there must be a leaf.
+
+Reset the sum at the start of each level. When the queue is empty, the last sum is the required answer.

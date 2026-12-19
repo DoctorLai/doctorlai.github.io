@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-365-multiple-strange-coin-flips-toss-top-down-dynamic-programming-algorithm-knapsack-variant
+title: "Multiple Strange Coin Flips/Toss Top Down Dynamic Programming Algorithm (Knapsack Variant)"
+description: "How likely are we to see exactly one head from two differently weighted coins?"
+date: 2021-12-19
+tags: [Teaching Kids Programming, Probability]
+lesson:
+  day: 365
+  titleZh: "背包变种-多个硬币正面概率-由上至下动态规划算法"
+  seconds: 1424
+  youtube: "BL6i6D44RrU"
+  bilibili: https://www.bilibili.com/video/BV19Y411W7Z3/
+  xigua: https://www.ixigua.com/7043524127134581278
+  helloacm: https://helloacm.com/teaching-kids-programming-multiple-strange-coin-flips-toss-top-down-dynamic-programming-algorithm-knapsack-variant/
+  leetcode: https://leetcode.com/problems/toss-strange-coins/
+---
+
+How likely are we to see exactly one head from two differently weighted coins?
+
+Let the head probabilities be 0.2 and 0.7. The successful orders contribute `0.2 × 0.3` and `0.8 × 0.7`. Their sum is 0.62.
+
+For a longer list, cache the probability by coin index and heads still needed. With no coins left, only a request for zero more heads succeeds.

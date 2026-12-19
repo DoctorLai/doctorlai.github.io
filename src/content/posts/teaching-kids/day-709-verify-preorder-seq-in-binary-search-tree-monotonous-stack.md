@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-709-verify-preorder-seq-in-binary-search-tree-monotonous-stack
+title: "Verify Preorder Seq in Binary Search Tree (Monotonous Stack)"
+description: "How can a stack expose an impossible preorder traversal without rebuilding the tree?"
+date: 2025-06-08
+tags: [Teaching Kids Programming, Stacks and queues]
+lesson:
+  day: 709
+  titleZh: "单调栈验证二叉搜索树BST先序遍历"
+  seconds: 1148
+  youtube: "IfY0idcvxmI"
+  bilibili: https://www.bilibili.com/video/BV1kL566sEku/
+  weibo: https://weibo.com/1858482220/QFyGqe5s1
+  facebook: https://www.facebook.com/reel/945908175096147
+  helloacm: https://helloacm.com/teaching-kids-programming-verify-preorder-sequence-in-binary-search-tree-monotonous-stack/
+  leetcode: https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/
+---
+
+How can a stack expose an impossible preorder traversal without rebuilding the tree?
+
+Read `5, 2, 1, 3, 6, 4`. When 3 arrives, pop 1 and 2. The walk has entered a right branch and cannot go below 2 again. Reading 6 pops 3 and 5, raising that lower bound to 5.
+
+The final 4 violates the new bound. Keep the last popped ancestor as the lower bound and reject any smaller value, assuming distinct keys.

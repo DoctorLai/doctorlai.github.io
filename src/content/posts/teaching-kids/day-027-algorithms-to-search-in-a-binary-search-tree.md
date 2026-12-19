@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree
+title: "Algorithms to Search in a Binary Search Tree"
+description: "In a binary search tree, one comparison can rule out an entire subtree."
+date: 2020-12-16
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 27
+  titleZh: "在二分搜索树里查找算法"
+  seconds: 822
+  youtube: "ZyL4iPAza-I"
+  bilibili: https://www.bilibili.com/video/BV1Xa4y1H7Bc/
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-search-in-binary-search-tree/
+  leetcode: https://leetcode.com/problems/search-in-a-binary-search-tree/
+---
+
+In a binary search tree, one comparison can rule out an entire subtree.
+
+Look for 6 below a root of 8. Go left to 3, then right to 6. The search never needs to examine the right child of 8 because every value there is larger.
+
+Write this once as a loop and once as a recursive call. Both follow the same path, which can be as long as the tree is tall.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-635-maximum-odd-binary-number
+title: "Maximum Odd Binary Number"
+description: "A binary number is odd precisely when its last bit is one."
+date: 2023-10-06
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 635
+  titleZh: "最大奇数二进制"
+  seconds: 487
+  youtube: "MNlhxQXuU4g"
+  bilibili: https://www.bilibili.com/video/BV1Au4y1s7ms/
+  xigua: https://www.ixigua.com/7288324528063808037
+  helloacm: https://helloacm.com/teaching-kids-programming-maximum-odd-binary-number/
+  leetcode: https://leetcode.com/problems/maximum-odd-binary-number/
+---
+
+A binary number is odd precisely when its last bit is one.
+
+For the digits of `0101`, reserve a 1 for the final place. Move the other 1 as far left as possible and put the zeroes between them. The greatest odd arrangement is `1001`.
+
+With just one 1 the earlier positions must all be zero. Preserving every bit may require leading zeroes.

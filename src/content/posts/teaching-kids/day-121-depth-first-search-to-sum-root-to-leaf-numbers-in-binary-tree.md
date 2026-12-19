@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-121-depth-first-search-to-sum-root-to-leaf-numbers-in-binary-tree
+title: "Depth First Search to Sum Root to Leaf Numbers in Binary Tree"
+description: "A depth-first traversal can build a number without assembling a string."
+date: 2021-03-20
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 121
+  titleZh: "深度优先算法求根节点到叶子数字之和"
+  seconds: 605
+  youtube: "ftAEQLoI0W0"
+  bilibili: https://www.bilibili.com/video/BV15A411N78u/
+  helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-sum-the-root-to-leaf-numbers-in-binary-tree/
+  leetcode: https://leetcode.com/problems/sum-root-to-leaf-numbers/
+---
+
+A depth-first traversal can build a number without assembling a string.
+
+Carry the prefix down each edge. A 2 followed by 0 and 6 produces `2`, then `20`, then `206`. Return the number at a leaf and add the totals returned by the two branches.
+
+If the root also has a leaf 3 on the right, the other number is 23. The shared 2 belongs in both numbers.

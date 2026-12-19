@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-470-recursive-depth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree
+title: "Recursive Depth First Search Algorithm to Find the Sum of Deepest Leaves in a Binary Tree"
+description: "A depth-first traversal may discover a deeper leaf after adding several shallower ones."
+date: 2022-05-15
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 470
+  titleZh: "递归深度优先搜索算法在二叉树中找到最深叶子的总和"
+  seconds: 490
+  youtube: "CbZT7MLpeJk"
+  bilibili: https://www.bilibili.com/video/BV1zS4y1B7a1/
+  xigua: https://www.ixigua.com/7098313963322114568
+  helloacm: https://helloacm.com/teaching-kids-programming-recursive-depth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree/
+  leetcode: https://leetcode.com/problems/deepest-leaves-sum/
+---
+
+A depth-first traversal may discover a deeper leaf after adding several shallower ones.
+
+Keep the deepest level seen and its running leaf sum. A deeper leaf replaces both records; a leaf at the same depth adds to the sum. Ignore shallower leaves.
+
+Try a left leaf worth 9 and two deeper right-hand leaves worth 2 and 3. The final result is 5, not 14.

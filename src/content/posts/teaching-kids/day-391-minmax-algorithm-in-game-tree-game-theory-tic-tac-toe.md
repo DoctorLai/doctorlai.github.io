@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-391-minmax-algorithm-in-game-tree-game-theory-tic-tac-toe
+title: "MinMax Algorithm in Game Tree (Game Theory, Tic Tac Toe)"
+description: "A good move must survive the other player's best reply."
+date: 2022-01-23
+tags: [Teaching Kids Programming, Game theory]
+lesson:
+  day: 391
+  titleZh: "博弈游戏论: Minmax 搜索算法 (井字格游戏 Tic Tac Toe)"
+  seconds: 1797
+  youtube: "snkmss0BKA8"
+  bilibili: https://www.bilibili.com/video/BV1Rm4y1Z7tj/
+  xigua: https://www.ixigua.com/7056463982806172196
+  helloacm: https://helloacm.com/teaching-kids-programming-minmax-algorithm-in-game-tree-game-theory-tic-tac-toe/
+  practice: https://leetcode.com/problems/predict-the-winner/
+---
+
+A good move must survive the other player's best reply.
+
+Imagine a choice between two branches. The opponent can leave us scores 7 or 1 on the first and 4 or 3 on the second. Assuming the opponent minimises our score, the guaranteed results are 1 and 3.
+
+Minimax chooses the second branch. The tempting 7 was never ours to select.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-333-introduction-to-prims-minimum-spanning-tree-graph-algorithm
+title: "Introduction to Prim's Minimum Spanning Tree (Graph Algorithm)"
+description: "Prim's algorithm grows one connected tree from a starting vertex."
+date: 2021-11-15
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 333
+  titleZh: "Prim's 最小生成树介绍(图算法)"
+  seconds: 1544
+  youtube: "RubrG-h6Hqw"
+  bilibili: https://www.bilibili.com/video/BV1hq4y1u7fb/
+  xigua: https://www.ixigua.com/7030906742120645151
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-prims-minimum-spanning-tree-graph-algorithm/
+  practice: https://leetcode.com/problems/min-cost-to-connect-all-points/
+---
+
+Prim's algorithm grows one connected tree from a starting vertex.
+
+From A, suppose the edges to B and C cost 4 and 7. Take B for 4. If B reaches C for 1, the best way to add C has now changed.
+
+Keep crossing edges in a min-heap and discard a candidate whose far endpoint has already joined the tree. The priority is the edge cost, not the full distance from A.

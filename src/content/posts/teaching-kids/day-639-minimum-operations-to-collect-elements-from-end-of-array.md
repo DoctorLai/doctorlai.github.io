@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-639-minimum-operations-to-collect-elements-from-end-of-array
+title: "Minimum Operations to Collect Elements from End of Array"
+description: "What is the shortest suffix containing every required number?"
+date: 2023-10-20
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 639
+  titleZh: "从数组尾部收集元素的最少操作"
+  seconds: 773
+  youtube: "iioPYKAnQGQ"
+  bilibili: https://www.bilibili.com/video/BV11C4y1n79Z/
+  xigua: https://www.ixigua.com/7295372870237192745
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-collect-elements/
+  leetcode: https://leetcode.com/problems/minimum-operations-to-collect-elements/
+---
+
+What is the shortest suffix containing every required number?
+
+For `[3, 1, 5, 4, 2]` and required values 1 through 2, start at the right. The 2 helps, 4 and 5 do not, and 1 completes the set after four removals.
+
+Unwanted values still cost a removal. Duplicate useful values should not increase the number of distinct requirements met.

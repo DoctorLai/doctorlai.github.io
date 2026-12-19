@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-478-break-a-string-into-words-word-break-via-breadth-first-search-algorithm
+title: "Break a String into Words (Word Break) via Breadth First Search Algorithm"
+description: "Imagine a word boundary as a vertex numbered by its position in the text."
+date: 2022-05-30
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 478
+  titleZh: "广度优先搜索算法将字符串分解为单词"
+  seconds: 905
+  youtube: "BVS1XPdXht0"
+  bilibili: https://www.bilibili.com/video/BV1qF41157Xw/
+  xigua: https://www.ixigua.com/7103650062852424206
+  helloacm: https://helloacm.com/teaching-kids-programming-break-a-string-into-words-word-break-via-breadth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/word-break/
+---
+
+Imagine a word boundary as a vertex numbered by its position in the text.
+
+For `catsand` with words `cat`, `cats`, `sand` and `and`, position 0 reaches both 3 and 4. Each of those can reach the final boundary 7.
+
+A breadth-first walk marks each boundary once. If we also record levels, the first visit to the end uses the fewest dictionary words.

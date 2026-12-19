@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-605-algorithms-to-count-total-number-of-colored-cells-math-recursion-dynamic-programming
+title: "Algorithms to Count Total Number of Colored Cells (Math/Recursion/Dynamic Programming)"
+description: "How quickly does a diamond of coloured grid cells grow?"
+date: 2023-06-19
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 605
+  titleZh: "计算有色细胞总数的算法(数学/递归/动态规划)"
+  seconds: 833
+  youtube: "Ug-b3X90smQ"
+  bilibili: https://www.bilibili.com/video/BV14X4y1q7KK/
+  xigua: https://www.ixigua.com/7248753145504137765
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-total-number-of-colored-cells-math-recursion-dynamic-programming/
+  leetcode: https://leetcode.com/problems/count-total-number-of-colored-cells/
+---
+
+How quickly does a diamond of coloured grid cells grow?
+
+Start with one cell. The next minute adds its four edge neighbours, and the minute after that adds eight more. The first three totals are 1, 5 and 13.
+
+At minute `n`, the new ring contributes `4(n - 1)` cells. Summing the rings gives `1 + 2n(n - 1)`, which can be checked with a small drawing.

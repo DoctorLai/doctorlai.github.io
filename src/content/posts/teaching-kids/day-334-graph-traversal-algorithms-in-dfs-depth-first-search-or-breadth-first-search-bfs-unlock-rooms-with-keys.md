@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-334-graph-traversal-algorithms-in-dfs-depth-first-search-or-breadth-first-search-bfs-unlock-rooms-with-keys
+title: "Graph Traversal Algorithms in DFS (Depth First Search) or Breadth First Search BFS (Unlock Rooms with Keys)"
+description: "A key can make a previously locked room reachable."
+date: 2021-11-17
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 334
+  titleZh: "图的深度优先和广度优先算法(用钥匙访问所有房间) #图论"
+  seconds: 1144
+  youtube: "JP808Vdo7uQ"
+  bilibili: https://www.bilibili.com/video/BV1DM4y1A7Zi/
+  xigua: https://www.ixigua.com/7031665403902296584
+  helloacm: https://helloacm.com/teaching-kids-programming-dfs-and-bfs-algorithm-in-a-graph-unlock-rooms-with-keys/
+  practice: https://leetcode.com/problems/keys-and-rooms/
+---
+
+A key can make a previously locked room reachable.
+
+Start with room 0 containing a key to 2. Room 2 contains a key to 1, and room 1 points back to 0. The third key adds nothing because room 0 has already been visited.
+
+Use a queue for breadth-first exploration or a stack for depth-first exploration. Either way, an unvisited room at the end is unreachable.

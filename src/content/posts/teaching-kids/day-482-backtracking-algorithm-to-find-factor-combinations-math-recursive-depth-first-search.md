@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-482-backtracking-algorithm-to-find-factor-combinations-math-recursive-depth-first-search
+title: "Backtracking Algorithm to Find Factor Combinations (Math, Recursive Depth First Search)"
+description: "How can we list the factor combinations of 12 without counting rearrangements?"
+date: 2022-06-06
+tags: [Teaching Kids Programming, Backtracking]
+lesson:
+  day: 482
+  titleZh: "寻找因子组合的回溯算法(数学,递归深度优先搜索)"
+  seconds: 883
+  youtube: "eze2JlcIF5w"
+  bilibili: https://www.bilibili.com/video/BV1vY4y137Zz/
+  xigua: https://www.ixigua.com/7106305620319404551
+  helloacm: https://helloacm.com/teaching-kids-programming-backtracking-algorithm-to-find-factor-combinations-math-recursive-depth-first-search/
+  leetcode: https://leetcode.com/problems/factor-combinations/
+---
+
+How can we list the factor combinations of 12 without counting rearrangements?
+
+Choose 2 first and leave 6. We can stop with `[2, 6]` or split 6 into `[2, 3]` to get `[2, 2, 3]`. Starting instead with 3 gives `[3, 4]`.
+
+Require each new factor to be at least the previous one. The factor 1 must stay out or the recursion would never shrink.

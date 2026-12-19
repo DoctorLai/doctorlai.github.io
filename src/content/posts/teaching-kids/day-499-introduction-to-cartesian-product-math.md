@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-499-introduction-to-cartesian-product-math
+title: "Introduction to Cartesian Product (Math)"
+description: "A Cartesian product contains one entry for each possible pairing."
+date: 2022-07-16
+tags: [Teaching Kids Programming, Combinatorics]
+lesson:
+  day: 499
+  titleZh: "笛卡尔积(product函数)简介"
+  seconds: 605
+  youtube: "P4ZiHdG4Zks"
+  bilibili: https://www.bilibili.com/video/BV1HB4y187Kc/
+  xigua: https://www.ixigua.com/7121457726105846279
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-cartesian-product-math/
+  practice: https://leetcode.com/problems/students-and-examinations/
+---
+
+A Cartesian product contains one entry for each possible pairing.
+
+If a class has three students and the timetable has two subjects, there are six student-subject pairs. Even a student who has never sat an exam still belongs to two pairs.
+
+Write the pairs with nested loops. An empty subject list makes the product empty, unlike a union, which would still contain all three students.

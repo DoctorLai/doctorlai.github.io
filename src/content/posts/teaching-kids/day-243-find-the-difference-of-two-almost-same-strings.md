@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-243-find-the-difference-of-two-almost-same-strings
+title: "Find the Difference of Two Almost Same Strings"
+description: "How can we find an extra letter when the original letters have been shuffled?"
+date: 2021-07-20
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 243
+  titleZh: "找出两个几乎相同的字符串的差异"
+  seconds: 1086
+  youtube: "eWPGSVaBUbk"
+  bilibili: https://www.bilibili.com/video/BV1ZM4y1K7Bc/
+  helloacm: https://helloacm.com/teaching-kids-programming-find-the-difference-of-two-almost-same-strings/
+  leetcode: https://leetcode.com/problems/find-the-difference/
+---
+
+How can we find an extra letter when the original letters have been shuffled?
+
+Compare `abb` with `baba`. A set sees the same two letters in both strings, but a count reveals one extra a. Subtract the original frequencies from the new ones to find it.
+
+If exactly one character was added, combining all character codes with XOR cancels the matched copies as well.

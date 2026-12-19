@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-646-introduction-to-twos-complement-storing-negative-numbers
+title: "Introduction to Two's Complement (Storing Negative Numbers)"
+description: "How can the same eight bits mean either 251 or -5?"
+date: 2023-11-10
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 646
+  titleZh: "计算机中二进制补码简介(存储负整数)"
+  seconds: 2223
+  youtube: "6l6FnB_55-k"
+  bilibili: https://www.bilibili.com/video/BV1Ec411z71X/
+  xigua: https://www.ixigua.com/7305929966213038630
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-twos-complement-storing-negative-numbers/
+  practice: https://leetcode.com/problems/convert-a-number-to-hexadecimal/
+---
+
+How can the same eight bits mean either 251 or -5?
+
+Write positive 5 as `00000101`, invert all eight bits and add one. The result `11111011` represents -5 in eight-bit two's complement. Read without a sign, the same pattern is 251.
+
+Adding the patterns for 5 and -5 produces a carry beyond eight bits and eight zeroes. The fixed width is essential.

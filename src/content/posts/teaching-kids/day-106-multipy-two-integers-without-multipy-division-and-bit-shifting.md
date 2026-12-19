@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-106-multipy-two-integers-without-multipy-division-and-bit-shifting
+title: "Multipy Two Integers Without Multipy - Division & Bit Shifting"
+description: "Can we multiply using addition and subtraction alone?"
+date: 2021-03-05
+tags: [Teaching Kids Programming, Recursion]
+lesson:
+  day: 106
+  titleZh: "不用乘号除号和比特移位来计算两整数乘法"
+  seconds: 852
+  youtube: "Tw05IDsebr0"
+  bilibili: https://www.bilibili.com/video/BV1My4y1a7yA/
+  helloacm: https://helloacm.com/teaching-kids-programming-multipy-two-integers-without-multiplication-division-and-bit-shifting/
+  practice: https://leetcode.com/problems/divide-two-integers/
+---
+
+Can we multiply using addition and subtraction alone?
+
+Think of `7 × 13` as thirteen groups of seven. Double both the group count and the accumulated value by addition: one group gives 7, two give 14, four give 28 and eight give 56.
+
+Take eight, four and one groups to reach thirteen. Handle the sign separately and check what happens when either input is zero.

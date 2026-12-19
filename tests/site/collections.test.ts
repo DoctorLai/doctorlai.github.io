@@ -1,3 +1,4 @@
+import type { CollectionEntry } from 'astro:content';
 import { load } from 'cheerio';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { itemsPerPage } from '../../src/data/site';
@@ -8,10 +9,12 @@ import { assertBuilt, markdownEntries, page, read, resolve, SITE } from './dist'
 beforeAll(assertBuilt);
 
 interface Post {
+  slug?: string;
   title: string;
   date: string;
   tags?: string[];
   draft?: boolean;
+  lesson?: CollectionEntry<'posts'>['data']['lesson'];
 }
 
 interface Image {
@@ -37,8 +40,14 @@ function listingPaths(first: string): string[] {
   return [...paths];
 }
 
+// Parse a paginated listing once, not once per lesson linking back to it.
+const listings = new Map<string, { title: string; href: string }[]>();
+
 function listingLinks(first: string, selector: string, titleSelector?: string) {
-  return listingPaths(first).flatMap((path) => {
+  const key = JSON.stringify([first, selector, titleSelector]);
+  const cached = listings.get(key);
+  if (cached) return cached;
+  const links = listingPaths(first).flatMap((path) => {
     const $ = page(path);
     return $(selector)
       .map((_, link) => ({
@@ -47,6 +56,8 @@ function listingLinks(first: string, selector: string, titleSelector?: string) {
       }))
       .get();
   });
+  listings.set(key, links);
+  return links;
 }
 
 function listedPosts(path: string): string[] {
@@ -64,7 +75,12 @@ function linkedPage(listPath: string, linkSelector: string, title: string, title
 }
 
 /** The RSS feed, parsed as XML so titles with `&` or `<` compare correctly. */
-const feed = () => load(read('/rss.xml'), { xml: true });
+const feed = load(read('/rss.xml'), { xml: true });
+const feedTitles = new Set(
+  feed('item > title')
+    .map((_, item) => feed(item).text())
+    .get(),
+);
 
 describe('listing pagination', () => {
   const published = posts.filter((post) => !post.draft);
@@ -123,18 +139,12 @@ describe('posts', () => {
   });
 
   it.each(published)('includes "$title" in the RSS feed', ({ title }) => {
-    const $ = feed();
-    expect(
-      $('item > title')
-        .map((_, item) => $(item).text())
-        .get(),
-    ).toContain(title);
+    expect(feedTitles).toContain(title);
   });
 
   it('only links the RSS feed to pages GitHub Pages serves directly', () => {
-    const $ = feed();
-    const urls = $('channel > link, item > link, item > guid')
-      .map((_, element) => $(element).text().trim())
+    const urls = feed('channel > link, item > link, item > guid')
+      .map((_, element) => feed(element).text().trim())
       .get();
     expect(urls.length).toBeGreaterThan(published.length);
     for (const url of urls) {
@@ -155,6 +165,43 @@ describe('posts', () => {
     const listed = listedPosts('/posts/');
     for (const draft of posts.filter((post) => post.draft)) expect(listed).not.toContain(draft.title);
   });
+});
+
+describe('/teaching-kids', () => {
+  const $ = page('/teaching-kids');
+  const rows = $('.lessons > li');
+  const lessons = posts
+    .flatMap(({ lesson, slug, title, draft }) => (lesson && !draft ? [{ ...lesson, slug, title }] : []))
+    .sort((a, b) => b.day - a.day);
+
+  it('lists each published lesson once, newest day first, without loading any players', () => {
+    expect($('iframe')).toHaveLength(0);
+    expect(rows.map((_, row) => $(row).attr('id')).get()).toEqual(lessons.map(({ day }) => `day-${day}`));
+    expect(new Set(lessons.map(({ youtube }) => youtube)).size).toBe(lessons.length);
+  });
+
+  it.each(lessons.map((lesson, index) => ({ ...lesson, index })))(
+    'links day $day to its bilingual post, embedded video, mirrors and resources',
+    ({ index, day, title, titleZh, slug, seconds, youtube, ...urls }) => {
+      const row = rows.eq(index);
+      const href = row.find('h2 a').attr('href')!;
+      expect(href).toBe(`/posts/${slug}`);
+      expect(href).toMatch(new RegExp(`^/posts/teaching-kids-day-${day}-[a-z0-9-]+$`));
+      expect(row.find('h2').text()).toContain(title);
+      expect(row.find('[lang="zh-CN"]').text()).toBe(titleZh);
+      const [minutes, remainder] = row.find('time[datetime^="PT"]').text().split(':').map(Number);
+      expect(minutes * 60 + remainder).toBe(seconds);
+
+      const post = page(href);
+      expect(post('article [lang="zh-CN"]').text().trim()).toBe(titleZh);
+      expect(post('article iframe').attr('src')).toBe(`https://www.youtube-nocookie.com/embed/${youtube}`);
+      expect(post(`article a[href="/teaching-kids#day-${day}"]`)).toHaveLength(1);
+      for (const url of [`https://www.youtube.com/watch?v=${youtube}`, ...Object.values(urls)]) {
+        expect(row.find(`a[href="${url}"]`)).toHaveLength(1);
+        expect(post(`article footer a[href="${url}"]`)).toHaveLength(1);
+      }
+    },
+  );
 });
 
 describe('images', () => {

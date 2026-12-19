@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-574-passing-item-from-one-end-to-another-who-has-it-after-n-seconds-math-simulation
+title: "Passing Item From One End to Another (Who Has It After N Seconds: Math/Simulation)"
+description: "Passing an object down a line and back creates a repeating pattern."
+date: 2023-03-05
+tags: [Teaching Kids Programming, Simulation]
+lesson:
+  day: 574
+  titleZh: "将物品从一端传递到另一端(N秒后在谁手上: 数学+仿真算法)"
+  seconds: 832
+  youtube: "bYcSjQvpK_c"
+  bilibili: https://www.bilibili.com/video/BV1E54y1K7xb/
+  xigua: https://www.ixigua.com/7210141542609224252
+  helloacm: https://helloacm.com/teaching-kids-programming-passing-item-from-one-end-to-another-who-has-it-after-n-seconds/
+  leetcode: https://leetcode.com/problems/pass-the-pillow/
+---
+
+Passing an object down a line and back creates a repeating pattern.
+
+For four people, the holders at times zero through six are `1, 2, 3, 4, 3, 2, 1`. Each round trip takes six seconds because neither endpoint needs a pause.
+
+Reduce a large time modulo `2(n - 1)`. In the second half of the period, count backwards from the far end.

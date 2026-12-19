@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-156-hour-and-minute-angle-on-a-clock
+title: "Hour and Minute Angle on a Clock"
+description: "The hour hand keeps moving between the numbered marks."
+date: 2021-04-24
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 156
+  titleZh: "时针和分针的角度计算"
+  seconds: 942
+  youtube: "msqlE-UDYt0"
+  bilibili: https://www.bilibili.com/video/BV1fh411U7VA/
+  helloacm: https://helloacm.com/teaching-kids-programming-hour-and-minute-angle-on-a-clock/
+  practice: https://leetcode.com/problems/angle-between-hands-of-a-clock/
+---
+
+The hour hand keeps moving between the numbered marks.
+
+At 3:30 the minute hand is at 180 degrees. The hour hand has moved halfway from 3 to 4, reaching 105 degrees. Their separation is 75 degrees, not 90.
+
+Compute the absolute difference, then compare it with the rest of the circle. Try 11:05 to see why the shorter arc matters.

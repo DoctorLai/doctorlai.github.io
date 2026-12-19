@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-229-flip-to-zeros
+title: "Flip to Zeros"
+description: "If one move flips an entire suffix, which position should we fix first?"
+date: 2021-07-06
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 229
+  titleZh: "翻转数字转换为零"
+  seconds: 812
+  youtube: "-zbssA-RggQ"
+  bilibili: https://www.bilibili.com/video/BV14X4y1w7Ku/
+  helloacm: https://helloacm.com/teaching-kids-programming-flip-to-zeros/
+  practice: https://leetcode.com/problems/minimum-suffix-flips/
+---
+
+If one move flips an entire suffix, which position should we fix first?
+
+Read `101` from the left. Flip from the first bit to get `010`, then from the second to get `001`, then from the last to get `000`.
+
+Once earlier positions are fixed, a wrong current bit forces a flip here. Track the parity of past flips instead of rewriting every suffix.

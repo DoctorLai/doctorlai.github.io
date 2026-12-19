@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-430-compute-the-number-of-consecutive-ones-less-than-k-using-top-down-dynamic-programming-algorithm-recursion-plus-memoziation
+title: "Compute the Number of Consecutive Ones Less than K using Top Down Dynamic Programming Algorithm (Recursion + Memoziation)"
+description: "Counting possible win records requires remembering only the current streak."
+date: 2022-03-25
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 430
+  titleZh: "自顶向下动态规划算法(递归+记忆)计算小于或等于K次连续的数量"
+  seconds: 778
+  youtube: "RGzQ3ijM-BM"
+  bilibili: https://www.bilibili.com/video/BV1Xu411q7oN/
+  xigua: https://www.ixigua.com/7079333909418377765
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-consecutive-ones-less-than-k-using-top-down-dynamic-programming-algorithm-recursion-memoziation/
+  practice: https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/
+---
+
+Counting possible win records requires remembering only the current streak.
+
+For three games with at most one consecutive win, the valid records are `LLL`, `LLW`, `LWL`, `WLL` and `WLW`. A loss resets the streak; a win extends it only if the limit allows.
+
+Cache by games remaining and streak length. With no games left, a legal prefix has exactly one completion.

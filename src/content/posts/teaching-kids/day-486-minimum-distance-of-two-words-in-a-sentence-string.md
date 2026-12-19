@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-486-minimum-distance-of-two-words-in-a-sentence-string
+title: "Minimum Distance of Two Words in a Sentence/String"
+description: "The most recent occurrence of the other word is the only one that can give the closest match so far."
+date: 2022-06-13
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 486
+  titleZh: "一个句子中两个单词的最小距离"
+  seconds: 622
+  youtube: "sBTCt-TYK4A"
+  bilibili: https://www.bilibili.com/video/BV1Dr4y137xk/
+  xigua: https://www.ixigua.com/7109220412810068516
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-distance-of-two-words-in-a-sentence-string/
+  practice: https://leetcode.com/problems/shortest-word-distance/
+---
+
+The most recent occurrence of the other word is the only one that can give the closest match so far.
+
+In `red green blue red`, the first red and blue have one word between them. The final red sits next to blue, improving the distance to zero.
+
+Keep two last-seen indices. Subtract one from their absolute difference when measuring intervening words rather than steps between positions.

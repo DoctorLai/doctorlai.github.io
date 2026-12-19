@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-25-enhanced-valid-parenthese-string-algorithm-using-a-stack
+title: "Enhanced Valid Parenthese String Algorithm using a Stack"
+description: "Can a stack tell us which closing bracket we expect next?"
+date: 2020-12-14
+tags: [Teaching Kids Programming, Stacks and queues]
+lesson:
+  day: 25
+  titleZh: "改进版的有效括号算法(堆栈)"
+  seconds: 813
+  youtube: "PmEvxk9vlLY"
+  bilibili: https://www.bilibili.com/video/BV1KK411G7Dg/
+  helloacm: https://helloacm.com/teaching-kids-programming-enhanced-valid-parenthese-string-algorithm-using-a-stack/
+  practice: https://leetcode.com/problems/valid-parentheses/
+---
+
+Can a stack tell us which closing bracket we expect next?
+
+On seeing `{` push `}`, and on seeing `[` push `]`. For `{[]}` the next two characters pop exactly those two predictions, in reverse order. For `{[}]` the third character contradicts the top prediction.
+
+A separate count for each kind of bracket would approve both strings. Draw the stack to see what the counts forgot.

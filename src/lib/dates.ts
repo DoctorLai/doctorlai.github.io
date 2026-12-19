@@ -56,6 +56,11 @@ export function formatDate(date: Date): string {
   return longDate.format(date);
 }
 
+/** Video running time in minutes and seconds. */
+export function formatDuration(seconds: number): string {
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+}
+
 /** `2026-12-10T00:00:00Z` -> `2026-12-10`, for `<time datetime>` attributes. */
 export function toIsoDate(date: Date): string {
   return date.toISOString().slice(0, 10);

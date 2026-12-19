@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-107-dynamic-programming-to-compute-least-number-of-perfect-squares
+title: "Dynamic Programming to Compute Least Number of Perfect Squares"
+description: "Which square should be the last term in a shortest sum of squares?"
+date: 2021-03-06
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 107
+  titleZh: "动态规划算法来求最少完美数之和"
+  seconds: 1110
+  youtube: "vBuk_tfxJG0"
+  bilibili: https://www.bilibili.com/video/BV1eV411Y7ev/
+  helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-least-number-of-perfect-squares/
+  leetcode: https://leetcode.com/problems/perfect-squares/
+---
+
+Which square should be the last term in a shortest sum of squares?
+
+For 12, taking 9 first leaves three ones. Taking 4 three times does better. For each total, try every square that fits and add one to the best answer for the remainder.
+
+Starting with zero terms for total zero makes perfect squares cost one. Fill through 13 and compare the answers for two neighbouring totals.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-81-compute-the-hamming-distance-of-two-integers-math
+title: "Compute the Hamming Distance of Two Integers (Math)"
+description: "Each differing bit contributes exactly one to the Hamming distance."
+date: 2021-02-08
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 81
+  titleZh: "计算两整数的汉明距离的算法"
+  seconds: 715
+  youtube: "CxXWO-vUroU"
+  bilibili: https://www.bilibili.com/video/BV1Dr4y1P7w7/
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-hamming-distance-of-two-integers/
+  leetcode: https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+---
+
+Each differing bit contributes exactly one to the Hamming distance.
+
+Write 9 as `1001` and 5 as `0101`. XOR gives `1100`, marking just the positions where the inputs disagree. Counting the two ones gives the minimum number of bit flips.
+
+Try the same calculation with a number and itself. Why is ordinary subtraction a poor way to measure this distance?

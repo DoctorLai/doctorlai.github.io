@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-458-index-into-an-infinite-string-find-substring
+title: "Index Into an Infinite String (Find Substring)"
+description: "An infinite repeated word needs only a finite index calculation."
+date: 2022-04-27
+tags: [Teaching Kids Programming, Strings]
+lesson:
+  day: 458
+  titleZh: "无限长度字符串找子串算法"
+  seconds: 566
+  youtube: "26vXk8wuE_A"
+  bilibili: https://www.bilibili.com/video/BV1xF411u78j/
+  xigua: https://www.ixigua.com/7091395350694625805
+  helloacm: https://helloacm.com/teaching-kids-programming-index-into-an-infinite-string-find-substring/
+  practice: https://leetcode.com/problems/repeated-string-match/
+---
+
+An infinite repeated word needs only a finite index calculation.
+
+Take `abcabc…` and request positions 4 through 8, excluding 9. The remainders modulo 3 are 1, 2, 0, 1 and 2, giving `bcabc`.
+
+Even if the starting position is a billion, the work depends on the requested length. There is no reason to construct all the earlier repetitions.

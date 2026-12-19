@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-47-reverse-a-linked-list-using-recursion-and-iterative-algorithms
+title: "Reverse a Linked List using Recursion and Iterative Algorithms"
+description: "The easiest link to lose when reversing a list is the one we still need to follow."
+date: 2021-01-05
+tags: [Teaching Kids Programming, Linked lists]
+lesson:
+  day: 47
+  titleZh: "通过递归和迭代来对单向链表进行逆序算法"
+  seconds: 1324
+  youtube: "oqznPZgiP48"
+  bilibili: https://www.bilibili.com/video/BV13r4y1T7yY/
+  helloacm: https://helloacm.com/teaching-kids-programming-reverse-a-linked-list-using-recursion-and-iterative-algorithms/
+  practice: https://leetcode.com/problems/reverse-linked-list/
+---
+
+The easiest link to lose when reversing a list is the one we still need to follow.
+
+On `A → B → C`, save B before pointing A backwards. Advance the previous and current pointers, then repeat until C becomes the new head.
+
+The recursive version reverses the suffix first. On return, point the old successor back to the current node and clear the current node's old link to avoid a cycle.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-595-compute-the-probability-matrix-math-of-walking-in-a-grid-unique-paths
+title: "Compute the Probability Matrix (Math) of Walking in a Grid (Unique Paths)"
+description: "Counting routes and measuring the probability of visiting a square are different questions."
+date: 2023-05-21
+tags: [Teaching Kids Programming, Probability]
+lesson:
+  day: 595
+  titleZh: "计算在网格中行走的(数学)概率矩阵(唯一路径)"
+  seconds: 626
+  youtube: "oIuHw-h8gDU"
+  bilibili: https://www.bilibili.com/video/BV1Eh411c7d1/
+  xigua: https://www.ixigua.com/7237141229954630182
+  helloacm: https://helloacm.com/teaching-kids-programming-probability-matrix-of-walking-in-a-grid-unique-paths/
+  leetcode: https://leetcode.com/problems/unique-paths/
+---
+
+Counting routes and measuring the probability of visiting a square are different questions.
+
+In a three-by-three grid, move right or down with equal probability when both are available. The centre can be reached by right-down or down-right, each with probability one quarter.
+
+At an edge only one move remains, so pass on all the arriving probability. The bottom-right square must receive total probability one.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-575-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree
+title: "Converting Breadth First Search Algorithm to Iterative Preorder Order (Depth First Search) for a Binary Tree"
+description: "Can one small change turn a breadth-first worklist into a preorder traversal?"
+date: 2023-03-11
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 575
+  titleZh: "将广度优先搜索算法转换为二叉树的迭代式的先序遍历(深度优先搜索)"
+  seconds: 628
+  youtube: "TXMBk6TdHz4"
+  bilibili: https://www.bilibili.com/video/BV1Z24y147zr/
+  xigua: https://www.ixigua.com/7210540619192599080
+  helloacm: https://helloacm.com/teaching-kids-programming-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree/
+  leetcode: https://leetcode.com/problems/binary-tree-preorder-traversal/
+---
+
+Can one small change turn a breadth-first worklist into a preorder traversal?
+
+A queue removes the oldest pending node, so it finishes the current level first. A stack removes the newest one, letting the traversal descend immediately.
+
+For preorder, push the right child before the left. On a root A with left child B, right child C and B's child D, the order becomes A, B, D, C.

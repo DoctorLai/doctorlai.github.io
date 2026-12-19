@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-601-breadth-first-search-algorithm-to-compute-the-maximum-number-of-connected-components-in-a-directed-graph-detonate-the-maximum-bombs
+title: "Breadth First Search Algorithm to Compute the Maximum Number of Connected Components in a Directed Graph (Detonate the Maximum Bombs)"
+description: "How many vertices can one starting point reach if connections have a direction?"
+date: 2023-06-05
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 601
+  titleZh: "有向图中连通分量的最大数量(引爆最多炸弹)-广度优先搜索算法"
+  seconds: 630
+  youtube: "thmX4n7HoH0"
+  bilibili: https://www.bilibili.com/video/BV1Aj411X7VJ/
+  xigua: https://www.ixigua.com/7243501645277954575
+  helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-compute-the-maximum-number-of-connected-components-in-a-directed-graph-detonate-the-maximum-bombs/
+  leetcode: https://leetcode.com/problems/detonate-the-maximum-bombs/
+---
+
+How many vertices can one starting point reach if connections have a direction?
+
+Consider the arrows `A → B`, `A → C`, `B → D` and `C → D`. A queue starting at A reaches B and C together. Both lead to D, but marking on insertion counts D just once.
+
+Repeat from each vertex and compare the totals. This measures the largest reachable set, not the number of separate components.

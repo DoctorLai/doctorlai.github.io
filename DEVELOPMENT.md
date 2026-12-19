@@ -19,6 +19,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/projects`                                                     | `src/content/projects.yaml`                              |
 | `/certifications`                                               | `microsoft-certifications.md` and retirement dates       |
 | `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
+| `/teaching-kids`                                                | `src/content/posts/teaching-kids/*.md`                   |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
@@ -154,6 +155,30 @@ No post or gallery source file may be named `index.md`, even with a `slug:` over
 entry ID must not end in an `index` segment or be a page path such as `page/2`, post IDs must not
 be `tags` or start with `tags/`, and no tag may resolve to `index`. Within a collection, two files
 must not resolve to the same ID, whether it comes from their names or explicit `slug:` fields.
+
+### Teaching Kids Programming
+
+Each lesson is a regular post in `src/content/posts/teaching-kids/`. Copy
+[Day 1](src/content/posts/teaching-kids/day-001-recursion-in-five-minutes.md) and set
+`slug: teaching-kids-day-<number>-<title>` so the public URL stays directly under `/posts/`.
+Use the English video title, recording date, `Teaching Kids Programming` tag and a topic tag.
+Write the lesson notes in the body.
+
+The [video archive](https://zhihua-lai.com/teaching/ch/) has several series. Use only rows
+labelled **教娃编程**. The `lesson` fields are the day number, `titleZh`, duration in `seconds`,
+the 11-character `youtube` video ID, and the `bilibili` and `helloacm` URLs. Include `xigua`,
+`weibo`, `facebook`, `justyy` and `leetcode` URLs when listed. Use `practice` for a related
+LeetCode exercise that wasn't in the archive.
+
+The post player, links and `/teaching-kids` index all use this front matter. The build does
+not fetch the external archive. The index lists all days on one page and works without
+JavaScript; JavaScript adds title, day and topic filters.
+
+For browsers without Chinese fonts, `public/fonts/teaching-zh.woff2` is a regular-weight
+subset of [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)
+under the [SIL Open Font License](public/fonts/OFL.txt). When adding new Chinese characters,
+include them in the subset using FontTools (`pyftsubset` and `fonttools varLib.instancer`
+with `wght=400`). This is not a build dependency.
 
 ### Images
 

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-21-merge-sort-algorithm-simply-explained-python-recursion
+title: "Merge Sort Algorithm Simply Explained (Python Recursion)"
+description: "Merge sort does the difficult work on the way back up the recursion tree."
+date: 2020-12-11
+tags: [Teaching Kids Programming, Sorting]
+lesson:
+  day: 21
+  titleZh: "归并排序简介 (Python 递归合并)"
+  seconds: 1009
+  youtube: "aiJnCXsqwcg"
+  bilibili: https://www.bilibili.com/video/BV1oV41187z1/
+  helloacm: https://helloacm.com/teaching-kids-programming-mergesort-simply-explained/
+  leetcode: https://leetcode.com/problems/sort-an-array/
+---
+
+Merge sort does the difficult work on the way back up the recursion tree.
+
+Split `[4, 1, 3, 2]` until each list has one item. The first merges produce `[1, 4]` and `[2, 3]`. Comparing the two front items repeatedly now gives the complete order.
+
+At every level the merges handle four values in total. How many levels would there be for eight values?

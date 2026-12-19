@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-528-maximum-ascending-subarray-sum-greedy-algorithm
+title: "Maximum Ascending Subarray Sum (Greedy Algorithm)"
+description: "A strictly ascending subarray has to restart at a tie or a fall."
+date: 2022-10-11
+tags: [Teaching Kids Programming, Arrays]
+lesson:
+  day: 528
+  titleZh: "最大升序子数组和(贪心算法)"
+  seconds: 1569
+  youtube: "X1_0oaCWUwk"
+  bilibili: https://www.bilibili.com/video/BV1Ce4y1q7Q8/
+  xigua: https://www.ixigua.com/7154900506538672673
+  helloacm: https://helloacm.com/teaching-kids-programming-maximum-ascending-subarray-sum-greedy-algorithm/
+  leetcode: https://leetcode.com/problems/maximum-ascending-subarray-sum/
+---
+
+A strictly ascending subarray has to restart at a tie or a fall.
+
+For `[2, 5, 5, 8, 9]`, the first run totals 7. The second 5 starts a new run worth 22. Combining both runs would violate strict increase.
+
+With positive entries, extending an increasing run always improves its sum. A version allowing negative entries would have to consider starting fresh even on a rise.

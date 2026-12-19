@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-304-introduction-to-probability-and-naive-bayes-theorem-math
+title: "Introduction to Probability and Naive Bayes Theorem (Math)"
+description: "A positive test is easier to interpret if we count the possibilities."
+date: 2021-10-12
+tags: [Teaching Kids Programming, Probability]
+lesson:
+  day: 304
+  titleZh: "概率简介和朴素贝叶斯分类算法(数学) - Naive Bayes Theorem"
+  seconds: 1341
+  youtube: "qkK1bIc7gBs"
+  bilibili: https://www.bilibili.com/video/BV1sq4y1d7dV/
+  xigua: https://www.ixigua.com/7018458166107046413
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-probability-and-naives-bayes/
+  practice: https://leetcode.com/problems/airplane-seat-assignment-probability/
+---
+
+A positive test is easier to interpret if we count the possibilities.
+
+Imagine 100 boxes, 10 containing a prize. A clue appears on eight prize boxes and nine empty boxes. Among the 17 boxes with the clue, only eight contain a prize.
+
+The fraction `8/17` answers a different question from `8/10`. A naive Bayes model combines several clues by assuming they are independent once the class is known.

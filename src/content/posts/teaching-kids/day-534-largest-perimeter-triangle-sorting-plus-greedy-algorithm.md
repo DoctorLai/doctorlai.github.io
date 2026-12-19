@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-534-largest-perimeter-triangle-sorting-plus-greedy-algorithm
+title: "Largest Perimeter Triangle (Sorting + Greedy Algorithm)"
+description: "Which three side lengths make the largest valid triangle?"
+date: 2022-10-31
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 534
+  titleZh: "最大周长三角形(排序+贪心算法)"
+  seconds: 833
+  youtube: "raQOIBL28Yc"
+  bilibili: https://www.bilibili.com/video/BV1MG411P7iT/
+  xigua: https://www.ixigua.com/7162320737577992742
+  helloacm: https://helloacm.com/teaching-kids-programming-largest-perimeter-triangle-sorting-greedy-algorithm/
+  leetcode: https://leetcode.com/problems/largest-perimeter-triangle/
+---
+
+Which three side lengths make the largest valid triangle?
+
+Sort `[2, 3, 4, 9]`. Even the two biggest remaining values cannot reach 9, so no triangle can use 9. The next triple, 2, 3 and 4, works and has perimeter 9.
+
+Scan triples from the largest end. Equality is insufficient because a flattened triangle has no area.

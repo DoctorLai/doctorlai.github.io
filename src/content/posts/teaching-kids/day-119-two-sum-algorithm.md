@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-119-two-sum-algorithm
+title: "Two Sum Algorithm"
+description: "A complement turns a pair search into a single lookup."
+date: 2021-03-18
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 119
+  titleZh: "双和算法"
+  seconds: 919
+  youtube: "rnx3odsuksE"
+  bilibili: https://www.bilibili.com/video/BV1Yp4y1h7cT/
+  helloacm: https://helloacm.com/teaching-kids-programming-two-sum-algorithm/
+  practice: https://leetcode.com/problems/two-sum/
+---
+
+A complement turns a pair search into a single lookup.
+
+For target 11 and `[8, 4, 7]`, the missing values are 3, 7 and 4. At the last step the table already contains 4 at index 1, so indices 1 and 2 solve the problem.
+
+Store indices alongside the numbers. A set alone answers whether the pair exists but loses the location of its first member.

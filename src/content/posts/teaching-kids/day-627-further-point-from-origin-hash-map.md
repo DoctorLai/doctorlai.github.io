@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-627-further-point-from-origin-hash-map
+title: "Further Point from Origin (Hash Map)"
+description: "Which way should a freely chosen step point if the goal is maximum distance from zero?"
+date: 2023-08-31
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 627
+  titleZh: "离原点最远的点(哈希表)"
+  seconds: 548
+  youtube: "Q1qRGHE1yhE"
+  bilibili: https://www.bilibili.com/video/BV1iH4y1X7PT/
+  xigua: https://www.ixigua.com/7277260018741674496
+  helloacm: https://helloacm.com/teaching-kids-programming-furthest-point-from-origin-hash-map/
+  leetcode: https://leetcode.com/problems/furthest-point-from-origin/
+---
+
+Which way should a freely chosen step point if the goal is maximum distance from zero?
+
+In `L_R_`, the fixed moves cancel and the two blanks can both point right or both left for distance two. If the fixed moves already lean left, every blank should reinforce that direction.
+
+The answer is the absolute difference between the fixed counts plus the number of blanks.

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-143-using-heap-priority-queue-to-generate-nth-ugly-number
+title: "Using Heap (Priority Queue) to Generate Nth Ugly Number"
+description: "Repeated multiplication produces ugly numbers in the wrong order and often more than once."
+date: 2021-04-11
+tags: [Teaching Kids Programming, Heaps]
+lesson:
+  day: 143
+  titleZh: "生成第N个丑数的堆算法"
+  seconds: 1578
+  youtube: "DHWgxr5V9SM"
+  bilibili: https://www.bilibili.com/video/BV1Mv41177tm/
+  helloacm: https://helloacm.com/teaching-kids-programming-using-heap-priority-queue-to-generate-nth-ugly-number/
+  leetcode: https://leetcode.com/problems/ugly-number-ii/
+---
+
+Repeated multiplication produces ugly numbers in the wrong order and often more than once.
+
+Start a min-heap with 1. Remove the least value and offer its products with 2, 3 and 5. After processing 2 and 3, both paths propose 6.
+
+Record values when inserting them so that 6 occupies only one position. The first six removals should be 1, 2, 3, 4, 5 and 6.

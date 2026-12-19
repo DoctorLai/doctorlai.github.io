@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-563-the-endless-iterator-cycle-from-itertools-in-python
+title: "The Endless Iterator Cycle (from itertools) in Python"
+description: "How can a finite collection supply an endless sequence of operations?"
+date: 2023-02-02
+tags: [Teaching Kids Programming, Python]
+lesson:
+  day: 563
+  titleZh: "Python 中的无限循环迭代器(itertools.cycle)"
+  seconds: 1067
+  youtube: "fQb3JK0t9kE"
+  bilibili: https://www.bilibili.com/video/BV1JG4y1T79y/
+  xigua: https://www.ixigua.com/7197140649173320196
+  helloacm: https://helloacm.com/teaching-kids-programming-the-endless-iterator-cycle-from-itertools-in-python/
+  leetcode: https://leetcode.com/problems/min-max-game/
+---
+
+How can a finite collection supply an endless sequence of operations?
+
+Cycling through `min` and `max` gives `min, max, min, max, …`. This is useful when consecutive pairs need alternating operations. Put a limit on the consumer, for example by pairing it with a finite sequence of inputs.
+
+A cycle over a one-pass iterator has to remember values from its first trip. What happens if that input never ends?

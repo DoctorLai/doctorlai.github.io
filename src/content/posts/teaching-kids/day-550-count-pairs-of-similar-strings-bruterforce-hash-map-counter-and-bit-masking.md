@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-550-count-pairs-of-similar-strings-bruterforce-hash-map-counter-and-bit-masking
+title: "Count Pairs Of Similar Strings (Bruterforce, Hash Map / Counter and Bit masking)"
+description: "Two words are similar here when they use the same set of letters."
+date: 2022-12-28
+tags: [Teaching Kids Programming, Bit manipulation]
+lesson:
+  day: 550
+  titleZh: "计算相似字符串对(暴力搜索,哈希表/计数器和位掩码)"
+  seconds: 1255
+  youtube: "y47Zsgg0OyA"
+  bilibili: https://www.bilibili.com/video/BV1kg411471e/
+  xigua: https://www.ixigua.com/7182590797768819203
+  helloacm: https://helloacm.com/teaching-kids-programming-count-pairs-of-similar-strings-bruterforce-hash-map-counter-and-bit-masking/
+  leetcode: https://leetcode.com/problems/count-pairs-of-similar-strings/
+---
+
+Two words are similar here when they use the same set of letters.
+
+For `ab`, `baa`, `b` and `aab`, three words use exactly a and b. Those three make three unordered pairs. Repetitions inside one word do not matter.
+
+Represent each lowercase letter with one bit. When another word has the same mask as `k` previous words, it adds exactly `k` pairs.

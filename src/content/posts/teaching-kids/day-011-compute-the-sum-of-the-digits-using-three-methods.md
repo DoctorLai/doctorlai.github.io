@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods
+title: "Compute the Sum of the Digits using Three Methods"
+description: "Three ways to sum digits all need to visit the same decimal places."
+date: 2020-12-01
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 11
+  titleZh: "求数字之和的三种算法"
+  seconds: 600
+  youtube: "piTPdS_YeDU"
+  bilibili: https://www.bilibili.com/video/BV1Ra4y1p7Si/
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-sum-of-the-digits-using-three-methods/
+  practice: https://leetcode.com/problems/add-digits/
+---
+
+Three ways to sum digits all need to visit the same decimal places.
+
+For 507, converting to text gives the characters `5`, `0` and `7`. Arithmetic reads them backwards: `divmod(507, 10)` gives 50 and 7. Repeat with 50, then 5.
+
+A recursive version adds the remainder to the digit sum of the quotient. Check that zero terminates and that the middle zero does not hide the 5.

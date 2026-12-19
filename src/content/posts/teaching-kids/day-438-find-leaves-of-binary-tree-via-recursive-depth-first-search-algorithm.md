@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-438-find-leaves-of-binary-tree-via-recursive-depth-first-search-algorithm
+title: "Find Leaves of Binary Tree via Recursive Depth First Search Algorithm"
+description: "Which leaves appear after the original leaves are removed?"
+date: 2022-04-04
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 438
+  titleZh: "通过递归深度优先搜索算法找到二叉树的叶子"
+  seconds: 666
+  youtube: "1jRDaI7BKDo"
+  bilibili: https://www.bilibili.com/video/BV1xa411i7g2/
+  xigua: https://www.ixigua.com/7082847692056953352
+  helloacm: https://helloacm.com/teaching-kids-programming-find-leaves-of-binary-tree-via-recursive-depth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/find-leaves-of-binary-tree/
+---
+
+Which leaves appear after the original leaves are removed?
+
+Give each leaf removal round zero. A parent is ready one round after the last of its children disappears, so its round is one plus the larger child round, treating empty branches as -1.
+
+Append each node to the bucket for its round during a postorder traversal. This simulates repeated pruning without changing a single pointer.

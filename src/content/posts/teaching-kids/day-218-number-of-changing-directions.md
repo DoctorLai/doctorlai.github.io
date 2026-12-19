@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-218-number-of-changing-directions
+title: "Number of Changing Directions"
+description: "How many times does a walk turn from uphill to downhill or back again?"
+date: 2021-06-25
+tags: [Teaching Kids Programming, Arrays]
+lesson:
+  day: 218
+  titleZh: "改变方向的数字"
+  seconds: 911
+  youtube: "qVfsFU8Qt5w"
+  bilibili: https://www.bilibili.com/video/BV1UB4y1K7C8/
+  helloacm: https://helloacm.com/teaching-kids-programming-number-of-changing-directions/
+  practice: https://leetcode.com/problems/count-hills-and-valleys-in-an-array/
+---
+
+How many times does a walk turn from uphill to downhill or back again?
+
+For heights `[1, 4, 4, 2, 5]`, ignore the flat step. The nonzero slopes have signs positive, negative and positive, giving two changes.
+
+Keep the last nonzero direction. A plateau should neither create a turn by itself nor erase the direction from which we arrived.

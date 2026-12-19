@@ -239,6 +239,6 @@ Additional Microsoft certifications include Azure, AI, security, GitHub, Power P
 ## MISCELLANEOUS
 
 - **Full UK driving licence** — 14+ years
-- Teaching my sons **Python, data structures, and algorithms** through **700+ documented sessions since 2021**  
+- [Teaching my sons](https://doctorlai.github.io/teaching-kids) **Python, data structures, and algorithms** through **700+ documented sessions since November 2020**\
   [https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A](https://www.youtube.com/playlist?list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A) · [https://zhihua-lai.com/teaching/](https://zhihua-lai.com/teaching/)
 - Taught [JavaScript with the BBC micro:bit](https://doctorlai.github.io/posts/2026/teaching-microbit-at-chesterton) to children aged 8–12 at **Chesterton Community College**, Cambridge (November–December 2019)

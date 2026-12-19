@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-593-find-max-number-of-uncrossed-lines-longest-common-subsequence-lcs-via-top-down-dynamic-programming-algorithm-recursion-plus-memoization
+title: "Find Max Number of Uncrossed Lines (Longest Common Subsequence LCS) via Top Down Dynamic Programming Algorithm (Recursion + Memoization)"
+description: "Why are uncrossed matching lines a longest common subsequence?"
+date: 2023-05-13
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 593
+  titleZh: "自上而下的动态规划算法(递归+记忆化搜索)最大未交叉线数(最长公共子序列LCS)"
+  seconds: 959
+  youtube: "6Mvy-AUfxG8"
+  bilibili: https://www.bilibili.com/video/BV1zh4y1t7eP/
+  xigua: https://www.ixigua.com/7234272710094750268
+  helloacm: https://helloacm.com/teaching-kids-programming-find-max-number-of-uncrossed-lines-via-top-down-dynamic-programming-algorithm-recursion-memoziation/
+  leetcode: https://leetcode.com/problems/uncrossed-lines/
+---
+
+Why are uncrossed matching lines a longest common subsequence?
+
+For `[1, 4, 2]` and `[1, 2, 4]`, the first 1s can be paired. Matching both 4 and 2 afterwards would reverse their order and cross the lines.
+
+Use two starting indices. Equal entries can advance together for one match; otherwise try skipping one side or the other. Cache each pair of indices.

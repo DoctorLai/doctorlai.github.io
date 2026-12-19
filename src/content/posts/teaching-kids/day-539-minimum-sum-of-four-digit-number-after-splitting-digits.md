@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-539-minimum-sum-of-four-digit-number-after-splitting-digits
+title: "Minimum Sum of Four Digit Number After Splitting Digits"
+description: "Which digits should occupy the two tens places when we split a four-digit number?"
+date: 2022-11-20
+tags: [Teaching Kids Programming, Greedy algorithms]
+lesson:
+  day: 539
+  titleZh: "拆分数字后四位数字的最小和"
+  seconds: 509
+  youtube: "BoOTCWr_c_w"
+  bilibili: https://www.bilibili.com/video/BV1e3411f79Z/
+  xigua: https://www.ixigua.com/7169325438471242244
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-sum-of-four-digit-number-after-splitting-digits/
+  leetcode: https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/
+---
+
+Which digits should occupy the two tens places when we split a four-digit number?
+
+For 2932, sort the digits into 2, 2, 3 and 9. Put the two smallest digits in the tens places. The numbers 23 and 29 add to 52.
+
+Swapping the units does not change the total. Moving a larger digit into a tens place would increase its contribution tenfold.

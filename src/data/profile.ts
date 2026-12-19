@@ -114,7 +114,7 @@ export const profile = {
   drivingLicenceDuration: '14+ years',
   teaching: {
     topics: 'Python, data structures, and algorithms',
-    sessions: '700+ documented sessions since 2021',
+    sessions: '700+ documented sessions since November 2020',
     chestertonPost: '/posts/2026/teaching-microbit-at-chesterton',
     links: [
       { label: 'Teaching page', href: 'https://zhihua-lai.com/teaching/' },
@@ -171,6 +171,7 @@ export const navigation: NavItem[] = [
   { label: 'Publications', href: '/publication' },
   { label: 'Projects', href: '/projects' },
   { label: 'Certifications', href: '/certifications' },
+  { label: 'Teaching', href: '/teaching-kids' },
   { label: 'Posts', href: '/posts/', collection: 'posts' },
   { label: 'Images', href: '/images/', collection: 'images' },
   { label: 'CV', href: '/hello' },

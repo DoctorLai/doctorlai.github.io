@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-375-split-string-with-same-distinct-counts-sliding-window
+title: "Split String with Same Distinct Counts (Sliding Window)"
+description: "How many cuts leave the same number of distinct letters on both sides?"
+date: 2022-01-01
+tags: [Teaching Kids Programming, Sliding window]
+lesson:
+  day: 375
+  titleZh: "拆分具有相同不同计数的字符串(滑动窗口)"
+  seconds: 1035
+  youtube: "mM09lEdJF3w"
+  bilibili: https://www.bilibili.com/video/BV1f3411v7aS/
+  xigua: https://www.ixigua.com/7048349968045703717
+  helloacm: https://helloacm.com/teaching-kids-programming-split-string-with-same-distinct-counts-sliding-window/
+  practice: https://leetcode.com/problems/number-of-good-ways-to-split-a-string/
+---
+
+How many cuts leave the same number of distinct letters on both sides?
+
+For `aacaba`, the cut `aac` and `aba` gives two distinct letters on each side. Moving one more a across also works, leaving `aaca` and `ba`.
+
+Start with every count on the right. Transfer one character per step and remove a key when its last copy crosses the boundary.

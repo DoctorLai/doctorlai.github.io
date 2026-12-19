@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-64-revisit-the-symmetric-binary-tree-by-using-clone-and-invert
+title: "Revisit the Symmetric Binary Tree by Using Clone and Invert"
+description: "What would happen if we compared a tree with its reflection?"
+date: 2021-01-22
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 64
+  titleZh: "二叉树的复制反转相等对称算法"
+  seconds: 1086
+  youtube: "B2_ZDSsMiPQ"
+  bilibili: https://www.bilibili.com/video/BV1wA411u7ri/
+  helloacm: https://helloacm.com/teaching-kids-programming-revisit-the-symmetric-binary-tree-by-using-clone-and-invert-algorithm/
+  leetcode: https://leetcode.com/problems/symmetric-tree/
+---
+
+What would happen if we compared a tree with its reflection?
+
+Clone the tree, invert the clone, then compare corresponding nodes of the original and the copy. Matching values alone are not enough: every missing child must match too.
+
+Try using two references to the original instead of making a clone. Inverting through one reference also changes the other, so even a lopsided tree would pass.

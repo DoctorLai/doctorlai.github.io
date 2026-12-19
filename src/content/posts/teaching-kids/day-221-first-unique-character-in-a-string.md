@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-221-first-unique-character-in-a-string
+title: "First Unique Character in a String"
+description: "The first unique character is a question about both frequency and order."
+date: 2021-06-28
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 221
+  titleZh: "字符串中第一个唯一字符"
+  seconds: 1184
+  youtube: "rtVeelvBT4c"
+  bilibili: https://www.bilibili.com/video/BV1qy4y1M7hg/
+  helloacm: https://helloacm.com/teaching-kids-programming-first-unique-character-in-a-string/
+  leetcode: https://leetcode.com/problems/first-unique-character-in-a-string/
+---
+
+The first unique character is a question about both frequency and order.
+
+For `swiss`, counting shows that s occurs three times and w and i occur once. A second scan of the word reaches w before i, so the answer is index 1.
+
+A set of distinct characters alone cannot tell which ones occurred exactly once. What should an all-repeated input return?

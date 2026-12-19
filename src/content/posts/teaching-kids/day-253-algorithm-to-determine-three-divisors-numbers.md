@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-253-algorithm-to-determine-three-divisors-numbers
+title: "Algorithm to Determine Three Divisors Numbers"
+description: "A number with three positive divisors has a very particular shape."
+date: 2021-08-05
+tags: [Teaching Kids Programming, Number theory]
+lesson:
+  day: 253
+  titleZh: "三除数"
+  seconds: 1005
+  youtube: "7ZAkJAsXK6k"
+  bilibili: https://www.bilibili.com/video/BV1qP4y1x7ja/
+  helloacm: https://helloacm.com/teaching-kids-programming-three-divisors/
+  leetcode: https://leetcode.com/problems/three-divisors/
+---
+
+A number with three positive divisors has a very particular shape.
+
+The divisors of 49 are 1, 7 and 49. Divisors normally arrive in pairs; an odd count needs a square root that pairs with itself. To have just one interior divisor, that root must be prime.
+
+Compare 49 with 36. Both are squares, but 36 has several more factor pairs.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-311-remove-a-node-and-subtree-using-depth-first-search-or-breadth-first-search-algorithm-process-kill
+title: "Remove a Node and Subtree using Depth First Search or Breadth First Search Algorithm (Process Kill)"
+description: "How do we find everything below a process in a parent-child hierarchy?"
+date: 2021-10-21
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 311
+  titleZh: "深度优先和广度优先移除子树节点算法"
+  seconds: 1457
+  youtube: "e7tBJEEckdc"
+  bilibili: https://www.bilibili.com/video/BV1BL4y1B767/
+  xigua: https://www.ixigua.com/7021670232498373128
+  helloacm: https://helloacm.com/teaching-kids-programming-remove-a-node-and-subtree-using-depth-first-search-or-breadth-first-search-algorithm/
+  practice: https://leetcode.com/problems/kill-process/
+---
+
+How do we find everything below a process in a parent-child hierarchy?
+
+Imagine folders with parent links `A → B`, `A → C` and `B → D`. To list the branch rooted at B, build a parent-to-children map and start the traversal at B. Only B and D belong to the result.
+
+A stack and a queue can visit those descendants in different orders while returning the same set.

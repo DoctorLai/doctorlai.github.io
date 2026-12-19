@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-325-length-of-a-linked-list-recursion-iterative-algorithm
+title: "Length of a Linked List (Recursion / Iterative Algorithm)"
+description: "A linked list does not provide a final index from which to read its length."
+date: 2021-11-05
+tags: [Teaching Kids Programming, Linked lists]
+lesson:
+  day: 325
+  titleZh: "单向双向链接求长度的递归和迭代算法"
+  seconds: 541
+  youtube: "DCQj51wuzd4"
+  bilibili: https://www.bilibili.com/video/BV1tR4y1E7aD/
+  xigua: https://www.ixigua.com/7027376642783871501
+  helloacm: https://helloacm.com/teaching-kisd-programming-finding-the-length-of-a-linked-list-recursion-and-iterative-algorithm/
+  practice: https://leetcode.com/problems/middle-of-the-linked-list/
+---
+
+A linked list does not provide a final index from which to read its length.
+
+Move a pointer along `A → B → C`, adding one at each nonempty node. The count reaches three just before the pointer becomes empty.
+
+The recursive rule is one plus the length of the remaining list, with zero for an empty list. Which version keeps a separate call frame for every node?

@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-170-three-consecutive-odds
+title: "Three Consecutive Odds"
+description: "A streak of odd numbers needs just one running counter."
+date: 2021-05-08
+tags: [Teaching Kids Programming, Arrays]
+lesson:
+  day: 170
+  titleZh: "连续三个奇数"
+  seconds: 875
+  youtube: "JfRUv7Xfs_M"
+  bilibili: https://www.bilibili.com/video/BV1NU4y1t7br/
+  helloacm: https://helloacm.com/teaching-kids-programming-three-consecutive-odds/
+  leetcode: https://leetcode.com/problems/three-consecutive-odds/
+---
+
+A streak of odd numbers needs just one running counter.
+
+Reading `[3, 5, 2, 7, 9, 1]`, the counter reaches two, resets at 2 and finally reaches three. At that moment we can answer yes without reading a longer suffix.
+
+A total count of odd numbers would miss the adjacency rule. Try alternating odd and even values to expose the difference.

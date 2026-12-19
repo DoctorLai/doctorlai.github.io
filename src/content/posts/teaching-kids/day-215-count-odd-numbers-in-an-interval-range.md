@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-215-count-odd-numbers-in-an-interval-range
+title: "Count Odd Numbers in an Interval Range"
+description: "Counting odd numbers in a range should take the same time for ten numbers or a million."
+date: 2021-06-22
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 215
+  titleZh: "数区间里奇数个数"
+  seconds: 797
+  youtube: "21zYx63Fm_A"
+  bilibili: https://www.bilibili.com/video/BV1No4y1C78v/
+  helloacm: https://helloacm.com/teaching-kids-programming-count-odd-numbers-in-an-interval-range/
+  leetcode: https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/
+---
+
+Counting odd numbers in a range should take the same time for ten numbers or a million.
+
+Through a nonnegative endpoint `n` there are `(n + 1) // 2` odd numbers. Subtract the count strictly below the lower endpoint to get the inclusive answer.
+
+For 3 through 9 the counts are 5 and 1, leaving four odds. Try a one-number interval with an even endpoint.

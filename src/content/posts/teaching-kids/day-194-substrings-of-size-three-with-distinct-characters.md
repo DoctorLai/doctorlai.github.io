@@ -1,0 +1,21 @@
+---
+slug: teaching-kids-day-194-substrings-of-size-three-with-distinct-characters
+title: "Substrings of Size Three with Distinct Characters"
+description: "How many three-letter windows contain three different characters?"
+date: 2021-06-01
+tags: [Teaching Kids Programming, Sliding window]
+lesson:
+  day: 194
+  titleZh: "具有不同字符的大小为3的子字符串"
+  seconds: 574
+  youtube: "wdaGDD-wir0"
+  bilibili: https://www.bilibili.com/video/BV1XU4y1V7uB/
+  helloacm: https://helloacm.com/teaching-kids-programming-substrings-of-size-three-with-distinct-characters/
+  leetcode: https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/
+---
+
+How many three-letter windows contain three different characters?
+
+Slide across `abcaab`. The windows `abc` and `bca` qualify; `caa` and `aab` do not. The two successes overlap, so jumping ahead three places would miss one.
+
+For a fixed width of three, testing the three pairs is enough. What information would you keep for a much wider window?

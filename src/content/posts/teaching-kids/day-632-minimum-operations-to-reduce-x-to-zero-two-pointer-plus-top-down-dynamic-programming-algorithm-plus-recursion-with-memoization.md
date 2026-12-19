@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-632-minimum-operations-to-reduce-x-to-zero-two-pointer-plus-top-down-dynamic-programming-algorithm-plus-recursion-with-memoization
+title: "Minimum Operations to Reduce X to Zero (Two Pointer + Top Down Dynamic Programming Algorithm + Recursion with Memoization)"
+description: "Two different sequences of end removals can leave exactly the same middle interval."
+date: 2023-09-22
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 632
+  titleZh: "将X减为零的最少操作(双指针+自顶向下动态规划算法+带记忆的递归搜索)"
+  seconds: 1149
+  youtube: "vrmjer55Rlw"
+  bilibili: https://www.bilibili.com/video/BV1zm4y1V7X5/
+  xigua: https://www.ixigua.com/7284331850871341583
+  helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-x-to-zero-two-pointer-top-down-dynamic-programming-algorithm-recursion-with-memoization/
+  leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/
+---
+
+Two different sequences of end removals can leave exactly the same middle interval.
+
+For `[1, 1, 4, 2, 3]` and target 5, removing 3 then 2 succeeds in two steps. A recursive search also considers starting at the left. Cache each surviving interval to avoid repeating work.
+
+Equivalently, the untouched middle must total `11 - 5 = 6`. Keeping the longest such middle minimises removals.

@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-379-longest-path-tree-diameter-in-binary-tree-via-recursive-depth-first-search-algorithm
+title: "Longest Path (Tree Diameter) in Binary Tree via Recursive Depth First Search Algorithm"
+description: "A tree's longest path might lie entirely inside one of its branches."
+date: 2022-01-08
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 379
+  titleZh: "二叉树中的最长路径(树的直径)递归深度优先搜索算法(DFS)"
+  seconds: 477
+  youtube: "esIOVm20eHY"
+  bilibili: https://www.bilibili.com/video/BV1ou411U7RP/
+  xigua: https://www.ixigua.com/7050831390140531236
+  helloacm: https://helloacm.com/teaching-kids-programming-longest-path-in-binary-tree-via-recursive-depth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/diameter-of-binary-tree/description/
+---
+
+A tree's longest path might lie entirely inside one of its branches.
+
+Return the height in nodes of each subtree. If a node's left and right heights are 3 and 2, the route through it has five edges. Compare that candidate against a running maximum at every node.
+
+Return just one plus the larger height to the parent. Returning the sum would let a path fork.

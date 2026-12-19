@@ -1,0 +1,22 @@
+---
+slug: teaching-kids-day-495-count-unreachable-pairs-of-nodes-in-an-undirected-graph-breadth-first-search-algorithm
+title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Breadth First Search Algorithm)"
+description: "A queue can count unreachable pairs while it measures each connected component."
+date: 2022-07-03
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 495
+  titleZh: "计算无向图中不可到达的顶点对(广度优先搜索算法)"
+  seconds: 1478
+  youtube: "WpPvG0ASktY"
+  bilibili: https://www.bilibili.com/video/BV19Y4y1n7Na/
+  xigua: https://www.ixigua.com/7116821366308864520
+  helloacm: https://helloacm.com/teaching-kids-programming-count-unreachable-pairs-of-nodes-in-an-undirected-graph-breadth-first-search-algorithm/
+  leetcode: https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/
+---
+
+A queue can count unreachable pairs while it measures each connected component.
+
+If four vertices have already been processed, a new component of three contributes twelve pairs. Every one of its vertices is disconnected from those four earlier ones.
+
+Mark on enqueue and count on removal. A vertex with no neighbours still forms a component of size one and can contribute many unreachable pairs.
