@@ -142,6 +142,28 @@ describe('posts', () => {
     expect(feedTitles).toContain(title);
   });
 
+  it('lists every published post once in the post sitemap with its canonical URL and latest date', () => {
+    const xml = load(read('/sitemap.xml'), { xml: true });
+    expect(xml('urlset').attr('xmlns')).toBe('http://www.sitemaps.org/schemas/sitemap/0.9');
+    const urls = xml('urlset > url')
+      .toArray()
+      .map((entry) => ({
+        loc: xml(entry).find('loc').text(),
+        lastmod: xml(entry).find('lastmod').text(),
+      }));
+    const expected = listingLinks('/posts/', POST_LINKS).map(({ href }) => {
+      const $ = page(href);
+      return {
+        loc: $('link[rel="canonical"]').attr('href'),
+        lastmod:
+          $('meta[property="article:modified_time"]').attr('content') ??
+          $('meta[property="article:published_time"]').attr('content'),
+      };
+    });
+    expect(urls).toHaveLength(published.length);
+    expect(urls).toEqual(expected);
+  });
+
   it('only links the RSS feed to pages GitHub Pages serves directly', () => {
     const urls = feed('channel > link, item > link, item > guid')
       .map((_, element) => feed(element).text().trim())

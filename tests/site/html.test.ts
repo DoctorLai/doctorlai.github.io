@@ -148,6 +148,12 @@ describe('sitemap', () => {
   const sitemap = read('/sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 
+  it('advertises both the post sitemap and the site-wide index to crawlers', () => {
+    const lines = read('/robots.txt').split(/\r?\n/);
+    expect(lines).toContain(`Sitemap: ${SITE}/sitemap.xml`);
+    expect(lines).toContain(`Sitemap: ${SITE}/sitemap-index.xml`);
+  });
+
   it('lists the canonical URL of every page except 404', () => {
     const canonical = contentPages
       .filter((file) => file !== '/404.html')

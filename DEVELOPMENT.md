@@ -27,6 +27,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
 | `/google45f1879d899dba0e.html`                                  | `public/` (verifies the site in Google Search Console)   |
+| `/sitemap.xml`                                                  | `src/pages/sitemap.xml.ts` (published posts only)        |
 | `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
@@ -75,7 +76,7 @@ The site tests check every page in `dist/` the way GitHub Pages serves it: inter
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
 `README.md`, every project, publication, certification, CPD event, post and image is published, the RSS feed
 only links to existing pages, and each content page has one `h1`, a title, a description and a
-canonical URL. The sitemap omits redirects and the 404 page.
+canonical URL. The site-wide sitemap omits redirects and the 404 page.
 
 ## Editing content
 
@@ -206,7 +207,12 @@ the Posts and Images links only appear in the navigation once there is something
 Add the Markdown file and a [changelog entry](CHANGELOG.md) on a branch and open a pull request.
 CI builds the site and runs the tests, so an invalid front matter field, a clashing URL or a broken
 internal link shows up as a failed check. After a successful build on `main`, the workflow deploys
-the site to GitHub Pages. The post archive, tag listings and RSS feed update automatically.
+the site to GitHub Pages. The post archive, tag listings, RSS feed and sitemaps update automatically.
+
+`/robots.txt` advertises the site-wide `/sitemap-index.xml` and the post-only `/sitemap.xml`.
+The latter lists each published post's canonical URL and a UTC `<lastmod>` timestamp from
+`updated`, falling back to `date`. Set `updated` in the front matter after a substantive edit.
+Rebuilding the site alone does not change these timestamps.
 
 ## Deployment
 
