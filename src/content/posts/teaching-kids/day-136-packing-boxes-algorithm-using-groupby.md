@@ -19,3 +19,11 @@ Packing equal neighbours into boxes is different from grouping every copy of a v
 For `[2, 2, 5, 2]`, the desired boxes are `[2, 2]`, `[5]` and `[2]`. Sorting first would join the two runs of 2 and lose their positions.
 
 Python's `groupby` supplies an iterator per run. Materialise each box before advancing the shared input iterator.
+
+The grouping iterator yields the key as well as the run. We only need the second part here, so the underscore stands for the unused key.
+
+```python
+from itertools import groupby
+values = [2, 2, 5, 2]
+print([list(run) for _, run in groupby(values)])  # [[2, 2], [5], [2]]
+```

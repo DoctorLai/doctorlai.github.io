@@ -20,3 +20,5 @@ How do we delete every listed value, including a whole run at the head?
 Put the forbidden values in a set. For `2 → 2 → 3 → 4` and forbidden values 2 and 4, a dummy predecessor lets us bypass both leading twos, retain 3 and unlink 4.
 
 After bypassing a node, check the new successor without advancing the predecessor. Return the dummy's next link.
+
+A useful check is to compare the surviving values with a filtered copy of the original sequence. The actual linked-list solution also needs to preserve their order, including duplicates of any value that was not forbidden.

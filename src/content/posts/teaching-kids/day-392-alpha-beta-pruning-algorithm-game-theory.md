@@ -20,3 +20,5 @@ When can we stop inspecting replies without changing a minimax decision?
 Suppose we already have a move guaranteeing 5. In a different branch the opponent can choose a reply worth 3 to us. Even if every unexamined reply is worth 100, the opponent can still hold us to at most 3.
 
 That branch cannot improve our decision. Try changing the order of the replies and count the leaves visited.
+
+Suppose the reply worth 3 comes last instead of first. We get the same final move but save no work on that branch. Move ordering affects how quickly the bound becomes useful, not the score of a fully searched position.

@@ -21,3 +21,15 @@ A digit can cancel the nearest surviving letter to its left.
 For `ab3c4`, push a and b. The 3 removes b, then c arrives and the 4 removes c. Only a remains. The digits themselves are never pushed.
 
 A stack records exactly the letters still available for cancellation. Test two adjacent digits to see why looking only at the previous input character fails.
+
+Two consecutive digits can delete two letters in reverse order. In `abc12` the first digit removes c and the second removes b, even though its immediate neighbour in the input is another digit.
+
+```python
+stack = []
+for c in "abc12":
+    if c.isdigit():
+        stack.pop()
+    else:
+        stack.append(c)
+print("".join(stack))  # a
+```

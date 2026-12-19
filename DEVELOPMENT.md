@@ -164,8 +164,9 @@ Each lesson is a regular post in `src/content/posts/teaching-kids/`. Copy
 Use the English video title, recording date, `Teaching Kids Programming` tag and a topic tag.
 Write the lesson notes in the body.
 
-The [video archive](https://zhihua-lai.com/teaching/ch/) has several series. Use only rows
-labelled **教娃编程**. The `lesson` fields are the day number, `titleZh`, duration in `seconds`,
+The public index links to the [English table](https://zhihua-lai.com/teaching/). For both titles,
+use the [bilingual table](https://zhihua-lai.com/teaching/ch/) and select only rows labelled
+**教娃编程**. The `lesson` fields are the day number, `titleZh`, duration in `seconds`,
 the 11-character `youtube` video ID, and the `bilibili` and `helloacm` URLs. Include `xigua`,
 `weibo`, `facebook`, `justyy` and `leetcode` URLs when listed. Use `practice` for a related
 LeetCode exercise that wasn't in the archive.

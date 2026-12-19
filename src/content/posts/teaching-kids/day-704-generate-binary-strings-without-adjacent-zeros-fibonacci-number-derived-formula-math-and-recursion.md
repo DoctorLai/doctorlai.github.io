@@ -21,3 +21,12 @@ Why does Fibonacci arithmetic appear when zeroes may not be adjacent?
 A valid string can start with 1 followed by any shorter valid string. If it starts with 0 and has another position, it must start with 01. These disjoint cases leave lengths `n - 1` and `n - 2`.
 
 The empty string contributes one possibility and length one has two. The next counts are 3, 5 and 8. Listing the strings still takes time proportional to the output.
+
+Counting avoids the cost of building each complete string. At length five we need only the two preceding counts, five and eight, to find the next one.
+
+```python
+a, b = 1, 2
+for length in range(2, 6):
+    a, b = b, a + b
+print(b)  # 13
+```

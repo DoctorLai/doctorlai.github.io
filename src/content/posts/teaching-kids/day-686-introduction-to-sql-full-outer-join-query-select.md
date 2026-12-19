@@ -21,3 +21,5 @@ How can we spot missing records on either side of a join?
 Suppose a names table contains IDs 1 and 2 while a scores table contains 2 and 3. A full outer join returns IDs 1, 2 and 3. Only 2 has data from both sides.
 
 Filter for an absent key on either side to find the incomplete records. Use the available ID from whichever side matched.
+
+If both tables call their key `id`, the expression `COALESCE(names.id, scores.id)` picks the non-null one. Selecting only `names.id` would leave us unable to identify the pupil with a score but no name record.

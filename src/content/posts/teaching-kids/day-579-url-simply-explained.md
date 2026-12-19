@@ -20,3 +20,11 @@ Which piece of a web address tells the browser where to jump on the page?
 In `https://example.org/lessons?day=5#notes`, the scheme is HTTPS, the host is `example.org`, the path is `/lessons` and the query supplies the day. The fragment `notes` identifies a position in the resulting document.
 
 Change just the fragment. The browser can often move to another heading without requesting another page.
+
+Python can separate the fields without making a network request. Notice that neither the question mark nor the hash sign is included in the returned field values.
+
+```python
+from urllib.parse import urlsplit
+parts = urlsplit("https://example.org/lessons?day=5#notes")
+print(parts.query, parts.fragment)  # day=5 notes
+```

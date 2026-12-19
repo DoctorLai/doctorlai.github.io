@@ -20,3 +20,14 @@ When the range is small, counting can replace comparisons.
 For `[3, 1, 3, 2, 1]`, record two ones, one two and two threes. Reading the buckets in order reconstructs the sorted list. Negative values can be shifted by the minimum before indexing.
 
 Would a bucket for every possible value still make sense for just two numbers a billion apart?
+
+With negative numbers the bucket for a value `x` sits at `x - minimum`. Add the minimum back when reading the counts or every value will be shifted.
+
+```python
+a = [-1, 2, -1, 0]
+low = min(a)
+counts = [0] * (max(a) - low + 1)
+for x in a:
+    counts[x - low] += 1
+print([i + low for i, count in enumerate(counts) for _ in range(count)])  # [-1, -1, 0, 2]
+```

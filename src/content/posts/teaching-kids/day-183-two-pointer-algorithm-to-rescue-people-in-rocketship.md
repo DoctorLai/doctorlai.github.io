@@ -19,3 +19,5 @@ A two-seat rescue boat has to carry the heaviest remaining passenger eventually.
 For weights `[1, 2, 2, 3]` and limit 3, the 3 must travel alone. Pair a 2 with the 1, then send the remaining 2. Three boats suffice.
 
 If even the lightest passenger cannot share with the heaviest, nobody else can. That observation fixes one boat at every step.
+
+A useful lower bound comes from the number of seats. Four people need at least two boats, but the passenger weighing 3 needs a boat alone. That leaves three people for the remaining two boats.

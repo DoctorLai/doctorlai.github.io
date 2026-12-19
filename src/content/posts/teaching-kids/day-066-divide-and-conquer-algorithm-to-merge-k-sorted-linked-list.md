@@ -19,3 +19,12 @@ Why merge sorted lists in pairs instead of adding them to one growing list?
 For four equally long lists, merge A with B and C with D. Each item participates in one merge that round and one more in the final round.
 
 Doubling the list count adds just one round. If a round has an odd number of lists, carry the unpaired one forward unchanged.
+
+The merge steps only need the next item from each input. Python also offers a lazy multiway merge, so we can request just the first few winners.
+
+```python
+from heapq import merge
+from itertools import islice
+stream = merge([1, 7], [2, 4], [3, 6])
+print(list(islice(stream, 4)))  # [1, 2, 3, 4]
+```

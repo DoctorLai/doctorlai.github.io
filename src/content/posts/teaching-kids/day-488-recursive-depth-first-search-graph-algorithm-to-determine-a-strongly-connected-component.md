@@ -20,3 +20,5 @@ If one city can reach every other city, can everybody get back?
 For the directed edges `A → B → C`, starting at A visits everything but C cannot return. Reverse every road and search again from A. This time only A is reachable.
 
 If both searches cover all cities, every city can reach A and A can reach every city. Joining those routes proves strong connectivity.
+
+Add a single road from C to A in the example. Both searches now reach every vertex. The return route from C to B goes through A, which shows why a direct road between every pair is unnecessary.

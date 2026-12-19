@@ -19,3 +19,11 @@ Equal neighbours tell us nothing about the direction of a sequence.
 In `[4, 4, 2, 2, 1]` the first change is down and every later change agrees. Append 3 and we now have evidence of both a decrease and an increase.
 
 Track those two facts separately. As soon as both are true the list cannot be monotonic, regardless of what follows.
+
+The two `all` tests allow equal neighbours. For a list of one value there are no comparisons to fail, so both directions pass.
+
+```python
+values = [4, 4, 2, 2, 1]
+pairs = list(zip(values, values[1:]))
+print(all(a <= b for a, b in pairs) or all(a >= b for a, b in pairs))  # True
+```

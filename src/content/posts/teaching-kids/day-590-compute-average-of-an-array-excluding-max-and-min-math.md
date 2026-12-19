@@ -20,3 +20,10 @@ How can we average the middle salaries without sorting them?
 For `[4000, 3000, 1000, 2000]`, the sum is 10000. Remove the highest and lowest to leave 5000, then divide by two to get 2500.
 
 A scan can track the total, minimum and maximum together. The denominator is the number of retained entries, not the original list length.
+
+With three salaries there is only one survivor. That makes a convenient check on the denominator, since the average must equal the middle salary exactly.
+
+```python
+a = [4000, 3000, 1000, 2000]
+print((sum(a) - min(a) - max(a)) / (len(a) - 2))  # 2500.0
+```

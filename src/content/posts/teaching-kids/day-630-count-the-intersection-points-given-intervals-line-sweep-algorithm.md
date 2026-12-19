@@ -20,3 +20,12 @@ How many integer positions are covered by at least one parked car?
 For inclusive intervals `[1, 4]` and `[3, 6]`, mark starts at 1 and 3 and removals at 5 and 7. The running coverage is positive at six positions, although the individual lengths add to eight.
 
 Count positions with positive coverage rather than adding the coverage itself. This handles any number of overlaps.
+
+For small coordinates a set can verify the sweep. Expanding an interval into every integer is easy to read, but it becomes expensive when the gap between the endpoints is large.
+
+```python
+covered = set()
+for start, end in [(1, 4), (3, 6)]:
+    covered.update(range(start, end + 1))
+print(len(covered))  # 6
+```

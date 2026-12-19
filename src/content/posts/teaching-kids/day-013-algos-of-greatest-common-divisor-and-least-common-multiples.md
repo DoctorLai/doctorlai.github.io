@@ -20,3 +20,5 @@ Why does Euclid's algorithm keep the remainder?
 A number dividing both 18 and 12 also divides `18 - 12`. Replacing 18 with its remainder 6 preserves every common divisor. The next remainder is zero, so the greatest common divisor is 6.
 
 For positive inputs the least common multiple is `18 / 6 * 12 = 36`. Mark the multiples of each number to check it.
+
+A timetable makes the difference between the two answers easier to see. Bells ringing every 12 and 18 minutes can both be marked on a six-minute grid, but after ringing together they next coincide 36 minutes later.

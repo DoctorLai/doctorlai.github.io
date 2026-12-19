@@ -19,3 +19,9 @@ Each differing bit contributes exactly one to the Hamming distance.
 Write 9 as `1001` and 5 as `0101`. XOR gives `1100`, marking just the positions where the inputs disagree. Counting the two ones gives the minimum number of bit flips.
 
 Try the same calculation with a number and itself. Why is ordinary subtraction a poor way to measure this distance?
+
+The numbers 7 and 8 are neighbours on the number line. In binary, however, moving from `0111` to `1000` changes every one of the four positions.
+
+```python
+print((7 ^ 8).bit_count())  # 4
+```

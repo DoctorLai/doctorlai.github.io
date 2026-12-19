@@ -20,3 +20,5 @@ A symbol in the grammar can be found by following its ancestors instead of build
 Each 0 expands to `01` and each 1 to `10`. In one-based indexing an odd child copies its parent and an even child flips it. The parent index is `(k + 1) // 2`.
 
 Row four begins `01101001`. Trace position 6 back to the single starting zero and count the flips.
+
+Position 6 is the second child of position 3, itself the first child of position 2. That position is the second child of the original 0. Two flips bring the answer back to 0.

@@ -19,3 +19,11 @@ A set can answer a membership question without erasing the duplicates we need to
 In `[1, 1, 2, 4]`, each 1 has a successor, 2. Neither 2 nor 4 has one. The result is two, not one.
 
 Build a set for testing `x + 1`, but iterate over the original list when counting successes. What would change if you iterated over the set instead?
+
+Iterating over the set loses one of the matching ones. The same membership test gives two different totals depending on which collection supplies the candidates.
+
+```python
+nums = [1, 1, 2, 4]
+seen = set(nums)
+print(sum(x + 1 in seen for x in nums), sum(x + 1 in seen for x in seen))  # 2 1
+```

@@ -19,3 +19,12 @@ Moving characters between words preserves the total count of every letter.
 For three words, six copies of a can be shared two per word. A total of four b's cannot be shared equally. Check divisibility by the number of words for every character.
 
 If all counts divide, build one word from the quotients. Its copies use exactly the original supply.
+
+If one letter fails the division test, we can stop immediately. In the example below, three copies of each letter are just enough to make three copies of `ab`.
+
+```python
+from collections import Counter
+words = ["aa", "bb", "ab"]
+counts = Counter("".join(words))
+print(all(n % len(words) == 0 for n in counts.values()))  # True
+```

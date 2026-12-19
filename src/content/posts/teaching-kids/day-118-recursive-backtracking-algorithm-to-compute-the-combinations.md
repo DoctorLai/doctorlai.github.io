@@ -19,3 +19,10 @@ How do we generate combinations without generating their rearrangements too?
 To choose two numbers from 1 through 4, choose 2 first and restrict the next choice to 3 or 4. The pair `(1, 2)` has already appeared under the branch that started at 1.
 
 Passing the next allowed start index keeps every path increasing. Stop a branch if it has fewer candidates left than places to fill.
+
+Choosing nothing is a valid combination when the requested size is zero. That gives recursion a successful base case even when there are no items left to consider.
+
+```python
+from itertools import combinations
+print(list(combinations([1, 2, 3], 0)))  # [()]
+```

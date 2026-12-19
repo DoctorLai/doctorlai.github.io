@@ -20,3 +20,5 @@ How can a recursive search mark every member of a group of similar strings?
 With `pin`, `pan`, `fan` and `fog`, a call on `pin` finds `pan`, which finds `fan`. Mark before recursing so the two-way relation cannot bounce back and forth.
 
 After that call returns, `fog` is still unmarked and starts another component. Draw the calls separately from the graph edges.
+
+Returning from a recursive call does not erase a word's group membership. Unlike a search that needs every possible path, this traversal should keep its marks when it returns to an earlier word.

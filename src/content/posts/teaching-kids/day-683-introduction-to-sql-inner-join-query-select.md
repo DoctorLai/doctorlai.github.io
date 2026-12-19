@@ -21,3 +21,5 @@ Which rows survive an inner join?
 Imagine two pupils, Ada and Ben, and a submissions table with two rows for Ada and none for Ben. Joining on pupil ID returns two rows, both for Ada. Ben has no matching pair.
 
 The result counts matching pairs rather than pupils. Predict the row count if Ben submits one answer and Ada submits a third.
+
+Now add a submission whose pupil ID is not in the pupils table. An inner join leaves that submission out, just as it leaves out Ben. A result with fewer rows than expected is a good reason to check both sides of the match.

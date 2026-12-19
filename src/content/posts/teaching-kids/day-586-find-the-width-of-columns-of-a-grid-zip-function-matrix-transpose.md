@@ -20,3 +20,10 @@ A minus sign takes up a column position too.
 For rows `[-8, 21]` and `[104, -3]`, the first column needs three characters and the second needs two. Convert each integer to text before measuring its width.
 
 Python's `zip(*grid)` supplies one column at a time. Check the width of zero, which still occupies one character.
+
+The width of a negative entry includes its sign. Calling `str` before measuring the length handles the sign and the digit zero without any special arithmetic.
+
+```python
+grid = [[-8, 21], [104, -3]]
+print([max(len(str(x)) for x in column) for column in zip(*grid)])  # [3, 2]
+```

@@ -19,3 +19,15 @@ Each new occurrence can close several sublists with matching ends.
 In `[2, 1, 2]`, the last 2 can end a sublist starting at either 2, including itself. The first two positions each contributed one singleton, so the total is four.
 
 For a value occurring `k` times the contributions are `1 + 2 + … + k`. A frequency table accumulates them in one pass.
+
+Increment the frequency before adding it to the answer. That order accounts for a sublist containing only the latest item.
+
+```python
+from collections import Counter
+seen = Counter()
+answer = 0
+for value in [2, 1, 2]:
+    seen[value] += 1
+    answer += seen[value]
+print(answer)  # 4
+```

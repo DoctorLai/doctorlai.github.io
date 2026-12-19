@@ -19,3 +19,5 @@ A tree level can be wider than the number of nodes it contains.
 Give the root position 0 and children `2i` and `2i + 1` within the next level. Two grandchildren at positions 0 and 3 span four slots even if both middle slots are empty.
 
 Carry positions in the queue and subtract the first position on each level before generating children to keep the numbers small.
+
+Imagine numbering a level from a million instead of zero. Subtracting a million changes neither the gaps nor the width. The same cancellation is why rebasing the positions works level after level.

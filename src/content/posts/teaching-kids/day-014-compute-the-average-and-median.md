@@ -19,3 +19,11 @@ One unusually large value can pull the mean far away from the median.
 For `[2, 3, 4, 5, 86]` the sum is 100 and the mean is 20, yet four observations are below 20. The middle observation is 4.
 
 Replace 86 with 186. How far does each statistic move? With an even number of observations, remember to average the two middle values after sorting.
+
+Replacing 86 with 186 adds 100 to the total, so the mean rises by 20. The same observation still sits in the middle of the sorted list.
+
+```python
+from statistics import mean, median
+values = [2, 3, 4, 5, 186]
+print(mean(values), median(values))  # 40 4
+```

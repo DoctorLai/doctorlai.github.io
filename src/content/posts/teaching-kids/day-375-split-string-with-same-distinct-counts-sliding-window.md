@@ -20,3 +20,11 @@ How many cuts leave the same number of distinct letters on both sides?
 For `aacaba`, the cut `aac` and `aba` gives two distinct letters on each side. Moving one more a across also works, leaving `aaca` and `ba`.
 
 Start with every count on the right. Transfer one character per step and remove a key when its last copy crosses the boundary.
+
+On a short word, constructing two new sets at every cut gives a readable reference calculation. Compare its positions with those found by the moving boundary.
+
+```python
+s = "aacaba"
+cuts = range(1, len(s))
+print([i for i in cuts if len(set(s[:i])) == len(set(s[i:]))])  # [3, 4]
+```

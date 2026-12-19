@@ -21,3 +21,21 @@ How can a stack expose an impossible preorder traversal without rebuilding the t
 Read `5, 2, 1, 3, 6, 4`. When 3 arrives, pop 1 and 2. The walk has entered a right branch and cannot go below 2 again. Reading 6 pops 3 and 5, raising that lower bound to 5.
 
 The final 4 violates the new bound. Keep the last popped ancestor as the lower bound and reject any smaller value, assuming distinct keys.
+
+The bound survives even after its owner has left the stack. Compare the sequence just before and just after the offending 4 arrives.
+
+```python
+def valid(order):
+    lower = float("-inf")
+    stack = []
+    for x in order:
+        if x < lower:
+            return False
+        while stack and stack[-1] < x:
+            lower = stack.pop()
+        stack.append(x)
+    return True
+
+
+print(valid([5, 2, 1, 3, 6]), valid([5, 2, 1, 3, 6, 4]))  # True False
+```

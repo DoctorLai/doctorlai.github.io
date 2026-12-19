@@ -20,3 +20,5 @@ Making a Sudoku puzzle involves two different questions: can it be solved, and i
 Begin with a valid completed board. Erase one entry and count solutions, stopping after finding two. Keep the deletion only if exactly one completion remains.
 
 Shuffle the order of candidate deletions for variety. A solver that stops at the first solution cannot make the uniqueness check.
+
+Removing a clue cannot invalidate the completed grid we started with. It can only make room for other solutions. That makes a second valid completion the important event to look for during generation.

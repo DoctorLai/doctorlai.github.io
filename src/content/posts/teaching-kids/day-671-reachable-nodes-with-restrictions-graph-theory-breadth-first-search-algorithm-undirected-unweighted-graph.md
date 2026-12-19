@@ -20,3 +20,5 @@ What happens to the breadth-first layers when we close part of a network?
 Start at 0 with neighbours 1, 2 and 3. If 2 is restricted, only 1 and 3 should enter the next layer. Rejecting 2 at the queue boundary also prevents visiting its descendants through it.
 
 Count the starting vertex as well. Try restricting every neighbour of 0: the answer should still be one.
+
+Put the blocked vertices into the exclusion set before exploring. If that set also records visits, do not return its size directly: it includes blocked vertices that the queue never reached.

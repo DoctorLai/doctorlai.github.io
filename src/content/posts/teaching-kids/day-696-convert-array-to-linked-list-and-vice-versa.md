@@ -21,3 +21,5 @@ How can we move from an array to a linked list without losing the order?
 Read `[4, 8, 3]` from left to right, attaching each new node after a tail pointer. The resulting head leads to `4 → 8 → 3`. Without the tail, finding the end afresh for each insertion can become costly.
 
 Walk the links back into a new array. An empty input should survive that round trip too.
+
+A second construction reads the array backwards and inserts each item at the head. Every insertion then costs constant time and the two reversals of order cancel. Try it on a list with repeated values to check that no copies disappear.

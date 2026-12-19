@@ -20,3 +20,11 @@ How often do three rolls of a fair die arrive in strictly increasing order?
 Choose three distinct faces from six. For any chosen set, just one ordering is increasing. There are 20 such sets and `6³ = 216` ordered outcomes, so the probability is `5/54`.
 
 Why is the answer smaller than one sixth? Repeated faces cannot contribute to any strictly increasing order.
+
+We can verify the count without any random trials. A chained comparison rejects a tie in either adjacent pair.
+
+```python
+from itertools import product
+rolls = product(range(1, 7), repeat=3)
+print(sum(a < b < c for a, b, c in rolls))  # 20
+```

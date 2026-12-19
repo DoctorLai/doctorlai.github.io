@@ -20,3 +20,5 @@ Adding one edge at a time gives a different test for a tree.
 Start with each vertex in its own set. Join the endpoints of each edge. If they already have the same representative, the new edge closes a cycle.
 
 For four vertices, three successful joins leave one component. With fewer successful joins the graph is disconnected, even if no cycle was found.
+
+A useful way to track progress is to count components rather than edges. Begin at the number of vertices and subtract one for every successful join. A final count of one confirms connectivity; a failed join flags a cycle.

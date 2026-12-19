@@ -20,3 +20,5 @@ Pencil-and-paper multiplication works even when neither input fits in a machine 
 For `23 × 14`, collect products by place value: 12 units, 11 tens and 2 hundreds. Carry one from the units and another from the tens to get 322.
 
 Reserve at most the sum of the input lengths in digits. After carrying, remove leading zeroes but leave one digit when the product is zero.
+
+The units column is `3 × 4`, and the tens column is `2 × 4 + 3 × 1`. Each product goes into the column given by the sum of its two positions counted from the right.

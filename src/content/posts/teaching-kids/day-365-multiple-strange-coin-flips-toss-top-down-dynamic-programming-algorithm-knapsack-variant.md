@@ -20,3 +20,10 @@ How likely are we to see exactly one head from two differently weighted coins?
 Let the head probabilities be 0.2 and 0.7. The successful orders contribute `0.2 × 0.3` and `0.8 × 0.7`. Their sum is 0.62.
 
 For a longer list, cache the probability by coin index and heads still needed. With no coins left, only a request for zero more heads succeeds.
+
+The events “first head, second tail” and “first tail, second head” cannot happen together. That is why their probabilities add, whereas the probabilities of independent tosses within each event multiply.
+
+```python
+a, b = 0.2, 0.7
+print(round(a * (1 - b) + (1 - a) * b, 2))  # 0.62
+```

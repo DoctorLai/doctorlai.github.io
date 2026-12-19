@@ -19,3 +19,17 @@ How far can a carry travel when we add just one?
 Start at the right of `[1, 9, 9]`. Replace each trailing 9 with 0 and carry the 1 left. The first smaller digit absorbs the carry, leaving `[2, 0, 0]`.
 
 Try `[9, 9]`. Only when every digit overflows do we need a new leading 1.
+
+Python's loop `else` runs when no `break` occurred. Here that means every digit passed its carry on to the next position.
+
+```python
+digits = [9, 9]
+for i in range(len(digits) - 1, -1, -1):
+    if digits[i] != 9:
+        digits[i] += 1
+        break
+    digits[i] = 0
+else:
+    digits.insert(0, 1)
+print(digits)  # [1, 0, 0]
+```

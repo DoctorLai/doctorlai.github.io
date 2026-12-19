@@ -20,3 +20,14 @@ How many alternating subarrays end at the current position?
 For `[0, 1, 0, 0]`, the counts are 1, 2, 3 and 1. A different next bit extends every alternating suffix and adds its own singleton. A repeated bit leaves only that singleton.
 
 Sum the four counts to obtain seven. Every subarray is counted exactly once because it has a unique final position.
+
+Count the suffixes ending here rather than keeping every subarray. A tie with the previous bit forces a restart at one, not zero, because the current bit alone is valid.
+
+```python
+a = [0, 1, 0, 0]
+run = total = 0
+for i, bit in enumerate(a):
+    run = run + 1 if i and bit != a[i - 1] else 1
+    total += run
+print(total)  # 7
+```

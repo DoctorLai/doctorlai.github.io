@@ -20,3 +20,5 @@ A restricted vertex can hide a whole branch of a tree.
 Suppose 0 connects to 1 and 2, while 1 connects to 3. If 1 is restricted, a recursive search from 0 can reach only 0 and 2. There is no alternate path to 3.
 
 Check the restriction before counting a node. Passing the parent down the recursion avoids immediately walking backwards along an undirected edge.
+
+The same reasoning works for a forest if we only want the component containing the starting vertex. On a graph with cycles, remembering only the parent is no longer enough. A path could return through a different neighbour.

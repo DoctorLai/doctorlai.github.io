@@ -20,3 +20,13 @@ A chessboard pattern needs no separate colour variable for every square.
 Number the rows and columns from zero. The parity of `row + column` changes whenever we move horizontally or vertically by one square. Squares on the same diagonal retain their colour.
 
 Use nested loops to position the turtle at each corner before filling the square. Check that the first square changes colour on the next row.
+
+A row of eight squares alternates between two parity values. Moving down one row reverses the pattern without changing the column calculation.
+
+```python
+def draw_row(r):
+    return "".join(".#"[(r + c) % 2] for c in range(8))
+
+
+print(draw_row(0), draw_row(1))  # .#.#.#.# #.#.#.#.
+```

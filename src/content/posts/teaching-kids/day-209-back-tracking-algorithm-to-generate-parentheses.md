@@ -19,3 +19,5 @@ How can we generate balanced parentheses without first generating all possible s
 For two pairs start with `(`. We may open another pair or close the first. Closing is legal only when fewer closes than opens have been used. Opening is legal only while the quota remains.
 
 The two complete paths spell `(())` and `()()`. A prefix such as `())` never enters the search.
+
+With three pairs the first two positions can be `((` or `()`. Complete the first prefix in three ways and the second in two. Those five completions make a useful test for missing branches.

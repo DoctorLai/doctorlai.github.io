@@ -19,3 +19,5 @@ We can measure the horizontal span of a tree with two running extremes.
 During a depth-first walk, give a left edge displacement -1 and a right edge +1. If the smallest column is -2 and the largest is 1, four columns are occupied.
 
 No column in between can be skipped because every step changes the coordinate by exactly one. An empty tree needs its own zero answer.
+
+A path that alternates left and right can get very deep while touching just two columns. Comparing it with an all-left path of the same length shows why the height alone does not determine the span.

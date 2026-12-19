@@ -20,3 +20,5 @@ Can head and leg counts tell chickens and rabbits apart?
 For ten heads and 28 legs, imagine first that all ten animals are chickens. That accounts for 20 legs. Each rabbit replacing a chicken adds two, so the eight extra legs mean four rabbits and six chickens.
 
 Try 29 legs, then 42. Check both divisibility and whether the computed animal counts are nonnegative.
+
+With ten heads the smallest possible leg count is 20 and the largest is 40. A count of 29 fails the parity test, whereas 42 is even but lies outside that range.

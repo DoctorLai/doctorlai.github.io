@@ -19,3 +19,14 @@ Given a factorial, can we recover the number that produced it?
 Start at 120 and divide by 2, 3, 4 and 5 in turn. The quotients are 60, 20, 5 and 1, so `120 = 5!`. Reject a non-exact division rather than rounding.
 
 Alternatively grow a product until it reaches or passes the target. Try 121, then consider why 1 has two possible answers if zero is allowed.
+
+For positive indices the running product increases strictly after 1. If it passes the target, no later product can bring it back down.
+
+```python
+target = 121
+n, product = 1, 1
+while product < target:
+    n += 1
+    product *= n
+print(n if product == target else None)  # None
+```

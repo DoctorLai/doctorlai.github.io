@@ -19,3 +19,5 @@ Sorting replaces the last two loops of a Four Sum search with a single walk.
 For target zero in `[-2, -1, 0, 0, 1, 2]`, fix -2 and -1. The remaining pair must total 3. Start at the ends of the unused suffix and move inward until 1 meets 2.
 
 Skip equal choices at the same depth if the answer requires unique value combinations.
+
+There are two outer choices and a linear walk for each pair, giving cubic time after sorting. The tempting fourth loop disappears because each pointer can move across the remaining suffix only once.

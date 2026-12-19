@@ -20,3 +20,5 @@ A chain of one-letter changes can connect two strings that differ in several pla
 For the toy words `cat`, `cot` and `cog`, put an edge between words that differ at exactly one position. A depth-first walk from `cat` also reaches `cog` through `cot`.
 
 Count a group only when starting from a word that has not already been reached. Direct comparison with the first word alone would miss the chain.
+
+Compare the letters at corresponding positions instead of counting which letters each word contains. `cat` and `act` contain the same letters but differ in two positions, so there is no direct edge between them.

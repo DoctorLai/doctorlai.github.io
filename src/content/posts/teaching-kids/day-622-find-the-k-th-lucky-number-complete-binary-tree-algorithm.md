@@ -20,3 +20,5 @@ A complete binary tree gives the lucky numbers in the right order.
 Start with an empty root. Each left child appends 7 and each right child appends 8. Reading level by level gives the one-digit numbers, then all four two-digit numbers, then eight three-digit numbers.
 
 Instead of building the entire tree, trace a node's route to the root and reverse the recorded left and right choices.
+
+There are six lucky numbers with fewer than three digits. That puts the eight three-digit numbers at ranks 7 through 14. Check that the extreme paths at those ranks are all left turns and all right turns.

@@ -19,3 +19,5 @@ What stays constant when letters are exchanged between two strings?
 Swaps can move letters around, but the combined count of each letter never changes. Two identical final strings require every combined count to be even. For `aa` and `bb`, exchanging one a for one b in the right positions gives `ab` twice.
 
 With unlimited cross-string swaps we can also rearrange one string using the other as temporary storage.
+
+Choose one temporary position in the other string. Swap the first selected letter with that position, then the second, then the first again. The two original letters trade places and the temporary position gets its original letter back.

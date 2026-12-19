@@ -20,3 +20,5 @@ What would an all-pairs algorithm do on a bus loop?
 For four stops, put the adjacent distances in both directions of a four-by-four table. Set the diagonal to zero and initially mark non-neighbours unreachable. Allow each stop in turn as an intermediate.
 
 Compare the result for opposite stops with the two direct sums around the loop. The general algorithm works, but the circular structure permits a simpler calculation.
+
+In a two-way loop the final table should be symmetric, with zeroes down its diagonal. If the distance from A to B differs from the distance from B to A, check that both directions of each road were entered.

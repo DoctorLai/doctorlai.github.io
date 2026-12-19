@@ -20,3 +20,5 @@ A directed chain reaction is a reachability question, not a count of undirected 
 Imagine three lights with rules `A → B` and `B → C`. Starting at A lights all three; starting at C lights only one. A recursive traversal marks each light the first time it is reached.
 
 Run the search from each possible starting point with fresh marks. The largest visited count is the answer.
+
+Suppose two branches from A both lead to C. Adding their reachability counts separately would count C twice. A visited set shared by the branches of this one search prevents the duplicate.

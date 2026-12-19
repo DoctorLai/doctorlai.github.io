@@ -20,3 +20,5 @@ Shipments from the same port can share a single breadth-first search.
 Suppose A ships to both C and D through B. Starting at A discovers B after one voyage and both destinations after two. Those distances answer both requests.
 
 Group requests by starting port, run one search per distinct source and look up the destination distances. Do not reuse A's distances for a shipment that starts at C.
+
+Suppose ten shipments leave A and one leaves B. Only two distance tables are needed, even if all eleven destinations are different. Repeating the same request may add to the bill, but it should not require another search.

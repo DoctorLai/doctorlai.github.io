@@ -19,3 +19,5 @@ How can each tree node remember the weight of everything below it?
 In an elephant tree, each new value is the original sum of its subtree. A root 3 above leaves 2 and 5 becomes 10, while the leaves stay unchanged.
 
 Perform the updates after visiting the children. Their new values are already the complete sums we need, so adding the grandchildren separately would count them twice.
+
+The transformed root provides a useful check: it must contain the sum of all the original values. Applying the transformation twice will generally change the result because the second walk starts with the totals from the first.

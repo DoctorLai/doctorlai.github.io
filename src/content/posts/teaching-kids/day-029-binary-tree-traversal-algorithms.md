@@ -19,3 +19,5 @@ When should we visit a parent relative to its two children?
 Draw A above B on the left and C on the right. Preorder visits `A B C`, inorder gives `B A C`, and postorder gives `B C A`.
 
 Keep the two recursive calls in the same order and move only the line that records the parent. Add a child below B to see how the rule applies at every depth.
+
+If B has a right child D, the inorder sequence is `B D A C`. In postorder D comes before B, because we finish both of B's child positions before recording B itself.

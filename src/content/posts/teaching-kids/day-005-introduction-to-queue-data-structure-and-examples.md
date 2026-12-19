@@ -19,3 +19,13 @@ A queue keeps the oldest unfinished job at the front.
 Put A, B and C in a print queue. Print A, add D, then take the next job. B still comes before D. In Python a `deque` lets us append on the right and call `popleft()` on the left without shifting the other jobs.
 
 Try replacing `popleft()` with `pop()`. Which printout arrives next?
+
+Taking from the right would let the newest job jump the queue. Compare the completed job with the one still at the front.
+
+```python
+from collections import deque
+jobs = deque("ABC")
+finished = jobs.popleft()
+jobs.append("D")
+print(finished, jobs[0])  # A B
+```

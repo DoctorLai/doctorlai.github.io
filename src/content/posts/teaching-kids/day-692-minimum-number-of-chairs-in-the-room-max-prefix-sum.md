@@ -21,3 +21,11 @@ How many chairs must be available if we know the order of entries and exits?
 For `EELELL`, the successive room counts are 1, 2, 1, 2, 1 and 0. Two chairs are enough even though three people entered over the whole period.
 
 Add one for each entry, subtract one for each exit and record the greatest prefix sum. The final occupancy answers a different question.
+
+The current occupancy can go down, but the required chair count never does. Python's running totals let us check every point in the schedule.
+
+```python
+from itertools import accumulate
+changes = (1 if event == "E" else -1 for event in "EELELL")
+print(max(accumulate(changes, initial=0)))  # 2
+```

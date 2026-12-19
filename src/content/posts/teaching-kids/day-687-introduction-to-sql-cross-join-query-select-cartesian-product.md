@@ -21,3 +21,5 @@ A cross join creates possibilities, even when no event has happened yet.
 Three pupils and two subjects yield six pupil-subject rows. This complete grid lets us include a zero for a pupil who has never taken a particular exam.
 
 Left join actual exam records to the grid on both identifiers and count matching records. Joining on just the pupil would mix the subjects together.
+
+With four subjects instead of two, three pupils would now give twelve rows before any exam data is joined. Counting those rows first is a quick check that the cross join covers all the combinations we intended.

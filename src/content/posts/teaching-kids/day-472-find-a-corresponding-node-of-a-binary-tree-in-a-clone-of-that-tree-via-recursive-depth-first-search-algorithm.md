@@ -20,3 +20,5 @@ How do we locate the copy of a particular node when several nodes share its valu
 Walk the original and cloned trees together. Every left turn in one traversal is a left turn in the other. When the original reference is the target, return its travelling partner.
 
 Test with two equal-valued siblings and select the right one. A value comparison could accidentally return the left copy.
+
+Follow the path `left, right, left` with a finger on each drawing. The same path identifies corresponding nodes even if all their values have been erased. That is the structural fact the paired traversal uses.

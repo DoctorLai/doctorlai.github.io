@@ -20,3 +20,11 @@ A Cartesian product contains one entry for each possible pairing.
 If a class has three students and the timetable has two subjects, there are six student-subject pairs. Even a student who has never sat an exam still belongs to two pairs.
 
 Write the pairs with nested loops. An empty subject list makes the product empty, unlike a union, which would still contain all three students.
+
+A list of pairs lets us see exactly what an SQL cross join would produce. Each student appears once for every subject, even before we add marks.
+
+```python
+from itertools import product
+pairs = list(product(["Ada", "Ben", "Cai"], ["Art", "Maths"]))
+print(len(pairs), pairs[:2])  # 6 [('Ada', 'Art'), ('Ada', 'Maths')]
+```

@@ -19,3 +19,5 @@ A unique element contributes its value, not its frequency.
 In `[4, 1, 4, 2, 3, 3]`, only 1 and 2 occur once, so the sum is 3. A frequency table lets us decide which keys to add after the final occurrence is known.
 
 For a streaming version, add a value on its first appearance and subtract it on its second. Later copies change nothing.
+
+Follow the running total for `[5, 2, 5, 5]`: it goes 5, 7, 2, 2. The third appearance of 5 does nothing because that value has already lost its unique status.

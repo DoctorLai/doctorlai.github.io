@@ -20,3 +20,5 @@ A next-right link connects neighbours at the same depth, even across different p
 Save the queue size before starting a level. As each node comes out, point the preceding node at it. After the last node, end the chain with an empty link.
 
 Reset the predecessor for the next batch. Otherwise the last node of one level could incorrectly point down to the first node of the next.
+
+When a level contains just one node, its next-right link must be empty. A chain is therefore a useful test: none of the nodes should point to another level, even though the queue is never very large.

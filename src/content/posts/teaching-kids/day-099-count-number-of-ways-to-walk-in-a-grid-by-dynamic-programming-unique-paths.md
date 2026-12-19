@@ -19,3 +19,10 @@ Every path into a grid cell has one last step.
 If moves are only right or down, a path arrives from above or from the left. Initialise the first row and first column to one, then add the two incoming counts at each interior cell.
 
 In a two-row, three-column grid the bottom row becomes 1, 2, 3. Draw the three routes and locate the down step in each.
+
+On a three-by-three grid, a route to the opposite corner contains two down steps and two right steps. Choosing the two positions for the down steps is a second way to get the answer.
+
+```python
+from math import comb
+print(comb(4, 2))  # 6
+```

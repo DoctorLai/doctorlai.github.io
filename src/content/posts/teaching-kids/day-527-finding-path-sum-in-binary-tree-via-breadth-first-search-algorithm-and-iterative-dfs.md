@@ -20,3 +20,5 @@ An iterative path search needs to carry the sum along with each pending node.
 Start a queue with `(root, root.value)`. A parent path worth 6 gives its children worth 2 and 5 new totals of 8 and 11. Check the target only at leaves.
 
 Replacing the queue with a stack changes the order in which branches are explored. It should not change whether a matching path exists.
+
+A node with one child is an easy place to make a mistake. The empty position on the other side does not create a shorter path to a leaf. Keep exploring until both child links are empty.

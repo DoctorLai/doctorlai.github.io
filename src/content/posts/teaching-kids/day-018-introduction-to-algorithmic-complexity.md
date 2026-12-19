@@ -19,3 +19,5 @@ Counting comparisons makes growth rates visible without a stopwatch.
 On a sorted list of 16 entries, a scan might inspect all 16. A binary search that keeps halving its range needs at most five probes. Double the length: the scan budget doubles, but the binary search budget goes up by one.
 
 Draw both counts for sizes 8, 16, 32 and 64. What assumption about the input pays for each halving?
+
+In the worst case the scan counts are 8, 16, 32 and 64. The corresponding binary searches take at most 4, 5, 6 and 7 probes, provided the input is already sorted and we can jump straight to its middle.

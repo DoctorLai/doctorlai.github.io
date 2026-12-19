@@ -19,3 +19,5 @@ A fixed gap between two pointers measures distance from the end.
 For the second-to-last node of `A → B → C → D`, advance one pointer two links. Move both pointers until the leader passes D. The follower now points to C.
 
 Count all the leader's steps to obtain the length as well. If the initial gap cannot be formed, the requested node does not exist.
+
+The gap is easiest to understand at the extremes. A gap of one leaves the follower on the tail, while a gap equal to the whole length leaves it on the head.

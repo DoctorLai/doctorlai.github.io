@@ -19,3 +19,5 @@ A depth-first traversal can build a number without assembling a string.
 Carry the prefix down each edge. A 2 followed by 0 and 6 produces `2`, then `20`, then `206`. Return the number at a leaf and add the totals returned by the two branches.
 
 If the root also has a leaf 3 on the right, the other number is 23. The shared 2 belongs in both numbers.
+
+Keep the running number local to each recursive call. Returning from the left branch should bring us back to the parent's prefix, not to the number we just finished at the leaf.

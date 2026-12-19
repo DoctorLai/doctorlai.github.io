@@ -20,3 +20,5 @@ A block sum is a compromise between scanning an array and rebuilding all its pre
 Divide `[1, 2, 3, 4, 5, 6, 7, 8, 9]` into blocks of three. To sum indices 1 through 7 use `2 + 3`, the middle block's 15, then `7 + 8`.
 
 A point update changes only its own block sum. Blocks near the square root of the array length balance boundary work against whole-block additions.
+
+Change the centre entry 5 to 15. Only the second block total changes, from 15 to 25. The earlier query should grow by ten while a query wholly inside the first block stays unchanged.

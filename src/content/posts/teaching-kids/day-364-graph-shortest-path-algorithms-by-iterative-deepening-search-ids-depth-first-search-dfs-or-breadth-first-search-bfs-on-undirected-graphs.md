@@ -20,3 +20,5 @@ The first path found by depth-first search need not be the shortest.
 Imagine a long chain from A to D and a shortcut `A → X → D`. An unlucky depth-first walk follows the chain first. Breadth-first search finds the shortcut at depth two.
 
 Iterative deepening tries depth limits zero, one, two and so on. It repeats some visits in exchange for keeping a much smaller frontier.
+
+Count the work near the starting point. Iterative deepening revisits its immediate neighbours at every new limit, while a breadth-first queue can remember them all after the first round. The difference is most visible on a wide graph.

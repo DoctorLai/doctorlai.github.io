@@ -20,3 +20,10 @@ What is the most useful partner for a character near the start of a string?
 For each index, find the last occurrence of that character. In `cbzxyc`, the outer c's enclose four characters. Searching for an earlier partner could only reduce the length.
 
 Repeated `rfind` calls make a straightforward reference solution. Compare it with storing the first and last positions in one pass.
+
+For a small alphabet, we can search once per distinct character instead of once per index. Subtracting one excludes the two matching endpoints from the measured length.
+
+```python
+s = "cbzxyc"
+print(max((s.rfind(c) - s.find(c) - 1 for c in set(s)), default=-1))  # 4
+```

@@ -20,3 +20,5 @@ Prim's algorithm grows one connected tree from a starting vertex.
 From A, suppose the edges to B and C cost 4 and 7. Take B for 4. If B reaches C for 1, the best way to add C has now changed.
 
 Keep crossing edges in a min-heap and discard a candidate whose far endpoint has already joined the tree. The priority is the edge cost, not the full distance from A.
+
+A shortest-path calculation on the same triangle would assign C a distance of 5 from A through B. Prim's candidate edge for C costs just 1. The two algorithms can use a similar heap while giving the numbers in it different meanings.

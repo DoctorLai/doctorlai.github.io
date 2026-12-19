@@ -19,3 +19,20 @@ Can a stack tell us which closing bracket we expect next?
 On seeing `{` push `}`, and on seeing `[` push `]`. For `{[]}` the next two characters pop exactly those two predictions, in reverse order. For `{[}]` the third character contradicts the top prediction.
 
 A separate count for each kind of bracket would approve both strings. Draw the stack to see what the counts forgot.
+
+Storing the expected closing symbols keeps the test for a match very short. Python's `or` stops before `pop()` if the stack is empty.
+
+```python
+def balanced(text):
+    pairs = {"(": ")", "[": "]", "{": "}"}
+    stack = []
+    for ch in text:
+        if ch in pairs:
+            stack.append(pairs[ch])
+        elif not stack or stack.pop() != ch:
+            return False
+    return not stack
+
+
+print(balanced("{[]}"), balanced("{[}]"))  # True False
+```

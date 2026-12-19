@@ -20,3 +20,13 @@ A run of three zeroes contains more than three zero-filled subarrays.
 There are three singletons, two pairs and one triple, making six. For `[0, 0, 0, 7, 0]` the final isolated zero adds one more.
 
 A run of length `k` contributes `k(k+1)/2`. Alternatively, add the current zero streak to the answer at each index and reset on any nonzero item.
+
+Every new zero extends all the preceding zero-only suffixes and starts one of its own. A nonzero value resets that count without changing the accumulated total.
+
+```python
+streak = answer = 0
+for x in [0, 0, 0, 7, 0]:
+    streak = streak + 1 if x == 0 else 0
+    answer += streak
+print(answer)  # 7
+```

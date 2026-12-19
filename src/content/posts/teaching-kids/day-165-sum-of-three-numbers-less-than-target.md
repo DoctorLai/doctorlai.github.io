@@ -19,3 +19,11 @@ A successful two-pointer comparison can count several triples at once.
 In sorted `[-2, 0, 1, 3]`, fix -2 and require the total to be below 2. Pairing 0 with 3 works, so pairing 0 with the smaller 1 works too.
 
 Add the distance between the two pointers and advance the left one. If a sum is too large, move only the right pointer.
+
+Compare the pointer count against all four triples on the small example. The triple containing -2, 1 and 3 is exactly on the boundary and must be excluded.
+
+```python
+from itertools import combinations
+a = [-2, 0, 1, 3]
+print(sum(sum(t) < 2 for t in combinations(a, 3)))  # 2
+```

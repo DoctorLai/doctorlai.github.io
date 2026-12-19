@@ -19,3 +19,5 @@ How many ways can we put one rook in each row without sharing any column?
 On a three-by-three board the first row has three choices. The second has two unused columns, and the last has just one. Multiplication gives six arrangements.
 
 Write down the chosen columns in row order. Every permutation works for rooks. The related queens puzzle adds a diagonal restriction.
+
+Adding a fourth row and column multiplies the number of arrangements by four. Choose the first rook's column in four ways, then view the unused rows and columns as the original three-by-three board.

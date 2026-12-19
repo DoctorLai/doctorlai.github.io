@@ -19,3 +19,5 @@ How do we remove a node if we cannot reach the link pointing to it?
 Given the middle node B in `A → B → C → D`, copy C's value into B and make B point to D. The visible sequence becomes `A → C → D`.
 
 The physical node that disappeared was C. This trick changes values and requires a successor, so it cannot handle the tail.
+
+Suppose another part of the program holds a reference to B. After the operation that reference still works, but it now reads the value C. This is why the exercise specifies the visible sequence rather than the identities of the surviving nodes.

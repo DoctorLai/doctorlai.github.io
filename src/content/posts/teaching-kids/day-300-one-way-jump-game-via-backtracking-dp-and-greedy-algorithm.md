@@ -21,3 +21,18 @@ How much of a jump game do we need to remember to decide whether the end is reac
 For `[2, 3, 1, 1, 4]`, the first jump reaches indices through 2. From reachable index 1 the frontier extends to 4. We never need the exact route.
 
 Backtracking explores individual jumps and dynamic programming records reachable positions. The greedy version stores just the furthest one, since every shorter jump is allowed.
+
+For `[3, 2, 1, 0, 4]` the frontier stops at index 3. We must test whether the next position is reachable before letting its value extend the frontier.
+
+```python
+def reachable(a):
+    far = 0
+    for i, jump in enumerate(a):
+        if i > far:
+            return False
+        far = max(far, i + jump)
+    return True
+
+
+print(reachable([2, 3, 1, 1, 4]), reachable([3, 2, 1, 0, 4]))  # True False
+```

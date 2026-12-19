@@ -19,3 +19,11 @@ What does it mean for one string to divide two others?
 Both `ABABAB` and `ABAB` are built by repeating `AB`. Any shared repeating block must have a length that divides both 6 and 4, so the longest candidate has length 2.
 
 First compare the concatenations in both orders. If they differ, a common block cannot generate both strings, whatever their lengths suggest.
+
+For a negative test, try `ABAB` and `AC`. Their lengths still have a common divisor of two, but joining the strings in the opposite orders gives different words.
+
+```python
+from math import gcd
+a, b = "ABABAB", "ABAB"
+print(a[:gcd(len(a), len(b))] if a + b == b + a else "")  # AB
+```

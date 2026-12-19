@@ -20,3 +20,5 @@ A disjoint set can build groups without saving a full graph.
 Begin with separate labels for `cat`, `cot`, `cog` and `sun`. Join the first two after one differing position is found. Joining `cot` to `cog` merges the third word into the same component.
 
 Count distinct representatives after testing the pairs. A second link inside an existing component must not decrease the count again.
+
+For four toy words we begin with four groups. Two successful joins leave two groups. A third comparison between words already linked through a chain should leave the count unchanged.

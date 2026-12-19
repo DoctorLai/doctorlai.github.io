@@ -21,3 +21,12 @@ A queue can generate valid binary strings one length at a time.
 Start with the empty string. Appending 1 is always allowed; appending 0 is allowed unless the prefix ends in 0. The second layer therefore contains `01`, `10` and `11`.
 
 Process one complete layer before moving to the next. Compared with a recursive walk, how many unfinished strings must the queue hold at length five?
+
+One list can hold the current layer while a comprehension builds the next one. The number of entries grows from one empty prefix to thirteen complete strings of length five.
+
+```python
+layer = [""]
+for _ in range(5):
+    layer = [s + bit for s in layer for bit in "01" if not s.endswith("0") or bit == "1"]
+print(len(layer))  # 13
+```

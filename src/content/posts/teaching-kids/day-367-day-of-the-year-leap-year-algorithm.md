@@ -20,3 +20,10 @@ Why can the same calendar date have different day numbers in different years?
 March 1 is day 60 in an ordinary year and 61 in a leap year. Add the lengths of the completed months, then the day within the current month.
 
 The Gregorian rule accepts years divisible by four except centuries not divisible by 400. Compare 1900, 2000 and 2024.
+
+A century is a particularly good test because the simpler “divisible by four” rule gives the wrong answer in 1900. Python's calendar arithmetic provides a reference result.
+
+```python
+from datetime import date
+print([date(y, 3, 1).timetuple().tm_yday for y in (1900, 2000, 2024)])  # [60, 61, 61]
+```

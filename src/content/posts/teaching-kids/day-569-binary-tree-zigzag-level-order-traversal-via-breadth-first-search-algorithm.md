@@ -20,3 +20,5 @@ A zigzag traversal changes how we report a level, not which children belong to t
 For levels `[1]`, `[2, 3]` and `[4, 5, 6, 7]`, the output is `[1]`, `[3, 2]`, then `[4, 5, 6, 7]`.
 
 Keep enqueuing children from left to right. Reverse only the collected values on alternate rounds so the next batch is not accidentally reversed too.
+
+An alternative to reversing a completed row is to fill it at the appropriate index. For a row of width `w`, the item visited at position `i` goes to `w - 1 - i` on a backwards level.

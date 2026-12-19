@@ -19,3 +19,11 @@ Anagrams can overlap, so each possible window start matters.
 For pattern `abc` in `bcabxabc`, the windows `bca`, `cab` and the last `abc` all match. Each step removes one outgoing character and includes one arriving character.
 
 Maintain counts only for a window of the pattern's length. Comparing distinct letters alone would fail on patterns such as `aab`.
+
+The same pattern can start just one position after an earlier match. Counting the characters of each slice gives a small reference solution before we try updating the count incrementally.
+
+```python
+from collections import Counter
+text, key = "bcabxabc", Counter("abc")
+print([i for i in range(len(text) - 2) if Counter(text[i:i + 3]) == key])  # [0, 1, 5]
+```

@@ -20,3 +20,10 @@ Why can four processors fail to make a task four times faster?
 Suppose 20 seconds of a 100-second job must run in sequence. Even if the other 80 seconds split perfectly among four workers, the job takes `20 + 80/4 = 40` seconds. The speedup is 2.5.
 
 Let the number of workers grow without bound. Amdahl's law leaves the 20-second part untouched, setting a ceiling of fivefold speedup. Compare that with the practice problem's independent bus trips.
+
+The first few workers make a much bigger difference than later ones. Doubling from four to eight saves ten seconds, whereas doubling from eight to sixteen saves only five.
+
+```python
+workers = [1, 2, 4, 8, 16]
+print([20 + 80 / p for p in workers])  # [100.0, 60.0, 40.0, 30.0, 25.0]
+```

@@ -19,3 +19,5 @@ A rare character can split a substring search into independent pieces.
 For `aaabb` with a minimum frequency of three, b appears only twice in the entire string. No valid substring can include it. Splitting there leaves `aaa` as the best candidate.
 
 Recount letters inside each smaller piece. A letter common enough in the original may become too rare after the split.
+
+With a minimum frequency of three, consider `aabbbccaaa`. Splitting on c leaves two pieces that must be examined separately. The first piece now has too few a's, even though there were five in the original string.

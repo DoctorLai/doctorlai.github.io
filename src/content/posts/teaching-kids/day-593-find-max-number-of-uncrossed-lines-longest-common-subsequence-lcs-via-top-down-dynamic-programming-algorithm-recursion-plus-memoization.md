@@ -20,3 +20,5 @@ Why are uncrossed matching lines a longest common subsequence?
 For `[1, 4, 2]` and `[1, 2, 4]`, the first 1s can be paired. Matching both 4 and 2 afterwards would reverse their order and cross the lines.
 
 Use two starting indices. Equal entries can advance together for one match; otherwise try skipping one side or the other. Cache each pair of indices.
+
+Matching the first 1s leaves `[4, 2]` and `[2, 4]`. Either 4 or 2 can supply one more line, so the best count is two. The drawing need not be unique even when the maximum is fixed.

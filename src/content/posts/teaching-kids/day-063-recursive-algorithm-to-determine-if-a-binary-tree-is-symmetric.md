@@ -19,3 +19,5 @@ Two branches can have identical values and still fail the mirror test.
 Suppose both children are 2 and both have only a left child worth 3. The outer left 3 needs a matching outer right 3, which is missing.
 
 Compare a pair of nodes at a time. Both absent succeeds, exactly one absent fails, and equal values let us recurse on the two crosswise pairs.
+
+Trace the two calls for the grandchildren of a symmetric root. The outer call compares left-left with right-right, whereas the inner one compares left-right with right-left. Pairing the two left children would test equality instead.

@@ -20,3 +20,14 @@ What does “second highest” mean if the top salary occurs twice?
 For `[90, 90, 75, 60]`, the second row after sorting still holds 90. The second distinct value is 75. In SQL remove duplicates before skipping the first row; in Python sort a set or track two distinct leaders.
 
 If every salary is equal, the result should indicate a missing value rather than repeat the maximum.
+
+A set removes the tie at the top before we select a position. Test both a real runner-up and a table with only one distinct salary.
+
+```python
+def second(values):
+    ranked = sorted(set(values), reverse=True)
+    return ranked[1] if len(ranked) >= 2 else None
+
+
+print(second([90, 90, 75, 60]), second([90, 90]))  # 75 None
+```

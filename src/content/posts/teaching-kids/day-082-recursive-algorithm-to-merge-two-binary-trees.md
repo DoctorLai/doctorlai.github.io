@@ -19,3 +19,5 @@ Merging two trees means lining up positions, not sorting their values.
 Roots worth 2 and 5 produce a root worth 7. If only the first tree has a left child, that branch survives without any addition. Recurse separately on each matching pair of child positions.
 
 Decide whether to copy a surviving branch or reuse it. Changing a reused node later will also change an input tree.
+
+A quick check is to add up all the values in each tree. The merged total should equal the sum of the two input totals, whether or not any of their child positions overlap.

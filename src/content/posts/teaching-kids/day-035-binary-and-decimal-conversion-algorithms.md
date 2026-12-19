@@ -19,3 +19,12 @@ Why do the remainders in decimal-to-binary conversion come out backwards?
 Divide 13 repeatedly by 2. The remainders are 1, 0, 1, 1, starting with the units bit. Reverse them to get `1101`.
 
 Read those bits from left to right, doubling the running value before adding each bit. The intermediate values 1, 3, 6 and 13 recover the starting number.
+
+Doubling a binary prefix moves each digit one place left. Adding the new bit fills the space that opened up on the right.
+
+```python
+value = 0
+for bit in "1101":
+    value = 2 * value + int(bit)
+print(value)  # 13
+```

@@ -20,3 +20,5 @@ Two different sequences of end removals can leave exactly the same middle interv
 For `[1, 1, 4, 2, 3]` and target 5, removing 3 then 2 succeeds in two steps. A recursive search also considers starting at the left. Cache each surviving interval to avoid repeating work.
 
 Equivalently, the untouched middle must total `11 - 5 = 6`. Keeping the longest such middle minimises removals.
+
+Removing the left item and then the right one gives the same remaining interval as doing those moves in the opposite order. For a fixed original target, the amount still needed is therefore determined by the two interval boundaries.

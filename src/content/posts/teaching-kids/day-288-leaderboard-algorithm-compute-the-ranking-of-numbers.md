@@ -19,3 +19,11 @@ Players with the same score should share a rank.
 For scores `[8, 3, 8, 5]`, sort the distinct scores in descending order: 8, 5, 3. Number those positions from zero and map the ranks back to the original players to obtain `[0, 2, 0, 1]`.
 
 Compare this dense ranking with a competition that leaves a gap after a tie.
+
+A dictionary lets both players with score 8 share a single entry. Mapping back over the unsorted scores keeps the answer aligned with the original players.
+
+```python
+scores = [8, 3, 8, 5]
+rank = {s: i for i, s in enumerate(sorted(set(scores), reverse=True))}
+print([rank[s] for s in scores])  # [0, 2, 0, 1]
+```

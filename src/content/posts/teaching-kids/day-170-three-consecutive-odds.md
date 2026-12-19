@@ -19,3 +19,18 @@ A streak of odd numbers needs just one running counter.
 Reading `[3, 5, 2, 7, 9, 1]`, the counter reaches two, resets at 2 and finally reaches three. At that moment we can answer yes without reading a longer suffix.
 
 A total count of odd numbers would miss the adjacency rule. Try alternating odd and even values to expose the difference.
+
+The running count can be reset on the first even number. A loop with an early return also works on an iterator whose total length is unknown.
+
+```python
+def three_odds(nums):
+    streak = 0
+    for n in nums:
+        streak = streak + 1 if n % 2 else 0
+        if streak == 3:
+            return True
+    return False
+
+
+print(three_odds([3, 5, 2, 7, 9, 1]))  # True
+```

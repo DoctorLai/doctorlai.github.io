@@ -19,3 +19,5 @@ Who should take the easiest unassigned task?
 Sort required strengths `[2, 4, 7]` and available strengths `[1, 4, 5]`. The 1 cannot help at all. Give the 2-task to the 4 and the 4-task to the 5, finishing two jobs.
 
 Using the weakest suitable person preserves every stronger option for later. What happens if we assign the hardest task first?
+
+The strongest person in the example can manage only 5, so the task requiring 7 must remain unfinished. If we give the easiest task to the strongest person first, we may waste the only person capable of a harder task. Try strengths 2 and 5 against tasks 2 and 5.

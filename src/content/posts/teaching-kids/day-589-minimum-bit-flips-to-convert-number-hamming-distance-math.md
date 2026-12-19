@@ -20,3 +20,10 @@ Which bit positions need to change to turn 10 into 7?
 In binary the numbers are `1010` and `0111`. Their XOR is `1101`, with three set bits. Each one marks a disagreement that needs at least one flip.
 
 Flipping each marked position once reaches the target, so the lower bound is achievable. Try numbers with different binary lengths by padding the shorter one with zeroes.
+
+The XOR result is a useful picture of the work still to do. Display it with the same width as the two inputs before counting the marked positions.
+
+```python
+difference = 10 ^ 7
+print(format(difference, "04b"), difference.bit_count())  # 1101 3
+```

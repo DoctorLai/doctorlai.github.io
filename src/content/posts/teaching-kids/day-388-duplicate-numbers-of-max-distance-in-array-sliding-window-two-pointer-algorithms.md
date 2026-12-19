@@ -20,3 +20,18 @@ How far back must we look for a nearby duplicate?
 In `[1, 2, 3, 1]`, the two ones are three indices apart. A limit of two rejects the pair; a limit of three accepts it.
 
 Keep the last index for each number and compare before overwriting it. Alternatively keep a set containing just the previous `k` positions.
+
+The dictionary holds the most recent index, so a successful lookup automatically gives the nearest earlier copy. A limit of zero cannot match two distinct positions.
+
+```python
+def nearby(a, k):
+    last = {}
+    for i, x in enumerate(a):
+        if x in last and i - last[x] <= k:
+            return True
+        last[x] = i
+    return False
+
+
+print(nearby([1, 2, 3, 1], 2), nearby([1, 2, 3, 1], 3))  # False True
+```

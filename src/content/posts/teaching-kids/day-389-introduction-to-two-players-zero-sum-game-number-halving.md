@@ -20,3 +20,12 @@ A position that gives the opponent no winning reply is worth finding.
 In the halving game, a move subtracts one or halves the number, rounding down. Reaching zero wins. From 1 the player wins immediately. From 2 both moves give the opponent 1, so 2 loses.
 
 From 3 we can leave 2. Work out the next few positions by asking whether any move reaches a losing position.
+
+Work from small positions upwards. Zero is losing for the player about to move because the previous turn has already finished the game.
+
+```python
+win = [False]
+for n in range(1, 9):
+    win.append(not win[n - 1] or not win[n // 2])
+print([n for n in range(1, 9) if not win[n]])  # [2, 6, 8]
+```

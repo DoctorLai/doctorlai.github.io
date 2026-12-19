@@ -19,3 +19,12 @@ A queen threatens more than its column, but we only need three sets to remember 
 Place one queen per row. A square `(r, c)` is unavailable if a previous queen used its column, `r - c` diagonal or `r + c` diagonal.
 
 On a four-by-four board try columns `[1, 3, 0, 2]` in row order. Undo all three marks when retreating so another branch can reuse the squares.
+
+We can check a finished arrangement without drawing the board. Four distinct entries in each set mean that no pair of queens shares that line.
+
+```python
+cols = [1, 3, 0, 2]
+down = {r - c for r, c in enumerate(cols)}
+up = {r + c for r, c in enumerate(cols)}
+print(len(set(cols)), len(down), len(up))  # 4 4 4
+```

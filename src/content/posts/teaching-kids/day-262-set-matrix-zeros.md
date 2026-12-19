@@ -19,3 +19,5 @@ Changing a matrix too soon can create zeros that were never part of the input.
 In `[[1, 0], [3, 4]]`, the original zero requires clearing row 0 and column 1. The 3 must survive. Acting on the newly written zero at the top left would erase it.
 
 Collect the affected rows and columns first. Can the first row and column hold those markers instead?
+
+One detail makes the constant-space version tricky. The top-left cell belongs to both the first row and the first column, so it cannot independently remember whether each needs clearing. Save that information before using either as scratch space.

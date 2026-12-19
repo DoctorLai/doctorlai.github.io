@@ -20,3 +20,15 @@ Passing an object down a line and back creates a repeating pattern.
 For four people, the holders at times zero through six are `1, 2, 3, 4, 3, 2, 1`. Each round trip takes six seconds because neither endpoint needs a pause.
 
 Reduce a large time modulo `2(n - 1)`. In the second half of the period, count backwards from the far end.
+
+The distance from person one grows and then shrinks at the same rate. Taking the smaller distance around the cycle handles both directions for a line of at least two people.
+
+```python
+def holder(n, seconds):
+    period = 2 * (n - 1)
+    t = seconds % period
+    return 1 + min(t, period - t)
+
+
+print([holder(4, t) for t in range(7)])  # [1, 2, 3, 4, 3, 2, 1]
+```

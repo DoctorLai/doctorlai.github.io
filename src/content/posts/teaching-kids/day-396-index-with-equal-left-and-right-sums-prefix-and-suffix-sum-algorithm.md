@@ -20,3 +20,5 @@ An equilibrium index balances everything strictly to its left and right.
 In `[1, 7, 3, 6, 5, 6]`, the 6 at index 3 has 11 on each side. The middle value itself belongs to neither sum.
 
 Start the right sum at the total. Subtract the current value, compare the two sides, then add it to the left. This order also handles a pivot at index zero.
+
+The left and right totals need not be positive. In `[2, -1, 1]` the first index works: the empty left side and the two entries on the right both sum to zero.

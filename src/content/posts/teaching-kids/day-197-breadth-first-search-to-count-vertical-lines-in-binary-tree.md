@@ -19,3 +19,5 @@ How many different vertical lines pass through a drawn binary tree?
 Label the root column zero. Subtract one for a left edge and add one for a right edge. A left child followed by a right child returns to column zero.
 
 Carry the column in each queue entry. A set of columns counts lines, while counting the nodes themselves would count the centre line twice.
+
+A right step followed by a left step also returns to zero. Draw both grandchildren on the same vertical line as the root: the three nodes share a column even though they occupy different branches.

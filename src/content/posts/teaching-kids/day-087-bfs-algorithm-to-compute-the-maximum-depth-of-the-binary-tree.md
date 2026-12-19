@@ -19,3 +19,5 @@ We can measure tree depth by counting batches of queue removals.
 Put the root in a queue. Save the current queue size, take exactly that many nodes out and add their children. That finishes one level, even though the queue may not be empty.
 
 For a perfect seven-node tree the batch sizes are 1, 2 and 4. The depth is three, not seven.
+
+A useful check on the batches is that their sizes add up to the total number of nodes. A wide tree and a chain may have the same total while needing very different amounts of queue space.

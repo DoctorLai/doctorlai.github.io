@@ -20,3 +20,5 @@ A queue can remember which two positions should mirror each other.
 Start with the left and right children of the root. For matching nodes, enqueue their outside children as a pair and their inside children as another. An empty position must be matched by an empty position.
 
 Try a tree with equal values everywhere but one missing branch. The paired positions, rather than the values, reveal the asymmetry.
+
+When the queue contains two empty positions, skip that pair and continue. Returning success immediately would overlook other pairs still waiting, including a possible mismatch on the far side of the level.

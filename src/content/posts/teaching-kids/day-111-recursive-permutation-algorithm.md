@@ -19,3 +19,5 @@ A permutation is a sequence of choices without replacement.
 Choose A from ABC. The two possible orders of the remaining letters give ABC and ACB. Restore A before trying B as the first letter, then do the same for C.
 
 A recursive implementation can swap each candidate into the current position. Why must it swap back before trying the next candidate?
+
+The swap back restores the exact choices available to the next branch. Without it, a later swap may begin with a letter left behind by the preceding branch, causing repeated or missing orders.

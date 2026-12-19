@@ -19,3 +19,5 @@ Two lists of disjoint intervals can be intersected without comparing every pair.
 Compare `[1, 4]` and `[3, 7]` to get `[3, 4]`. The first interval ends earlier, so move to its successor `[6, 9]` while keeping `[3, 7]`. The next overlap is `[6, 7]`.
 
 Advancing both pointers after the first match would lose that second piece.
+
+If the two intervals finish at the same point, advance both pointers. Neither interval can reach the next one in the opposite list because the intervals in each list are already disjoint.

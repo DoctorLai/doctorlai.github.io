@@ -19,3 +19,12 @@ How many different climbs finish on step four?
 A final one-step move comes from step three; a final two-step move comes from step two. These cases cannot overlap. The counts are 3 and 2, making 5 climbs.
 
 Give step zero one way to be reached: the empty climb. That makes a single jump from the ground count correctly in the recurrence.
+
+Label each climb by its last move and count the two groups separately. The same addition can be performed with only a pair of running totals.
+
+```python
+previous, current = 1, 1
+for step in range(2, 5):
+    previous, current = current, previous + current
+print(current)  # 5
+```

@@ -19,3 +19,10 @@ How much can we learn about a position from counts in front and behind?
 In a line of eight, at least three people ahead means position 4 or later. At most two people behind means position 6 or later. Both conditions hold at positions 6, 7 and 8.
 
 Using one-based positions, take the larger lower bound and count up to the line length. Check the case where the bounds leave just one option.
+
+For position `p` there are `p - 1` people ahead and `n - p` behind. Listing valid positions first gives us a simple check on the formula.
+
+```python
+n, ahead, behind = 8, 3, 2
+print([p for p in range(1, n + 1) if p - 1 >= ahead and n - p <= behind])  # [6, 7, 8]
+```

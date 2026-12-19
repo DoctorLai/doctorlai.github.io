@@ -21,3 +21,12 @@ How many of the largest boxes are needed to hold a given total?
 For capacities 7, 4, 3 and 1 in descending order, the prefix capacities are 7, 11, 14 and 15. A load of 12 first fits at index 2, which means three boxes.
 
 The prefix totals never decrease. A lower-bound search is especially useful when many different loads share the same available boxes.
+
+Putting a zero at the front of the cumulative totals makes the insertion position equal to the number of boxes. A load that fills a prefix exactly must not be charged for an extra box.
+
+```python
+from bisect import bisect_left
+from itertools import accumulate
+capacity = list(accumulate([7, 4, 3, 1], initial=0))
+print([bisect_left(capacity, load) for load in (0, 11, 12)])  # [0, 2, 3]
+```

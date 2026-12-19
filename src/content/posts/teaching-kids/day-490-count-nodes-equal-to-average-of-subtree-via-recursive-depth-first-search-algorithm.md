@@ -20,3 +20,5 @@ A node belongs to its own subtree when we compute the average.
 For a root worth 4 and two leaves worth 3 and 7, the sum is 14 and the count is three. The integer average is 4, so the root qualifies. Each leaf qualifies as well.
 
 Return a sum and a count from the recursive call. Combining rounded child averages would throw away information.
+
+Here the problem uses nonnegative values, so integer floor division gives the required rounded-down average. Compare the parent's value with the quotient only after adding its own value and one more node to the child totals.

@@ -20,3 +20,5 @@ How do we know whether a tree node is at least as large as every descendant?
 Return the maximum value found in each subtree. A node worth 6 above child subtrees with maxima 4 and 6 qualifies because equality is allowed. A deeper 7 would disqualify it.
 
 Each leaf qualifies automatically. For negative values, do not let an empty branch contribute an artificial zero.
+
+A node equal to the largest value below it still qualifies. With a root 4 and two leaves both worth 4, the correct count is three. A strict comparison at the root would incorrectly return two.

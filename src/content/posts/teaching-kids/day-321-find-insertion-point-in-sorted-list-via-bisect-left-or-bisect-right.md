@@ -20,3 +20,11 @@ What can two insertion positions tell us about duplicate values?
 In `[1, 2, 2, 2, 4]`, `bisect_left` places another 2 at index 1 while `bisect_right` places it at index 4. The difference is the number of copies already present.
 
 Search for 3 instead. Both boundaries now agree, giving an empty range without a special absence test.
+
+To count values in a closed interval, take the right boundary of the high key and subtract the left boundary of the low key. This includes duplicates at both ends.
+
+```python
+from bisect import bisect_left, bisect_right
+values = [1, 2, 2, 3, 4, 4, 7]
+print(bisect_right(values, 4) - bisect_left(values, 2))  # 5
+```

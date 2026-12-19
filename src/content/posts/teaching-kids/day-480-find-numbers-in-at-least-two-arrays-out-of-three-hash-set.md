@@ -20,3 +20,10 @@ How can we distinguish two occurrences from membership in two arrays?
 Take `[1, 1, 2]`, `[2, 3]` and `[3, 4]`. The repeated 1 belongs to just one input, while 2 and 3 each belong to two.
 
 Convert each array to a set before counting memberships. Another approach takes the union of the three pairwise intersections.
+
+The three pairwise intersections can share an element. Combining them with set union keeps that element only once, even if it belongs to all three inputs.
+
+```python
+a, b, c = {1, 2, 4}, {2, 3, 4}, {3, 4}
+print(sorted((a & b) | (b & c) | (c & a)))  # [2, 3, 4]
+```

@@ -20,3 +20,9 @@ How do we solve `x^x = 2^2048` without building enormous trial powers?
 Taking base-two logarithms gives `x log₂(x) = 2048`. For `x = 2^k`, this becomes `k × 2^k = 2048`. The choice `k = 8` works, so `x = 256`.
 
 On the interval starting at 1 both positive factors grow with x. Binary search on the logarithmic form provides another route to the answer.
+
+Once we suspect the answer is 256, Python can check the original equality without logarithms or rounding. Comparing the two integers is much easier than reading all their digits.
+
+```python
+print(256**256 == 2**2048)  # True
+```

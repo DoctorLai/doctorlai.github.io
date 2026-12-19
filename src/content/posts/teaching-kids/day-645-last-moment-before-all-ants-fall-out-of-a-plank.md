@@ -20,3 +20,12 @@ When two identical ants meet and reverse, what changes if we ignore their names?
 Imagine the ants walking straight through each other while exchanging labels. The occupied positions at every time stay the same. We need only the final departure time, so the labels do not matter.
 
 On a plank of length 10, an ant at 3 heading left needs three seconds, and one at 2 heading right needs eight. The later time wins.
+
+A left-moving ant has its current position left to travel. A right-moving one has the plank length minus its position. Only the largest of those distances determines when the plank is empty.
+
+```python
+length = 10
+left, right = [3], [2]
+distances = left + [length - x for x in right]
+print(max(distances))  # 8
+```

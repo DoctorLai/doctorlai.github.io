@@ -20,3 +20,5 @@ Strictly increasing moves give a matrix a useful hidden graph structure.
 From a cell, try each larger horizontal or vertical neighbour. A route cannot return to an earlier cell because its value would have to be both larger and smaller. Cache the longest path beginning at each position.
 
 For rows `[1, 2]` and `[4, 3]`, the path 1, 2, 3, 4 visits every cell.
+
+Starting at the same cell always gives the same set of possible next moves, regardless of the route used to reach it. This is why the cell coordinates alone make a sufficient cache key for the longest remaining path.

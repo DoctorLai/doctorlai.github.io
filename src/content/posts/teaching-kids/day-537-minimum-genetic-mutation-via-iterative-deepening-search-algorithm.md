@@ -20,3 +20,5 @@ How can a depth-first search prove that a word-change route is minimal?
 Try the allowed toy words `pin`, `pan`, `fan`. A limit of zero cannot reach `fan` from `pin`. A limit of one still fails. At two moves the route through `pan` succeeds.
 
 Increase the depth limit only after the entire shallower search fails. Reset path-specific bookkeeping for each new attempt.
+
+A simple route through four different words can use at most three changes. If every search up to that limit fails, increasing the limit again cannot help: any route that revisits a word can be shortened by cutting out the loop.

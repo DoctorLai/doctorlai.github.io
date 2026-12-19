@@ -20,3 +20,12 @@ Two words are similar here when they use the same set of letters.
 For `ab`, `baa`, `b` and `aab`, three words use exactly a and b. Those three make three unordered pairs. Repetitions inside one word do not matter.
 
 Represent each lowercase letter with one bit. When another word has the same mask as `k` previous words, it adds exactly `k` pairs.
+
+A `frozenset` provides another key that ignores order and repetition. Unlike a mutable set, it can be used directly in a counter.
+
+```python
+from collections import Counter
+words = ["ab", "baa", "b", "aab"]
+groups = Counter(map(frozenset, words))
+print(sum(n * (n - 1) // 2 for n in groups.values()))  # 3
+```

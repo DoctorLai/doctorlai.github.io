@@ -19,3 +19,5 @@ A sorted binary row has just one boundary between zeroes and ones.
 Start at the top right of a row-sorted matrix. On a 1, remember the column and move left to try to improve it. On a 0, everything farther left in this row is also zero, so move down.
 
 Each move discards a row or column. What value should we return if no 1 was ever recorded?
+
+For a matrix with five rows and six columns the staircase walk can inspect at most ten cells. Every step before the last consumes one row or column, and the last step leaves the matrix.

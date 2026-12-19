@@ -20,3 +20,10 @@ The mode is a value with the largest count, not the largest value.
 In `[7, 3, 7, 2, 3, 7]`, the count of 7 reaches three. A table of frequencies makes that comparison independent of the order in which the numbers arrive.
 
 Remove one 7 and there is a tie. Decide whether to return the first mode, the smallest mode or every mode before implementing the selection.
+
+Python's `multimode` reports every winner in first-appearance order. Reversing the input can change that order without changing the winning frequencies.
+
+```python
+from statistics import multimode
+print(multimode([7, 3, 7, 2, 3]))  # [7, 3]
+```

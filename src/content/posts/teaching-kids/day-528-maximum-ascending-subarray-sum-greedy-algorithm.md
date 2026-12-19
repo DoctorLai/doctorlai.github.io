@@ -20,3 +20,14 @@ A strictly ascending subarray has to restart at a tie or a fall.
 For `[2, 5, 5, 8, 9]`, the first run totals 7. The second 5 starts a new run worth 22. Combining both runs would violate strict increase.
 
 With positive entries, extending an increasing run always improves its sum. A version allowing negative entries would have to consider starting fresh even on a rise.
+
+The comparison is between consecutive input values, not between the new value and the running sum. The sum may be much larger than a perfectly good next step.
+
+```python
+a = [2, 5, 5, 8, 9]
+current = best = a[0]
+for i in range(1, len(a)):
+    current = current + a[i] if a[i] > a[i - 1] else a[i]
+    best = max(best, current)
+print(best)  # 22
+```

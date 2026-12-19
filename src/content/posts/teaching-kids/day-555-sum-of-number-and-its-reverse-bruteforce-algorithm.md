@@ -20,3 +20,11 @@ Can a number be written as an integer plus its digit reversal?
 Try 121. Choosing 29 gives `29 + 92 = 121`, so the search can stop. For a candidate ending in zero, such as 30, its reversal is the integer 3.
 
 For a nonnegative target no candidate needs to exceed the target. Include zero itself, particularly when testing a target of zero.
+
+A generator lets us stop after finding the first witness. There can be several answers, so a different witness from the one on the board is not necessarily a mistake.
+
+```python
+target = 121
+choices = (n for n in range(target + 1) if n + int(str(n)[::-1]) == target)
+print(next(choices, None))  # 29
+```

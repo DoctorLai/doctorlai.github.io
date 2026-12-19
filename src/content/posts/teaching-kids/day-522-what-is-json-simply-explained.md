@@ -20,3 +20,12 @@ JSON gives programs a common way to describe structured data.
 In `{"day": 522, "topics": ["JSON", "data"], "watched": false}`, the outside braces enclose an object. Its fields contain a number, an ordered list of strings and a boolean.
 
 Compare the number 522 with the text `"522"`. They may look similar on screen but a parser returns different types.
+
+Python's JSON reader turns `false` into `False` and the array into a list. The example deliberately stores the day without quotes so that adding one is arithmetic.
+
+```python
+import json
+text = '{"day": 522, "topics": ["JSON", "data"], "watched": false}'
+lesson = json.loads(text)
+print(lesson["day"] + 1, lesson["topics"][0], lesson["watched"])  # 523 JSON False
+```

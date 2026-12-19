@@ -20,3 +20,5 @@ Sorting makes equal values form a single run in a linked list.
 In `1 → 1 → 1 → 3 → 3`, keep a pointer to the first 1. Bypass equal successors without advancing that pointer. Advance only when a different value appears.
 
 The final chain is `1 → 3`. Check a run at the tail, where bypassing a duplicate may leave no next node.
+
+There is no need to know the length of a run in advance. As long as the next node matches, bypass it. If the current node is already the tail, the absent successor is the stopping condition.

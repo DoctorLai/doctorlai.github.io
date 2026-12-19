@@ -19,3 +19,10 @@ Equal-sized groups of identical numbers impose a divisibility condition.
 Six red counters and nine blue counters can form groups of three. They cannot form groups of two because one blue counter would be left over.
 
 The group size must divide every frequency. Compute the greatest common divisor of those counts and check whether it is at least two.
+
+The greatest common divisor also gives the largest possible group size. Changing one frequency from nine to seven reduces it from three to one, making every nontrivial grouping impossible.
+
+```python
+from math import gcd
+print(gcd(6, 9), gcd(6, 7))  # 3 1
+```

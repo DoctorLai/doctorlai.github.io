@@ -20,3 +20,13 @@ A continued fraction can be evaluated from the deepest denominator upwards.
 Start with 1 and replace the current value `x` by `1 + 1/x`. The first results are 2, 1.5 and about 1.667. Each iteration adds another layer to the fraction.
 
 Write a recursive version with a fixed depth and compare the two answers. An infinite expression still needs a stopping rule in a program.
+
+Exact fractions let us see the pattern before any decimal rounding. After five updates, both the numerator and denominator are familiar Fibonacci numbers.
+
+```python
+from fractions import Fraction
+x = Fraction(1)
+for _ in range(5):
+    x = 1 + 1 / x
+print(x)  # 13/8
+```

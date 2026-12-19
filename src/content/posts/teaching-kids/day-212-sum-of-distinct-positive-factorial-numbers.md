@@ -19,3 +19,14 @@ Which factorial should we try first when each positive factorial may be used onl
 To build 32, take `4! = 24`, leaving 8. Then `3!` and `2!` finish the sum. Taking 24 is forced because all smaller positive factorials together give only 9.
 
 Try 4. After taking 2 and 1 there is still a remainder, and a second copy of 1 is not allowed.
+
+We can stop generating factorials once the next one exceeds the target. The reverse scan below never uses the same factorial twice.
+
+```python
+from math import factorial
+left = 32
+for i in range(4, 0, -1):
+    if factorial(i) <= left:
+        left -= factorial(i)
+print(left == 0)  # True
+```

@@ -19,3 +19,5 @@ Two search trees give us two separate places to look for a pair.
 For a target of 13, visiting a 5 in the first tree turns the problem into a search for 8 in the second. Follow the smaller or larger branch there as usual.
 
 Two fives from the first tree cannot answer a target of 10 by themselves. The second value must belong to the other tree.
+
+If the trees have very different sizes, try walking the smaller one and searching the larger one. The cost of each lookup depends on the larger tree's height, so a badly skewed tree changes that calculation.

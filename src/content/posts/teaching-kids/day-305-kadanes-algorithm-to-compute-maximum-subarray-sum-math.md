@@ -20,3 +20,14 @@ A running sum is useful only while it helps the next element.
 With `[-2, 3, -1, 4, -7]`, the best sums ending at successive positions are -2, 3, 2, 6 and -1. The greatest of those is 6, contributed by `[3, -1, 4]`.
 
 Kadane's update compares starting over with extending the previous best. Keep the global maximum separate from the last running value.
+
+The best interval may finish before the last element. Printing both answers helps catch a version that mistakenly returns only the last running sum.
+
+```python
+a = [-2, 3, -1, 4, -7]
+end = best = a[0]
+for x in a[1:]:
+    end = max(x, end + x)
+    best = max(best, end)
+print(end, best)  # -1 6
+```

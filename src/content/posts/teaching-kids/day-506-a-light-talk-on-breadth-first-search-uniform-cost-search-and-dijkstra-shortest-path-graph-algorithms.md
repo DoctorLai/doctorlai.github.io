@@ -20,3 +20,5 @@ Choosing the next vertex depends on what a step costs.
 With unit edges, a queue processes vertices in increasing distance. Give one direct edge cost 10 and a two-edge alternative cost 4, and the route with fewer edges is no longer cheapest.
 
 Uniform-cost search orders work by accumulated cost and can stop when the goal is settled. Continuing the same process gives Dijkstra distances to the other reachable vertices.
+
+Try giving every edge the same positive cost, say 3. The cheapest path is now exactly the one with the fewest edges, and multiplying its edge count by three gives the total cost. A plain queue is enough in this special case.

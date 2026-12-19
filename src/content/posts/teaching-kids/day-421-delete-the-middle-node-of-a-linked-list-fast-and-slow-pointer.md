@@ -20,3 +20,5 @@ Which link must change when we delete the middle of a list?
 On `A → B → C → D`, advancing one pointer twice as fast places the slow pointer at C, the second middle node. Keep a third pointer just behind it so B can be connected directly to D.
 
 A one-node list has no predecessor. Deleting its middle returns an empty list.
+
+On three nodes the slow pointer finishes on the second, leaving the first and third linked. Try two nodes next: the rule still deletes the second node, so the original head survives both tests.

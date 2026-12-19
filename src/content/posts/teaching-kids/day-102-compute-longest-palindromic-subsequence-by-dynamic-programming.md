@@ -19,3 +19,5 @@ A subsequence may skip letters, but it must preserve their order.
 In `bbbab`, skipping the a leaves four b's. For matching endpoints, put both around a best palindrome from the interior. For unequal endpoints, try dropping each end separately and keep the better length.
 
 A one-letter interval has length one. What length should an empty interval contribute when two adjacent letters match?
+
+The empty interval should contribute zero, so equal neighbours give `2 + 0 = 2`. A negative starting value would spoil even the smallest two-letter palindrome.

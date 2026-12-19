@@ -19,3 +19,18 @@ An ugly number allows only 2, 3 and 5 as prime factors.
 Strip those factors as often as possible. Starting with 60, dividing by 2 twice leaves 15, then 3 and 5 bring it down to 1. Starting with 42 leaves 7.
 
 Handle nonpositive inputs before dividing. The number 1 passes even though there is nothing to divide out.
+
+A single division per factor would misclassify 60. Its second factor of two is still present after the first division.
+
+```python
+def ugly(n):
+    if n < 1:
+        return False
+    for factor in (2, 3, 5):
+        while n % factor == 0:
+            n //= factor
+    return n == 1
+
+
+print(ugly(60), ugly(42))  # True False
+```

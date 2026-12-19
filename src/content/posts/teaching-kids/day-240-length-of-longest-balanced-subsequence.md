@@ -19,3 +19,5 @@ How long a balanced bracket sequence can we keep if we may skip characters?
 In `())(()`, match each closing parenthesis to an unused earlier opening one whenever possible. Two matches give a subsequence of length four. An unmatched close cannot be rescued by a later open.
 
 A counter of available opens is enough here. Compare the result with the longest contiguous valid substring, where skipping is forbidden.
+
+For the example, the longest valid contiguous piece has length two, either the first or the last `()`. Allowing skips lets those two pairs sit side by side in the answer.

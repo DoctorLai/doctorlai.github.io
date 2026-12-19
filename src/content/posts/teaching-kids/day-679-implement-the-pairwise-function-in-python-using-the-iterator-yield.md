@@ -20,3 +20,17 @@ How do we produce overlapping pairs from an iterator that we can read only once?
 Remember the first item as `previous`. For each later item yield `(previous, current)`, then keep the current item for the next round. The values 4, 7 and 9 produce `(4, 7)` and `(7, 9)`.
 
 An empty input or a single item yields no pairs. Try using the pairs to measure changes between readings.
+
+The iterator advances only once per new pair. The previous item is kept for the next subtraction, so we never need to make a second copy of the readings.
+
+```python
+def pairs(items):
+    it = iter(items)
+    previous = next(it, None)
+    for current in it:
+        yield previous, current
+        previous = current
+
+
+print([b - a for a, b in pairs([4, 7, 9, 5])])  # [3, 2, -4]
+```

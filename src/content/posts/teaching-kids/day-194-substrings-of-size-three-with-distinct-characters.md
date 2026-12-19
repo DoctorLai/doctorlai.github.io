@@ -19,3 +19,10 @@ How many three-letter windows contain three different characters?
 Slide across `abcaab`. The windows `abc` and `bca` qualify; `caa` and `aab` do not. The two successes overlap, so jumping ahead three places would miss one.
 
 For a fixed width of three, testing the three pairs is enough. What information would you keep for a much wider window?
+
+A set makes a compact test of one window. There are two fewer starting positions than characters, and a string shorter than three produces no windows.
+
+```python
+s = "abcaab"
+print([i for i in range(len(s) - 2) if len(set(s[i:i + 3])) == 3])  # [0, 1]
+```

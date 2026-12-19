@@ -20,3 +20,5 @@ How can we count the houses on a circular street without seeing any house number
 If we can open and close doors and know an upper bound `k`, walk `k` steps closing every door encountered. Even if we go around more than once, all doors are now closed.
 
 Open the current door as a marker. Move at least once, then count the steps to the next open door. It must be our marker.
+
+What if the street contains only one house? After opening the marker, one move brings us straight back to it. Testing the door before taking that first step would incorrectly report a street of length zero.

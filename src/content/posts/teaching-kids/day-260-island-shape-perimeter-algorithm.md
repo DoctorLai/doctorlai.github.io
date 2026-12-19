@@ -19,3 +19,5 @@ Every shared side removes two edges from an island's perimeter.
 Three land squares in an L would have twelve edges if separated. Two shared sides remove four of those, leaving eight exposed edges.
 
 Scan the grid and add four for every land cell. Subtract two for a land neighbour above and two for one on the left. Looking only backwards counts each shared side once.
+
+Move the third square of the L to make a straight line of three. There are still two shared sides, so the perimeter remains eight. Adding a fourth square to complete a two-by-two block also leaves the perimeter at eight.

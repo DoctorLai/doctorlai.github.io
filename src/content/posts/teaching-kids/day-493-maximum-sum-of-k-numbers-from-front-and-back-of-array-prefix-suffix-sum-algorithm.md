@@ -20,3 +20,13 @@ How many end-picking choices matter when only the final score counts?
 For three picks there are four splits: take zero, one, two or three from the left and the rest from the right. The order of the moves does not change a split's sum.
 
 Start with all three on the right. Each step adds one left card and returns one right card, letting us compare the four totals in constant extra space.
+
+A small list of prefix and suffix totals makes all the choices visible at once. Include the empty choice on each side or the two extreme splits disappear.
+
+```python
+from itertools import accumulate
+a = [1, 2, 3, 4, 5, 6, 1]
+left = list(accumulate(a[:3], initial=0))
+right = list(accumulate(a[:-4:-1], initial=0))
+print([left[i] + right[3 - i] for i in range(4)])  # [12, 8, 4, 6]
+```

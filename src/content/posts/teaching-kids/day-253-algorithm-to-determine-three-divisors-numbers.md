@@ -19,3 +19,5 @@ A number with three positive divisors has a very particular shape.
 The divisors of 49 are 1, 7 and 49. Divisors normally arrive in pairs; an odd count needs a square root that pairs with itself. To have just one interior divisor, that root must be prime.
 
 Compare 49 with 36. Both are squares, but 36 has several more factor pairs.
+
+The smallest example is 4, with divisors 1, 2 and 4. The number 1 also has an odd divisor count, but its square root is not prime, so the extra test really matters.

@@ -20,3 +20,9 @@ A small change to the length of each turtle step turns a square into a spiral.
 Try lengths 5, 5, 10, 10, 15 and 15 with a right-angle turn after each move. Each pair of segments reaches a little farther than the previous pair.
 
 Write the length as `5 * (step // 2 + 1)` for a zero-based step. How would the path change if the length grew after every turn?
+
+Write down the lengths before drawing. If both members of a pair match, the turtle travels equally far along the two perpendicular directions in that pair.
+
+```python
+print([5 * (step // 2 + 1) for step in range(8)])  # [5, 5, 10, 10, 15, 15, 20, 20]
+```

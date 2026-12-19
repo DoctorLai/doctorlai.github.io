@@ -20,3 +20,17 @@ A recursive subsequence test has two different reasons to stop.
 If the requested word is empty, every letter has matched. If the longer word runs out first, a match is impossible. For `ac` inside `abc`, match a, skip b and match c.
 
 On equality, advance both indices immediately. Taking the earliest available match leaves at least as many choices as delaying it.
+
+Index arguments let the recursive calls share the original strings. Check whether the pattern is finished first, because both strings can run out on the same matching letter.
+
+```python
+def follows(a, b, i=0, j=0):
+    if i == len(a):
+        return True
+    if j == len(b):
+        return False
+    return follows(a, b, i + int(a[i] == b[j]), j + 1)
+
+
+print(follows("ac", "abc"), follows("ca", "abc"))  # True False
+```

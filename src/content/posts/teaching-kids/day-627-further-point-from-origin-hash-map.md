@@ -20,3 +20,10 @@ Which way should a freely chosen step point if the goal is maximum distance from
 In `L_R_`, the fixed moves cancel and the two blanks can both point right or both left for distance two. If the fixed moves already lean left, every blank should reinforce that direction.
 
 The answer is the absolute difference between the fixed counts plus the number of blanks.
+
+Changing every L to R and every R to L reflects the walk about the origin. The final position changes sign, but the greatest achievable distance stays the same.
+
+```python
+moves = "LL_R_"
+print(abs(moves.count("L") - moves.count("R")) + moves.count("_"))  # 3
+```

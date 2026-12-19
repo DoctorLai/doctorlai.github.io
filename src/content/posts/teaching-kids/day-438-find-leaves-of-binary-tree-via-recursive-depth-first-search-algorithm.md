@@ -20,3 +20,5 @@ Which leaves appear after the original leaves are removed?
 Give each leaf removal round zero. A parent is ready one round after the last of its children disappears, so its round is one plus the larger child round, treating empty branches as -1.
 
 Append each node to the bucket for its round during a postorder traversal. This simulates repeated pruning without changing a single pointer.
+
+A chain of four nodes takes four rounds because exactly one new leaf appears per round. A perfect tree with seven nodes takes only three. The height determines the number of rounds, not the number of nodes.

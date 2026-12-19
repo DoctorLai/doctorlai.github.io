@@ -19,3 +19,5 @@ A pair of negative numbers can beat the two biggest positive values.
 In `[-8, -7, 2, 5]`, the positive pair gives 10 while the negative pair gives 56. After sorting, only the two ends at either side need to be checked.
 
 Can you track the two largest and two smallest entries in one pass? Remember that two positions may carry the same value.
+
+Test with the entries `[-6, -6, 3]`. The answer 36 needs both copies of -6, so converting to a set before looking for the extremes would remove a valid choice.

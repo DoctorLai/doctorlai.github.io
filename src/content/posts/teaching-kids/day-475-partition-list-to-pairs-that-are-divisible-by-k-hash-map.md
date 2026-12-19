@@ -20,3 +20,11 @@ Which remainders can be paired to make a sum divisible by k?
 For `k = 5`, a remainder of 1 needs a 4 and a 2 needs a 3. Their counts must match. Remainder zero pairs with itself, so its count must be even.
 
 For even `k`, the halfway remainder also pairs with itself. Try two numbers with remainder 3 when `k = 6`.
+
+In Python a positive divisor gives nonnegative remainders even for negative inputs. Computing the partner as `(-r) % k` also maps zero back to zero without a separate subtraction case.
+
+```python
+k = 6
+partners = [(r, (-r) % k) for r in range(k)]
+print(partners)  # [(0, 0), (1, 5), (2, 4), (3, 3), (4, 2), (5, 1)]
+```

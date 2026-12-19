@@ -19,3 +19,5 @@ The left view of a tree contains one visible node per level.
 Process each level from left to right and record its first node. If the root has children 2 and 3, but only 3 has a child 7, the left view still includes 7.
 
 Walking only down left links would miss that node. For the linked right-view exercise, change which end of each level you record.
+
+The two views need not be disjoint. In a tree that has exactly one node at every depth, each level begins and ends with the same node, so both views contain the entire chain.

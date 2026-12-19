@@ -20,3 +20,5 @@ Why must a graph clone be recorded before cloning its neighbours?
 Take two vertices A and B connected in both directions. While copying A, the recursive call for B immediately encounters A again. A map from original vertices to new vertices can return the copy already under construction.
 
 Insert the empty clone first, then populate its neighbour list. Test that changing a cloned label leaves the original untouched.
+
+Consider two distinct vertices that both carry the label A. If the map uses the label as its key, those vertices collapse into one. Use the original node's identity to preserve the structure.

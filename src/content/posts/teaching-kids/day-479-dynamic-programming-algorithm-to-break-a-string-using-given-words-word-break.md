@@ -20,3 +20,5 @@ A prefix table can decide whether a string splits into dictionary words.
 Mark the empty prefix as valid. For `applepen`, the word `apple` makes position 5 reachable. Because that position is reachable, `pen` takes us to 8.
 
 A matching word is useful only when everything before it also works. This is why finding a dictionary suffix alone is insufficient.
+
+Try `xapplepen` with only `apple` and `pen` in the dictionary. The two familiar words are still present, but the prefix table cannot cross the initial x. The final entry must remain false.

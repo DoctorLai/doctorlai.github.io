@@ -19,3 +19,11 @@ Noise can change the apparent shape of a palindrome.
 Suppose only lowercase letters count. The string `a3Bba` reduces to `aba`: the digit and the uppercase B are ignored. Converting everything to lowercase instead would follow a different rule.
 
 Move pointers inward, skipping irrelevant characters on each side before comparing. Include a test where the entire input is noise.
+
+Compare the pointer solution with this short reference version. The explicit range keeps only lowercase English letters rather than accepting every Unicode letter.
+
+```python
+text = "a3Bba"
+kept = "".join(c for c in text if "a" <= c <= "z")
+print(kept, kept == kept[::-1])  # aba True
+```

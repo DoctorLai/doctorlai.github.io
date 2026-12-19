@@ -20,3 +20,12 @@ Why can a function change a caller's list but fail to replace it?
 Inside a function, `items.append(3)` mutates the object shared with the caller. The assignment `items = [3]` only redirects the local name. Test each operation with an initial list `[1, 2]`.
 
 Draw separate arrows for the caller's variable and the parameter. Which operation changes a box, and which just moves an arrow?
+
+Slice assignment is a useful third experiment. `items[:] = ...` replaces the contents of the original object, so a second name for that list sees the new values.
+
+```python
+items = [1, 2]
+other = items
+items[:] = [3]
+print(other, other is items)  # [3] True
+```

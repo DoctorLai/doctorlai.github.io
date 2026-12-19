@@ -20,3 +20,5 @@ Removing odd-valued nodes turns a tree into a collection of smaller even trees.
 Within each remaining component, start a breadth-first search anywhere. A furthest vertex gives one end of a diameter. Search from that endpoint to find the other.
 
 The distance counts edges, so add one for a path length measured in vertices. A lone even node contributes one, while an empty forest contributes zero.
+
+Split the path `2–4–7–6–8–10` at the odd value. The two even components have lengths two and three in vertices. A search that starts at 2 and never restarts will overlook the longer one.

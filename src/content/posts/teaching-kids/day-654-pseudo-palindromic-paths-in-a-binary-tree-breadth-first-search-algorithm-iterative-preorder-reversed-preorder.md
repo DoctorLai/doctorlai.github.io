@@ -20,3 +20,5 @@ A queue entry can carry the parity history of one tree path.
 Start with the root and its digit bit toggled. For every child, copy the parent's mask and toggle the child's digit. A leaf with zero or one set bit contributes one answer.
 
 A stack processes these same entries in a different order. Try reversing the order of the children and verify that the final count is unchanged.
+
+A path ending beside another leaf may differ by only the final digit. Start both child calculations with the unchanged parent mask. Reusing a mask already toggled for the first child would make the second path depend on visit order.

@@ -21,3 +21,10 @@ A five-by-five display is a small grid we can program one pixel at a time.
 Number the rows and columns from zero. The middle LED is at `(2, 2)`. Lighting `(0, 0)`, `(1, 1)` and the remaining equal-coordinate pairs draws a diagonal.
 
 Try drawing the opposite diagonal in the micro:bit simulator. Which coordinate should become `4 - x`? The two lines share the centre pixel.
+
+On a five-column display, the coordinates on the opposite diagonal add to four. There is just one position where those coordinates are also equal.
+
+```python
+diagonal = [(x, 4 - x) for x in range(5)]
+print(diagonal)  # [(0, 4), (1, 3), (2, 2), (3, 1), (4, 0)]
+```

@@ -20,3 +20,17 @@ What does a depth-first traversal need when we replace recursion with a stack?
 Push the starting vertex. On each pop count it, then push its unvisited and unrestricted neighbours. Mark vertices as they enter the stack so an undirected edge does not send us back to the parent.
 
 Try a long chain with one blocked middle vertex. The explicit stack avoids a deep series of Python calls.
+
+A set of exclusions can be checked without changing the adjacency list. Running the search again with a different set then uses exactly the same graph.
+
+```python
+graph = [[1, 2], [0, 3], [0], [1]]
+blocked = {1}
+seen, stack = {0}, [0]
+while stack:
+    for v in graph[stack.pop()]:
+        if v not in blocked and v not in seen:
+            seen.add(v)
+            stack.append(v)
+print(sorted(seen))  # [0, 2]
+```

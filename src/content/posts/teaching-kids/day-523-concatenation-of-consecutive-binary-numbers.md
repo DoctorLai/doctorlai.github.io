@@ -20,3 +20,12 @@ Appending a binary number shifts the existing digits by the width of the new one
 Starting with `1`, append `10` and then `11`. The combined bits are `11011`, or 27. Numerically the last step is `6 × 4 + 3`.
 
 Increase the shift width when the next integer reaches a power of two. Taking the required remainder after each append keeps the intermediate value small.
+
+The bit length determines how many spaces the next value needs. Watch that length grow from one to two when the loop reaches 2.
+
+```python
+answer = 0
+for n in range(1, 4):
+    answer = (answer << n.bit_length()) + n
+print(bin(answer), answer)  # 0b11011 27
+```

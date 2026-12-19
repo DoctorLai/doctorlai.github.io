@@ -19,3 +19,13 @@ A tree's root is the only node that nobody lists as a child.
 Suppose A lists B and C, and C lists D. Start with all four nodes as candidates and remove every child reference. Only A remains.
 
 Use node identity if values can repeat. Finding two candidates would tell us that the input cannot be a single connected tree.
+
+The set difference works on the whole list of candidates. It also handles a one-node tree because there are no children to remove.
+
+```python
+nodes = set("ABCD")
+children = {"A": ["B", "C"], "C": ["D"]}
+for group in children.values():
+    nodes.difference_update(group)
+print(sorted(nodes))  # ['A']
+```

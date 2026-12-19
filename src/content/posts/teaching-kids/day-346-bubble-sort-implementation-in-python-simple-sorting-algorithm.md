@@ -20,3 +20,5 @@ What does one complete bubble-sort pass guarantee?
 Scan `[4, 2, 3, 1]`, swapping inverted neighbours. The successive swaps carry 4 to the final slot. That position never needs another comparison.
 
 Shorten the unsorted range after each pass. If a full pass makes no swaps, every neighbouring pair is already in order and the algorithm can stop.
+
+Trace the number of swaps on a sorted list and on a reversed list. A flag lets the first input finish after a single pass, whereas the second needs every neighbouring pair to cross eventually.

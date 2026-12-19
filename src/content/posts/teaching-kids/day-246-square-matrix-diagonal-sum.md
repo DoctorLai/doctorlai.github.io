@@ -19,3 +19,11 @@ The two diagonals of a square sometimes visit the same cell.
 For row `r` in an `n` by `n` matrix, the columns are `r` and `n - 1 - r`. In a three-by-three grid filled with 1 through 9, the diagonal sums are both 15.
 
 The middle 5 belongs to both, so subtract it once to get 25. Even-sized squares have no shared centre.
+
+A set of coordinates automatically merges the two visits to the centre. A small square makes it easy to compare the result with a drawing.
+
+```python
+grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+cells = {(i, i) for i in range(3)} | {(i, 2 - i) for i in range(3)}
+print(sum(grid[r][c] for r, c in cells))  # 25
+```

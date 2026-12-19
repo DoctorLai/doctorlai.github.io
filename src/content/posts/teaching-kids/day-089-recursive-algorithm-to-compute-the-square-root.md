@@ -19,3 +19,16 @@ How can a recursive call make the square-root problem smaller?
 For a nonnegative integer, first find the integer square root of `n // 4`. Doubling that answer leaves just two candidates: the doubled value and its successor.
 
 For 27 the smaller problem is 6, whose integer root is 2. Compare 5 squared with 27 to choose between 4 and 5. Stop directly at 0 and 1.
+
+Each recursive step removes two binary digits of the input. On the way back up, a single square comparison decides whether to add one.
+
+```python
+def root(n):
+    if n < 2:
+        return n
+    low = 2 * root(n // 4)
+    return low + 1 if (low + 1) ** 2 <= n else low
+
+
+print([root(x) for x in (24, 25, 26)])  # [4, 5, 5]
+```

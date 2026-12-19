@@ -19,3 +19,5 @@ Repeated multiplication produces ugly numbers in the wrong order and often more 
 Start a min-heap with 1. Remove the least value and offer its products with 2, 3 and 5. After processing 2 and 3, both paths propose 6.
 
 Record values when inserting them so that 6 occupies only one position. The first six removals should be 1, 2, 3, 4, 5 and 6.
+
+Six and ten are useful tests because each has two different parents in the heap search. A heap orders the entries but does nothing to prevent duplicates, so the set and heap serve separate purposes.

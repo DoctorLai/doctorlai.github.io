@@ -20,3 +20,16 @@ An empty prefix makes the first row and column of the matching table easy.
 Write zero there because no line can touch an empty list. For equal final entries, extend the diagonal result by one. For a mismatch take the larger value above or to the left.
 
 Fill the grid for `[2, 5, 2]` and `[5, 2]`. The lower-right entry should be two.
+
+The last row of the small table is a useful intermediate test. Its entries refer to progressively longer prefixes of the second list, starting with the empty one.
+
+```python
+a, b = [2, 5, 2], [5, 2]
+row = [0] * (len(b) + 1)
+for x in a:
+    new = [0]
+    for j, y in enumerate(b, 1):
+        new.append(row[j - 1] + 1 if x == y else max(row[j], new[-1]))
+    row = new
+print(row)  # [0, 1, 2]
+```

@@ -20,3 +20,5 @@ Counting routes and measuring the probability of visiting a square are different
 In a three-by-three grid, move right or down with equal probability when both are available. The centre can be reached by right-down or down-right, each with probability one quarter.
 
 At an edge only one move remains, so pass on all the arriving probability. The bottom-right square must receive total probability one.
+
+Six different routes reach the far corner of this grid, but they are not equally likely. Going right twice forces both remaining moves, so that route has probability one quarter. Alternating right and down leaves three free decisions and has probability one eighth.

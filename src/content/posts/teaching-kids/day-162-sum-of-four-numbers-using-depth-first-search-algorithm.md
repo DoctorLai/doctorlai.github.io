@@ -19,3 +19,5 @@ Four Sum can be explored as a sequence of four decisions.
 For target 10 and values `[1, 2, 3, 4, 8]`, choosing 1 then 2 leaves two slots and a remaining target of 7. The pair 3 and 4 completes the path.
 
 Start the next search after the chosen index. Stop when there are fewer remaining positions than slots, even if the remaining target looks promising.
+
+Be careful with pruning on the remaining sum. If negative entries are allowed, a partial sum that is already above the target can still come back down. Pruning based on too few remaining positions is safe either way.

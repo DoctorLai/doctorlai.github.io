@@ -20,3 +20,5 @@ An editor's backspace operation acts on the most recent surviving character.
 Read `ab<-c` as a, b, a backspace token and c. Push ordinary characters onto a stack and pop for the two-character token. The remaining text is `ac`.
 
 Advance the input pointer past both characters of the token. A backspace at the beginning should not try to pop an empty stack.
+
+Treating the backspace token as two ordinary characters would put both of them into the result. Read the input position separately from the output stack size so one token can consume two input characters and remove one output character.

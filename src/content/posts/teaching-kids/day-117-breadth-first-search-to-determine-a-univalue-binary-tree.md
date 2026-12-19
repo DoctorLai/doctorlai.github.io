@@ -19,3 +19,5 @@ A univalue tree needs only one reference value for the whole traversal.
 Save the root's value and put it in a queue. Each removal compares one node with the saved value before appending its children. A single disagreement ends the search.
 
 Try a tree where the only different node is the last leaf. Counting the visits shows why the worst case is linear even with early exit.
+
+A different shape can expose the cost of the queue. In a chain it holds at most one pending node, while a perfect tree may leave nearly half its nodes waiting together on the last level.

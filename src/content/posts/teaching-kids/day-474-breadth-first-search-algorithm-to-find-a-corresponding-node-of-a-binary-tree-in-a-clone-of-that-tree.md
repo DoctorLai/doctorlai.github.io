@@ -20,3 +20,5 @@ A breadth-first search for a clone can be particularly short when the target is 
 Queue the two roots as a pair. For every pair removed, enqueue matching left children together and matching right children together. The first component identifies the target and the second supplies its copy.
 
 Compare memory use with a stack on a tree whose last level is very wide.
+
+Imagine the target is the root's right child and the left branch is a hundred levels deep. A breadth-first walk reaches the target in the first three visits. A left-first depth-first walk may inspect the entire left branch first.

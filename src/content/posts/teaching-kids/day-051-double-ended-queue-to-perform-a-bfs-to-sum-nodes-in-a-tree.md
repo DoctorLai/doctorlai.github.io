@@ -19,3 +19,5 @@ A queue lets us add tree values in exactly the order we see them.
 Start with a root worth 7. Remove it, add 7 to the total and append its children 2 and 9. After those two removals the total is 18 and the queue is empty.
 
 Use `deque.popleft()` so that removing a node does not shift a whole list. What should the sum of an empty tree be?
+
+Set the total to zero before testing the queue. An empty tree adds nothing, and a tree with a single negative value should return that value rather than zero.

@@ -19,3 +19,10 @@ The integer part of a base-two logarithm is a boundary between two powers.
 For 19 the boundary is `2⁴ ≤ 19 < 2⁵`, so the answer is 4. Search the possible exponents, moving right when a power is small enough and left when it is too large.
 
 Try 16 and 15. The comparison at equality decides whether an exact power gets the right exponent.
+
+For a positive Python integer, the position of the highest one-bit gives an independent check. Its index is one less than the number of bits.
+
+```python
+numbers = [15, 16, 19]
+print([n.bit_length() - 1 for n in numbers])  # [3, 4, 4]
+```

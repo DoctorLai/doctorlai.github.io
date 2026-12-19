@@ -20,3 +20,11 @@ An XML document describes a hierarchy using opening and closing tags.
 In `<lesson><day>525</day></lesson>`, the day belongs inside the lesson. The closing tag must match the most recently opened element that is still waiting.
 
 Draw the element tree and compare it with a stack of open names. Crossing the two closing tags keeps the counts equal but makes the document malformed.
+
+The digits between two tags are text until we decide how to interpret them. A parser can find the child by name, and we can then convert its text to an integer.
+
+```python
+from xml.etree import ElementTree as ET
+lesson = ET.fromstring("<lesson><day>525</day></lesson>")
+print(lesson.tag, int(lesson.findtext("day")) + 1)  # lesson 526
+```

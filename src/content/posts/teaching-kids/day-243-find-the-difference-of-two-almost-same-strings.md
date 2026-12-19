@@ -19,3 +19,11 @@ How can we find an extra letter when the original letters have been shuffled?
 Compare `abb` with `baba`. A set sees the same two letters in both strings, but a count reveals one extra a. Subtract the original frequencies from the new ones to find it.
 
 If exactly one character was added, combining all character codes with XOR cancels the matched copies as well.
+
+Subtracting counters works even when the extra letter already appeared in the original. This version also shows how many copies were added.
+
+```python
+from collections import Counter
+extra = Counter("baba") - Counter("abb")
+print(dict(extra))  # {'a': 1}
+```

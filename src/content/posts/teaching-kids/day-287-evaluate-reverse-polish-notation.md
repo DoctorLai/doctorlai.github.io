@@ -19,3 +19,18 @@ A postfix expression tells us when both operands are ready.
 Read `8 3 - 2 *`. Push 8 and 3, then pop twice for subtraction. The first value removed is the right operand, so compute `8 - 3`. Push 5 and multiply by 2 to get 10.
 
 Swapping the pop order can go unnoticed with addition. Test subtraction and division as well.
+
+For a well-formed expression, every binary operator consumes two values and returns one. At the end there should be exactly one result on the stack.
+
+```python
+from operator import sub, mul
+ops = {"-": sub, "*": mul}
+stack = []
+for token in "8 3 - 2 *".split():
+    if token in ops:
+        right, left = stack.pop(), stack.pop()
+        stack.append(ops[token](left, right))
+    else:
+        stack.append(int(token))
+print(stack)  # [10]
+```

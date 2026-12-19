@@ -19,3 +19,10 @@ The longest run of ones can be measured one bit at a time.
 In `11011101`, a zero ends the first run at two. The next run reaches three, then the last bit starts another run of one. Keep a current count and a best count.
 
 Update the best whenever a one arrives. Otherwise an input such as `1111`, which has no closing zero, can fool the algorithm.
+
+Splitting at zeroes gives an independent check on the running counter. Adjacent zeroes produce empty pieces, which contribute a length of zero.
+
+```python
+bits = "11011101"
+print(max(map(len, bits.split("0"))))  # 3
+```

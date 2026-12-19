@@ -19,3 +19,5 @@ How does a dictionary decide where to look for a key?
 Imagine ten numbered buckets and place integer key 23 in bucket `23 % 10 = 3`. Key 43 also belongs there, so a bucket number alone cannot identify the stored entry.
 
 Keep the original key alongside its value and check equality inside the bucket. Try updating 23 without disturbing the value stored for 43.
+
+A bucket is more like a shelf number than a book title. The number gets us to the right shelf, but we still check the label on each book there before choosing one.

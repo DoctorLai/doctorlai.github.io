@@ -20,3 +20,5 @@ A depth-first traversal may discover a deeper leaf after adding several shallowe
 Keep the deepest level seen and its running leaf sum. A deeper leaf replaces both records; a leaf at the same depth adds to the sum. Ignore shallower leaves.
 
 Try a left leaf worth 9 and two deeper right-hand leaves worth 2 and 3. The final result is 5, not 14.
+
+Visit the deeper branch first and then swap the two branches. Both walks should produce five. If the second walk includes the shallower 9, the depth check is missing from the addition step.

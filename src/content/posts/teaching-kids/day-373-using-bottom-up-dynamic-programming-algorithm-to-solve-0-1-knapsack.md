@@ -20,3 +20,5 @@ Each row of a knapsack table answers questions about one more available item.
 For an item weighing 3 and worth 5, the entry at capacity 7 compares the previous row's value at 7 with that row's value at 4 plus 5.
 
 The two alternatives both read from the previous row. Using the current row for the second alternative would allow us to take another copy.
+
+The table needs a column for capacity zero as well. With positive weights that column stays zero, so an exact fit can safely read the previous row's first entry.

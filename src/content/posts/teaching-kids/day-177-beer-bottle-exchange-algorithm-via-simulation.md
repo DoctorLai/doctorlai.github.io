@@ -20,3 +20,14 @@ An exchanged bottle eventually becomes another empty bottle.
 Start with nine full bottles and exchange three empties for one full bottle. Drink nine, exchange the empties for three, then exchange those three empties for one more. That gives thirteen drinks.
 
 For a starting quantity of ten, keep the unused empty after the first exchange. Discarding remainders can change a later round.
+
+Starting with ten bottles leaves a spare empty after the first exchange. Combine that spare with the bottles returned in the next round instead of starting each round from scratch.
+
+```python
+drinks = empty = 10
+while empty >= 3:
+    full, spare = divmod(empty, 3)
+    drinks += full
+    empty = spare + full
+print(drinks, empty)  # 14 2
+```

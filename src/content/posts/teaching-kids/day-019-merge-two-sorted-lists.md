@@ -19,3 +19,5 @@ Two sorted lists can be merged without searching for insertion points.
 Compare the heads of `1 → 4` and `2 → 3`. Append 1, then 2, then 3. The second list is empty, so attach the rest of the first list in one step.
 
 A dummy head removes the special case for the first link. If the two heads tie, choosing the left one first preserves their relative order across lists.
+
+Try merging two cards labelled 4, one red and one blue. Writing down the colours as well as the values makes it possible to check stability, which a list of plain numbers would hide.

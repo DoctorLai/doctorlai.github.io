@@ -19,3 +19,5 @@ Two words that differ at exactly one location share a useful pattern.
 Replace the middle character of `cat` and `cot` with a marker. Both produce `c*t`. Generate each possible masked position and remember which removed letter produced that key.
 
 The removed letters must differ if duplicate input words are allowed. Keeping the marker in the key also prevents mismatches at different positions from being confused.
+
+A pair sharing a mask at two different positions would have to agree everywhere. That observation helps explain why identical words need special treatment when the requirement is exactly one difference rather than at most one.

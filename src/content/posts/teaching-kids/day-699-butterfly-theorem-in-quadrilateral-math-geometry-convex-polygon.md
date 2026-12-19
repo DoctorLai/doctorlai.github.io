@@ -20,3 +20,5 @@ A convex quadrilateral's diagonals divide it into four triangles with a surprisi
 Call the intersection E. Triangles AEB and BEC have bases along AC and share a height from B, so their area ratio is `AE / EC`. Triangles AED and DEC have the same ratio using the height from D.
 
 Cross-multiply: the products of opposite triangle areas agree. If three successive areas are 6, 3 and 5, what must the fourth be?
+
+The first and third areas have product `6 × 5 = 30`, so the other two must multiply to 30 as well. Dividing by the known area 3 gives 10 for the missing triangle. No angle measurement was needed.

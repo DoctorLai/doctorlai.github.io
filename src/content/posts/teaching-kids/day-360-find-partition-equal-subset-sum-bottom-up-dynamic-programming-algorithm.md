@@ -20,3 +20,12 @@ Can a table of reachable sums show us an equal partition?
 For `[2, 3, 5]`, start with just zero reachable. Adding 2 creates 2. Adding 3 creates 3 and 5, so half of the total is already possible.
 
 With one boolean array, process sums in descending order for each item. Going upwards could reuse the current item before the next round.
+
+Here each new set is calculated from the preceding set before any values are added. That snapshot plays the same role as traversing the boolean table backwards.
+
+```python
+reachable = {0}
+for x in [2, 3, 5]:
+    reachable |= {s + x for s in reachable}
+print(sorted(reachable))  # [0, 2, 3, 5, 7, 8, 10]
+```

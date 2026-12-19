@@ -20,3 +20,5 @@ Which deletions actually reduce the number of distinct values?
 For `[4, 4, 4, 6, 6, 7]`, removing two copies of 4 changes nothing about the number of different values. Removing the single 7 costs only one deletion and eliminates a whole group.
 
 Sort the frequencies from smallest to largest. Spend the budget on complete groups first; a partial final group does not lower the distinct count.
+
+With a budget of three removals, we can eliminate both the singleton 7 and the two copies of 6. Spending those same three removals on 4 would eliminate only one distinct value.

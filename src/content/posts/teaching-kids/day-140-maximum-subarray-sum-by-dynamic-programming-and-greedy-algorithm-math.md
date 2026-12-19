@@ -19,3 +19,14 @@ A negative running prefix can only hurt the next subarray.
 In `[4, -7, 5, 2, -1]`, the best sum ending at the second item is -3. Starting fresh at 5 beats carrying that debt forward. The next item brings the best sum to 7.
 
 Track both the best ending here and the best anywhere. Test `[-4, -2]` without allowing an empty subarray.
+
+Here is the restart decision in one line inside the loop. Initialising both sums with the first element also covers a one-element input.
+
+```python
+nums = [4, -7, 5, 2, -1]
+ending = best = nums[0]
+for x in nums[1:]:
+    ending = max(x, ending + x)
+    best = max(best, ending)
+print(best)  # 7
+```

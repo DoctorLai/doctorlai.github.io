@@ -20,3 +20,5 @@ A queue can reveal factor combinations in order of how many factors they contain
 Start with the one-part product 16. Its splits into two nondecreasing factors give `[2, 8]` and `[4, 4]`. Splitting the final factor in the first pair gives `[2, 2, 4]`.
 
 Queue the remaining product with its allowed minimum factor. This prevents a later step from reordering an earlier split.
+
+A queue entry can store a prefix and the part of the product still to split. Multiplying the prefix and the remainder should always recover the original number. Check that identity each time you create a child.

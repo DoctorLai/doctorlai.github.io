@@ -20,3 +20,10 @@ A good move must survive the other player's best reply.
 Imagine a choice between two branches. The opponent can leave us scores 7 or 1 on the first and 4 or 3 on the second. Assuming the opponent minimises our score, the guaranteed results are 1 and 3.
 
 Minimax chooses the second branch. The tempting 7 was never ours to select.
+
+Notice what changes if the opponent helps us rather than plays against us. Choosing the highest possible reply would make the first branch look better, even though the second gives a stronger guarantee.
+
+```python
+replies = [[7, 1], [4, 3]]
+print(max(min(branch) for branch in replies))  # 3
+```

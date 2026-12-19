@@ -19,3 +19,12 @@ An anagram group needs a name that ignores letter order but remembers multiplici
 The words `tea`, `ate` and `eat` all sort to `aet`. The word `teat` has a different key because of the extra t. Count how often each key occurs and keep the largest count.
 
 For a small fixed alphabet, try a tuple of letter counts instead of sorting every word.
+
+The sorted letters can be stored as a tuple so that the key can be used in a dictionary. The largest frequency is enough if we do not need the words themselves.
+
+```python
+from collections import Counter
+words = ["tea", "ate", "eat", "teat"]
+groups = Counter(tuple(sorted(word)) for word in words)
+print(max(groups.values(), default=0))  # 3
+```

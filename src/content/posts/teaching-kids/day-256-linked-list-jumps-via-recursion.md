@@ -19,3 +19,11 @@ A number in a node can tell us how far its new link should jump.
 For values `[2, 1, 2, 1]`, node zero should point to index 2 and node one should also point to index 2. A jump past the tail gives an empty link.
 
 Save the original node order before rewiring, or resolve the targets while returning from recursion. Following an already modified link can skip the wrong distance.
+
+An array of references gives a direct way to check the new destinations. Here `None` means that a jump would pass the final node.
+
+```python
+steps = [2, 1, 2, 1]
+jumps = [i + k if i + k < len(steps) else None for i, k in enumerate(steps)]
+print(jumps)  # [2, 2, None, None]
+```

@@ -20,3 +20,11 @@ Two vertices cannot reach one another exactly when they belong to different comp
 Suppose a depth-first traversal finds component sizes 3, 2 and 1. The first three vertices each miss three others. The next two each miss the remaining singleton. That gives `3 × 3 + 2 × 1 = 11` pairs.
 
 Subtract each completed component from the remaining count before multiplying so every pair is counted once.
+
+Another check starts with all the pairs and removes the ones inside each component. This gives the same result without relying on the order in which we discovered the groups.
+
+```python
+from math import comb
+sizes = [3, 2, 1]
+print(comb(sum(sizes), 2) - sum(comb(s, 2) for s in sizes))  # 11
+```

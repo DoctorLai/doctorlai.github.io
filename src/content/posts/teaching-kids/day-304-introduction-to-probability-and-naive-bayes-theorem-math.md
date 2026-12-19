@@ -20,3 +20,5 @@ A positive test is easier to interpret if we count the possibilities.
 Imagine 100 boxes, 10 containing a prize. A clue appears on eight prize boxes and nine empty boxes. Among the 17 boxes with the clue, only eight contain a prize.
 
 The fraction `8/17` answers a different question from `8/10`. A naive Bayes model combines several clues by assuming they are independent once the class is known.
+
+Try putting the same clue on the box twice. The second copy adds no information, yet multiplying the two probabilities as if they were independent would give the clue too much weight.

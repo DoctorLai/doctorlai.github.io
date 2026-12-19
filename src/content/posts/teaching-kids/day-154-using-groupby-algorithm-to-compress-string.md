@@ -19,3 +19,11 @@ A run is a sequence of equal characters with no interruption.
 Reading `aaabbba` gives three runs: `a3`, `b3` and `a1`. The last a cannot be combined with the first three without losing where it appeared.
 
 Use `groupby` to consume one run at a time. Decide whether a singleton needs a count and how to store counts larger than nine.
+
+The count of a run is the number of items consumed from its iterator. Try twelve identical characters to check that a two-digit count stays intact.
+
+```python
+from itertools import groupby
+runs = ((ch, len(list(group))) for ch, group in groupby("aaabbba"))
+print("".join(f"{ch}{count}" for ch, count in runs))  # a3b3a1
+```

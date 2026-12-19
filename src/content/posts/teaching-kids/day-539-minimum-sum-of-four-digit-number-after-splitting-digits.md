@@ -20,3 +20,10 @@ Which digits should occupy the two tens places when we split a four-digit number
 For 2932, sort the digits into 2, 2, 3 and 9. Put the two smallest digits in the tens places. The numbers 23 and 29 add to 52.
 
 Swapping the units does not change the total. Moving a larger digit into a tens place would increase its contribution tenfold.
+
+Instead of building the two numbers, compare how often each digit contributes. Both tens digits count ten times, while the last two digits count just once.
+
+```python
+a, b, c, d = sorted(map(int, "2932"))
+print(10 * (a + b) + c + d)  # 52
+```

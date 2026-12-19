@@ -19,3 +19,16 @@ Adding long decimal strings is the same column-by-column calculation we use on p
 For `995 + 27`, the units give 12, the tens give 12 including the carry, and the hundreds give 10. Reading the recorded digits in reverse gives `1022`.
 
 Move both indices left independently and supply zero when one string runs out. Keep looping while a carry remains.
+
+The carry can survive after the last input column. A final conditional append handles it without converting either whole number to an integer.
+
+```python
+from itertools import zip_longest
+carry, out = 0, []
+for a, b in zip_longest("995"[::-1], "27"[::-1], fillvalue="0"):
+    carry, digit = divmod(int(a) + int(b) + carry, 10)
+    out.append(str(digit))
+if carry:
+    out.append(str(carry))
+print("".join(reversed(out)))  # 1022
+```

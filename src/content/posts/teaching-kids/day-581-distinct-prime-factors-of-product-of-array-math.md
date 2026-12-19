@@ -20,3 +20,5 @@ We can count the different prime factors of a product without ever forming the p
 For `[12, 15, 25]`, the first number contributes 2 and 3. The second contributes 3 and 5, and the last repeats 5. The combined set is `{2, 3, 5}`.
 
 For these small integers, remove repeated copies of each divisor as you find it. The multiplicities do not change the set.
+
+Try adding another 12 to the example. It increases the number of copies of 2 and 3 in the product but introduces no new prime. The distinct count should therefore stay at three.

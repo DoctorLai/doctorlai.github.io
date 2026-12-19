@@ -19,3 +19,5 @@ The denominator of a level average must be fixed before processing the level.
 Suppose a queue contains nodes worth 3 and 9. Their average is 6, regardless of how many children they add to the queue while we visit them.
 
 Save the initial queue length, pop exactly that many entries and divide their sum by the saved length. The new length belongs to the next calculation.
+
+A level containing only the root has the root's own value as its average. If the next level has values 1 and 2, its average should be 1.5. Integer division would lose the half.

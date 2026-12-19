@@ -20,3 +20,15 @@ What is the shortest suffix containing every required number?
 For `[3, 1, 5, 4, 2]` and required values 1 through 2, start at the right. The 2 helps, 4 and 5 do not, and 1 completes the set after four removals.
 
 Unwanted values still cost a removal. Duplicate useful values should not increase the number of distinct requirements met.
+
+We can keep the required numbers in a set and discard them as we work backwards. Discarding a number that is already gone has no effect, which takes care of duplicates.
+
+```python
+a = [3, 1, 5, 4, 2]
+needed = {1, 2}
+for moves, x in enumerate(reversed(a), 1):
+    needed.discard(x)
+    if not needed:
+        break
+print(moves)  # 4
+```

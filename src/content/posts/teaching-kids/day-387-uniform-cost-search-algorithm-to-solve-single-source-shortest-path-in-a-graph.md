@@ -20,3 +20,5 @@ The shortest route by cost need not have the fewest stops.
 A direct edge from A to C costs 9. Edges from A to B and B to C cost 2 and 3. A priority queue examines the route through B first because its accumulated cost is lower.
 
 With nonnegative costs, accept a destination when its cheapest entry comes out of the queue, not when it first goes in.
+
+There may be two entries for the same vertex in the heap, one for a newly improved route and one for the old route. Compare the popped cost with the recorded best cost before expanding any neighbours.

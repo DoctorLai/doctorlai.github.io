@@ -20,3 +20,5 @@ How can a random maze still guarantee a route between its cells?
 Start with a grid of rooms separated by walls. Choose an unvisited neighbouring room, connect it to the current one and continue. When stuck, backtrack to a room with another available neighbour.
 
 Connecting each new room to exactly one earlier room builds a tree. Random choices change the layout while preserving a unique route between rooms.
+
+Count how many connections the generator adds. A four-by-four grid of rooms needs fifteen connections to form a tree. Check reachability as well, since fifteen edges by themselves do not rule out a loop and a disconnected room.

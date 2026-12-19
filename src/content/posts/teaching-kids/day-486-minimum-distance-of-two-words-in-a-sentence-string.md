@@ -20,3 +20,5 @@ The most recent occurrence of the other word is the only one that can give the c
 In `red green blue red`, the first red and blue have one word between them. The final red sits next to blue, improving the distance to zero.
 
 Keep two last-seen indices. Subtract one from their absolute difference when measuring intervening words rather than steps between positions.
+
+If one word never appears, no finite gap is meaningful. Keep the best result unset until a pair has actually been seen. In particular, zero is a valid result for neighbouring words and cannot signal failure.

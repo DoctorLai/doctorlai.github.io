@@ -20,3 +20,5 @@ A queue groups partial numbers by how many digits they already contain.
 Start with nonzero hundreds digits. Extend each with an available tens digit, then try even units digits only. Each prefix must carry the remaining supply of digits or the positions already used.
 
 For `[0, 0, 4]` the only answer is 400. Two zero tiles are necessary, but swapping their identities must not create another answer.
+
+A useful queue entry contains a prefix and the counts of its unused digits. Two prefixes can have the same length but different legal endings, so the length alone is not enough to describe the remaining choices.

@@ -19,3 +19,5 @@ The bottom-left value is the first value on the deepest occupied level.
 In a left-to-right breadth-first traversal, save the first node of each new queue batch. If a higher level begins with 2 but the next contains just a 7 far to the right, the answer becomes 7.
 
 An alternative is to queue right children first and keep the very last node visited.
+
+Why does the right-first queue trick work? The last batch still belongs to the deepest level, but its final removal now comes from the leftmost occupied position. It works even when some branches end much earlier than others.

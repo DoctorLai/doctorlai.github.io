@@ -19,3 +19,5 @@ Two linked lists intersect only if they share an actual node.
 Draw `A → B → X → Y` and `C → X → Y`. The first pointer has one extra node to travel before X. Measure both lengths and give that pointer a one-step head start.
 
 Another way to cancel the difference is to switch each pointer to the other head at the end. Compare references, not the labels on the boxes.
+
+If the lists are disjoint, both pointers eventually reach the empty link together after switching heads. That shared `None` means no intersection; it is not a node to include in the result.

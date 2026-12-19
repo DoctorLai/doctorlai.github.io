@@ -20,3 +20,5 @@ Sorting gathers every copy of the repeated number into one block.
 For `[7, 2, 7, 3, 1, 7]`, sorting produces `[1, 2, 3, 7, 7, 7]`. Adjacent equality identifies the answer. A block occupying half the list must also touch at least one of the middle positions.
 
 Compare the sorting cost with using a set. Does the caller need the original order afterwards?
+
+Neither middle position on its own is a safe choice. In `[1, 1, 2, 3]` the repeated value occupies the left half, while in `[1, 2, 3, 3]` it occupies the right half. Checking neighbours resolves the ambiguity.

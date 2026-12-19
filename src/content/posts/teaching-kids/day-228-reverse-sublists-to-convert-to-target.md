@@ -19,3 +19,10 @@ What changes when we can reverse any contiguous part of a list as often as we li
 Reversing a pair of adjacent items swaps them. Repeated adjacent swaps can move each desired value into place, one position at a time.
 
 A reversal cannot change how many copies of a value exist. Equal frequency tables are therefore both necessary and sufficient, even for lists with duplicates.
+
+A mismatch in the counts gives a quick negative answer. Both inputs below use the same two distinct numbers, yet no sequence of reversals can exchange their multiplicities.
+
+```python
+from collections import Counter
+print(Counter([1, 1, 2]) == Counter([2, 2, 1]))  # False
+```

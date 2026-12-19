@@ -19,3 +19,12 @@ Which single value would have to disappear to leave a chosen average?
 The list `[2, 4, 8, 10]` sums to 24. To average 6 across the three survivors we need a total of 18. The missing value must be 6, which is not present.
 
 Replace the last two numbers by 6 and 12. The total stays the same, but now removing 6 leaves exactly the average we wanted.
+
+The target gives us just one possible value to remove. Checking membership in the original list is enough; there is no need to build and average a new list for every possible deletion.
+
+```python
+nums = [2, 4, 6, 12]
+target = 6
+needed = sum(nums) - target * (len(nums) - 1)
+print(needed, needed in nums)  # 6 True
+```

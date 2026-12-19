@@ -19,3 +19,11 @@ Pairs disappear when we combine their bits with XOR.
 In `[4, 2, 7, 2, 4]`, move equal numbers together on paper. Each pair gives zero and combining zero with 7 leaves 7. The computer can process the original order because XOR is associative and commutative.
 
 Change one pair into three copies. Which assumption about the input just stopped being true?
+
+The extra copy would survive the cancellation, just like the intended answer. XOR then combines two survivors and might return a number that was never in the list.
+
+```python
+from functools import reduce
+from operator import xor
+print(reduce(xor, [4, 2, 7, 2, 4, 4]))  # 3
+```

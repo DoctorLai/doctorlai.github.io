@@ -19,3 +19,5 @@ A sum tree can be checked one family at a time.
 Visit a root worth 9 with children 4 and 5. The sum fits, but we still need to check their children. Queue each existing child and validate every non-leaf the same way.
 
 Treat a missing child as zero. Do not test a leaf against two missing children, or every nonzero leaf would fail.
+
+A useful counterexample is a parent worth 4 with a single child worth 4. It satisfies the sum rule if the missing child counts as zero. Rejecting every one-child node would be too strict.

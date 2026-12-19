@@ -19,3 +19,5 @@ Which value should become the root of a balanced search tree?
 Choose 4 from `[1, 2, 3, 4, 5, 6, 7]`. The values before it form the left subtree and those after it form the right. Their middle values, 2 and 6, become the next roots.
 
 Pass index bounds instead of copying slices. How many different middle choices are possible when a range contains two values?
+
+For two keys, either key can be the root. Choosing the lower middle consistently makes the result reproducible without changing its height.

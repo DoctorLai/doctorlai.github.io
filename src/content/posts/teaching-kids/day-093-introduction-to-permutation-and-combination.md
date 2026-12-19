@@ -19,3 +19,10 @@ Does swapping two chosen items make a different answer?
 From A, B and C we can choose two letters in three unordered ways: AB, AC and BC. For a two-letter code the order matters, so BA, CA and CB give three more possibilities.
 
 With three distinct letters in each choice there would be six orders per group. That repeated factor explains the factorial in the combination formula.
+
+Python makes the difference easy to measure. The letters are distinct here, so each ordering counted by the iterator is also a different spelling.
+
+```python
+from itertools import combinations, permutations
+print(len(list(combinations("ABC", 2))), len(list(permutations("ABC", 2))))  # 3 6
+```

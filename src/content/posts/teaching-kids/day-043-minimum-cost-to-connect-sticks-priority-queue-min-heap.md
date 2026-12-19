@@ -19,3 +19,17 @@ Why connect the two shortest sticks first?
 For lengths 2, 3 and 8, joining 2 and 3 costs 5. The last join costs 13, giving 18 altogether. Starting with 8 and 3 costs 11 and then 13, a total of 24.
 
 The first pair contributes to the cost twice. Use a min-heap to find the next two shortest sticks after each combined stick goes back in.
+
+The accumulated bill and the final stick length are different quantities. Reinsert each joined length so it can take part in the next comparison.
+
+```python
+import heapq
+sticks = [2, 3, 8]
+heapq.heapify(sticks)
+cost = 0
+while len(sticks) > 1:
+    joined = heapq.heappop(sticks) + heapq.heappop(sticks)
+    cost += joined
+    heapq.heappush(sticks, joined)
+print(cost, sticks[0])  # 18 13
+```

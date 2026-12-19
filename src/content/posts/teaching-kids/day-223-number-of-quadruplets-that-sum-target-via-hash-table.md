@@ -19,3 +19,5 @@ We can count four-list combinations by joining two tables of pair sums.
 Suppose two different pairs from the first lists sum to 5. A pair from the remaining lists summing to 3 completes both choices for target 8.
 
 Store a frequency for each first-pair sum. Looking up the complement for each second pair counts all index choices, including repeated values that a set would lose.
+
+If the other side also has three pairs making 3, those two pairs making 5 can be combined in six ways. Multiplying counts is what lets us work with sums without listing each quadruple.

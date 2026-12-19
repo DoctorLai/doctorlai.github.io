@@ -20,3 +20,11 @@ A frequent item and a large item need not be the same thing.
 In `[9, 1, 1, 2, 2, 2]`, a frequency table puts 2 first and 1 second. To keep only two winners, store frequency-value pairs in a min-heap and discard the smallest frequency whenever its size exceeds two.
 
 For many distinct values and small `k`, this avoids sorting all the counts.
+
+`Counter.most_common` returns pairs, with the value first and its count second. This makes a quick reference for testing a heap that stores its pairs the other way round.
+
+```python
+from collections import Counter
+counts = Counter([9, 1, 1, 2, 2, 2])
+print(counts.most_common(2))  # [(2, 3), (1, 2)]
+```

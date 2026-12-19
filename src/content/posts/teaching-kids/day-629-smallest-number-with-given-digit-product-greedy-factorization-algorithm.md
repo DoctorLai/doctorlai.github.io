@@ -20,3 +20,5 @@ How small a decimal number can we make if its digits must multiply to 36?
 The digits 4 and 9 work, as do 6 and 6. Both use fewer positions than 2, 2 and 9, and 49 is smaller than 66.
 
 For the digit-product puzzle, divide by fitting digits from 9 down to 2 and read the collected digits in ascending order. A leftover factor above one means the requested digits cannot exist.
+
+Test the small boundary cases separately. For a product of 1, the answer is the single digit 1, not an empty string. For 11, no decimal digit greater than one divides the target, so there is no solution.

@@ -20,3 +20,5 @@ A single point can cover several overlapping closed intervals.
 Sort by right endpoint. For `[1, 6]`, `[2, 4]` and `[4, 9]`, place the first point at 4. All three intervals contain it, including the one that begins exactly there.
 
 Move a point covering the earliest finish as far right as that finish. It cannot lose a later-ending interval that it already covered.
+
+Suppose the next interval starts exactly at the last selected point. It is already covered because the intervals are closed. A strict comparison on that boundary would add an unnecessary extra point.

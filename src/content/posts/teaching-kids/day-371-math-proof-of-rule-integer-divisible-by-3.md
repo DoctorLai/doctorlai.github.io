@@ -20,3 +20,10 @@ Why do the digits of a multiple of three also sum to a multiple of three?
 Expand 324 as `3 × 100 + 2 × 10 + 4`. Both 100 and 10 leave remainder one on division by three. Replacing them with one preserves the remainder, leaving `3 + 2 + 4 = 9`.
 
 The same reasoning works for every power of ten. Which other divisor of 9 gives a similar test?
+
+Nine works too, since every positive power of ten leaves remainder one on division by nine. Compare 324 with 325: changing just the last digit changes both remainders by the same amount.
+
+```python
+n = 325
+print(n % 9, sum(map(int, str(n))) % 9)  # 1 1
+```

@@ -21,3 +21,12 @@ Which pile should we choose when the rule separates one-digit numbers from two-d
 For `[3, 8, 12]`, the small numbers total 11 and the other group totals 12. Choosing the two-digit group wins. Add a 1 to the first group and neither choice wins outright.
 
 Because we can choose either group, the important test is whether the two sums differ, not which group has more entries.
+
+If the total is odd, the two groups cannot possibly tie. An even total needs the full comparison. Keeping separate sums also makes it easy to show which group wins.
+
+```python
+a = [3, 8, 12]
+singles = sum(x for x in a if x < 10)
+doubles = sum(a) - singles
+print(singles, doubles, singles != doubles)  # 11 12 True
+```

@@ -20,3 +20,5 @@ Selection sort decides one final position per pass.
 In `[4, 2, 3, 1]` the smallest item is 1. Swap it into the first slot and search only the remaining suffix for the next minimum.
 
 Even an already sorted list still requires those searches in the usual version. Compare its number of comparisons with its much smaller number of swaps.
+
+With four entries there are three comparisons to find the first minimum, two for the next and one for the third. That makes six comparisons but at most three swaps, since the final item is already in its only possible position.

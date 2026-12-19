@@ -20,3 +20,5 @@ Can one small change turn a breadth-first worklist into a preorder traversal?
 A queue removes the oldest pending node, so it finishes the current level first. A stack removes the newest one, letting the traversal descend immediately.
 
 For preorder, push the right child before the left. On a root A with left child B, right child C and B's child D, the order becomes A, B, D, C.
+
+Use the same tree for both traversals and record the pending nodes just after A is processed. The queue holds B before C, while the stack holds C below B. Both visit B next, but only the stack visits D before C.

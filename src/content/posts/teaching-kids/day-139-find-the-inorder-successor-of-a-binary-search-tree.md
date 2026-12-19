@@ -19,3 +19,5 @@ Which node comes immediately after a given value in sorted tree order?
 If 8 has a right subtree, the leftmost node in that subtree follows 8. Without a right subtree, search upwards for the first ancestor reached from its left side.
 
 When searching down from the root, remember the last larger candidate instead. The maximum node has no successor.
+
+Suppose the search for 7 goes left from 10 and then right from 5. Keep 10 as the candidate at the first turn. The right turn cannot replace it with 5 because 5 is already too small.

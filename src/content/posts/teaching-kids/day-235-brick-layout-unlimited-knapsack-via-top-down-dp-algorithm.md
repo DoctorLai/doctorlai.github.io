@@ -19,3 +19,5 @@ What smaller question remains after placing the first brick in a row?
 With widths 1 and 2 and a row of width 3, the possibilities are `111`, `12` and `21`. Count completions of the remaining width, caching each result. Width zero has one completion: stop laying bricks.
 
 If rows are independent, two such rows give three choices apiece, or nine walls.
+
+The multiplication relies on being able to choose the second row without looking at the first. If a new rule forbids vertical seams lining up, the layout below a row matters and the row count alone is no longer enough.

@@ -19,3 +19,10 @@ Why do the first few odd numbers add to perfect squares?
 A square of side 3 has nine dots. Extend it to side 4 by adding a row of four and a column of three. The seven new dots form an L, and `9 + 7 = 16`.
 
 For side `n` the next border has `2n + 1` dots. This supplies the induction step from `n²` to `(n+1)²`.
+
+Here are the first five squares built one border at a time. The consecutive differences are exactly the odd numbers we started with.
+
+```python
+from itertools import accumulate
+print(list(accumulate(range(1, 10, 2))))  # [1, 4, 9, 16, 25]
+```

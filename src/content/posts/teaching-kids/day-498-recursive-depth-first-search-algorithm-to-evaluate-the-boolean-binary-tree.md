@@ -20,3 +20,5 @@ A boolean expression can be evaluated by returning one truth value per subtree.
 Suppose the root is AND, its left child represents `false OR true`, and its right child is true. The left result is true, so the root also returns true.
 
 Leaves supply values and internal nodes supply operations. If the first operand of an OR is already true, do we need the other operand to determine the result?
+
+The analogous shortcut for AND is to stop on the first false operand. When both branches are pure calculations this changes only the amount of work, not the answer. Draw a tree where the entire right branch can be skipped.

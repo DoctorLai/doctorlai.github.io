@@ -19,3 +19,5 @@ A left-first walk can find the deepest leftmost node without keeping a queue.
 Record a node whenever its depth exceeds the largest depth seen. Visiting the left subtree first ensures that the first visit to a new depth is also its leftmost visit.
 
 The comparison must be strict. Replacing a saved node on an equal depth would let a later right-hand node steal its place.
+
+A depth record should change only when the traversal descends to a new level. If the root is at depth zero, start the record below zero so even a one-node tree produces an answer.

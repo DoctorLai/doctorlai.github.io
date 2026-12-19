@@ -20,3 +20,5 @@ Why does multiplying two numbers turn into adding their logarithms?
 Write positive numbers `a` and `b` as `Bˣ` and `Bʸ` in the same valid base. Their product has exponent `x + y`, while their quotient has exponent `x - y`.
 
 Check with base two, 8 and 4. The logarithms are 3 and 2, and the product 32 has logarithm 5. What happens for the quotient?
+
+The quotient is 2, whose base-two logarithm is 1. Reversing the division gives a half and a logarithm of -1. This is a good place to check the order of subtraction.

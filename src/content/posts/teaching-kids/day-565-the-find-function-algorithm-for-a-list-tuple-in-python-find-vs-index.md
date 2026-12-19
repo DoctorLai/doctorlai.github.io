@@ -20,3 +20,11 @@ How should a Python search report an item that is not there?
 For `items = (7, 4, 7)`, `items.index(7)` returns 0. Asking for 9 raises `ValueError`. A custom search can instead use `next((i for i, x in enumerate(items) if x == 9), -1)`.
 
 Strings have `find`, but lists and tuples do not. Never use the returned -1 as an index without checking it first.
+
+An alternative is to leave the result missing rather than use a negative position. The explicit `is not None` check also preserves a successful match at index zero.
+
+```python
+items = (7, 4, 7)
+pos = next((i for i, x in enumerate(items) if x == 7), None)
+print(items[pos] if pos is not None else "missing")  # 7
+```

@@ -20,3 +20,5 @@ Adding a power of two can be faster than subtracting all the set bits.
 For 15, subtracting 8, 4, 2 and 1 takes four moves. Adding 1 makes 16, which disappears in one more move. The total is two.
 
 A recursive search can compare rounding toward the neighbouring powers of two and cache the cost of each smaller difference. A power of two itself costs one move.
+
+A useful lower bound is that a positive number which is not a power of two cannot disappear in one move. For 15 we have both that lower bound and a two-move route, so we know the route is optimal.

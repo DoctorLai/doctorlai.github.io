@@ -19,3 +19,10 @@ Each parent can contribute either zero or one to the only-child count.
 In a recursive traversal, add the counts returned by the left and right subtrees. Add one more when exactly one of the two child links is empty.
 
 A leaf has two empty links and contributes zero. Test a root with two children where each child has a single child of its own.
+
+A compact test compares the two facts “left is missing” and “right is missing”. They disagree exactly when the node has one child.
+
+```python
+links = [(None, None), ("B", None), ("D", "E"), (None, "F")]
+print(sum((left is None) != (right is None) for left, right in links))  # 2
+```

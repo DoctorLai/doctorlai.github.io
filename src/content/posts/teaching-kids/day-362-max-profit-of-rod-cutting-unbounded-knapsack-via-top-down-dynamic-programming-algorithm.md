@@ -20,3 +20,22 @@ Should a rod be sold whole or split into smaller pieces?
 Suppose lengths 1, 2 and 3 sell for 2, 5 and 6. For length 3, selling a length-two piece leaves one unit and earns 7 altogether. This beats the whole-rod price.
 
 Try each possible first piece and cache the best revenue for the remaining length. The same size may be chosen again.
+
+Each call below tries just the pieces that fit. A length of zero is the only case that requires no sale at all.
+
+```python
+from functools import cache
+
+
+prices = [0, 2, 5, 6]
+
+
+@cache
+def revenue(n):
+    if n == 0:
+        return 0
+    return max(prices[i] + revenue(n - i) for i in range(1, min(n, 3) + 1))
+
+
+print(revenue(3), revenue(4))  # 7 10
+```

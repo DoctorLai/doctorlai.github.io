@@ -19,3 +19,13 @@ A priority queue answers a smaller question than a fully sorted list.
 Put jobs with priorities 6, 2, 5 and 1 in a min-heap. The next job has priority 1. After removing it, repairing one path restores the rule that each parent is no larger than its children.
 
 The next minimum is 2, even though the remaining array need not be sorted. Which comparisons can the heap avoid?
+
+The heap only promises that its first item is minimal. Ask for the next value there rather than assuming the second slot was the runner-up.
+
+```python
+from heapq import heapify, heappop
+jobs = [6, 2, 5, 1]
+heapify(jobs)
+first = heappop(jobs)
+print(first, jobs[0])  # 1 2
+```

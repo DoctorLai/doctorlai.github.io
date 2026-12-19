@@ -19,3 +19,5 @@ Inorder traversal turns a search tree into a sorted pair-search problem.
 Suppose the values appear as `[2, 4, 5, 9]`. For target 9, the outer pair is too large. Lower the right end to 5, then raise the left end to 4. The two distinct nodes now match.
 
 Stop before the pointers meet. A single node worth 5 cannot supply both halves of 10.
+
+If the tree contains a single 5, the sorted list has just one position and the two pointers meet immediately. A tree containing 4 and 6 does have a valid pair for 10, even though neither entry is the average twice.

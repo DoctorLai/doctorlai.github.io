@@ -20,3 +20,13 @@ Zeroes in the middle of a sorted array belong to neither sign count.
 In `[-3, -1, 0, 0, 2]`, the first nonnegative index is 2 and the first positive index is 4. There are two negative entries and one positive entry.
 
 Search for those two boundaries separately. Subtract the second index from the length, then take the larger of the two counts.
+
+Python's two insertion searches put a boundary on each side of the zeroes. No special branch is needed if there are no zeroes at all.
+
+```python
+from bisect import bisect_left, bisect_right
+a = [-3, -1, 0, 0, 2]
+negative = bisect_left(a, 0)
+positive = len(a) - bisect_right(a, 0)
+print(negative, positive, max(negative, positive))  # 2 1 2
+```

@@ -20,3 +20,5 @@ Imagine a word boundary as a vertex numbered by its position in the text.
 For `catsand` with words `cat`, `cats`, `sand` and `and`, position 0 reaches both 3 and 4. Each of those can reach the final boundary 7.
 
 A breadth-first walk marks each boundary once. If we also record levels, the first visit to the end uses the fewest dictionary words.
+
+Keep the preceding boundary and the word that reached each new position. Starting at the final boundary, follow those records backwards and reverse the words to recover one shortest split rather than just a yes or no.

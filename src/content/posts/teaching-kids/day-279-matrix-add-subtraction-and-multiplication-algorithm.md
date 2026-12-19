@@ -19,3 +19,5 @@ Matrix addition and multiplication use different compatibility tests.
 Two matrices of the same shape can be added entry by entry. To multiply, the length of each row on the left must equal the length of each column on the right.
 
 Multiply row `[2, 3]` by column `[4, 5]` to get 23. Predict the output shape for a two-by-three matrix times a three-by-four matrix.
+
+Each of the two rows on the left meets each of the four columns on the right. That gives eight answers arranged in a two-by-four matrix, with three multiplications in each dot product.

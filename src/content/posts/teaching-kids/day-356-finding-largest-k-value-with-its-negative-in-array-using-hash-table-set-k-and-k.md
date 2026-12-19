@@ -20,3 +20,10 @@ Which largest magnitude occurs with both signs?
 For `[-4, 2, -2, 4, 7]`, a lookup for -7 fails, but both 4 and -4 are present. A set gives a direct test for the opposite of each candidate.
 
 If zero is allowed, decide whether it can pair with itself. The answer depends on whether the question asks for a positive value.
+
+For the strictly positive version we can reject zero before checking the opposite sign. A default of -1 distinguishes a failed search from a valid magnitude.
+
+```python
+values = {-4, 2, -2, 4, 7, 0}
+print(max((x for x in values if x > 0 and -x in values), default=-1))  # 4
+```

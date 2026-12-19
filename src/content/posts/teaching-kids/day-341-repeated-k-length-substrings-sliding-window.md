@@ -20,3 +20,14 @@ Overlapping windows can reveal a repeated pattern that disjoint chunks miss.
 For `ababa` and length three, the windows are `aba`, `bab` and `aba`. The first and last share a character. Move the start by one each time and store windows already seen.
 
 If a pattern appears three times, a second set can keep it from appearing twice in the answer.
+
+Start positions rather than just counts show where the overlap occurs. In a string of length five, the last possible start for a three-letter window is index two.
+
+```python
+from collections import defaultdict
+starts = defaultdict(list)
+s = "ababa"
+for i in range(len(s) - 2):
+    starts[s[i:i + 3]].append(i)
+print(starts["aba"])  # [0, 2]
+```

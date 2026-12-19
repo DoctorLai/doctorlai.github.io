@@ -19,3 +19,17 @@ Breadth-first search discovers which vertices are reachable one edge at a time.
 Give 0 neighbours 1 and 2, and connect 2 to 3. The first queue batch finds 1 and 2; the next discovers 3. A disconnected vertex 4 never enters the queue.
 
 Mark vertices when enqueuing them. For an undirected graph, adding both directions of every edge is essential.
+
+A visited set can double as a record of the whole connected component. After this search ends, we can answer several questions about reachability from 0 without running it again.
+
+```python
+from collections import deque
+graph = [[1, 2], [0], [0, 3], [2], []]
+queue, seen = deque([0]), {0}
+while queue:
+    for v in graph[queue.popleft()]:
+        if v not in seen:
+            seen.add(v)
+            queue.append(v)
+print(3 in seen, 4 in seen)  # True False
+```

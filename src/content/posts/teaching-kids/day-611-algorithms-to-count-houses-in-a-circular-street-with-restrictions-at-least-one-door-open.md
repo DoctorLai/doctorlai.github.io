@@ -20,3 +20,5 @@ How can we mark a circular street if we can close doors but cannot open them?
 Find an open door and leave it open. Starting there, move forward `k` times, closing any open door reached and remembering the step number of the last closure.
 
 The starting door is the last open door reached on the first lap. After that every door is closed, so the last recorded step equals the street length.
+
+For a street of four houses, let the starting door and the door two steps ahead be open. We close doors at steps two and four. Even if the upper bound is seven, the last closure still gives the true length, four.

@@ -20,3 +20,5 @@ A walker can return to the starting square without reversing every move immediat
 With two steps and at least two squares, staying twice and going right then left are the two valid returns. A first step left is outside the array.
 
 Cache by position and steps remaining. If the position exceeds the remaining steps, even walking left on every move cannot get home in time.
+
+On an array of length one, only staying still is legal. There is exactly one way to return for every move count, even zero. This case catches a recurrence that accidentally allows a step beyond the right edge.

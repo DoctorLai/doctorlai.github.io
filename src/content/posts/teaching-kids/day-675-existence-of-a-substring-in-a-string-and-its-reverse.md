@@ -20,3 +20,11 @@ What would a two-letter substring look like in the reversed word?
 If `ab` appears in the reverse, then `ba` must appear in the original. Store all original adjacent pairs and test for their reversals. In `cabac`, both `ab` and `ba` occur.
 
 A pair such as `ee` is its own reverse, so even a single occurrence of that pair is enough.
+
+We need only the pairs in the original word. Asking whether the opposite pair is present saves constructing a reversed copy of the whole string.
+
+```python
+from itertools import pairwise
+pairs = set(pairwise("cabac"))
+print(any((b, a) in pairs for a, b in pairs))  # True
+```

@@ -19,3 +19,5 @@ Quicksort makes progress by putting values on the correct side of a pivot.
 With pivot 4, split `[4, 1, 6, 4, 2]` into `[1, 2]`, `[4, 4]` and `[6]`. Sort the outer groups recursively and keep the equal group intact.
 
 Try an all-equal input. Sending every equal element back into a recursive call can leave a subproblem exactly as large as the original.
+
+A poor pivot can leave almost the whole input on one side. Choosing the first item of an already sorted list gives a recursion chain of sizes `n`, `n - 1`, `n - 2` and so on, costing quadratic work.

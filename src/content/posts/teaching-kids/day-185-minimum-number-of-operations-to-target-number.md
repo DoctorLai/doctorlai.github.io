@@ -19,3 +19,13 @@ It is easier to undo a doubling when we know the final number.
 Suppose we can double or subtract one. To reach 15 from 4, work backwards: 15 must first become 16 because an odd number cannot be the result of doubling. Halve twice to reach 4.
 
 Reverse the route to get `4 → 8 → 16 → 15`. Once the backward value falls below the start, only increments are useful.
+
+Going backwards, reducing an even number by half avoids two increments that would otherwise be needed to gain one extra unit after halving. The loop finishes when the remaining gap can be closed entirely by increments.
+
+```python
+start, end, steps = 4, 15, 0
+while end > start:
+    end = end + 1 if end % 2 else end // 2
+    steps += 1
+print(steps + start - end)  # 3
+```

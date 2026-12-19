@@ -20,3 +20,5 @@ A depth-first maze search must keep looking after finding an exit.
 Imagine two corridors of lengths six and two from the entrance. Exploring the longer one first gives an upper bound of six, not the answer. A shorter arrival at a junction can still improve the result.
 
 Keep the best distance found for each square and abandon a visit only when it cannot improve that distance. Exclude the entrance itself.
+
+A useful test maze has two corridors that join before the exit. If the long route reaches the junction first, the short route must still be allowed to update its distance. A permanent yes-or-no visited flag would prevent that improvement.

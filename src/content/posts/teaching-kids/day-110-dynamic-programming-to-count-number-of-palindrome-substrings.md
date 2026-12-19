@@ -19,3 +19,11 @@ How many palindromes are in `aaa` if different positions count separately?
 There are three single letters, two length-two intervals and the whole string. All six occurrences count even though only three different strings appear.
 
 Mark an interval when its ends match and its interior is already palindromic. Fill shorter intervals first, treating lengths one and two as special starting cases.
+
+For a short word we can use slicing to check the table result. Two identical slices at different positions are still counted twice.
+
+```python
+word = "aaa"
+pieces = [word[i:j] for i in range(3) for j in range(i + 1, 4)]
+print(sum(s == s[::-1] for s in pieces))  # 6
+```

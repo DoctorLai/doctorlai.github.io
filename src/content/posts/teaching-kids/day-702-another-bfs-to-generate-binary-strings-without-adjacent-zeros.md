@@ -20,3 +20,11 @@ Do we need to carry a full string in every queue entry?
 A binary prefix can be stored as an integer together with its length. Append a bit by doubling the value and adding that bit. After a nonempty prefix ending in zero, permit only a one.
 
 The length is essential: `01` and `1` have the same numeric value. Restore the leading zeroes when printing the completed strings.
+
+We can recover the leading zeroes by supplying a width when formatting each value. The width is shared by all entries in the same queue layer.
+
+```python
+width = 3
+values = [2, 3, 5, 6, 7]
+print([format(n, f"0{width}b") for n in values])  # ['010', '011', '101', '110', '111']
+```

@@ -20,3 +20,5 @@ Why can six equal slices take fewer cuts than five?
 A diameter draws two opposite radii in one cut. Six equally spaced boundaries come in three opposite pairs, so three diameters suffice. With five slices no two boundary rays are opposite, so each needs its own radius cut.
 
 One slice is the special case. The circle already has the required shape without a cut.
+
+Draw the boundaries for three and four equal slices on two paper circles. Going from three slices to four actually reduces the number of cuts, because four boundary rays can share two straight lines.

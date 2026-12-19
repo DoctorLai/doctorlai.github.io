@@ -20,3 +20,5 @@ How quickly does a diamond of coloured grid cells grow?
 Start with one cell. The next minute adds its four edge neighbours, and the minute after that adds eight more. The first three totals are 1, 5 and 13.
 
 At minute `n`, the new ring contributes `4(n - 1)` cells. Summing the rings gives `1 + 2n(n - 1)`, which can be checked with a small drawing.
+
+Another way to count is to read the rows of the diamond. At minute three the row lengths are 1, 3, 5, 3 and 1. Their sum is 13, matching the ring calculation.

@@ -19,3 +19,5 @@ A rectangular sum can be recovered from four corner values.
 Store at each boundary the sum of the rectangle above and to its left. For a query take the large prefix, subtract the strip above and the strip on the left, then add their overlap back once.
 
 In `[[1, 2], [3, 4]]`, the bottom-right cell alone gives `10 - 3 - 4 + 1 = 4`.
+
+Add a row and a column of zeroes around the prefix table. A query starting at the top or left edge then subtracts a real zero rather than accidentally using Python's negative indices.

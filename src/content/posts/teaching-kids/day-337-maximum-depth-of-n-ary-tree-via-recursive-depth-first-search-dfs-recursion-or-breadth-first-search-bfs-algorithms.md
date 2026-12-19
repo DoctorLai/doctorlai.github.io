@@ -20,3 +20,5 @@ A tree with many children uses the same depth rule as a binary tree.
 A leaf has depth one. For a node with child depths 2, 1 and 4, the answer is one plus their maximum, or 5. A recursive walk computes each child result before combining them.
 
 A queue can instead count complete layers. Check that a missing root gives zero and a present root with no children gives one.
+
+A wide root with a hundred leaf children has depth two. A chain containing the same 101 nodes has depth 101. Draw the queue after the first step of each traversal to see the difference in memory use.

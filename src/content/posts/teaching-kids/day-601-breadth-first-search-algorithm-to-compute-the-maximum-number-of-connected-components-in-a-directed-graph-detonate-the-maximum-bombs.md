@@ -20,3 +20,5 @@ How many vertices can one starting point reach if connections have a direction?
 Consider the arrows `A → B`, `A → C`, `B → D` and `C → D`. A queue starting at A reaches B and C together. Both lead to D, but marking on insertion counts D just once.
 
 Repeat from each vertex and compare the totals. This measures the largest reachable set, not the number of separate components.
+
+Try starting the queue at B instead. It sees D but cannot travel backwards to A, so this time the count is two. Treating the arrows as two-way connections would incorrectly give four from either start.

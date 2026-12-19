@@ -19,3 +19,5 @@ Checking a sum tree recursively requires both a local equality and two valid bra
 A node worth 7 above 3 and 4 passes its local test. If that 3 sits above 1 and 1, the left recursive call must still reject the whole tree.
 
 Use the children's own values for the equality, not their subtree totals. Which nodes can return true immediately?
+
+Short-circuiting helps here. If the parent already fails its equality, neither recursive call can change the result, and a failure in the left subtree makes checking the right subtree unnecessary.

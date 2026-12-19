@@ -19,3 +19,11 @@ Two very different trees can tell the same story at their leaves.
 Traverse left before right and record only nodes with no children. A tree with leaves 2, 5 and 8 can match a differently shaped tree as long as those three values arrive in that order.
 
 Try yielding leaves one at a time. After matching the last pair, check that neither traversal has an extra leaf.
+
+A plain `zip` stops with the shorter stream. That can hide an extra leaf at the end of the other tree, so test unequal-length walks as well as different values.
+
+```python
+from itertools import zip_longest
+a, b = [2, 5], [2, 5, 8]
+print(all(x == y for x, y in zip_longest(a, b, fillvalue=object())))  # False
+```

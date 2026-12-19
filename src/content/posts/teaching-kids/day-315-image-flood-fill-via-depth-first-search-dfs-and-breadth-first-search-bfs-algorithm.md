@@ -20,3 +20,5 @@ A paint bucket changes a connected patch, not every matching pixel in the pictur
 Start on a blue cell, remember its original colour and visit matching neighbours above, below, left and right. A separate blue patch beyond a white stripe stays blue.
 
 A queue spreads the colour in layers; a stack follows one branch first. Return immediately if the requested colour already matches and colour is your only visit marker.
+
+Paint the same starting pixel again with its new colour. The second run should leave the picture unchanged. That is a handy test of the stopping condition as well as the result.

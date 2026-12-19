@@ -19,3 +19,15 @@ Preorder visits a parent before any of its children.
 For root A with children B, C and D, visit A and recurse on B first. If B has a child E, the full order is `A B E C D`.
 
 An explicit stack takes the last item pushed first. Push D, C and B in that order to reproduce the recursive visit order.
+
+Here the child lists are already in reading order. The reversal only controls how they enter the stack; it does not change the stored tree.
+
+```python
+children = {"A": ["B", "C", "D"], "B": ["E"]}
+stack, order = ["A"], []
+while stack:
+    node = stack.pop()
+    order.append(node)
+    stack.extend(reversed(children.get(node, [])))
+print("".join(order))  # ABECD
+```

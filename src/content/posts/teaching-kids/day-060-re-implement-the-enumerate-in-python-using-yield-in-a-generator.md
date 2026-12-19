@@ -19,3 +19,15 @@ Can a loop number items without first building a list of numbered pairs?
 A generator can hold a counter, yield `(counter, item)` for each item, and increment the counter when execution resumes. Starting at 5 gives `(5, 'a')` and `(6, 'b')` for `ab`.
 
 Try the generator on an input that has no length. Only the next item and the current number need to be available.
+
+The increment runs when the consumer requests the next pair. No list indexing is involved, so an iterator works as well as a string.
+
+```python
+def numbered(items, start=0):
+    for item in items:
+        yield start, item
+        start += 1
+
+
+print(list(numbered(iter("ab"), 5)))  # [(5, 'a'), (6, 'b')]
+```

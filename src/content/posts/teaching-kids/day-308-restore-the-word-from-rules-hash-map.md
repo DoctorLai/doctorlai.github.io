@@ -20,3 +20,14 @@ Adjacent-letter rules can reveal an entire word even when they arrive out of ord
 For `C-D`, `A-B` and `B-C`, map each letter to its successor. The only starting letter that never appears as a destination is A. Following the map gives ABCD.
 
 The method relies on a single chain of distinct letters. What would two different successors for B tell us about that assumption?
+
+The first letter appears on the left of a rule and never on the right. For a single chain, each lookup then supplies exactly one next letter.
+
+```python
+after = {"C": "D", "A": "B", "B": "C"}
+start, = set(after) - set(after.values())
+word = start
+while word[-1] in after:
+    word += after[word[-1]]
+print(word)  # ABCD
+```

@@ -19,3 +19,5 @@ Swapping adjacent nodes means rewiring three links around each pair.
 In `P → A → B → C`, save C, point P to B, B to A and A to C. The old first node A becomes the predecessor for the next pair.
 
 A dummy predecessor makes the first swap look like every later one. Leave a final unpaired node in place.
+
+On five nodes the two pairs swap independently and the fifth stays at the end. Swapping pairs a second time should restore the original chain, which makes a useful test for lost links.

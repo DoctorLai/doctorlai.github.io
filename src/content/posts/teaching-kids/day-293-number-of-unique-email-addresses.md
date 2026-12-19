@@ -19,3 +19,12 @@ Two differently written email addresses can belong to the same mailbox under the
 For `a.b+shop@example.com`, split at the at-sign. Discard the local suffix beginning with plus and remove dots from what remains. The result is `ab@example.com`.
 
 Do not strip dots from the domain. Put normalised addresses in a set, and remember these are exercise rules rather than universal email behaviour.
+
+Splitting once on the plus sign keeps the local part unchanged when there is no suffix. The domain never goes through that replacement step.
+
+```python
+address = "a.b+shop@example.com"
+local, domain = address.split("@")
+name = local.split("+", 1)[0].replace(".", "")
+print(name + "@" + domain)  # ab@example.com
+```

@@ -19,3 +19,12 @@ Which square should be the last term in a shortest sum of squares?
 For 12, taking 9 first leaves three ones. Taking 4 three times does better. For each total, try every square that fits and add one to the best answer for the remainder.
 
 Starting with zero terms for total zero makes perfect squares cost one. Fill through 13 and compare the answers for two neighbouring totals.
+
+Thirteen takes only two squares, 9 and 4, although twelve needs three. This is a useful reminder that a larger target need not require a longer solution.
+
+```python
+best = [0]
+for n in range(1, 14):
+    best.append(1 + min(best[n - s] for s in (1, 4, 9) if s <= n))
+print(best[12:])  # [3, 2]
+```

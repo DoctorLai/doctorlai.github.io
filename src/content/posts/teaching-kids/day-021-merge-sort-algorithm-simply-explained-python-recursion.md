@@ -19,3 +19,5 @@ Merge sort does the difficult work on the way back up the recursion tree.
 Split `[4, 1, 3, 2]` until each list has one item. The first merges produce `[1, 4]` and `[2, 3]`. Comparing the two front items repeatedly now gives the complete order.
 
 At every level the merges handle four values in total. How many levels would there be for eight values?
+
+Eight values need three merge rounds: pairs, groups of four and finally one group of eight. Label equal values with their starting positions and check that the left half wins a tie at every round.

@@ -20,3 +20,5 @@ Which node does an inorder traversal visit in position k?
 For a search tree rooted at 5 with left child 3 and right child 8, the stack initially holds 5 below 3. Pop 3 first and 5 second. The second smallest value is already known before visiting 8.
 
 Decrement the counter on a visit, not when pushing a node that is still waiting for its left subtree.
+
+Compare asking for the smallest and the largest keys. The smallest needs only the first left-hand descent, while the largest is the final inorder visit. A single routine can take very different amounts of time for these two requests.

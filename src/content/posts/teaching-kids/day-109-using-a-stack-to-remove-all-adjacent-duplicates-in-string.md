@@ -19,3 +19,15 @@ Deleting one adjacent pair can expose a second pair.
 Read `abbaca` from left to right. The second b cancels the first, exposing the earlier a. The next a cancels that one too, leaving `ca` after the last two letters.
 
 Keep the surviving prefix on a stack. Each arriving character can only meet the last survivor, so there is no need to rescan the prefix.
+
+The top character represents the only possible immediate cancellation. After a pop, keep the newly exposed character available for the next input letter.
+
+```python
+stack = []
+for c in "abbaca":
+    if stack and stack[-1] == c:
+        stack.pop()
+    else:
+        stack.append(c)
+print("".join(stack))  # ca
+```

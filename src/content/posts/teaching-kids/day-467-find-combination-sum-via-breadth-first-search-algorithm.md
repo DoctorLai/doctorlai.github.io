@@ -20,3 +20,5 @@ A queue can organise sum combinations by how many digits have been chosen.
 Start with an empty path, target 9 and three slots. Extend each path with a larger unused digit. At the third layer, `[1, 2, 6]`, `[1, 3, 5]` and `[2, 3, 4]` all finish at zero.
 
 Discard a branch when the remaining positive digits cannot possibly fit its remaining sum.
+
+Suppose the current prefix ends in 5 and two slots remain. The smallest legal continuation is 6 and 7. If the remaining target is below 13, skip the whole branch before adding any children to the queue.

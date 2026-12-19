@@ -19,3 +19,5 @@ Can a single reversal put an array in sorted order?
 Compare `[1, 4, 3, 2, 5]` with its sorted copy. The first and last differences enclose `[4, 3, 2]`. Reversing that block repairs every mismatch.
 
 Repeat with `[3, 1, 2]`. Finding the boundaries only proposes a candidate; the reversed result must still be checked.
+
+A reversal cannot change any entry outside the selected block. Inside it, each value has exactly one possible destination, so there is no freedom to rearrange the middle after the endpoints are chosen.

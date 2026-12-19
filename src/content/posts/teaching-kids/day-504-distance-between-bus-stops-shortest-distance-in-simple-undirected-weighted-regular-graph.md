@@ -20,3 +20,12 @@ On a circular bus route there are only two simple directions between two stops.
 For distances `[1, 2, 3, 4]`, going from stop 0 to stop 2 costs 3 in one direction. The whole loop costs 10, so the other way costs 7.
 
 Order the two stop indices, sum the intervening segment and compare it with the complement. Equal stops should give zero.
+
+Swapping the start and finish should not change the shorter distance. Sorting the stop indices first lets us use an ordinary Python slice for one of the two arcs.
+
+```python
+lengths = [1, 2, 3, 4]
+a, b = sorted((2, 0))
+arc = sum(lengths[a:b])
+print(min(arc, sum(lengths) - arc))  # 3
+```

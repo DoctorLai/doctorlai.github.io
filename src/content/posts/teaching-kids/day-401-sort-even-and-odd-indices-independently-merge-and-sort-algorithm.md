@@ -20,3 +20,12 @@ Here the parity of the position matters more than the parity of the value.
 Split `[4, 1, 2, 3]` by index. The even-index group `[4, 2]` sorts upwards to `[2, 4]`. The odd-index group `[1, 3]` sorts downwards to `[3, 1]`.
 
 Interleave the results to obtain `[2, 3, 4, 1]`. For an odd-length input, which group has one extra item?
+
+Both slices of a five-element list cannot have the same length. The even indices include zero, giving their group the extra place.
+
+```python
+a = [4, 1, 2, 3, 6]
+a[::2] = sorted(a[::2])
+a[1::2] = sorted(a[1::2], reverse=True)
+print(a)  # [2, 3, 4, 1, 6]
+```

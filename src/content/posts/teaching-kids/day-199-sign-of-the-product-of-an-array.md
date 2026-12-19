@@ -19,3 +19,19 @@ Can we tell whether a product is negative without multiplying anything?
 For `[-2, 5, -7, -3]`, three negatives give a negative result. Toggle a sign flag at each negative number and ignore positive magnitudes.
 
 A zero overrides the sign immediately. Try adding one at the end of the list and compare the answer with one based only on the parity of the negative count.
+
+We can stop immediately on zero instead of computing a product that might be enormous. Only the sign changes on a negative item.
+
+```python
+def sign(values):
+    result = 1
+    for x in values:
+        if x == 0:
+            return 0
+        if x < 0:
+            result = -result
+    return result
+
+
+print(sign([-2, 5, -7, -3]), sign([-2, 0, -7]))  # -1 0
+```

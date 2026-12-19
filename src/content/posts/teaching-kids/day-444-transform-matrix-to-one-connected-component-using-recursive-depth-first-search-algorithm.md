@@ -20,3 +20,5 @@ Which colour should stay when each connected patch can be recoloured only once?
 Label each four-connected patch with a depth-first flood fill. If blue has three separate patches and red has two, keeping blue lets us recolour just the two red patches.
 
 The number of cells in each patch does not affect the cost. One enormous patch still needs only one operation, just like a single isolated pixel.
+
+Try one row coloured blue, red, blue. There are two blue patches, but changing the single red patch to blue joins all three positions in one operation. Keeping red instead would require two changes.

@@ -20,3 +20,5 @@ Choosing a random swap partner from the whole array at every step can bias a shu
 For three cards, Fisher–Yates chooses one of three for the last position and one of the remaining two for the middle. The first position is then forced. Six equally likely choice sequences give six orders.
 
 Compare with three unrestricted swaps. Their 27 equally likely choices cannot split evenly among six permutations.
+
+The upper limit of each random choice must include the current position. Otherwise a card could never stay in its starting slot on the very first step, ruling out a perfectly valid outcome.

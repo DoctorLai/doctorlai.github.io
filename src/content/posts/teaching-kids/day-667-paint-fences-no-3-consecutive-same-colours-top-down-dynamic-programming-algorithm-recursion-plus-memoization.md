@@ -20,3 +20,5 @@ Counting fence colourings requires knowing whether the last colour was already r
 With two colours and three posts there are eight unrestricted paintings. Only the two monochrome ones are forbidden, leaving six. A recursive call needs the number of posts left and whether the current run has length one or two.
 
 Changing colour offers `k - 1` choices. Keeping the same colour is allowed only after a run of one.
+
+For a single colour the first two posts have one possible painting, but three posts have none. This is a particularly good test of the branch that tries to change colour: it has zero alternatives.

@@ -171,7 +171,7 @@ export const navigation: NavItem[] = [
   { label: 'Publications', href: '/publication' },
   { label: 'Projects', href: '/projects' },
   { label: 'Certifications', href: '/certifications' },
-  { label: 'Teaching', href: '/teaching-kids' },
+  { label: 'Teaching Kids', href: '/teaching-kids' },
   { label: 'Posts', href: '/posts/', collection: 'posts' },
   { label: 'Images', href: '/images/', collection: 'images' },
   { label: 'CV', href: '/hello' },

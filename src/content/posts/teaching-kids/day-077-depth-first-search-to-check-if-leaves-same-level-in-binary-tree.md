@@ -19,3 +19,5 @@ The first leaf we meet gives every later leaf a depth to match.
 Start at depth zero and add one for each edge. A leaf at depth 2 sets the reference. Finding one at depth 3 is enough to stop the search.
 
 An absent child is not a leaf. Check a chain of three nodes: there is only one actual leaf, so all leaves have the same depth.
+
+A shorter test tree has a root with a left leaf and a right child that has one leaf of its own. Record the depths as 1 and 2. Swapping the two branches changes which depth you see first, but not the answer.

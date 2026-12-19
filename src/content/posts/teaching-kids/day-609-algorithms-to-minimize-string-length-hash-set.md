@@ -20,3 +20,10 @@ Why is the shortest possible result just the number of different letters?
 A move keeps the selected character while removing matching neighbours of that kind. It can reduce the number of copies but never erase the last one. In `abaca`, at least a, b and c must survive.
 
 Choosing repeated letters until no duplicates remain reaches that lower bound. A set supplies the length without simulating the moves.
+
+Each surviving letter needs a different place in the answer. This gives a quick way to check examples with a long run of a single letter and examples with no repeats at all.
+
+```python
+words = ["abaca", "aaaaa", "abcde"]
+print([len(set(word)) for word in words])  # [3, 1, 5]
+```

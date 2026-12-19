@@ -20,3 +20,12 @@ We want the largest letter that appears in both cases, not simply the largest ch
 In `aAbBC`, C has no lowercase partner, while a and b both occur in two forms. The answer is B.
 
 Build a set and inspect uppercase letters from Z downwards, testing both cases. Do not lowercase the whole input first, or the evidence that both forms occurred will disappear.
+
+Checking from Z downwards avoids collecting and sorting the qualifying letters. The first success already has the greatest possible rank.
+
+```python
+from string import ascii_uppercase
+letters = set("aAbBC")
+pairs = (c for c in reversed(ascii_uppercase) if {c, c.lower()} <= letters)
+print(next(pairs, ""))  # B
+```

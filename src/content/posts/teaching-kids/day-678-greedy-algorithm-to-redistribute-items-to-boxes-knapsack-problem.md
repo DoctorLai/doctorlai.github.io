@@ -20,3 +20,5 @@ When items can be redistributed freely, their original containers no longer matt
 Suppose the total is eight apples and the available box capacities are 2, 5, 1 and 3. Taking 5 and 3 fits everything. Even the largest single box would be too small.
 
 Sort capacities from largest to smallest. No other choice of the same number of boxes can provide more space than that prefix.
+
+Suppose the apples instead came in sealed bags of four. The boxes of capacity 5 and 3 would still hold eight loose apples, but the smaller box could not accept either bag. The permission to redistribute individual items is essential.

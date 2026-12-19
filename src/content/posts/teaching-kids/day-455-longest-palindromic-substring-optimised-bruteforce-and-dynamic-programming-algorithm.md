@@ -20,3 +20,5 @@ Testing every substring for symmetry repeats the same interior comparisons.
 In `babad`, both `bab` and `aba` are palindromes of length three. An interval is palindromic when its endpoints agree and the shorter interval between them is palindromic.
 
 Fill the table from short intervals to long ones. Save the start and length of a best interval instead of copying the substring every time.
+
+A tie such as `bab` versus `aba` is a good reason to test more than one property. Check that the answer occurs in the input, reads the same backwards and has length three. Requiring a particular spelling might reject another correct solution.

@@ -19,3 +19,5 @@ A tree has one common value if every edge joins equal values.
 Check each existing child against its parent and recursively check the child's subtree. If every edge passes, equality travels along the whole path from the root to any leaf.
 
 Draw a root with two matching children and a different grandchild. A test that checks only the first two edges misses the disagreement.
+
+When testing on paper, label each edge with a tick if its endpoints agree. In a nonempty tree of `n` nodes, exactly `n - 1` ticks are needed for success.

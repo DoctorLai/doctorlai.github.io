@@ -20,3 +20,5 @@ What changes when the result table does not compare every pair of teams?
 Suppose A beats C and B also beats C. Neither A nor B has a loss, but there is no unique champion. Adding an A-to-B result removes that ambiguity.
 
 Mark every destination of a victory edge. Return a team only when exactly one vertex remains unmarked, including isolated vertices in the check.
+
+An isolated team has no incoming edges either. If the input contains only a list of played matches, start with the full range of team numbers rather than just the numbers seen in those matches.

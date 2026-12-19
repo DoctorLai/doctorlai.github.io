@@ -19,3 +19,5 @@ How many nodes fit on each floor of a perfect binary tree?
 Begin with one root. Every non-leaf has two children, so the next two levels hold two and four nodes. A breadth-first traversal queues the children behind the nodes already waiting.
 
 Save the queue length before processing a level. If the last level contains only three nodes, the traversal still works, but the tree is no longer perfect.
+
+One more level would add eight nodes, bringing the total to fifteen. In a perfect tree the bottom level alone has one more node than all the earlier levels combined.

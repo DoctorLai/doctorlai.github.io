@@ -19,3 +19,13 @@ Counting odd numbers in a range should take the same time for ten numbers or a m
 Through a nonnegative endpoint `n` there are `(n + 1) // 2` odd numbers. Subtract the count strictly below the lower endpoint to get the inclusive answer.
 
 For 3 through 9 the counts are 5 and 1, leaving four odds. Try a one-number interval with an even endpoint.
+
+The count strictly below `low` is `low // 2` for nonnegative endpoints. Checking singletons on opposite sides of an even number catches rounding mistakes.
+
+```python
+def odds(low, high):
+    return (high + 1) // 2 - low // 2
+
+
+print(odds(3, 9), odds(4, 4), odds(5, 5))  # 4 0 1
+```

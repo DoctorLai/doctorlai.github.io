@@ -20,3 +20,5 @@ What happens to the unreachable-pair count when an edge joins two components?
 With five isolated vertices all ten unordered pairs are unreachable. Connecting components of sizes two and three makes six previously separated pairs reachable at once.
 
 A disjoint set keeps the component sizes at their representatives. Subtract their product only when a union succeeds. An edge inside an existing component changes nothing.
+
+Suppose a graph has a triangle and an isolated vertex. Only two of the three triangle edges merge distinct components. Subtracting a product for the final edge too would count the same reachable pairs a second time.

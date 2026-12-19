@@ -20,3 +20,16 @@ Insertion sort keeps a sorted prefix while reading new values one at a time.
 Insert 3 into `[1, 4, 6]`: save 3, shift 6 and 4 right, then write 3 into the gap. The prefix is now `[1, 3, 4, 6]`.
 
 Shift only values strictly larger than the new one to preserve the order of ties. Try an input that is almost sorted.
+
+The inner loop shifts a block of larger values one place right. Saving the incoming value first prevents the first shift from overwriting it.
+
+```python
+a = [1, 4, 6, 3]
+x = a[-1]
+i = len(a) - 1
+while i > 0 and a[i - 1] > x:
+    a[i] = a[i - 1]
+    i -= 1
+a[i] = x
+print(a)  # [1, 3, 4, 6]
+```

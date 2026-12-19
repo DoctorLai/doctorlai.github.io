@@ -20,3 +20,5 @@ Why does one extra Hanoi disc more than double the work?
 Before moving the largest disc, move the smaller stack to the spare peg. Move the largest disc once, then transfer the smaller stack back on top. Three discs therefore need `3 + 1 + 3 = 7` moves.
 
 Both smaller transfers are unavoidable. Starting at zero moves for zero discs, the recurrence gives `2ⁿ - 1`.
+
+Label the pegs A, B and C. With two discs, move the small one from A to B, the large one from A to C, then the small one from B to C. The middle move explains the extra one in the recurrence.

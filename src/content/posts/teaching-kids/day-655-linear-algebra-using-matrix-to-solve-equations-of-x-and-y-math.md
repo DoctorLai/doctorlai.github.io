@@ -20,3 +20,5 @@ When do two linear equations determine one pair of unknowns?
 Use `2x + y = 7` and `x - y = 2`. Adding the rows removes y, leaving `3x = 9`. Substitution gives `x = 3` and `y = 1`.
 
 The coefficient matrix has determinant -3, so it has an inverse. Replace the second row by twice the first and explain why the inverse no longer exists.
+
+Doubling the first row gives `4x + 2y = 14`, which adds no new information. The two equations now describe the same line. Changing just the 14 to 15 would instead give two parallel lines and no solution.

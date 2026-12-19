@@ -20,3 +20,5 @@ Why does a five-pointed star need a larger turn than a pentagon?
 A regular pentagon advances one fifth of a full turn at each corner. To draw a star, connect every second vertex instead. Turn 144 degrees after each of five equal forward moves.
 
 The turtle turns through 720 degrees before returning to its original heading. Compare that with the 360 degrees of the pentagon.
+
+The jump of two vertices eventually reaches all five because 2 and 5 share no factor greater than one. Try the same jump around six vertices: the turtle returns after visiting only three of them.

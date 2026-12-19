@@ -19,3 +19,5 @@ A large all-one square needs support from three neighbouring squares.
 If a cell is one, look above, left and diagonally above-left. Side lengths 3, 2 and 3 allow a square of side `1 + min(3, 2, 3) = 3` ending here.
 
 A zero resets the side length to zero. Remember to square the best side if the question asks for area.
+
+Why check the diagonal as well as the cells above and to the left? In `[[0, 1], [1, 1]]`, both neighbours are ones, but the missing top-left corner prevents a square of side two.

@@ -19,3 +19,5 @@ A range sum in a search tree can skip branches that cannot contribute.
 For an inclusive interval from 6 to 10, a node worth 5 rules out its entire left subtree. A node worth 12 rules out its right one. Inside the interval, add the node and inspect both relevant branches.
 
 Test a value equal to either endpoint so a strict comparison does not silently drop it.
+
+A useful extreme test is an interval whose endpoints are the same. With distinct keys the answer is either that one key or zero. A tree entirely inside the interval should give the sum of every key.

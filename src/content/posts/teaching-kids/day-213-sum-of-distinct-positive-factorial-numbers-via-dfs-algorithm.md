@@ -19,3 +19,18 @@ A take-or-skip tree makes the distinctness rule explicit.
 For target 9 try the available factorials 6, 2 and 1. Including 6 leaves a search for 3 among the smaller values. Skipping 6 leaves only 3 available in total, so that path cannot work.
 
 Advance the candidate index in both branches. A remainder of zero ends the search successfully.
+
+The two branches can share the same stopping tests. Check for zero before testing whether there are candidates left, or a solution that uses the final candidate will be rejected.
+
+```python
+def possible(n, choices):
+    if n == 0:
+        return True
+    if not choices or n < 0:
+        return False
+    x, *rest = choices
+    return possible(n - x, rest) or possible(n, rest)
+
+
+print(possible(9, [6, 2, 1]), possible(4, [6, 2, 1]))  # True False
+```

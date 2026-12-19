@@ -19,3 +19,14 @@ Reversing a directed graph exchanges the questions “where can I go?” and “
 For `A → B`, `A → C` and `B → C`, the reversed neighbours of C are A and B. Iterate through every original edge and append its source to the new list for its destination.
 
 Create an empty list for every vertex first. Otherwise A, which now has no outgoing edges, might vanish.
+
+Reversing the result again should restore all the original arrows. The order of neighbours may change, so compare the edge sets rather than the printed lists.
+
+```python
+graph = {"A": ["B", "C"], "B": ["C"], "C": []}
+back = {v: [] for v in graph}
+for u, neighbours in graph.items():
+    for v in neighbours:
+        back[v].append(u)
+print(back["A"], back["C"])  # [] ['A', 'B']
+```

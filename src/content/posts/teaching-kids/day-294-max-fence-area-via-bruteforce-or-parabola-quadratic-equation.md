@@ -19,3 +19,9 @@ How much area can 32 units of fence enclose if a wall supplies the fourth side?
 Let each perpendicular side be `x`. The third side is `32 - 2x`, so the area is `x(32 - 2x)`. Completing the square gives `128 - 2(x - 8)²`.
 
 The maximum occurs at 8, leaving a third side of 16. Check the neighbouring integer widths to see how quickly the area falls.
+
+The two neighbours of the best width give matching areas. This symmetry is visible directly in the squared term of the formula.
+
+```python
+print([(x, x * (32 - 2 * x)) for x in (7, 8, 9)])  # [(7, 126), (8, 128), (9, 126)]
+```

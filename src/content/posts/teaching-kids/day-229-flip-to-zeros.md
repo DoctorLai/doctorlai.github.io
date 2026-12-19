@@ -19,3 +19,11 @@ If one move flips an entire suffix, which position should we fix first?
 Read `101` from the left. Flip from the first bit to get `010`, then from the second to get `001`, then from the last to get `000`.
 
 Once earlier positions are fixed, a wrong current bit forces a flip here. Track the parity of past flips instead of rewriting every suffix.
+
+A change of direction in the bit pattern forces a new flip. Imagine an extra zero before the first bit so that a leading 1 is counted too.
+
+```python
+from itertools import pairwise
+bits = "101"
+print(sum(a != b for a, b in pairwise("0" + bits)))  # 3
+```

@@ -19,3 +19,10 @@ A letter and the number used to represent it are different things.
 In ASCII, `ord('A')` is 65 and `ord('a')` is 97. Adding 32 and calling `chr` converts an uppercase English letter to lowercase.
 
 Check the range before adding. Applying the same arithmetic to `!` would produce `A`. Try a non-ASCII letter too: Python's character set is much larger than ASCII.
+
+The range test keeps the conversion local to uppercase English letters. Notice how the digit and punctuation pass through without change.
+
+```python
+text = "A2Z!"
+print("".join(chr(ord(c) + 32) if "A" <= c <= "Z" else c for c in text))  # a2z!
+```

@@ -20,3 +20,14 @@ How far apart can two copies of the same character be?
 For `abcaad`, the first a is at index 0 and the last at 4. There are three characters strictly between them. Saving the earlier index rather than the most recent one gives the widest gap.
 
 Start the best length at -1. Two adjacent equal letters give a legitimate answer of zero, distinct from finding no pair.
+
+In one pass we can record the earliest index with `setdefault`. A character's first encounter produces a provisional gap of -1, which is also our no-pair result.
+
+```python
+first = {}
+best = -1
+for i, c in enumerate("abcaad"):
+    start = first.setdefault(c, i)
+    best = max(best, i - start - 1)
+print(best)  # 3
+```

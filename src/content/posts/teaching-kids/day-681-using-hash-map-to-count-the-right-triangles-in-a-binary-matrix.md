@@ -21,3 +21,5 @@ A right angle in a binary grid gives us two independent choices.
 At a cell containing 1, suppose its row contains four ones and its column contains three. Excluding the chosen corner leaves three horizontal partners and two vertical partners, giving six triangles.
 
 Count the ones in every row and column first. Sum `(rowCount - 1) × (columnCount - 1)` over occupied corners only.
+
+For an all-one two-by-two grid, each of the four cells has one horizontal partner and one vertical partner. The answer is four. There is no need to divide by three because only one vertex of each triangle is its right angle.

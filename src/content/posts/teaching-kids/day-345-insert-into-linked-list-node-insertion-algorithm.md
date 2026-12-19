@@ -20,3 +20,5 @@ Where should the new node point before we insert it?
 To place X after B in `A → B → C`, first save the link to C in X. Only then point B at X. Inserting at the front needs a new head unless we use a dummy predecessor.
 
 Trace insertion at the end too. The new node should inherit the old tail's empty link.
+
+Count the links you must follow before making the change. Inserting after a known node costs only a few assignments, but looking up the node by position can still take a full traversal.

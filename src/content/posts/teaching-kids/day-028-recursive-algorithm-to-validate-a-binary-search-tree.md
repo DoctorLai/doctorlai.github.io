@@ -19,3 +19,5 @@ Checking only a node and its immediate children is not enough to validate a sear
 Put 5 to the left of 10 and 12 to the right of 5. Each local pair looks reasonable, but 12 sits in the left subtree of 10.
 
 Carry an allowed interval down the tree. That last node must be strictly between 5 and 10, so the violation becomes visible.
+
+A left turn supplies a new upper bound, but it must preserve the lower bound inherited from earlier turns. Start with no finite bounds so that negative keys and very large keys are treated the same way.

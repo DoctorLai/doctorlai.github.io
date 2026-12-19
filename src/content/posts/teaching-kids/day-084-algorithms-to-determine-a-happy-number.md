@@ -19,3 +19,17 @@ Repeated digit-square sums can end at 1 or get trapped in a loop.
 For 19 the sequence is `19 → 82 → 68 → 100 → 1`. For 2 it eventually returns to 4. Once we revisit a value, the next step is forced to repeat too.
 
 Keep a set of seen values. Test for 1 before reporting a cycle, since 1 also maps to itself.
+
+A loop detector need not know the repeating sequence in advance. It can record the first return to a value and leave the set available for inspection.
+
+```python
+def happy(n):
+    seen = set()
+    while n != 1 and n not in seen:
+        seen.add(n)
+        n = sum(int(c) ** 2 for c in str(n))
+    return n == 1
+
+
+print(happy(19), happy(2))  # True False
+```

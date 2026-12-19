@@ -20,3 +20,13 @@ How do we keep only values common to every array?
 Start with a set from `[1, 2, 3, 4]`. Intersecting with `[2, 3, 5]` leaves 2 and 3; intersecting with `[3, 4]` leaves only 3.
 
 A frequency solution can count how many arrays contain each number. If duplicates are permitted, count each value at most once per array.
+
+The intersection can only shrink as more arrays arrive. Once the set becomes empty, no later array can put a value back into it.
+
+```python
+groups = [[1, 2, 3, 4], [2, 3, 5], [3, 4]]
+common = set(groups[0])
+for group in groups[1:]:
+    common.intersection_update(group)
+print(sorted(common))  # [3]
+```

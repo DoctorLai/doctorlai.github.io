@@ -19,3 +19,5 @@ Can we find a route to zero by following one jump at a time?
 Start at index 0 of `[1, 1, 0]`. A search that tries left before right goes from 0 to 1 and straight back to 0 unless it remembers the visit.
 
 Mark the current index before descending into either branch. A return to a marked index fails that branch, leaving the other direction free to reach 2.
+
+A dead end means that one branch has failed, not that the target is unreachable. In the three-item example, crossing out the move back to 0 leaves the move from 1 to 2 available.

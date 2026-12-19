@@ -21,3 +21,13 @@ What state does a five-column apple-catching game need?
 Keep the falling apple's column and row and the bowl's column on the bottom row. On each tick, read the buttons, limit the bowl to columns 0 through 4 and advance the apple.
 
 When the apple reaches the bowl's row, compare columns before resetting it. Try an apple in column zero to check the boundary controls.
+
+A quick test for the left and right controls is to press the same button repeatedly. Even at the edge, the column must stay inside the five-column display.
+
+```python
+def move(column, step):
+    return max(0, min(4, column + step))
+
+
+print(move(0, -1), move(2, 1), move(4, 1))  # 0 3 4
+```

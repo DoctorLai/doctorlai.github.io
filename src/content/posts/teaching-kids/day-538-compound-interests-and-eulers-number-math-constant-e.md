@@ -20,3 +20,10 @@ How much difference does the compounding interval make when the nominal annual r
 With a starting value of 1 and a nominal rate of 100%, one annual step gives 2. Two half-year steps give `1.5² = 2.25`. Four quarterly steps give `1.25⁴`, about 2.44.
 
 For `n` equal periods the expression is `(1 + 1/n)ⁿ`. As the intervals shrink, the value approaches Euler's number, about 2.71828. Try evaluating the power by repeated squaring.
+
+The first few compounding frequencies show that the gain from each doubling gets smaller. The rounded values are for display only.
+
+```python
+periods = (1, 2, 4, 12, 365)
+print([round((1 + 1 / n) ** n, 4) for n in periods])  # [2.0, 2.25, 2.4414, 2.613, 2.7146]
+```

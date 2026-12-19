@@ -20,3 +20,5 @@ The entrance to a maze may be on the boundary, but it is not an exit for this se
 Begin at the entrance with distance zero. Each open neighbour joins the queue with one more step. The first different boundary cell reached gives the shortest escape distance.
 
 Mark cells when adding them so two corridors cannot queue the same square twice. If the queue empties, no exit was reachable.
+
+The smallest awkward maze has just one open square, which is also the entrance. Even though it touches the boundary, the answer is no exit. Adding one neighbouring open boundary square changes the answer to one step.

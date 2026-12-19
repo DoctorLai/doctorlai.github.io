@@ -19,3 +19,5 @@ A sibling is defined by a shared parent, not by a nearby value.
 In a search tree rooted at 8 with children 4 and 12, the sibling of 4 is 12 even if the tree also contains 5. Search for 4 while keeping its parent in view.
 
 When the target is the root or the parent has no second child, there is no sibling to return.
+
+Change the example by removing 12. Finding 4 still succeeds, but checking the other link of its parent now gives `None`. That is different from failing to find 4 at all.

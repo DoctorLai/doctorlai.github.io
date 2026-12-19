@@ -19,3 +19,5 @@ A complete binary tree has no occupied position after its first gap in level ord
 Read the child slots from left to right. Once a missing child appears, set a flag. If any later slot contains a node, the tree cannot be complete.
 
 A root with a left child only passes. Move that same child to the right and the empty left slot now comes first.
+
+Number the occupied slots as in a one-based array heap. A complete tree of five nodes must fill slots 1 through 5. Seeing a node in slot 6 means some earlier slot is missing.

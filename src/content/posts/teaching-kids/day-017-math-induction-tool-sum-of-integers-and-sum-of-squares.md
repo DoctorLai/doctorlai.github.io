@@ -19,3 +19,5 @@ A formula for a sum needs both a starting point and a way to grow.
 Assume the first `n` positive integers add to `n(n+1)/2`. Adding the next integer gives `(n+1)(n+2)/2`, just the proposed formula with the index advanced by one.
 
 Check the base case at 1. Then try the same two steps for the square sum `n(n+1)(2n+1)/6`, adding a square rather than a single integer.
+
+For the square sum, factor out `n + 1` after adding `(n + 1)²`. The part that remains above the denominator 6 is `2n² + 7n + 6`, which factors into `(n + 2)(2n + 3)`.

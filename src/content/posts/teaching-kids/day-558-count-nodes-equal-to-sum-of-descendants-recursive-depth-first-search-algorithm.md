@@ -20,3 +20,5 @@ A descendant sum leaves out the node being tested.
 Suppose a root worth 5 has two leaves worth 2 and 3. The child subtrees total 5, so the root qualifies. The total passed upwards must be 10 because it also includes the root.
 
 A leaf has no descendants and therefore compares its value with zero. Use that case to distinguish descendants from a whole subtree.
+
+Consider a single leaf with value zero. Its descendant sum is zero, so it qualifies. A single leaf with value 5 does not, even though its subtree sum is exactly 5.

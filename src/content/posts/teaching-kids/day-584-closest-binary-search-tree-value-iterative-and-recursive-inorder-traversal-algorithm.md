@@ -20,3 +20,5 @@ A sorted stream lets us stop once we have passed the target.
 Visit a search tree in order while retaining the previous value. For target 6.2, the visits 2, 4 and 7 reveal a bracket. Compare 4 and 7; there is no need to inspect a later 10.
 
 A recursive traversal and an explicit stack can produce the same stream. Check the case where every key lies below the target.
+
+If the target is exactly a key in the tree, the distance is zero and there is nothing left to improve. In a streaming walk this gives an immediate stopping condition, even when many larger nodes remain.

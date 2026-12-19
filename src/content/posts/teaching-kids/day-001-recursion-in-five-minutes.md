@@ -19,3 +19,15 @@ What does a recursive call leave unfinished?
 To add the numbers from 1 to 4, write `total(4) = 4 + total(3)`. Each call puts one addition on hold. At `total(0)` we can finally return zero, and the waiting additions give 1, 3, 6 and 10.
 
 Draw the four waiting calls. What happens if the argument starts at -1 and the only stopping test is equality with zero?
+
+Starting at -1 sends the next call to -2, further from zero. This version rejects that input before it has a chance to recurse.
+
+```python
+def total(n):
+    if n < 0:
+        raise ValueError("Use a non-negative number")
+    return 0 if n == 0 else n + total(n - 1)
+
+
+print(total(4))  # 10
+```

@@ -19,3 +19,10 @@ A permutation can act as instructions for a second lookup.
 For `[2, 0, 1]`, the value at index 0 sends us to index 2, which holds 1. Repeating for the other positions gives `[1, 2, 0]`.
 
 The rule is `answer[i] = nums[nums[i]]`. Write to a separate list first so an earlier update cannot change a later lookup.
+
+Reading the permutation itself supplies the first lookup. In the comprehension below, `j` is already the value found at the current position.
+
+```python
+nums = [2, 0, 1]
+print([nums[j] for j in nums])  # [1, 2, 0]
+```

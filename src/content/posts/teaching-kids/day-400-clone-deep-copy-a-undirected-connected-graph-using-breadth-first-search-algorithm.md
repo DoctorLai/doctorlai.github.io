@@ -20,3 +20,5 @@ A queue can separate creating a vertex from filling in its outgoing links.
 Create a copy of the starting vertex and queue the original. On removal, create and queue each unseen neighbour, then append the corresponding copied neighbour to the copied vertex.
 
 In a triangle, two paths reach the same third vertex. They must refer to one clone rather than creating two vertices with identical labels.
+
+A useful check for a copied triangle is to walk from the first vertex around all three edges. We should return to the very same copied vertex, not a fourth object with the same label.

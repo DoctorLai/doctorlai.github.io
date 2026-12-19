@@ -20,3 +20,11 @@ Can the digits of 821 be rearranged into a power of two?
 The number 128 uses the same digits, so the answer is yes. Instead of generating every permutation of the input, compare its ten digit counts with those of candidate powers of two of the same length.
 
 Starting with genuine powers also avoids treating a spelling with leading zeroes as a valid rearrangement.
+
+Python's sorted decimal digits give us a quick signature for a small example. Only the powers with the correct number of digits can match.
+
+```python
+target = sorted("821")
+powers = [2**i for i in range(10)]
+print([p for p in powers if sorted(str(p)) == target])  # [128]
+```

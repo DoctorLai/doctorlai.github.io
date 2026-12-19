@@ -20,3 +20,13 @@ Deleting the last copy of a repeated value is different from removing every dupl
 For `[3, 2, 3, 5, 3, 2]`, delete the final 3 and the final 2. The output is `[3, 2, 3, 5]`; the singleton 5 stays.
 
 Count occurrences and record last positions in one scan. In the next scan skip an item only if both the repeated-value and last-position tests hold.
+
+Another approach is to label the exact indices to remove. The frequency check protects singletons, even though their only occurrence is technically also their last one.
+
+```python
+from collections import Counter
+a = [3, 2, 3, 5, 3, 2]
+freq = Counter(a)
+last = {x: i for i, x in enumerate(a)}
+print([x for i, x in enumerate(a) if freq[x] == 1 or last[x] != i])  # [3, 2, 3, 5]
+```

@@ -20,3 +20,16 @@ A key can make a previously locked room reachable.
 Start with room 0 containing a key to 2. Room 2 contains a key to 1, and room 1 points back to 0. The third key adds nothing because room 0 has already been visited.
 
 Use a queue for breadth-first exploration or a stack for depth-first exploration. Either way, an unvisited room at the end is unreachable.
+
+This example deliberately includes a key that leads back to a room we have already visited. Recording rooms before adding them to the worklist makes that key harmless.
+
+```python
+rooms = [[2], [0], [1], []]
+seen, stack = {0}, [0]
+while stack:
+    for key in rooms[stack.pop()]:
+        if key not in seen:
+            seen.add(key)
+            stack.append(key)
+print(sorted(set(range(len(rooms))) - seen))  # [3]
+```

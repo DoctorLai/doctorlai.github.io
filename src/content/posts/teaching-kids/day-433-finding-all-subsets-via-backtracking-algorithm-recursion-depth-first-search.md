@@ -20,3 +20,5 @@ A subset can be built by deciding the fate of one element at a time.
 For `[a, b]`, a branch that skips a can still choose b or skip it. The branch that takes a has the same two choices. The four leaves represent four subsets.
 
 Append before the take branch and pop afterwards. Store a copy at each leaf so later edits cannot change earlier answers.
+
+At the bottom of the search, an empty path is a completed choice too. Forgetting to save it gives three subsets of two items instead of four, which is easy to miss on a longer input.

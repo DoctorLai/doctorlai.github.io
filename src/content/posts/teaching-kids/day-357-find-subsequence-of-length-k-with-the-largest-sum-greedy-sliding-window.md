@@ -20,3 +20,11 @@ The k largest values determine a maximum sum, but sorting them may destroy the s
 In `[3, 1, 5, 2, 4]`, the three winners are 5, 4 and 3. Their original positions put them in the order `[3, 5, 4]`.
 
 Keep indices when selecting the winners and sort just those indices before reading the result. Check a tie at the cutoff.
+
+Sort positions by their associated values to choose the winners. A second sort puts those positions back in their original order.
+
+```python
+a = [3, 1, 5, 2, 4]
+positions = sorted(range(len(a)), key=a.__getitem__, reverse=True)[:3]
+print([a[i] for i in sorted(positions)])  # [3, 5, 4]
+```

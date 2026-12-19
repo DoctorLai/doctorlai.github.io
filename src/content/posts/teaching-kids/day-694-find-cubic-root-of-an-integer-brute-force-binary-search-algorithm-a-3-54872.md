@@ -21,3 +21,23 @@ Which integer has a cube of 54,872?
 The answer lies between 30 and 40 because their cubes are 27,000 and 64,000. Compare the cube of each midpoint with the target to discard one side of the range. At 38, `38 × 38 × 38 = 54,872`.
 
 Try 54,873. An integer search needs a way to report that no exact cube was found.
+
+For a positive target, each larger integer has a larger cube. On a miss, discarding the midpoint as well as the wrong half prevents the search from getting stuck between two candidates.
+
+```python
+def cube_root(n):
+    low, high = 0, n
+    while low <= high:
+        mid = (low + high) // 2
+        cube = mid ** 3
+        if cube == n:
+            return mid
+        if cube < n:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return None
+
+
+print(cube_root(54872), cube_root(54873))  # 38 None
+```

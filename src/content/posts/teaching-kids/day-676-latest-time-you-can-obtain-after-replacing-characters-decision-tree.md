@@ -20,3 +20,15 @@ The latest time on a clock numbered 00 through 11 is 11:59, not 23:59.
 For `?9:?2`, the hours cannot start with 1 because 19 is outside the range. Use 0 there and 5 for the missing minute digit, giving 09:52.
 
 A decision about the first hour digit can depend on the second. Check your rules by scanning all 720 times backwards until one fits.
+
+This version searches from the latest minute backwards. It gives us a reference answer for testing a faster set of digit-by-digit rules.
+
+```python
+pattern = "?9:?2"
+times = (f"{t // 60:02}:{t % 60:02}" for t in range(719, -1, -1))
+def fits(t):
+    return all(p == "?" or p == c for p, c in zip(pattern, t))
+
+
+print(next(t for t in times if fits(t)))  # 09:52
+```

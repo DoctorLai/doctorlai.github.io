@@ -20,3 +20,13 @@ How many seconds are needed when two different kinds of cups can be filled toget
 For demands `[5, 2, 1]`, eight cups require at least four seconds, but the five identical cups force at least five. Pair the largest remaining demands until just one kind is left.
 
 Compare the largest pile with half the total rounded up. For `[3, 3, 3]` it is the total, not the largest pile, that sets the limit.
+
+A useful check is to compare a single dominant demand with three balanced ones. Adding one before integer division rounds an odd total up to the next whole second.
+
+```python
+def time_needed(cups):
+    return max(max(cups), (sum(cups) + 1) // 2)
+
+
+print(time_needed([5, 2, 1]), time_needed([3, 3, 3]))  # 5 5
+```

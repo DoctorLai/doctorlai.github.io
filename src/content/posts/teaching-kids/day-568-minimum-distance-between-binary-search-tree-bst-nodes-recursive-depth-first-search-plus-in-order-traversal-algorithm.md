@@ -20,3 +20,11 @@ The smallest gap in a search tree appears between neighbouring inorder visits.
 For keys 1, 4, 6 and 12 in sorted order, the gaps are 3, 2 and 6. Skipping an intermediate value cannot create a smaller gap.
 
 Keep the previous value across recursive calls, rather than resetting it inside each subtree. The closest pair may straddle a parent and its left subtree.
+
+Consecutive keys from an inorder walk can be fed directly to `pairwise`. This keeps the comparison independent of how the tree was built.
+
+```python
+from itertools import pairwise
+keys = [1, 4, 6, 12]
+print(min(b - a for a, b in pairwise(keys)))  # 2
+```

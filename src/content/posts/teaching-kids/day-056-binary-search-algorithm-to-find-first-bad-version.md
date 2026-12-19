@@ -19,3 +19,16 @@ We need the earliest bad version, not just any bad version.
 Suppose versions 1 through 3 work and 4 through 8 fail. A failed test at 4 rules out everything after 4, but 4 itself must stay in the search range.
 
 Keep the midpoint as the upper bound after failure and skip it after success. Try the case where the very first version fails.
+
+Here the comparison stands in for testing a version. Keeping the failed midpoint in the interval is what lets us find the very first failure.
+
+```python
+low, high = 1, 8
+while low < high:
+    mid = (low + high) // 2
+    if mid >= 4:
+        high = mid
+    else:
+        low = mid + 1
+print(low)  # 4
+```

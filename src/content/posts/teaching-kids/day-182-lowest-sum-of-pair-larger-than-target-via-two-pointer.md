@@ -19,3 +19,5 @@ A sum just above the target needs the opposite comparison from a sum just below 
 Look for the least sum greater than 10 in `[1, 4, 6, 8]`. The outer sum 9 is too small. Moving the left pointer forward gives 12, a candidate. Moving the right pointer back gives 10, which fails the strict test.
 
 Keep 12. Equality would have changed the answer.
+
+Try a limit greater than every possible pair sum. If no pair qualifies, the loop should leave a distinct “not found” result rather than returning the largest pair it happened to inspect.

@@ -20,3 +20,10 @@ Why does a third straight cut sometimes create seven pieces instead of six?
 Arrange two lines to cross. A third line meeting both at distinct points is split into three segments, each dividing another region. The counts grow from 1 to 2, 4 and 7.
 
 For the maximum, each new line must cross every earlier line at a different point inside the region. The nth line then adds n pieces.
+
+The first few totals give us a check on the formula. Start with one region before the first line, then add one more new region per cut than the cut before it.
+
+```python
+from itertools import accumulate
+print(list(accumulate(range(1, 6), initial=1)))  # [1, 2, 4, 7, 11, 16]
+```

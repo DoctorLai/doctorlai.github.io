@@ -20,3 +20,5 @@ A search for three-digit even numbers can discard invalid prefixes immediately.
 Build the number left to right. Reject zero in the hundreds place and odd digits in the units place. After choosing a digit, decrement its count before recursing and restore it on return.
 
 With `[2, 2, 8]` the distinct results are 228, 282 and 822. Branching by digit value avoids duplicating the two identical twos.
+
+Try replacing one of the twos with zero. Now `028` would use the tiles exactly once but fails the first-position rule. A zero is still perfectly legal in either of the other places.

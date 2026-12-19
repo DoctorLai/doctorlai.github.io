@@ -20,3 +20,10 @@ A square and a circle give us a way to estimate pi by counting dots.
 Sample points uniformly in a unit square. The points with `x² + y² ≤ 1` lie inside a quarter circle whose area is `π/4`. If 785 of 1,000 points land inside, the estimate is 3.14.
 
 Repeat with a fresh sample. Why should two estimates from the same number of points differ?
+
+Each point supplies one yes-or-no result. For our small sample we can estimate pi by dividing the number of points inside by all the points, including those outside.
+
+```python
+inside, total = 785, 1000
+print(4 * inside / total)  # 3.14
+```

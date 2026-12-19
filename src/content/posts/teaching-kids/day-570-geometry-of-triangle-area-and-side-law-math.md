@@ -20,3 +20,5 @@ A triangle's height must be perpendicular to the chosen base.
 With a base of 8 and height 3, the area is 12. Sliding the top vertex parallel to the base changes both sloping sides but preserves the height, so the area stays fixed.
 
 Draw a second copy to form a parallelogram. This gives a geometric reason for the factor of one half.
+
+The perpendicular height can meet an extension of the base outside the triangle. Draw an obtuse triangle and extend the base with a dotted line. The area rule still works even though the altitude falls outside the outline.

@@ -20,3 +20,5 @@ A depth-first tree check must distinguish a return edge from a cycle.
 On the path `A–B–C`, B sees A again through the edge it just followed. Ignore that one parent edge. If C also connects to A, the visit to A from C is a different matter.
 
 Reject a repeated non-parent vertex and require every vertex to be visited. The procedure assumes a simple undirected graph.
+
+Put a tick beside each vertex on first entry and leave it there after the recursive call returns. Removing the tick during backtracking would make a later visit to a completed branch look like a first visit.

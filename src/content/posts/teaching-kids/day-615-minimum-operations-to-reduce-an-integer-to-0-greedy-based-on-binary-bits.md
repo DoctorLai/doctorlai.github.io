@@ -20,3 +20,11 @@ A carry can run across a whole block of binary ones.
 For `111100` in binary, the lowest set bit is worth 4. Adding 4 produces `1000000`, or 64. One subtraction of 64 now reaches zero.
 
 An isolated one can simply be removed. Read bits from the low end and compare the effect of a carry with clearing each one separately.
+
+The expression `n & -n` picks out the lowest set bit of a positive integer. For 60 it identifies the size of the step that carries through all four adjacent ones.
+
+```python
+n = 60
+step = n & -n
+print(step, bin(n), bin(n + step))  # 4 0b111100 0b1000000
+```

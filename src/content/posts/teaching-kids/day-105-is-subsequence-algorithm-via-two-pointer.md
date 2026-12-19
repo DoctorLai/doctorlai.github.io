@@ -19,3 +19,14 @@ A subsequence check can commit to the earliest available match.
 To find `ace` in `abcde`, move through the longer word once. Advance the shorter-word pointer only at a, c and e. Matching early leaves the largest possible suffix for the remaining letters.
 
 Try `aec` in the same word. All three letters occur, but their order prevents a match.
+
+Python iterators remember where a successful membership test finished. Reusing the same iterator makes the next search start after the previous match.
+
+```python
+def follows(pattern, text):
+    letters = iter(text)
+    return all(c in letters for c in pattern)
+
+
+print(follows("ace", "abcde"), follows("aec", "abcde"))  # True False
+```

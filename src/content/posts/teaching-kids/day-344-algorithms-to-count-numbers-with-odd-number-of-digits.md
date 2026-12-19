@@ -20,3 +20,10 @@ The number of digits changes only when we cross a power of ten.
 The numbers 7 and 100 have odd digit counts, but 98 has two digits. Repeated integer division by ten counts positions without any floating-point rounding.
 
 Treat zero as a one-digit number. For a signed input, take the magnitude first so the minus sign is not mistaken for a digit.
+
+Using the absolute value keeps the sign out of the count. The string version also gives zero its single digit without a separate loop case.
+
+```python
+numbers = [-100, 0, 34, 777, 1000]
+print([n for n in numbers if len(str(abs(n))) % 2])  # [-100, 0, 777]
+```

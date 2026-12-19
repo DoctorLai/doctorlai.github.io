@@ -20,3 +20,5 @@ We can answer a reachability question by joining only the permitted edges.
 For edges `(0, 1)`, `(1, 2)` and `(0, 3)`, restricting 1 removes the first two edges from consideration. A union of 0 and 3 leaves a component of size two.
 
 Read the size at the representative of 0. Counting all unrestricted vertices would incorrectly include the stranded vertex 2.
+
+The choices of representative in a disjoint set do not have to match the starting labels. If 0 is attached under 3, the group size now belongs to 3. Follow the representative links before reading it.

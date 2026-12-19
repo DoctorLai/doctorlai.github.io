@@ -20,3 +20,5 @@ Dividing a problem in half still leaves the question of how to combine the answe
 Split `[8, 2, 5, 9]` into pairs. Their maxima are 8 and 9, and one final comparison returns 9. The three comparisons are no fewer than a scan needs.
 
 For a ruler, draw the middle mark and recurse on both halves with shorter marks. The same subdivision produces a very different result.
+
+Eight values give four pairwise winners, then two, then one. Adding the comparisons gives seven. The difference from a scan is that the four comparisons in the first round can be done independently.

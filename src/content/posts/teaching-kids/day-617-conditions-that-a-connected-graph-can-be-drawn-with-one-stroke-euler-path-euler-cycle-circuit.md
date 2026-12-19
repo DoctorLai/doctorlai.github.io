@@ -20,3 +20,5 @@ When can we draw a connected network without lifting the pencil or repeating an 
 Every arrival at an intermediate vertex needs a matching departure. An open trail can therefore have just two odd-degree vertices, its endpoints. A closed trail requires every degree to be even.
 
 Draw a square and add one diagonal. The two diagonal endpoints now have odd degree. Start at one and see where the trail finishes.
+
+Label the corners A, B, C and D around the square and add diagonal AC. The walk `A → B → C → D → A → C` uses each edge once. Crossing a vertex more than once is allowed; repeating an edge is not.

@@ -20,3 +20,5 @@ In a complete set of match results, which team has no incoming defeat?
 Draw an arrow from each winner to the team it beat. If A beats B and C and B beats C, only A has indegree zero. In the results matrix this corresponds to checking each candidate's column.
 
 Ignore the diagonal. A team's entry against itself is not a victory or a loss.
+
+In a complete table, two distinct teams cannot both be unbeaten because their own match gives one of them a defeat. That is the part of the argument that fails when the schedule is incomplete.

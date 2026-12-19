@@ -20,3 +20,5 @@ Where can the shortest block go in a row of different heights?
 At the front it is visible and increases the count by one. In any of the other `n - 1` positions a taller block stands before it, so the visible count stays the same.
 
 This gives `F(n,k) = F(n-1,k-1) + (n-1)F(n-1,k)`. Draw the six arrangements of three blocks and find the three with exactly two visible.
+
+The arrangements with two visible blocks are `132`, `213` and `231`. To check them, read the heights from left to right and count each new record. The first block is always visible.

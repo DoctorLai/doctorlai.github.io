@@ -20,3 +20,12 @@ The closest pair in a sorted list must be neighbours.
 If a third value lies strictly between two numbers, one of the smaller gaps beats their full distance. Sort `[8, 1, 4, 5]` and the adjacent gaps become 3, 1 and 3.
 
 Record a new list of pairs when the minimum shrinks and append on a tie. Try `[1, 3, 5]` to check both winners survive.
+
+Once the numbers are sorted, `pairwise` supplies exactly the neighbouring pairs of interest. A second pass keeps all the ties without having to reset a list halfway through.
+
+```python
+from itertools import pairwise
+a = sorted([5, 1, 3])
+gap = min(y - x for x, y in pairwise(a))
+print([(x, y) for x, y in pairwise(a) if y - x == gap])  # [(1, 3), (3, 5)]
+```

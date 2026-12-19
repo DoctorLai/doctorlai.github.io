@@ -20,3 +20,5 @@ Which choice is useful when the low bits form a run of ones?
 For 39, the binary ending is `111`. Adding 1 gives 40, or `101000`, replacing three low ones with a single carry. Subtracting 8 and 32 then finishes the job.
 
 Compare with an isolated low one, as in 41. Subtracting that bit gives 40 without starting a new carry.
+
+Try 23 and 25, both close to 24. The first benefits from adding one and the second from subtracting one. After that the same two subtractions, 8 and 16, finish either route.

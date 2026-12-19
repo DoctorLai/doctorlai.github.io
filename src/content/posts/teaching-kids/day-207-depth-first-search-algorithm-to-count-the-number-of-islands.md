@@ -19,3 +19,5 @@ How can we count islands without counting every beach separately?
 Sweep the grid. Each unvisited land cell begins one island. A depth-first search marks all its connected land before the sweep resumes, so a second cell from that island will not start another count.
 
 Put two land cells on opposite corners of a two-by-two grid. With edge neighbours only, they form two islands.
+
+An island consisting of all the cells in a long, winding corridor can make the recursion unusually deep. An explicit stack keeps the same marking rule while avoiding a Python call for every turn in the corridor.

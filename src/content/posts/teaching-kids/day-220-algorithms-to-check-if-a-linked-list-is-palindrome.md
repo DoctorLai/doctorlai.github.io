@@ -19,3 +19,5 @@ How can we compare the ends of a singly linked list when there are no backward l
 Find the middle with two speeds, reverse the second half and walk the two halves together. For `1 → 2 → 3 → 2 → 1`, the central 3 does not need a partner.
 
 After comparing, reverse the half again if the caller expects the original list to remain intact.
+
+Before restoring the second half, save the result of the comparison. Returning immediately on a mismatch can leave the caller with a broken list precisely on the inputs where the answer is false.

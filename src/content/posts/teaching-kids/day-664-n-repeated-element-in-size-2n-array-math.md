@@ -20,3 +20,11 @@ Can the sum of the array reveal the value repeated n times?
 For `[4, 1, 4, 3, 4, 2]`, the ordinary sum is 18. Adding each distinct value once gives 10. The difference 8 comes from the two extra copies of 4.
 
 Subtract the sum of the set from the full sum and divide by `n - 1`. It is the extra copies, not all n copies, that remain.
+
+The integer division is exact because the problem guarantees just one repeated value. Test the formula on the smallest allowed case, where there is only one extra copy.
+
+```python
+nums = [4, 1, 4, 3, 4, 2]
+n = len(nums) // 2
+print((sum(nums) - sum(set(nums))) // (n - 1))  # 4
+```

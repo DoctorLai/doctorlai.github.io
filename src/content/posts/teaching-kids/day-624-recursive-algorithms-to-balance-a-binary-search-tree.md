@@ -20,3 +20,5 @@ A badly skewed search tree already contains the information needed to balance it
 An inorder walk of the chain `1 → 2 → 3 → 4 → 5` produces a sorted sequence. Make 3 the root and recursively choose middle elements for the two remaining ranges.
 
 The new tree can fit in three levels instead of five. Compare its inorder output with the original to check that balancing lost no keys.
+
+Rebuilding from middle elements need not create new nodes. Store the node references in inorder, then assign new left and right links for every range. Be sure that an empty range clears the old link rather than leaving a stale branch attached.

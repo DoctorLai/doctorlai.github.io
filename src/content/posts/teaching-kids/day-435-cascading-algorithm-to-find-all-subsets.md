@@ -20,3 +20,12 @@ We can double a collection of subsets every time a new item arrives.
 Begin with the empty subset. Adding a produces a second subset containing a. When b arrives, copy the two existing subsets and add b to each copy. Keep the originals as well.
 
 Iterate over a snapshot of the previous collection. Appending to the same list being traversed can make the loop process its own new results.
+
+Here the comprehension finishes before the original list is extended. Each new subset therefore comes from an older one, with the new item attached exactly once.
+
+```python
+subsets = [[]]
+for letter in "ab":
+    subsets += [group + [letter] for group in subsets]
+print(subsets)  # [[], ['a'], ['b'], ['a', 'b']]
+```

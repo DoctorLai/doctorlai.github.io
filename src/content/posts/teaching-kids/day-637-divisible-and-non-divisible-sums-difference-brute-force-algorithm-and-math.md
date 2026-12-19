@@ -20,3 +20,14 @@ Why can we subtract the sum of the multiples twice?
 Start with the total of all numbers from 1 through 10, which is 55. The multiples of 3 contribute 18. Removing them once leaves the nonmultiples; removing them again gives the requested difference, 19.
 
 For a general divisor `m`, the multiples sum to `m × k(k+1)/2` where `k = n // m`.
+
+The formula still works when there are no multiples in the range. With `m > n`, the quotient is zero and we keep the entire triangular sum.
+
+```python
+def difference(n, m):
+    k = n // m
+    return n * (n + 1) // 2 - m * k * (k + 1)
+
+
+print(difference(10, 3), difference(4, 5))  # 19 10
+```

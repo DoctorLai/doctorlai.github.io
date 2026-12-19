@@ -22,3 +22,5 @@ Why does searching for a sum of squares need at most four depth limits?
 For 12, no single square works. Trying two leaves no square partner for 1, 4 or 9. At depth three, `4 + 4 + 4` succeeds. Trying the limits in order proves the first success is minimal.
 
 Lagrange's four-square theorem caps the search. Legendre's three-square theorem also gives a shortcut: after removing factors of four, a remainder of 7 modulo 8 forces four squares. Try it on 28.
+
+Removing one factor of four from 28 leaves 7, so the three-square test rules out using three or fewer terms. The four squares `25 + 1 + 1 + 1` give a matching construction. That settles both halves of the minimum question.

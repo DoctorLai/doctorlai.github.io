@@ -19,3 +19,13 @@ Where does the cut go when we rotate a string?
 Cut `abcde` after `ab` and the result is `cdeab`. Put two copies of the original together and that rotation appears as a window starting at index 2.
 
 Every possible cut gives one such window. Check the lengths first, since a shorter substring of the doubled word need not be a rotation.
+
+For a nonempty word of length `n`, the first `n` starting positions in the doubled word cover every rotation. A match at position zero means we didn't need to rotate at all.
+
+```python
+def rotation(a, b):
+    return len(a) == len(b) and b in a + a
+
+
+print(rotation("abcde", "cdeab"), rotation("abcde", "bcd"))  # True False
+```

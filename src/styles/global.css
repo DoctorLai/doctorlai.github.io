@@ -217,7 +217,7 @@ h3 {
   font-size: 0.8em;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 65rem) {
   html {
     scroll-padding-top: 1rem;
   }

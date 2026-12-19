@@ -20,3 +20,5 @@ A running greatest common divisor can stay the same or decrease, but never incre
 For `[6, 10, 15]`, the first two values share factor 2. Including 15 reduces the common divisor to 1. End the first segment before 15 and start a new one there.
 
 Once the divisor reaches one, no later value can repair that segment. Taking the longest valid prefix leaves the shortest remaining suffix.
+
+A one-element segment has the element itself as its greatest common divisor. If the input contains 1, no segment covering it can satisfy the rule. That provides a quick impossibility check.

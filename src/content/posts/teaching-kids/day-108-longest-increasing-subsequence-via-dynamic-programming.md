@@ -19,3 +19,5 @@ An increasing subsequence can keep its best length at each possible ending posit
 In `[3, 1, 2, 5, 4]` the lengths ending at successive items are 1, 1, 2, 3 and 3. For each new item, extend a previous sequence only when its last value is smaller.
 
 Try appending another 4. A strict increase rules out extending the sequence that already ends in 4.
+
+A second table can remember which earlier position supplied each improvement. Start at an index with the largest recorded length and follow those links backwards to recover an actual increasing subsequence.

@@ -20,3 +20,11 @@ A binary number is odd precisely when its last bit is one.
 For the digits of `0101`, reserve a 1 for the final place. Move the other 1 as far left as possible and put the zeroes between them. The greatest odd arrangement is `1001`.
 
 With just one 1 the earlier positions must all be zero. Preserving every bit may require leading zeroes.
+
+A quick way to build the answer is to count the two symbols. We spend one of the ones at the end and put every other one before the zeroes.
+
+```python
+s = "0101"
+ones = s.count("1")
+print("1" * (ones - 1) + "0" * s.count("0") + "1")  # 1001
+```

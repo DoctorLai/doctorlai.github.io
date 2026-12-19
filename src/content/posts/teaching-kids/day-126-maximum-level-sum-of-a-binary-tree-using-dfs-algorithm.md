@@ -19,3 +19,10 @@ Depth-first search visits different levels out of order, so where do the partial
 Use depth as an array index. Visiting root 2, left child 5 and grandchild -1 produces `[2, 5, -1]`. The right child 4 arrives later and changes the middle entry to 9.
 
 Wait until both branches are finished before taking the maximum. Return the level number, not the winning sum.
+
+Number the root at depth zero in the array, but level one in the answer. A common off-by-one mistake is to return the winning array index without adding one.
+
+```python
+totals = [2, 9, -1]
+print(totals.index(max(totals)) + 1)  # 2
+```

@@ -20,3 +20,11 @@ Which occurrence of a digit should we delete to make the largest remaining numbe
 Remove one 2 from `12321`. Deleting the first gives `1321`, while deleting the last gives `1231`. The earlier deletion moves the larger 3 into a more significant place.
 
 Choose the first occurrence followed by a larger digit. If none exists, remove the last occurrence.
+
+A short brute-force check tries each legal deletion. Because all candidate strings have the same length, their ordinary string order also gives their numeric order.
+
+```python
+s, digit = "12321", "2"
+choices = [s[:i] + s[i + 1:] for i, c in enumerate(s) if c == digit]
+print(max(choices))  # 1321
+```

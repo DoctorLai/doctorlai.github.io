@@ -20,3 +20,5 @@ The two side views of a tree are the ends of its occupied levels.
 With root A and children B and C, the first two left-view entries are A and B. If C has the only grandchild D, both side views include D.
 
 A queue can record both ends of each batch. A depth-first walk can instead choose its visiting order and record the first arrival at each depth.
+
+A handy test is to mirror the whole tree and compute the left view again. The result should be the old right view in the same top-to-bottom order. Reversing the original left-view list would reverse the depths instead.

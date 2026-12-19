@@ -20,3 +20,5 @@ A score of five for one player is a score of minus five for the other.
 In a zero-sum game each recursive call can score a position from the viewpoint of the player about to move. If our two children return 3 and -2 for the opponent, our choices are -3 and 2.
 
 Negate each returned score before taking the maximum. This gives one rule for both turns.
+
+A draw has score zero for either player, which is why negating it does not change the outcome. For a win or a loss, check that swapping the player to move also swaps the sign used by the evaluation function.

@@ -20,3 +20,12 @@ A tree path can be rearranged into a palindrome when at most one digit count is 
 Toggle the bit for each digit on a root-to-leaf walk. Along `2 → 3 → 2`, the two toggles for 2 cancel, leaving just the bit for 3.
 
 At a leaf test `mask & (mask - 1)` for zero. Give each branch its own mask so a sibling's digits cannot affect the result.
+
+A mask of zero is another success: every count is even, so there is no need for a middle digit. Checking for exactly one set bit would miss every even-length path of that kind.
+
+```python
+mask = 0
+for digit in [2, 3, 3, 2]:
+    mask ^= 1 << digit
+print(mask, mask.bit_count() <= 1)  # 0 True
+```

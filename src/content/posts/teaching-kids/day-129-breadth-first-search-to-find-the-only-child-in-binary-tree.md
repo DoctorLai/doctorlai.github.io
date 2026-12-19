@@ -19,3 +19,5 @@ How can a breadth-first traversal recognise an only child before it even reaches
 Look at the parent when it leaves the queue. If exactly one child pointer is present, count one. Enqueue the existing children whether or not they were counted.
 
 A chain of four nodes has three only children. The root never contributes, because it is not anybody's child.
+
+Compare a root that has two leaf children with a three-node chain. Both drawings contain three nodes and two edges, yet the first has no only children and the second has two.

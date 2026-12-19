@@ -20,3 +20,5 @@ A 0/1 knapsack decision uses each item at most once.
 For capacity 5, consider items of weight 2 and 3 worth 4 and 5. Taking both earns 9. A single item of weight 5 worth 8 looks attractive but loses to that pair.
 
 Cache the best result by next item and remaining capacity. Advance to the next item whether the current choice is taken or skipped.
+
+Consider two calls that both have capacity 3 left. One may still have a valuable weight-three item available while the other has already passed it. This is why the remaining capacity alone is not a suitable cache key.

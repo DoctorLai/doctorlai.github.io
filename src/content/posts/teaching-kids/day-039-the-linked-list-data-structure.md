@@ -19,3 +19,5 @@ A linked list records the order of its items in the links themselves.
 To insert B between A and C, first point B at C. Only then replace A's link with a link to B. Reversing those steps without saving C can lose the rest of the list.
 
 Draw the links after each assignment. What needs to change if B becomes the new head instead?
+
+To put B first, point it at the old head and then let the head refer to B. This works even for an empty list, where the old head is simply `None`.

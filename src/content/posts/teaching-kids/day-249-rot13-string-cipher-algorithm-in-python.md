@@ -19,3 +19,12 @@ A rotating alphabet is a useful exercise in wraparound arithmetic.
 Number the lowercase letters from zero to 25. Adding 13 to the position of `a` gives `n`; applying the same rule to `z` wraps around to `m`. Use the remainder modulo 26 to stay inside the alphabet.
 
 Handle uppercase letters relative to their own starting point and copy punctuation unchanged. Check that `Az!` becomes `Nm!`.
+
+We can write the alphabet as two rows and slide the second row thirteen places to the left. Python's translation table pairs the corresponding letters while leaving the exclamation mark alone.
+
+```python
+from string import ascii_lowercase as letters
+shifted = letters[13:] + letters[:13]
+table = str.maketrans(letters + letters.upper(), shifted + shifted.upper())
+print("Az!".translate(table))  # Nm!
+```

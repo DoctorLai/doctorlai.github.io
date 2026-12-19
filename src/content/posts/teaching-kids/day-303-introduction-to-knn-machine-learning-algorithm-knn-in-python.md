@@ -20,3 +20,13 @@ How can nearby examples help us guess the label of a new point?
 On a number line put blue dots at 1 and 3 and a red dot at 6. A query at 5 has a red nearest neighbour but a blue majority among its three nearest neighbours.
 
 The choice of `k` changes the prediction. In two dimensions, try stretching one axis and see whether the same neighbours remain closest.
+
+The nearest three labels can be counted directly. For a vote with a tie, decide whether to favour the nearest tied label or to report that there is no clear winner.
+
+```python
+from collections import Counter
+points = [(1, "blue"), (3, "blue"), (6, "red")]
+near = sorted(points, key=lambda p: abs(p[0] - 5))
+votes = Counter(label for _, label in near[:3])
+print(near[0][1], votes.most_common(1)[0][0])  # red blue
+```

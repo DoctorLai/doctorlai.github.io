@@ -20,3 +20,5 @@ A queue can count colour regions without changing their original colours.
 Start at an unvisited cell and enqueue only neighbours with the same colour. Mark them when they enter the queue. When it empties, increase that colour's region count by one.
 
 To recolour every other region directly to the final colour, subtract the largest region count from the total. Test a checkerboard where diagonals do not connect.
+
+A solid rectangle has only one region, so the answer is zero regardless of its size. In a two-by-two checkerboard there are four regions and either colour can be kept, giving two changes.

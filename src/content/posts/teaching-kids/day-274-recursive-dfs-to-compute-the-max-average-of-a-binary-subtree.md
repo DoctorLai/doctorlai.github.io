@@ -19,3 +19,5 @@ A subtree average needs two pieces of information from each child.
 Return the sum and node count together. A subtree totalling 12 over three nodes has average 4. Combining it with a leaf worth 10 and a parent worth 3 gives `25 / 5 = 5`.
 
 A simple average of the three averages would give each branch the same weight. Compare the actual average at every possible root.
+
+Even a leaf can be the winning subtree. For a root worth -5 with leaves -2 and -8, the largest average is -2, so initialising the best average to zero would invent a result.

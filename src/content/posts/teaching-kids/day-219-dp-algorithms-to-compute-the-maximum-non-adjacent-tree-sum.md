@@ -19,3 +19,5 @@ Choosing a tree node prevents us from choosing its children, but not its grandch
 Return two sums from every subtree: the best including the root and the best excluding it. Including a node forces both children into their excluded states. Excluding it lets each child choose independently.
 
 For a root worth 5 with leaves 4 and 3, skipping the root earns 7.
+
+At a leaf worth 4, the two returned values are 4 for taking it and 0 for skipping it. An empty branch returns two zeroes. Starting from those cases, the parent can make both decisions without visiting the same child again.

@@ -20,3 +20,11 @@ How can we check that every row and column contains exactly the numbers from 1 t
 When entries are already restricted to that range, a row of length `n` with `n` distinct values must contain every allowed value. Apply the same test to the columns.
 
 XOR alone can hide repetitions. For example, `1, 2, 2, 3, 3` has the same XOR as `1, 2, 3, 4, 5`, despite the different contents.
+
+A single set comparison can also enforce the allowed range. Using the transposed columns as additional rows lets us reuse the same check.
+
+```python
+grid = [[1, 2, 3], [2, 3, 1], [3, 1, 2]]
+expected = set(range(1, len(grid) + 1))
+print(all(set(line) == expected for line in [*grid, *zip(*grid)]))  # True
+```

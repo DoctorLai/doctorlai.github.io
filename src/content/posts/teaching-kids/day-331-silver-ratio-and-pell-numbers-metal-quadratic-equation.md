@@ -20,3 +20,13 @@ What changes when we double the most recent term in a Fibonacci-style rule?
 Starting with 0 and 1, the rule `P(n) = 2P(n-1) + P(n-2)` gives 2, 5, 12 and 29. The ratios `5/2`, `12/5` and `29/12` approach the silver ratio.
 
 A limiting ratio must satisfy `r = 2 + 1/r`. Its positive solution is `1 + √2`.
+
+Compare the last ratio of two Pell numbers with `1 + √2`. The recurrence uses only small integer operations until the final division.
+
+```python
+from math import sqrt
+a, b = 0, 1
+for _ in range(9):
+    a, b = b, 2 * b + a
+print(round(b / a, 5), round(1 + sqrt(2), 5))  # 2.41421 2.41421
+```

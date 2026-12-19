@@ -19,3 +19,10 @@ A sequence of increments and decrements can be reduced to a single sum.
 In `['++X', 'X--', 'X++']`, the middle symbols are plus, minus and plus. Starting from zero, add 1, subtract 1 and add 1, finishing at 1.
 
 Prefix and postfix forms affect the value returned by an expression in some languages, but here only the final value matters.
+
+Each operation is worth one step in one of two directions. A generator expression lets `sum` do the accumulation without keeping a second list.
+
+```python
+ops = ["++X", "X--", "X++"]
+print(sum(1 if op[1] == "+" else -1 for op in ops))  # 1
+```

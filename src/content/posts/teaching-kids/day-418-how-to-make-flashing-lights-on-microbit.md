@@ -21,3 +21,5 @@ A flashing display is a sequence of still pictures.
 Visit the 25 positions on the micro:bit display with a row loop and a column loop. At each position choose whether the pixel should be on or off. Pause after a complete frame, then draw another.
 
 Try using several brightness levels instead of two states in the simulator. In the linked grid exercise, the previous frame determines the next one instead of a random choice.
+
+For testing, replace the random choices with an L shape along the left and bottom edges. If the programmer has mixed up rows and columns, the picture will run along the top and right edges instead.

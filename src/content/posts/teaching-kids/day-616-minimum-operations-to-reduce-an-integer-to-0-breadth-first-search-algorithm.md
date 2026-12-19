@@ -20,3 +20,5 @@ An operation-count problem becomes a shortest-path problem when every move has e
 From 7, neighbours include 6, 8, 5 and 3. The queue reaches 8 in one step and zero from 8 in another. No single power of two equals 7, so two steps are optimal.
 
 Mark previously seen integers. For a classroom search on small inputs, set a finite range and compare the result with the bit-based method.
+
+Make the search layers visible by writing down the newly reached numbers after each round. If the range is capped at 7 for the example, the useful neighbour 8 vanishes. This explains why an upper bound equal to the start can give the wrong answer.

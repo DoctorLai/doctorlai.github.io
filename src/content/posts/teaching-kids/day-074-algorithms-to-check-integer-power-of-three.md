@@ -19,3 +19,15 @@ Repeated exact division reveals whether a number is a power of three.
 Starting at 81 gives 27, 9, 3 and finally 1. Starting at 45 gives 15 and 5, where the remainder prevents another exact division.
 
 Accept 1 because the exponent can be zero. Reject nonpositive inputs before the loop: dividing zero by three would never change it.
+
+Using integer division avoids any rounding near a power. Only divide after checking the remainder.
+
+```python
+def power_of_three(n):
+    while n > 1 and n % 3 == 0:
+        n //= 3
+    return n == 1
+
+
+print([power_of_three(x) for x in (0, 1, 45, 81)])  # [False, True, False, True]
+```

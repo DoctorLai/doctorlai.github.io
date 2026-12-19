@@ -20,3 +20,16 @@ Can we split an even-length array into two equal halves with no duplicate inside
 A third copy of any value makes the task impossible: two halves can hold at most two copies. For `[1, 1, 2, 2, 3, 4]`, put a 1 and a 2 on each side, then distribute 3 and 4.
 
 After separating every pair, the remaining singletons fill equal numbers of vacant places.
+
+The even length takes care of the final split of the singletons. A frequency check can reject an impossible input before we decide which singleton should go where.
+
+```python
+from collections import Counter
+
+
+def can_split(nums):
+    return len(nums) % 2 == 0 and all(n <= 2 for n in Counter(nums).values())
+
+
+print(can_split([1, 1, 2, 3]), can_split([1, 1, 1, 2]))  # True False
+```

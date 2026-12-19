@@ -20,3 +20,10 @@ When does combining several integers with bitwise OR leave a zero at the end?
 The final bit stays zero only if every chosen number is even. For `[3, 4, 6]`, the pair 4 and 6 works: `100 OR 110` gives `110`.
 
 Since at least two items are required, stop after finding two even entries. A single even value surrounded by odd ones cannot work.
+
+Try two copies of the same even number. They occupy different positions and may both be chosen. Counting distinct even values in a set would incorrectly reject that input.
+
+```python
+nums = [3, 4, 4]
+print(sum(x % 2 == 0 for x in nums) >= 2)  # True
+```

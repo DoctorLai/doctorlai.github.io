@@ -19,3 +19,10 @@ Can we search for a value even when the array is unsorted?
 For `[9, 1, 7, 7, 3]`, three values are at least 7 but only one is at least 8. The largest threshold met by three or more values is therefore 7, the third largest.
 
 Binary search the integer thresholds. Each count still scans the array, so consider how a wide value range affects the cost.
+
+Count elements, including repeated ones, rather than distinct values. On this input the second and third largest numbers are equal, which makes it a useful test of the threshold rule.
+
+```python
+values = [9, 1, 7, 7, 3]
+print([sum(x >= t for x in values) for t in (7, 8)])  # [3, 1]
+```

@@ -20,3 +20,5 @@ How does a turtle draw the second branch from the same fork as the first?
 Draw the trunk, turn left, draw a smaller tree and return to the fork. Turn through twice the branch angle to reach the right-hand direction. After the second branch restore the original heading and back up.
 
 Stop below a chosen length. Each call should finish at the same position and angle where it began.
+
+Imagine turning the pen off just for the return journey. The final picture should still have the same branches, but we no longer draw over every line twice. Restoring the heading remains necessary even with the pen lifted.

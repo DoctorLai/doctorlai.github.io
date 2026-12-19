@@ -20,3 +20,5 @@ Squaring a sorted list can put a large value at either end.
 For `[-5, -2, 1, 4]`, compare the magnitudes of -5 and 4. Write 25 into the last output slot and move the left pointer. Next place 16 from the right.
 
 Fill backwards until the pointers cross. The finished order is `[1, 4, 16, 25]`, with no second sort.
+
+For an all-negative input, the larger square always comes from the left. For an all-positive input, it comes from the right. Testing both extremes helps catch a pointer that moves in the wrong direction.

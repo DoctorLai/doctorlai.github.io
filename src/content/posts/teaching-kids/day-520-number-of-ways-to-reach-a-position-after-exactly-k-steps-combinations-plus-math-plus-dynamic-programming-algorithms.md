@@ -20,3 +20,5 @@ Each walk of a fixed length can be described by the positions of its rightward s
 To go from 2 to 4 in four moves, we need three right steps and one left step. The single left step may occur in any of four positions.
 
 Solve `right + left = steps` and `right - left = displacement` first. A negative or non-integer step count means there is no valid walk.
+
+Try making the same trip in five steps. The required number of right steps would be three and a half, so no sequence works. Adding two steps instead leaves room for a cancelling pair of moves.

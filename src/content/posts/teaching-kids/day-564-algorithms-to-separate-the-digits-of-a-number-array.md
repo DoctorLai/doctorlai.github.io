@@ -20,3 +20,10 @@ Separating digits should preserve both the order of the numbers and the order in
 For `[12, 305, 4]`, the required sequence is `[1, 2, 3, 0, 5, 4]`. Converting one number at a time to text gives those digits directly.
 
 Repeated division produces digits backwards. Reverse each individual group before appending it, rather than reversing the entire output.
+
+Nested loops in a comprehension follow the same order as ordinary nested `for` statements. First choose a number, then emit its digits before moving to the next number.
+
+```python
+numbers = [12, 305, 4]
+print([int(digit) for n in numbers for digit in str(n)])  # [1, 2, 3, 0, 5, 4]
+```

@@ -20,3 +20,5 @@ What makes a database more useful than a page of unsorted notes?
 Imagine a book table with an identifier, title and shelf for each row. Two books may have the same title, but a unique identifier still lets a borrowing record name the right copy.
 
 Ask for every book on shelf B. That query selects rows by a condition without requiring a separate handwritten list for each shelf.
+
+Move a book from shelf B to shelf C. With one row per copy, only that row needs updating; a fresh query for either shelf now reflects the move. Two independent handwritten lists would need two separate corrections.

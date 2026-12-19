@@ -19,3 +19,15 @@ A small table can rescue a coin choice that looks good but costs too much.
 With coins 1, 3 and 4, six can be made as `4 + 1 + 1` or `3 + 3`. To fill the entry for six, add one coin to the best entries for five, three and two.
 
 Mark unreachable amounts separately. With only even coins, no number of additions can make five.
+
+For a six-cent target, seven is a convenient marker for an impossible count. Even paying entirely with one-cent coins would take only six.
+
+```python
+coins = [1, 3, 4]
+best = [0] + [7] * 6
+for total in range(1, 7):
+    for c in coins:
+        if c <= total:
+            best[total] = min(best[total], 1 + best[total - c])
+print(best)  # [0, 1, 2, 1, 1, 2, 2]
+```

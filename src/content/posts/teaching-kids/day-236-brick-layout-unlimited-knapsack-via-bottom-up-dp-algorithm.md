@@ -19,3 +19,5 @@ We can count brick layouts by building up from the empty row.
 For brick widths 1 and 2 start with one way to fill width zero. At each positive width add the counts one and two places back, ignoring negative indices. Widths 1 through 4 have counts 1, 2, 3 and 5.
 
 Explain why each layout is counted once by pointing to its last brick.
+
+Each row width can be assembled in more than one order. With a brick of width 3 added to the original set, width 3 gains a fourth layout and width 4 gains two, one for each ordering of 1 and 3.

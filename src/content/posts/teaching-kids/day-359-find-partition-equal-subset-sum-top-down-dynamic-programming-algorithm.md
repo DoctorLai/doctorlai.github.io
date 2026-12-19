@@ -20,3 +20,5 @@ An equal partition asks whether some subset reaches half the total.
 For `[1, 5, 11, 5]` the target is 11. Either the single 11 or the other three items make it. At each index, recurse with the item skipped or with its value subtracted from the target.
 
 Cache the index and remaining sum together. The same remaining sum with fewer choices is a different question.
+
+Before trying any branch, check whether the total is odd. No two equal integer sums can add to an odd number. This saves a complete search on examples such as `[1, 2, 4]`.

@@ -19,3 +19,11 @@ An intersection starts at the later start and ends at the earlier end.
 For `[1, 5]` and `[3, 8]` that gives `[3, 5]`. Once the first interval ends, it cannot meet a later disjoint interval in the second list, so advance the first pointer.
 
 Compare `[1, 3]` and `[3, 6]`. Whether they share a point depends on whether the endpoints are included.
+
+An inclusive interval allows the answer to be a single point. For half-open intervals we would change the last comparison from `<=` to `<`.
+
+```python
+a, b = (1, 3), (3, 6)
+start, end = max(a[0], b[0]), min(a[1], b[1])
+print((start, end) if start <= end else None)  # (3, 3)
+```

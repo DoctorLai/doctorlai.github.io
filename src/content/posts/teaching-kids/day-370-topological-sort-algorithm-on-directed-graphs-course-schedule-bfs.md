@@ -20,3 +20,5 @@ A course with no outstanding prerequisites is ready to take.
 Suppose A unlocks B and C, and both must finish before D. Start by queuing A. Each completed course reduces the unmet count of its successors. D enters the queue only after the second requirement disappears.
 
 Add a prerequisite from D back to A. If some courses remain after the queue empties, a cycle is blocking progress.
+
+When B and C are both ready, either can be taken first. That means two different course lists may both be correct. Check that each prerequisite comes before its course instead of comparing against just one expected ordering.

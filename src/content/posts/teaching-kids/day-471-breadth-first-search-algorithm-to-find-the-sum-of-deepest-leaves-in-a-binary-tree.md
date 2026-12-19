@@ -20,3 +20,5 @@ Why does the last nonempty queue batch contain exactly the deepest leaves?
 Breadth-first search visits a complete level before the next one. If any node in the last batch had a child, there would be another batch. So every node there must be a leaf.
 
 Reset the sum at the start of each level. When the queue is empty, the last sum is the required answer.
+
+In a tree of one node, the first batch is also the last. A loop that resets the sum after finishing a batch instead of before starting it will give zero even on this simplest example.

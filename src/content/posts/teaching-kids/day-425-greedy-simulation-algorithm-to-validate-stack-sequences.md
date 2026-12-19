@@ -20,3 +20,19 @@ How can we tell whether a proposed pop order is possible?
 Push 1, 2 and 3 in that order. To pop 2 first, stop after pushing 2 and remove it immediately. Pushing 3 now permits the order `2, 3, 1`.
 
 Whenever the top matches the next requested value, pop it. For `3, 1, 2`, the 2 trapped above 1 shows why the simulation fails.
+
+After a push, several consecutive pops may become possible. A `while` rather than a single `if` handles the case where removing the top exposes the next requested value.
+
+```python
+def valid(order):
+    stack, i = [], 0
+    for n in (1, 2, 3):
+        stack.append(n)
+        while stack and stack[-1] == order[i]:
+            stack.pop()
+            i += 1
+    return not stack
+
+
+print(valid([2, 3, 1]), valid([3, 1, 2]))  # True False
+```

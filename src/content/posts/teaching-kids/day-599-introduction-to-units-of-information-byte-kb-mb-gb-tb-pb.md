@@ -20,3 +20,5 @@ Why can two programs report different sizes for the same file?
 A byte contains eight bits. A decimal kilobyte is 1,000 bytes, while a kibibyte is 1,024. At the next level, a megabyte is 1,000,000 bytes and a mebibyte is 1,048,576.
 
 Convert a file of 2,097,152 bytes both ways. It is exactly two mebibytes but a little over two megabytes. The UTF-8 exercise explores another distinction: one character can occupy several bytes.
+
+A network speed in megabits per second uses bits, whereas a file size in megabytes uses bytes. Ignoring overhead, a 10 MB file contains 80 megabits and takes four seconds to transfer at 20 megabits per second.

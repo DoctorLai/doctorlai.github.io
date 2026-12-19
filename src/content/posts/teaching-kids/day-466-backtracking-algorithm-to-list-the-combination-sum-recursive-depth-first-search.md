@@ -20,3 +20,11 @@ Which three different digits from 1 through 9 add to 7?
 Choosing 1 leaves two digits totalling 6. The pair 2 and 4 works; 3 and 3 violates the distinctness rule. With no 1, the smallest possible total is `2 + 3 + 4 = 9`.
 
 Pass a strictly increasing lower bound to each recursive call. That avoids repeated digits and rearrangements of the same solution.
+
+Python's combination iterator supplies a compact check on the search. Since the candidates are already distinct and ordered, there is no need to remove duplicate permutations afterwards.
+
+```python
+from itertools import combinations
+choices = combinations(range(1, 10), 3)
+print([c for c in choices if sum(c) == 7])  # [(1, 2, 4)]
+```

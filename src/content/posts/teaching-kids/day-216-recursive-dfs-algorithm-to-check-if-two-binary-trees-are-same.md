@@ -19,3 +19,5 @@ Two trees are equal only when both shape and values agree.
 A recursive comparison accepts two empty positions, rejects exactly one empty position, then compares the two values. Matching roots still need matching left branches and matching right branches.
 
 Put a 2 on the left of one root and on the right of the other. The same preorder values can hide the difference.
+
+To make the drawings unambiguous, include a marker for every empty child in a preorder listing. The two example trees then give different sequences even though their nonempty values appear in the same order.

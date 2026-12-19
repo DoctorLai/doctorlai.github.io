@@ -20,3 +20,17 @@ A sorted pair below the threshold tells us about many smaller pairs too.
 Sort `[-1, 1, 2, 3]` and use target 3. The two ends total 2, so -1 works with every other entry. Count three pairs at once and advance the left pointer.
 
 The remaining smallest pair totals exactly 3. The condition is strict, so those remaining pairs contribute nothing.
+
+If the smallest and largest available values already add to the target, the largest cannot work with any other available value. Moving just the right pointer preserves every possible smaller pair.
+
+```python
+a, target = [-1, 1, 2, 3], 3
+i, j, total = 0, len(a) - 1, 0
+while i < j:
+    if a[i] + a[j] < target:
+        total += j - i
+        i += 1
+    else:
+        j -= 1
+print(total)  # 3
+```

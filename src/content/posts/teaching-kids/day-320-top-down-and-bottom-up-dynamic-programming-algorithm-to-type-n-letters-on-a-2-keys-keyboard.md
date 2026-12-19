@@ -20,3 +20,5 @@ How many key presses does it take to produce nine copies of a letter?
 Start with one A. Copy all and paste twice to make three. Repeat that block to make nine, for six operations. Copying the original once and pasting eight times would cost nine.
 
 For a target length, consider the length just before the final copy. It must divide the target, which narrows the dynamic programming choices.
+
+Compare nine letters with seven. A last copied block for seven can only have size one if any pasting follows it. Copying the single A and pasting six times is therefore unavoidable.

@@ -20,3 +20,5 @@ Run-length encoding records changes instead of writing every repeated character.
 For `aaaabbc`, count four a's, two b's and one c. With count-first notation this becomes `4a2b1c`. A change of letter tells us when to finish the previous run.
 
 Remember to flush the last run even though no new letter follows it. Would this representation save space for `abcdef`?
+
+Six different letters need twelve characters with this count-first spelling. A useful test for any encoder is to decode its output and compare it with the input, even when the encoded result is larger.

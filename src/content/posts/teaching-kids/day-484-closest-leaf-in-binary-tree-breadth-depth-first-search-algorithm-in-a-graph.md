@@ -20,3 +20,5 @@ The closest leaf to a node need not be below that node.
 Give a target a long chain of descendants and a sibling that is a leaf. Walking up to the parent and down to the sibling costs only two edges.
 
 Record parent links, then search outwards from the target in breadth-first order. Identify leaves by their original children, not by the number of neighbours in the new graph.
+
+One exception to watch for is a root with exactly one child. It has only one neighbour in the undirected picture, but it is not a leaf of the original tree. A single-node tree, on the other hand, has a leaf at distance zero.

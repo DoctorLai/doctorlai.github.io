@@ -20,3 +20,21 @@ Counting possible win records requires remembering only the current streak.
 For three games with at most one consecutive win, the valid records are `LLL`, `LLW`, `LWL`, `WLL` and `WLW`. A loss resets the streak; a win extends it only if the limit allows.
 
 Cache by games remaining and streak length. With no games left, a legal prefix has exactly one completion.
+
+Try limiting the win streak to zero. Only the all-loss record survives. A limit at least as large as the number of games admits every sequence of wins and losses.
+
+```python
+from functools import cache
+
+
+@cache
+def ways(left, streak, limit):
+    if left == 0:
+        return 1
+    lose = ways(left - 1, 0, limit)
+    win = ways(left - 1, streak + 1, limit) if streak < limit else 0
+    return lose + win
+
+
+print([ways(3, 0, k) for k in range(4)])  # [1, 5, 7, 8]
+```

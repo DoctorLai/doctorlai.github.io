@@ -19,3 +19,5 @@ In an unweighted maze, the first visit to a square can settle its shortest dista
 Start with the entrance at distance zero. Mark each open neighbour when it joins the queue, carrying the previous distance plus one. Walls never enter the queue.
 
 Draw a corridor that loops back on itself. Marking on insertion prevents two different routes from repeatedly adding the same square.
+
+If the question counts squares rather than moves, a path of four moves visits five squares. The starting distance must reflect that choice. Test a single open square first to settle the convention.

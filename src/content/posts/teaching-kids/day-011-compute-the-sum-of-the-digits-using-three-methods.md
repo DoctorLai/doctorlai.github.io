@@ -19,3 +19,13 @@ Three ways to sum digits all need to visit the same decimal places.
 For 507, converting to text gives the characters `5`, `0` and `7`. Arithmetic reads them backwards: `divmod(507, 10)` gives 50 and 7. Repeat with 50, then 5.
 
 A recursive version adds the remainder to the digit sum of the quotient. Check that zero terminates and that the middle zero does not hide the 5.
+
+The two results of `divmod` save us from calculating the quotient and remainder separately. Watch the quotient shrink by one decimal place each time.
+
+```python
+n, total = 507, 0
+while n:
+    n, digit = divmod(n, 10)
+    total += digit
+print(total)  # 12
+```

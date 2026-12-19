@@ -20,3 +20,12 @@ Which letter limits the number of copies we can make of a word?
 To make `book`, each copy needs two o's, a b and a k. With three b's, five o's and four k's, the supplies allow three, two and four copies respectively.
 
 Take the minimum of those whole-number quotients. Counting only the distinct letters in the target would overestimate the supply of o's.
+
+A missing letter limits the answer to zero. `Counter` already returns zero for an absent key, so this case needs no special branch.
+
+```python
+from collections import Counter
+have = Counter("bbboooookkkk")
+need = Counter("book")
+print(min(have[c] // n for c, n in need.items()))  # 2
+```

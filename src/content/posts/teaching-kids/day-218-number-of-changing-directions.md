@@ -19,3 +19,12 @@ How many times does a walk turn from uphill to downhill or back again?
 For heights `[1, 4, 4, 2, 5]`, ignore the flat step. The nonzero slopes have signs positive, negative and positive, giving two changes.
 
 Keep the last nonzero direction. A plateau should neither create a turn by itself nor erase the direction from which we arrived.
+
+Differences tell us which way we moved. Dropping zero differences before comparing signs lets a flat stretch sit inside one continuous climb.
+
+```python
+from itertools import pairwise
+heights = [1, 4, 4, 2, 5]
+up = [b > a for a, b in pairwise(heights) if a != b]
+print(sum(a != b for a, b in pairwise(up)))  # 2
+```

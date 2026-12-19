@@ -19,3 +19,5 @@ Two edges can be enough to identify the centre of a star.
 In the edges `(4, 2)` and `(7, 4)`, the repeated endpoint is 4. Every pair of distinct edges in a star shares the same centre, so there is no need to build the full adjacency list.
 
 Draw a path of four vertices. Why would examining only its first two edges be misleading without the star guarantee?
+
+The first two edges of a path can share a vertex too. A third edge such as `(7, 9)` breaks the star pattern because it misses 4 entirely.

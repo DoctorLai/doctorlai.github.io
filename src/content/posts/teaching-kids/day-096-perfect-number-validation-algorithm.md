@@ -19,3 +19,11 @@ A perfect number equals the sum of its positive divisors other than itself.
 For 28 the divisors 1, 2, 4, 7 and 14 add back to 28. Testing 4 also reveals 7 because `4 × 7 = 28`.
 
 Search only up to the square root and collect factor pairs. For a square such as 36, take care not to add the factor 6 twice.
+
+For a small input we can check the faster pair search against a direct list of proper divisors. The upper limit deliberately excludes the input itself.
+
+```python
+n = 28
+parts = [x for x in range(1, n) if n % x == 0]
+print(parts, sum(parts) == n)  # [1, 2, 4, 7, 14] True
+```

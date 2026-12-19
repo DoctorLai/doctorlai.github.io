@@ -19,3 +19,5 @@ What goes into the queue when we want all paths, not just the next vertex?
 Start with the path `[A]`. If A has edges to B and C, enqueue `[A, B]` and `[A, C]`. Each can later produce a separate route to D.
 
 Queue entries now include their histories. This makes the output easy to collect, but a branching graph can produce many more paths than vertices.
+
+Each queue entry needs its own path. In Python, `path + [neighbour]` creates a fresh list; appending to the same list in two branches would let one route change the other.

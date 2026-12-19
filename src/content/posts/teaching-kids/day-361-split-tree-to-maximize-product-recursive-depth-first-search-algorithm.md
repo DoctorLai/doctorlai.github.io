@@ -20,3 +20,5 @@ One cut turns a tree into two pieces whose sums always add to the same total.
 For total 18, cutting off a subtree worth 5 gives `5 × 13 = 65`. A subtree worth 8 gives `8 × 10 = 80`. Compute the total once and collect subtree sums in postorder.
 
 Compare the full products before taking any required remainder. Reducing them first could change which cut wins.
+
+Write the smaller piece as `9 - d` and the other as `9 + d`. Their product is `81 - d²`, so the best available cut is the one that gets closest to an even split. The tree may not offer a cut worth exactly 9.

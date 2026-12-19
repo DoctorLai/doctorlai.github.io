@@ -19,3 +19,5 @@ How many ordered right-triangle triples fit below a given limit?
 With a limit of 5, both `(3, 4, 5)` and `(4, 3, 5)` count. An unordered enumeration of the legs needs to double each successful pair.
 
 Precompute the squares of all allowed hypotenuses. A single membership test now replaces a third loop over potential side lengths.
+
+Increasing the limit from 5 to 10 adds the scaled triple with legs 6 and 8. Each triangle still contributes both orientations, so the total becomes four.

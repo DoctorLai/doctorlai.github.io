@@ -21,3 +21,18 @@ When can we append a zero without creating two neighbouring zeroes?
 A prefix ending in 1 can take either bit. A prefix ending in 0 can take only 1. Recursively extend the empty prefix until the desired length is reached.
 
 For length three the results are `010`, `011`, `101`, `110` and `111`. No invalid prefix ever needs to grow into a complete string.
+
+Passing a new prefix to each call means there is no shared list to undo. Visit the zero branch first to get the answers in dictionary order.
+
+```python
+def strings(n, prefix=""):
+    if len(prefix) == n:
+        yield prefix
+        return
+    if not prefix.endswith("0"):
+        yield from strings(n, prefix + "0")
+    yield from strings(n, prefix + "1")
+
+
+print(list(strings(3)))  # ['010', '011', '101', '110', '111']
+```

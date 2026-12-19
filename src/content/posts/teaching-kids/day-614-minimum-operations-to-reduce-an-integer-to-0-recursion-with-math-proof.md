@@ -20,3 +20,5 @@ Why can we ignore a trailing binary zero in this operation-count problem?
 For an even target, take an optimal signed sum of powers of two. Any unit terms can be paired: opposite signs cancel and equal signs combine into a two. Now halve every term.
 
 Doubling a solution also preserves its length, so an even number and its half cost the same. For odd inputs compare removing or adding a unit before halving.
+
+The reduction for an even number gives a free simplification in the calculation. Halving is not one of the puzzle moves; it rescales every power used in a possible solution. Adding a move to the count for this step would overestimate the answer.

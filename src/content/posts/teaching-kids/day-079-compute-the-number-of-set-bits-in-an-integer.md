@@ -19,3 +19,14 @@ How can we count the ones in a binary number without examining all its zeroes?
 For 20 the bits are `10100`. Applying `n & (n - 1)` clears the lowest one, giving `10000`. Repeat once to reach zero.
 
 The loop took two iterations, one per set bit. Compare that with shifting a nonnegative number right until its highest bit is gone.
+
+Compare the bit-clearing loop with Python's built-in count. The value we save for comparison matters because the loop destroys its working copy.
+
+```python
+original = n = 20
+count = 0
+while n:
+    n &= n - 1
+    count += 1
+print(count, original.bit_count())  # 2 2
+```

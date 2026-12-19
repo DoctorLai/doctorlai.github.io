@@ -20,3 +20,5 @@ A shuffled itinerary can be reconstructed from the order constraints on its flig
 Given `B → C`, `A → B` and `C → D`, only A has no arriving flight. Follow departures from A to recover the order A, B, C, D.
 
 The no-repeat assumption makes this a chain. If airports can be revisited, an ordering of vertices alone may not account for every ticket.
+
+In a valid chain the departure airport that never occurs as a destination is unique. If that set is empty, the flights could form a cycle. Following the next flight without checking for repeated airports could then go on forever.

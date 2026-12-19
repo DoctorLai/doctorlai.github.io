@@ -19,3 +19,5 @@ A depth-first path search can abandon a branch without losing the rest of the gr
 For edges A–B, A–C and C–D, a visit to B may find no route forward. Return to A and try C before declaring D unreachable.
 
 Mark each vertex on entry. Otherwise the undirected edge A–B can send the search backwards and forwards indefinitely.
+
+If all we want is a yes or no, we can return as soon as a branch reaches D. To print the actual route, also remember which vertex first led to each new one.

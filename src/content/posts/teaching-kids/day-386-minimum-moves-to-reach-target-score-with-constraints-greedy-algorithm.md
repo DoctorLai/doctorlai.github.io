@@ -20,3 +20,5 @@ Doubling is valuable, but what if we are allowed to do it only twice?
 To reach 10 from 1, reason backwards. Halve 10 to 5, subtract one to get 4, then halve again to 2. With no halvings left, subtract one more.
 
 Reverse those four steps to check the route. When the doubling budget is zero, the remaining distance is simply a count of increments.
+
+Try the same target with no doublings and then with just one. Reaching 10 by increments alone takes nine moves. With one doubling, four increments to reach 5 and a final doubling take five moves.

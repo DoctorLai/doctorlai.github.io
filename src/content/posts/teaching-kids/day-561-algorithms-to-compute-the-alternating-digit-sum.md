@@ -20,3 +20,10 @@ An alternating digit sum assigns the first plus sign to the most significant dig
 For 521 the result is `5 - 2 + 1 = 4`. Reading from the left makes the sign change easy: start at one and negate it after each digit.
 
 A remainder loop reads from the right. Compare 12 with 123 to see why that approach must account for whether the length is even or odd.
+
+Reading the digits as text keeps the most significant one first. The index selects the sign, independently of the value of the digit itself.
+
+```python
+digits = list(map(int, "521"))
+print(sum(digits[::2]) - sum(digits[1::2]))  # 4
+```

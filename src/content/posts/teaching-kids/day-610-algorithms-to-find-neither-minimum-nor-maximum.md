@@ -20,3 +20,5 @@ Finding a value that is neither smallest nor largest does not require scanning a
 Take any three distinct entries, for example 9, 2 and 5. Their middle value 5 already has witnesses on both sides. No later entry can make it the overall minimum or maximum.
 
 Sorting just the three values is enough. With fewer than three distinct values, no candidate can have both witnesses.
+
+Try adding -100 and 100 to the list after picking 5. They change both extremes of the whole array but cannot remove the two witnesses that already made 5 a valid answer.

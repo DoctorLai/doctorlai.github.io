@@ -20,3 +20,10 @@ Two sorted arrays let us stop at the first match.
 Compare `[1, 4, 6]` with `[2, 4, 5]`. The 1 cannot match a later value on the right, so skip it. Then skip 2. Both pointers now point to 4, the smallest common value.
 
 If one array is tiny, try binary searching its elements in the longer one. Compare the number of comparisons with a full merge walk.
+
+A set intersection makes a simple answer to check against the ordered scans. Use a default for the empty intersection rather than calling `min` on an empty collection.
+
+```python
+a, b = [1, 4, 6], [2, 4, 5]
+print(min(set(a).intersection(b), default=-1))  # 4
+```

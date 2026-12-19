@@ -19,3 +19,17 @@ A tree mirror needs more than one swap at the root.
 Give the root a left child B and give B a left child C. Swapping only at the root moves B to the right but leaves C on the wrong side of B.
 
 Swap the children at every node, stopping at empty branches. Mirror the result a second time to check that every link returns to its starting place.
+
+A small tuple is enough to test this idea. Write a node as `(value, left, right)` and use `None` for a missing branch.
+
+```python
+def mirror(node):
+    if node is None:
+        return None
+    value, left, right = node
+    return value, mirror(right), mirror(left)
+
+
+tree = ("A", ("B", None, None), None)
+print(mirror(mirror(tree)) == tree)  # True
+```

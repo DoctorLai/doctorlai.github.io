@@ -20,3 +20,18 @@ A pivot integer turns two triangular sums into one square.
 For `n = 8`, the numbers 1 through 6 sum to 21, and so do 6 through 8. Adding the two equal sides counts 6 twice. Rearranging the sum formula gives `pivot² = n(n + 1)/2`.
 
 Here the right side is 36. Check that the integer square root squares back to the exact total before accepting it.
+
+Integer square roots allow an exact final check. On an input with no pivot, rounding down alone could otherwise return a plausible but incorrect number.
+
+```python
+from math import isqrt
+
+
+def pivot(n):
+    total = n * (n + 1) // 2
+    k = isqrt(total)
+    return k if k * k == total else -1
+
+
+print(pivot(8), pivot(9))  # 6 -1
+```

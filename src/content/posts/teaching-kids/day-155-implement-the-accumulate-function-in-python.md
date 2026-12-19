@@ -19,3 +19,11 @@ What does an accumulating iterator remember between yields?
 Feed it 4, 1 and 6. It should yield 4, 5 and 11. Each new output combines just the previous total and the incoming value, so the whole prefix need not be stored.
 
 Replace addition with `max`. The outputs now describe the largest value seen up to each position.
+
+These two calls read the same sequence but keep different summaries of its past. In a running maximum, an item smaller than the previous record leaves the output unchanged.
+
+```python
+from itertools import accumulate
+values = [4, 1, 6]
+print(list(accumulate(values)), list(accumulate(values, max)))  # [4, 5, 11] [4, 4, 6]
+```

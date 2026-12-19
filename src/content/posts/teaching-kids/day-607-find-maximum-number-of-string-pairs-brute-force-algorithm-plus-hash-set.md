@@ -20,3 +20,14 @@ A reversed word tells us exactly which earlier partner to seek.
 Read the distinct two-letter words `ab`, `cd`, `ba` and `ef`. On seeing `ba`, its reverse `ab` is already in the set. That completes one pair.
 
 Check before inserting the new word. Otherwise a word such as `aa` could accidentally be counted as its own partner.
+
+The order of the two letters matters while searching. Store the spelling we have seen and look up its reverse, rather than sorting the letters and losing the direction of the match.
+
+```python
+seen = set()
+pairs = 0
+for word in ["ab", "cd", "ba", "ef"]:
+    pairs += word[::-1] in seen
+    seen.add(word)
+print(pairs)  # 1
+```

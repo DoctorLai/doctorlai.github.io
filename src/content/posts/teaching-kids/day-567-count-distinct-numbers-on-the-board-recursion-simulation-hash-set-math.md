@@ -20,3 +20,5 @@ A simple remainder identity explains why the board eventually fills up.
 For any integer `x > 2`, dividing x by `x - 1` leaves 1. Starting at 5, we can therefore add 4, then 3, then 2. Division by 1 never leaves remainder 1.
 
 Every number from 2 through the starting value eventually appears. Starting at 1 is the exception because that number is already on the board.
+
+Draw a table of the legal new numbers starting from 5. Even if several appear on the same day, a set will keep each only once. The eventual count depends on the reachable numbers, not the order in which they are added.

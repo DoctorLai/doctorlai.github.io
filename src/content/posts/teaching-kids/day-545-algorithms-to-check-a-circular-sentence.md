@@ -20,3 +20,11 @@ A circular sentence has one more boundary than a straight scan might check.
 In `apple egg gala`, the e connects the first two words and g connects the next two. The last a also matches the first a, closing the circle.
 
 Compare the letters on either side of each space, then check the wraparound. For a single word, only the final comparison remains.
+
+Pair every word with the next word by rotating the list once. The very last pair then checks the return to the first word without a separate test.
+
+```python
+words = "apple egg gala".split()
+pairs = zip(words, words[1:] + words[:1])
+print(all(a[-1] == b[0] for a, b in pairs))  # True
+```

@@ -20,3 +20,11 @@ Why are some arrangements of a three-by-three cube impossible to reach by turns?
 With fixed centres, the eight corners and twelve edges can be ordered separately, but their permutation parities must agree. Only seven corner twists and eleven edge flips can be chosen independently.
 
 That gives `8! × 12! × 3⁷ × 2¹¹ / 2` reachable states. A single flipped edge breaks one of the orientation rules.
+
+Python integers are large enough to evaluate the count exactly. The division by two accounts for the shared parity constraint, so it should appear only once.
+
+```python
+from math import factorial
+states = factorial(8) * factorial(12) * 3**7 * 2**11 // 2
+print(f"{states:,}")  # 43,252,003,274,489,856,000
+```

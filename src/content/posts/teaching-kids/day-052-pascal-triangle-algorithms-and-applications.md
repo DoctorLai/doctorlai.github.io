@@ -20,3 +20,10 @@ Each interior number in Pascal's triangle has two parents.
 Start with `[1, 3, 3, 1]`. Add neighbouring pairs and put a 1 at each end to obtain `[1, 4, 6, 4, 1]`. The 6 counts the ways to choose two objects from four.
 
 Separate those choices into ones that use the last object and ones that do not. That explains the two 3s above the 6.
+
+To build another row, pad the old one on opposite ends and add the two lists position by position. The padding also handles the two outer ones.
+
+```python
+row = [1, 3, 3, 1]
+print([a + b for a, b in zip([0] + row, row + [0])])  # [1, 4, 6, 4, 1]
+```

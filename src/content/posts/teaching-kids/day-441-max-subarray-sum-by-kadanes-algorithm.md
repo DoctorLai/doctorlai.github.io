@@ -20,3 +20,5 @@ How can Kadane's algorithm remember the winning subarray as well as its sum?
 In `[2, -5, 4, 3, -1]`, carrying -3 into 4 would be worse than restarting. Save index 2 as the new start. At the next position the running sum reaches 7.
 
 Copy the current start and end when the best improves. Later restarts must not overwrite the boundaries of an earlier winner.
+
+What if two different subarrays have the same best sum? Updating the saved boundaries only on a strict improvement keeps the first winner encountered. Replacing on equality instead may report a later interval with the same total.

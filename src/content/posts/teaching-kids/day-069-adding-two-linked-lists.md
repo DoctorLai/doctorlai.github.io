@@ -19,3 +19,17 @@ Reversed digit lists put the next carry exactly where we need it.
 Treat `7 → 1` as 17 and `5 → 9` as 95. The units add to 12, so write 2 and carry 1. The tens add to 11, giving 1 and another carry.
 
 Both lists are empty now, but the last carry still needs a node. The result `2 → 1 → 1` represents 112.
+
+Here the lists of digits stand in for walks along the two chains. `divmod` supplies the next carry and the digit to write in a single step.
+
+```python
+from itertools import zip_longest
+carry = 0
+out = []
+for a, b in zip_longest([7, 1], [5, 9], fillvalue=0):
+    carry, digit = divmod(a + b + carry, 10)
+    out.append(digit)
+if carry:
+    out.append(carry)
+print(out)  # [2, 1, 1]
+```

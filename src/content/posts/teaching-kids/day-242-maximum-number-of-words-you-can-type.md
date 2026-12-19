@@ -19,3 +19,11 @@ One broken key is enough to make a whole word impossible to type.
 If the letter r is unavailable, `blue sky red kite` still contains three usable words. Keep the broken keys in a set and stop checking a word at its first forbidden letter.
 
 An alternative is to intersect each word's character set with the broken set. What does an empty intersection tell us?
+
+The set method reads almost like the question. A word is usable when its letters and the broken keys have nothing in common.
+
+```python
+broken = set("r")
+words = "blue sky red kite".split()
+print([w for w in words if broken.isdisjoint(w)])  # ['blue', 'sky', 'kite']
+```

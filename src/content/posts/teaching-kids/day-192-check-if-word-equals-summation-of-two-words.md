@@ -19,3 +19,16 @@ How can a word represent a decimal number?
 Assign a through j the digits 0 through 9. Reading `acb` gives 021, or 21. The word `c` represents 2, and `cd` represents 23. The first two values therefore add to the third.
 
 Build each number by multiplying the accumulated prefix by ten before adding the next digit. Try a word made entirely of a's.
+
+Converting each letter to a digit first lets us inspect mistakes in the mapping. A leading a contributes zero, but a later a still shifts the preceding digits one place.
+
+```python
+def value(word):
+    number = 0
+    for c in word:
+        number = 10 * number + ord(c) - ord("a")
+    return number
+
+
+print(value("acb") + value("c") == value("cd"))  # True
+```

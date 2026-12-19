@@ -19,3 +19,5 @@ A complement turns a pair search into a single lookup.
 For target 11 and `[8, 4, 7]`, the missing values are 3, 7 and 4. At the last step the table already contains 4 at index 1, so indices 1 and 2 solve the problem.
 
 Store indices alongside the numbers. A set alone answers whether the pair exists but loses the location of its first member.
+
+For `[5, 5]` and target 10, the complement equals the number we are reading. Looking up an earlier index before writing the new one is what makes the two indices different.

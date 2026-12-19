@@ -20,3 +20,5 @@ How can we measure a tilted square without measuring its tilted sides directly?
 Start with an outer square of side 3. Join points one unit along each successive side, measured in the same direction around the boundary. Each corner triangle has perpendicular legs 1 and 2, so its area is 1.
 
 The four corners leave an area of `9 - 4 = 5`. Check by squaring the length of one tilted side.
+
+From one tilted corner to the next, the horizontal and vertical changes have magnitudes 1 and 2. Pythagoras gives a squared side length of `1² + 2² = 5`. For a square this is already the area, so we never need to approximate the side length.

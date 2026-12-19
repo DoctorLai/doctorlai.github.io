@@ -20,3 +20,5 @@ How can we find the nearest exit while exploring only a limited depth at a time?
 Try all paths of at most one move, then two, then three. If the first successful limit is three, the shallower failures prove that no closer exit exists.
 
 Avoid revisiting a cell on the same path. A maze with no exit also needs a stopping condition, such as exhausting all possible simple path lengths.
+
+Each new depth limit starts a fresh search. A square reached at the old limit has never had its neighbours explored from that route, so carrying a global visited set into the next round could hide the exit.

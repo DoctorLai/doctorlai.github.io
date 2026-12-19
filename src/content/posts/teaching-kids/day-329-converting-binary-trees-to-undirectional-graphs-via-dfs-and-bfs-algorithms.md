@@ -20,3 +20,5 @@ A parent link can turn a one-way tree walk into a distance search.
 If A has children B and C, adding edges both ways lets a walk from B reach C through A. Visit each child once to build these neighbour lists.
 
 The new representation permits walking straight back to the previous node. Track visited nodes or carry the parent when exploring the undirected tree.
+
+A tree with seven vertices has six edges. After we give each edge a reverse direction, there should be twelve entries across the neighbour lists. A different count is a good reason to check the conversion.

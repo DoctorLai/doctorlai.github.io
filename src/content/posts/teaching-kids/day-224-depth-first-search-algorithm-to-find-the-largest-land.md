@@ -19,3 +19,5 @@ What should a flood fill return if we want the largest island instead of the num
 Return zero for water or a visited cell. For new land, mark it and add one to the areas found through its four neighbours. The first visit to each island now produces its entire area.
 
 Keep the maximum across starting cells. A grid containing only water should leave it at zero.
+
+Marking a square before exploring its neighbours is important for the area calculation. In a two-by-two block every cell has two routes back to the starting corner, but the area must still come out to four.

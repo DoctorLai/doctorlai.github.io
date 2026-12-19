@@ -19,3 +19,5 @@ One long interval can hide several shorter ones.
 Sort `[1, 6]`, `[2, 3]`, `[5, 8]` and `[10, 12]` by start. The second interval is contained in the first, so keep the endpoint at 6. The third then extends it to 8.
 
 Save the longest merged span when a gap appears, and check the final span after the loop.
+
+For inclusive integer intervals, `[1, 8]` contains eight positions but the endpoints are seven units apart. Check whether the problem wants a count of integer points or a geometric length before subtracting the endpoints.

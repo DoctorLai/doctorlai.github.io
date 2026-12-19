@@ -20,3 +20,5 @@ A terminal prompt has a location, even when no folder window is open.
 Use `pwd` to see the current directory and `ls` to list its contents. In a practice folder with a subdirectory named `notes`, `cd notes` changes the location and `cd ..` returns to the parent.
 
 Compare the two outputs of `pwd`. Why does the same relative filename refer to different places after changing directories?
+
+A path starting with a slash is measured from the filesystem root. A relative path starts in the current directory instead. Try predicting where `cd ..` will take you before checking with `pwd`.

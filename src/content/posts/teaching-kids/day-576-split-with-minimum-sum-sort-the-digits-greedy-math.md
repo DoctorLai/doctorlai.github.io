@@ -20,3 +20,11 @@ How should a collection of digits be shared between two numbers with the smalles
 Sort the digits of 4325 into 2, 3, 4 and 5. Give alternate digits to the two numbers to form 24 and 35. The sum is 59.
 
 Alternation keeps the lengths close, while sorting puts smaller digits in more expensive positions. Try an odd number of digits and include a zero.
+
+For four digits, alternate positions in the sorted spelling give us the two numbers directly. Slicing also works with an odd number of digits because one slice naturally gets the extra character.
+
+```python
+digits = "".join(sorted("4325"))
+a, b = int(digits[::2]), int(digits[1::2])
+print(a, b, a + b)  # 24 35 59
+```

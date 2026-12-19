@@ -20,3 +20,11 @@ A run of three zeroes is a valid three-digit substring even though its numeric v
 Scan `1000222777` in windows of three. The equal-digit candidates are `000`, `222` and `777`. Since every candidate has the same length, string comparison finds the largest directly.
 
 Use an empty string to mean no answer. Converting to integers could lose the leading zeroes of a valid result.
+
+Instead of testing every window we can try just ten possible answers, starting with the greatest. The default preserves the distinction between no answer and three zeroes.
+
+```python
+s = "1000222777"
+triples = (str(d) * 3 for d in range(9, -1, -1))
+print(next((t for t in triples if t in s), ""))  # 777
+```

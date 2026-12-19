@@ -20,3 +20,5 @@ How can we list the factor combinations of 12 without counting rearrangements?
 Choose 2 first and leave 6. We can stop with `[2, 6]` or split 6 into `[2, 3]` to get `[2, 2, 3]`. Starting instead with 3 gives `[3, 4]`.
 
 Require each new factor to be at least the previous one. The factor 1 must stay out or the recursion would never shrink.
+
+A prime such as 13 has no answer if a combination must contain at least two factors. For a square like 16, include the pair `(4, 4)`: the factors need not be distinct.

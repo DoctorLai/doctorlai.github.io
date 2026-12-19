@@ -21,3 +21,16 @@ Turning a domino around does not make a new type of tile.
 Give `[2, 5]` and `[5, 2]` the same key by storing the smaller entry first. If three matching tiles are already on the table, a fourth adds three new pairs.
 
 Add the previous count before incrementing it. For four identical keys the running contributions are 0, 1, 2 and 3, giving six pairs.
+
+A pair of matching tiles contributes once, when the second tile arrives. Adding the count before updating it prevents a tile from being paired with itself.
+
+```python
+from collections import Counter
+seen = Counter()
+pairs = 0
+for a, b in [(2, 5), (5, 2), (3, 3), (2, 5)]:
+    key = min(a, b), max(a, b)
+    pairs += seen[key]
+    seen[key] += 1
+print(pairs)  # 3
+```

@@ -20,3 +20,12 @@ A rotation can repair a sorted sequence only if the circular order is already ri
 In `[3, 4, 1, 2]`, the only downward step around the circle is from 4 to 1. Moving 1 to the front takes two right shifts.
 
 Count the drop from the final value back to the first as well. Two drops cannot be repaired by choosing a different starting point.
+
+For an already sorted array the only circular drop is the return to the first value. Reducing the shift count modulo the length turns a complete turn back into zero moves.
+
+```python
+a = [3, 4, 1, 2]
+start = a.index(min(a))
+rotated = a[start:] + a[:start]
+print((-start) % len(a) if rotated == sorted(a) else -1)  # 2
+```

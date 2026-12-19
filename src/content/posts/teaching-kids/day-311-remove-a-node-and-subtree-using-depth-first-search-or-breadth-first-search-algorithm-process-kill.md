@@ -20,3 +20,5 @@ How do we find everything below a process in a parent-child hierarchy?
 Imagine folders with parent links `A → B`, `A → C` and `B → D`. To list the branch rooted at B, build a parent-to-children map and start the traversal at B. Only B and D belong to the result.
 
 A stack and a queue can visit those descendants in different orders while returning the same set.
+
+An empty child list should not cause the starting item to disappear from the answer. For the branch rooted at D, there is one item to report even though there are no further edges to follow.

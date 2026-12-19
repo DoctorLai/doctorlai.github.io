@@ -20,3 +20,11 @@ lesson:
 On `[3, 9, 7, 8]` with target 6, the first qualifying value is 9. The expression `next((x for x in values if x >= 6), None)` stops there without inspecting the suffix.
 
 Try a target above every entry. Supplying a default to `next` makes that outcome explicit.
+
+A generator gives us the position as easily as the value. Ask for both together so that a repeated value cannot make us lose track of the first match.
+
+```python
+values = [3, 9, 7, 8]
+matches = ((i, x) for i, x in enumerate(values) if x >= 6)
+print(next(matches, None))  # (1, 9)
+```

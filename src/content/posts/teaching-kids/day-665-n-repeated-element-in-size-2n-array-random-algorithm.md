@@ -20,3 +20,12 @@ How often will two randomly chosen positions show the same repeated value?
 For six entries with three copies of 8, the first random position shows 8 with probability `3/6`. The second distinct position then shows 8 with probability `2/5`. The success probability is one fifth per trial.
 
 A successful match is conclusive, but random trials have no fixed finishing time. Compare with a deterministic scan.
+
+We can check the probability without relying on a lucky run of the random generator. Count all unordered pairs of positions and then just the pairs whose entries match.
+
+```python
+from itertools import combinations
+from fractions import Fraction
+pairs = list(combinations([8, 1, 8, 2, 8, 3], 2))
+print(Fraction(sum(a == b for a, b in pairs), len(pairs)))  # 1/5
+```

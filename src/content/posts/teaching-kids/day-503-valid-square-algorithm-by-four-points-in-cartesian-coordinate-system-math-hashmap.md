@@ -20,3 +20,12 @@ Can we recognise a square without knowing the order of its four corners?
 Measure all six squared distances. For `(0, 1)`, `(1, 0)`, `(2, 1)` and `(1, 2)` there are four distances squared of 2 and two of 4.
 
 Require four equal positive sides and two equal diagonals whose squared lengths are twice the side length squared. The positivity check rules out four identical points.
+
+Sorting the six measurements removes any dependence on the order of the corners. Using squared lengths also keeps the test exact for integer coordinates.
+
+```python
+from itertools import combinations
+points = [(0, 1), (1, 0), (2, 1), (1, 2)]
+pairs = combinations(points, 2)
+print(sorted((x - u)**2 + (y - v)**2 for (x, y), (u, v) in pairs))  # [2, 2, 2, 2, 4, 4]
+```

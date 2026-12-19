@@ -20,3 +20,5 @@ A root-to-leaf sum is complete only when we actually reach a leaf.
 Suppose the target is 8 and the root is 5. Descend with 3 still needed. Reaching a child worth 3 succeeds only if that child has no children of its own.
 
 Subtract each visited value from the remaining target. Do not stop merely because the remainder becomes negative when later nodes may have negative values.
+
+Put a child worth -2 below a root worth 5 and ask for a total of 3. The root alone has already exceeded the target, but the complete path is a match. This is a counterexample to pruning whenever the running sum becomes too large.

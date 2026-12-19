@@ -19,3 +19,5 @@ A matrix power applies the same transformation repeatedly.
 The matrix with rows `[1, 1]` and `[1, 0]` sends a column `(a, b)` to `(a + b, a)`. Starting at `(1, 0)`, three applications yield `(3, 2)`.
 
 Compute the fourth power by squaring the square. The identity matrix plays the role of 1 when the exponent is zero.
+
+Test the transformation twice on `(1, 0)` and twice on `(0, 1)`. These two outputs give the columns of the squared matrix, so we can check the multiplication without expanding every expression.

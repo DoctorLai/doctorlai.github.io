@@ -19,3 +19,15 @@ Removing a value in place does not require shifting the tail after every match.
 For `[3, 2, 2, 3]`, scan with one index and write survivors with another. Only the two 2s advance the write position, so the first two slots form the answer.
 
 The returned length tells the caller which prefix matters. Try removing a value that occurs in every position.
+
+Keeping the write position separate means the contents beyond it can safely be ignored. Inspect just the prefix when checking the answer.
+
+```python
+a = [3, 2, 2, 3]
+write = 0
+for x in a:
+    if x != 3:
+        a[write] = x
+        write += 1
+print(write, a[:write])  # 2 [2, 2]
+```

@@ -19,3 +19,5 @@ Depth-first search can measure a level's width before visiting the rest of the t
 Traverse left first and remember the first position seen at each depth. A later node at position 9 on a level that began at 5 gives a span of `9 - 5 + 1 = 5`.
 
 Include the gaps by using complete-tree positions. Counting only visits would measure how many nodes exist, not the width.
+
+A missing slot must still occupy a place in the numbering. If the only two nodes have positions 4 and 7, their width is four, although a compact list of the actual nodes would have length two.

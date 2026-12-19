@@ -20,3 +20,5 @@ A depth limit can make a depth-first search answer a shortest-path question.
 Try reaching D from A with limits zero, one and two. If the route `A → C → D` first succeeds at two edges, the failed shallower searches prove there is no shorter route.
 
 Track the current path to avoid cycles. Reaching a vertex with more depth remaining can make it worth exploring again.
+
+Consider a target three edges from the start. A limit of two should fail even when the search sees the target as a neighbour of the last permitted vertex. Test the limit against the number of edges actually travelled.

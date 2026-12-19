@@ -20,3 +20,13 @@ Counting words is not the same as counting spaces.
 To keep the first three words of `read the next chapter`, split into words, slice the first three and join them with one space. The answer is `read the next`.
 
 If input spacing must be preserved exactly, scan for the boundary after the third word instead. A split followed by a join normalises whitespace.
+
+Asking for more words than the sentence contains needs no special case with slicing. Asking for zero words returns an empty string.
+
+```python
+def first_words(s, k):
+    return " ".join(s.split()[:k])
+
+
+print(first_words("read the next chapter", 3))  # read the next
+```

@@ -20,3 +20,11 @@ A shifted copy of a geometric sum can cancel nearly all of its terms.
 Write `S = 1 + 2 + 4 + 8` and `2S = 2 + 4 + 8 + 16`. Subtracting leaves `S = 16 - 1`. Only the first and the new last term survived.
 
 Repeat with ratio `q` and `n` terms. When the ratio is one, add the identical terms directly instead of dividing by zero.
+
+For a first term of one, multiplying the sum by `q - 1` leaves `qⁿ - 1`. A loop over the powers lets us check the formula for small integer inputs.
+
+```python
+q, n = 3, 4
+terms = [q ** i for i in range(n)]
+print(terms, sum(terms), (q ** n - 1) // (q - 1))  # [1, 3, 9, 27] 40 40
+```

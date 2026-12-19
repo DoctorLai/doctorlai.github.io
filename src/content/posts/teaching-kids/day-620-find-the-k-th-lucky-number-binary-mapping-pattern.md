@@ -20,3 +20,13 @@ How do the digits 7 and 8 encode a position in the list of lucky numbers?
 The list begins `7, 8, 77, 78, 87, 88`. For one-based rank 5, write `5 + 1` in binary as `110`. Drop the leading one and replace 1 by 8 and 0 by 7 to obtain 87.
 
 The leading bit marks the length group. Check the change from rank 6 to rank 7.
+
+The binary prefix `0b1` occupies the first three characters of `bin(k + 1)`. Removing it leaves just the decisions between 7 and 8.
+
+```python
+def lucky(k):
+    return "".join("78"[int(bit)] for bit in bin(k + 1)[3:])
+
+
+print([lucky(k) for k in range(1, 8)])  # ['7', '8', '77', '78', '87', '88', '777']
+```

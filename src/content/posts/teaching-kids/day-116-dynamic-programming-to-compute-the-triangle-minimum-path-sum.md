@@ -19,3 +19,13 @@ Choosing the smaller child at every step can lead to an expensive finish.
 Take rows `[2]`, `[3, 4]` and `[9, 9, 1]`. The 3 looks cheaper, but the 4 gives access to the 1. Work upwards to replace the middle row with costs 12 and 5.
 
 The cheapest total is `2 + 5 = 7`. Each cell needs only its two adjacent costs from the row below.
+
+We can work with one row of totals rather than modify the triangle. Each pair of neighbouring totals represents exactly the two possible next steps.
+
+```python
+triangle = [[2], [3, 4], [9, 9, 1]]
+cost = triangle[-1]
+for row in reversed(triangle[:-1]):
+    cost = [x + min(cost[i], cost[i + 1]) for i, x in enumerate(row)]
+print(cost[0])  # 7
+```

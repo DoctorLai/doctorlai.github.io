@@ -20,3 +20,14 @@ A row of probabilities can describe every possible head count after a coin toss.
 Start with probability one at zero heads. A fair toss splits that into `[0.5, 0.5]`. A second fair toss gives `[0.25, 0.5, 0.25]`: one head can arrive by two routes.
 
 For an in-place update, work from higher counts down so the current coin is not counted twice.
+
+Here is the update with three fair tosses. A good check is that the final probabilities still sum to one.
+
+```python
+probs = [1.0, 0.0, 0.0, 0.0]
+for i in range(1, 4):
+    for j in range(i, 0, -1):
+        probs[j] = (probs[j] + probs[j - 1]) / 2
+    probs[0] /= 2
+print(probs)  # [0.125, 0.375, 0.375, 0.125]
+```

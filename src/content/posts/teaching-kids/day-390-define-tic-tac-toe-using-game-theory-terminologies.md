@@ -20,3 +20,5 @@ What information describes a turn of tic-tac-toe completely?
 Use a three-by-three board with 1 for one player, -1 for the other and zero for an empty square. A row, column or diagonal summing to 3 or -3 signals a win.
 
 The state also needs the player to move. If no winning line exists and there are no empty squares, the outcome is a draw.
+
+A board has three rows, three columns and two diagonals to check. Testing all eight lines catches a completed diagonal even when no row or column has three matching marks.

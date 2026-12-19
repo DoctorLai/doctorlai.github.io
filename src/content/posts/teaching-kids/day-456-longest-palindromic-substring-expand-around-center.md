@@ -20,3 +20,16 @@ A palindrome can be centred on a letter or in the gap between two letters.
 In `racecar`, expand around e. In `noon`, start between the two o's. Step outwards until the letters differ or the string ends, then record the successful interval.
 
 For a word of length `n`, try its `n` letters and `n - 1` internal gaps. Ignoring gaps would miss every even-length winner.
+
+After a successful expansion both pointers go one step past the answer. Move the left boundary forward once and use the right pointer directly as the exclusive slice end.
+
+```python
+def expand(s, left, right):
+    while left >= 0 and right < len(s) and s[left] == s[right]:
+        left -= 1
+        right += 1
+    return s[left + 1:right]
+
+
+print(expand("noon", 1, 2), expand("racecar", 3, 3))  # noon racecar
+```

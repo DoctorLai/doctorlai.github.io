@@ -21,3 +21,5 @@ How quickly can two numbers meet if both may move one step at a time?
 Start at 4 and allow three operations. A candidate of 10 can move down to 7 while 4 moves up to 7. Their initial distance of six closes in exactly three moves.
 
 Each operation closes at most two units of distance. The largest reachable candidate is therefore the starting number plus twice the operation budget.
+
+If we start one unit farther away than the proposed maximum, the gap is `2t + 1`. Even spending every operation moving towards each other leaves one unit. That proves why the constructed maximum cannot be improved.

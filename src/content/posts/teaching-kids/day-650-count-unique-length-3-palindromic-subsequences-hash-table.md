@@ -20,3 +20,11 @@ A three-letter palindrome is determined by its outside letter and its centre.
 In `aabca`, the first and last a enclose a, b and c. These supply `aaa`, `aba` and `aca`. Different choices of the outer positions need not produce different strings.
 
 For each possible outside letter, count distinct characters between its first and last appearances. Sum those counts to avoid duplicate subsequences.
+
+There can be several ways to spell `aaa` with different positions in a longer word, but its middle letter contributes only once. In Python the set of the interior slice expresses exactly that rule.
+
+```python
+s = "aabca"
+left, right = s.index("a"), s.rindex("a")
+print(sorted(set(s[left + 1:right])))  # ['a', 'b', 'c']
+```

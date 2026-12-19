@@ -20,3 +20,5 @@ The longest all-even path can bend at a node without reaching the root.
 An even node with downward even chains of lengths two and three can join them into a path of six nodes including itself. A parent can extend only the longer arm, not the full bend.
 
 Return one arm to the caller and update a separate best path. An odd node breaks an arm but its children still need checking.
+
+The path through a node and the path a parent may extend have different lengths. If the parent is odd, we still keep the first result as a candidate, but we cannot attach either child arm to that parent.

@@ -20,3 +20,11 @@ What does a binary counter have to do with subsets?
 Label the bits from right to left with a, b and c. Mask `101` selects a and c; `000` selects nothing. Counting from 0 to 7 visits every choice exactly once.
 
 For `n` items there are `2ⁿ` masks. Reading all `n` bits per mask explains the work involved in constructing the actual lists.
+
+The test `mask & (1 << i)` asks whether position i is selected. Try two different masks with the same number of set bits and compare which letters they choose.
+
+```python
+letters = "abc"
+mask = 0b101
+print("".join(c for i, c in enumerate(letters) if mask & (1 << i)))  # ac
+```

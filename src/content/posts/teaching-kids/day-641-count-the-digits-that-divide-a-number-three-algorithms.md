@@ -20,3 +20,11 @@ When a digit occurs twice, should it contribute twice to the divisor count?
 For 121, both copies of 1 divide the original number, while 2 does not. Count two successful positions. A set of digits would accidentally combine them.
 
 Preserve the original dividend while taking digits from a working copy. If extending the exercise to inputs containing zero, skip zero before computing a remainder.
+
+The condition below short-circuits before taking a remainder with a zero divisor. The generator visits repeated digits separately, as the question requires.
+
+```python
+n = 121
+digits = map(int, str(n))
+print(sum(d != 0 and n % d == 0 for d in digits))  # 2
+```

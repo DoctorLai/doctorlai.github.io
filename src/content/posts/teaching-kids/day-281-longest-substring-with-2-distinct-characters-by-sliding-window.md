@@ -19,3 +19,5 @@ How far can a window grow if it may contain only two different letters?
 In `abccb`, adding c to `ab` creates a third letter. Remove the a and continue growing. The suffix `bccb` has length four and uses only b and c.
 
 Count occurrences within the window. Removing one c does not remove c from the set of active letters until its count reaches zero.
+
+In the window `bccb`, losing the first b still leaves both letters present. We remove b from the frequency table only after the second b leaves. Counting keys that have fallen to zero would keep the window too small.

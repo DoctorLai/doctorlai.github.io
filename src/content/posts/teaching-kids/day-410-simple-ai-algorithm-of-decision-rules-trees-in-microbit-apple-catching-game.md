@@ -21,3 +21,5 @@ A player can make a useful decision using just two positions.
 If the apple is in column 1 and the bowl is in column 3, move left. If the apple is to the right, move right. When the columns agree, stay put.
 
 Trace the gap after every tick. If the apple cannot move sideways, the absolute gap falls by one until it reaches zero. Can the bowl always get there in time?
+
+The starting gap tells us exactly how many sideways moves are needed. If the bowl is three columns away and only two moves remain before the catch, even a perfect decision at each tick arrives too late.

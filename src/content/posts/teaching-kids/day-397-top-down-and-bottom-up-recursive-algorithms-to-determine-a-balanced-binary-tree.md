@@ -20,3 +20,5 @@ Checking balance can take much longer if we repeatedly measure the same branches
 A top-down solution compares the heights at each node and then checks the children. A bottom-up solution returns the height it has just computed, or a special value if any imbalance was found.
 
 Try a three-node chain. Its root sees heights two and zero, so the failure must propagate even if a larger enclosing tree looks balanced at the top.
+
+A sentinel such as -1 works because a real height is never negative. Test for that sentinel before adding one. Otherwise an unbalanced child could appear to be an ordinary empty branch at its parent.

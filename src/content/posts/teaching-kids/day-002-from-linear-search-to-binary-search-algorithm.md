@@ -20,3 +20,5 @@ How much of a list can we rule out with one comparison?
 Look for 17 in `[3, 5, 8, 12, 17, 21, 25]`. A linear scan checks five numbers. Binary search sees 12, then 21, then 17. Each miss discards a whole block because the numbers are in order.
 
 Swap 5 and 17. Follow the same decisions and notice exactly where the argument for discarding a block fails.
+
+After the swap, 17 is to the left of 12. The first comparison sends us right and discards the answer, even though every subsequent comparison is performed correctly.

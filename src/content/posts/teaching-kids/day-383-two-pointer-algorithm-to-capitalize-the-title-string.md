@@ -20,3 +20,11 @@ Word length determines which letters get capitalised.
 For `a TALE of TWO`, make one- and two-letter words lowercase. For longer words, capitalise only the initial and lowercase the rest. The result is `a Tale of Two`.
 
 Use two positions to mark the current word's start and end. Remember to process the last word even when the title has no trailing space.
+
+Python's `capitalize` also lowercases the remaining characters. That saves a second operation on a long word written entirely in capitals.
+
+```python
+words = "a TALE of TWO".split()
+fixed = [w.lower() if len(w) <= 2 else w.capitalize() for w in words]
+print(" ".join(fixed))  # a Tale of Two
+```

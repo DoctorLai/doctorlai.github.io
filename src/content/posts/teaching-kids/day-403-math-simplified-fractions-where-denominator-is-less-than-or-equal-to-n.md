@@ -20,3 +20,12 @@ How can we list fractions without printing the same rational value twice?
 For denominators through 4, the proper positive fractions are `1/2`, `1/3`, `2/3`, `1/4` and `3/4`. The missing `2/4` has already appeared in reduced form.
 
 Try numerators strictly below each denominator and keep a pair only when its greatest common divisor is one. No floating-point comparisons are needed.
+
+Python's `gcd` checks the reduction rule directly. Looping through denominators first groups the answers by their original denominator, not by their numerical value.
+
+```python
+from math import gcd
+fractions = [f"{p}/{q}" for q in range(2, 5) for p in range(1, q)
+             if gcd(p, q) == 1]
+print(fractions)  # ['1/2', '1/3', '2/3', '1/4', '3/4']
+```

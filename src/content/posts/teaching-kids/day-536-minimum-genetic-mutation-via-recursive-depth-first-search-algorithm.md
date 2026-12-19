@@ -20,3 +20,5 @@ A depth-first search can find a chain of allowed word changes, but the first cha
 From `cat` to `cot` a direct change costs one. A different branch can go through `bat` and `bot` before reaching `cot`, costing three.
 
 Track the words on the current path, undo each mark on return and keep the smallest completed distance. Stop exploring paths already as long as the best.
+
+The mark for a word belongs to the current route in this version. Erase it when returning from the branch, otherwise exploring a long route first could prevent a later, shorter route from passing through the same word.

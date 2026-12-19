@@ -20,3 +20,15 @@ Taking cards from the ends leaves one contiguous block behind.
 For `[1, 2, 3, 4, 5, 6, 1]` and three picks, the four cards left in the middle should have the smallest possible sum. The cheapest block is `[1, 2, 3, 4]`.
 
 Subtract its sum of 10 from the total 22 to get 12. If every card is taken, the leftover block has length zero.
+
+The middle window loses its first card and gains a new last card at each step. Updating just those two contributions avoids a fresh sum for every possible block.
+
+```python
+a = [1, 2, 3, 4, 5, 6, 1]
+width = len(a) - 3
+window = least = sum(a[:width])
+for i in range(width, len(a)):
+    window += a[i] - a[i - width]
+    least = min(least, window)
+print(sum(a) - least)  # 12
+```

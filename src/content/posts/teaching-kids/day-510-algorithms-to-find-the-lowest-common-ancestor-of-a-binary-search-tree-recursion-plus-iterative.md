@@ -20,3 +20,5 @@ A search tree tells us which way to look for a pair's lowest common ancestor.
 Starting at 8, targets 2 and 6 are both smaller, so descend left. At 4 the targets lie on opposite sides. Their paths split here and no deeper node can contain them both.
 
 If a target equals the current node, stop there too. A loop can follow these comparisons without recursion.
+
+Sorting the two target values first simplifies the comparisons. A root below the smaller target sends us right, and a root above the larger one sends us left. Any root in the closed interval is the answer when both targets exist.

@@ -20,3 +20,5 @@ Changing one letter at a time gives an unweighted shortest-path puzzle.
 Use toy words `cat`, `cot`, `cog` and `dog`. With only these spellings allowed, one-letter changes take us from `cat` to `dog` in three moves. Each queue layer adds one change.
 
 Remember which words have already entered the queue. A missing link may make a destination unreachable even if the endpoints differ in only a few places.
+
+A word differing in two positions needs at least two moves. That lower bound does not guarantee that an intermediate word is allowed. Removing `cot` from the example breaks the only first step out of `cat`.

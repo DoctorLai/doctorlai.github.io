@@ -20,3 +20,5 @@ A three-by-three face contains more than nine squares.
 Count nine unit squares, four squares of side two and the whole face. That gives 14 squares. To include all rectangles, choose two of the four horizontal lines and two of the four vertical lines: `6 × 6 = 36`.
 
 Across six separate faces there are 84 squares and 216 rectangles including squares. How many are nonsquare?
+
+A single face has `36 - 14 = 22` nonsquare rectangles. We get 132 over six faces, counting rectangles confined to a single face and not shapes that fold around an edge.

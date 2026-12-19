@@ -19,3 +19,12 @@ Fixing one member of a triple turns Three Sum into a pair search.
 Sort `[-1, 0, 1, 2, -1, -4]`. With the first -1 fixed, the remaining pair must add to 1. Both `(-1, 2)` and `(0, 1)` work.
 
 Move past repeated values after a match. Skipping an equal starting value also prevents discovering the same triple a second time.
+
+For six values there are only twenty choices of three positions. This slower reference calculation is useful for checking whether the faster version handles repeated values correctly.
+
+```python
+from itertools import combinations
+a = [-1, 0, 1, 2, -1, -4]
+triples = {tuple(sorted(t)) for t in combinations(a, 3) if sum(t) == 0}
+print(sorted(triples))  # [(-1, -1, 2), (-1, 0, 1)]
+```

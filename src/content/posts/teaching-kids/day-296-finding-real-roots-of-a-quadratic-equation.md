@@ -19,3 +19,9 @@ How many times does a quadratic curve cross the horizontal axis?
 For `x² - 5x + 6`, the discriminant is `25 - 24 = 1`, giving two real roots, 2 and 3. A zero discriminant gives a repeated root, while a negative one gives no real roots.
 
 Check the coefficient of the squared term before dividing. If it vanishes, the problem is no longer quadratic. The practice problem uses the same curve to transform a sorted list.
+
+Substitution is a simple check for proposed roots. With small integer roots we can also find both intersections directly by scanning a short range of x values.
+
+```python
+print([x for x in range(-5, 6) if x * x - 5 * x + 6 == 0])  # [2, 3]
+```

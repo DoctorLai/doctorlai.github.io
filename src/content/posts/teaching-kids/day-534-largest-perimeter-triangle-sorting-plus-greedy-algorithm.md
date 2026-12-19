@@ -20,3 +20,5 @@ Which three side lengths make the largest valid triangle?
 Sort `[2, 3, 4, 9]`. Even the two biggest remaining values cannot reach 9, so no triangle can use 9. The next triple, 2, 3 and 4, works and has perimeter 9.
 
 Scan triples from the largest end. Equality is insufficient because a flattened triangle has no area.
+
+For a fixed largest side, its two immediate predecessors give the greatest possible sum of the other sides. If that pair fails, every smaller pair fails too. This is what lets the scan move past the largest side permanently.

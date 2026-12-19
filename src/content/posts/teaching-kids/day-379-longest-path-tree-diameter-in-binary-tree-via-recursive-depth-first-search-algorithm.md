@@ -20,3 +20,5 @@ A tree's longest path might lie entirely inside one of its branches.
 Return the height in nodes of each subtree. If a node's left and right heights are 3 and 2, the route through it has five edges. Compare that candidate against a running maximum at every node.
 
 Return just one plus the larger height to the parent. Returning the sum would let a path fork.
+
+A single-node tree has height one when measured in nodes, but its diameter is zero when measured in edges. A chain with five nodes gives another quick check: the height is five and the diameter four.

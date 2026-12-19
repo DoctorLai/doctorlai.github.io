@@ -19,3 +19,11 @@ Turning a number upside down changes both its digits and their order.
 On a display where 6 and 9 exchange places, 10 becomes 01, which represents 1. The number 69 becomes 69 again, so it is not confusing.
 
 Take digits from the right, map each rotated digit and append it to a new number. Reject an unmappable digit before comparing the result with the original.
+
+In a rotation, reversing the order and changing the digit shapes are separate operations. Doing just the second would incorrectly turn 69 into 96.
+
+```python
+turn = {"0": "0", "1": "1", "6": "9", "8": "8", "9": "6"}
+s = "69"
+print("".join(turn[d] for d in reversed(s)))  # 69
+```

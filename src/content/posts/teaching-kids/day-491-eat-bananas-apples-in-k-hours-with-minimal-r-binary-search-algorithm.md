@@ -20,3 +20,14 @@ Why does the required time decrease as the eating speed increases?
 At speed 3, piles of 3, 6, 7 and 11 take 1, 2, 3 and 4 hours. At speed 4 they take 1, 2, 2 and 3. An eight-hour limit therefore makes 4 feasible and 3 too slow.
 
 Round each pile's time up separately. Binary search the first speed whose total fits.
+
+The expression `(pile + speed - 1) // speed` rounds a positive quotient upwards using integers. Check a pile that divides evenly and one that leaves a single item for the last hour.
+
+```python
+piles = [3, 6, 7, 11]
+def hours(speed):
+    return sum((p + speed - 1) // speed for p in piles)
+
+
+print(hours(3), hours(4))  # 10 8
+```

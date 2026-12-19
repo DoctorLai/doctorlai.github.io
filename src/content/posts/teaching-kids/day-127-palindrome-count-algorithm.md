@@ -19,3 +19,10 @@ How many length-five palindromes can we build from just a and b if letters may r
 Choose the first two letters and the middle letter freely. The last two positions are forced by the mirror rule. There are `2³ = 8` choices, including `ababa`.
 
 For an even length there is no independent centre. Count distinct letters in the alphabet, not their occurrences in the input.
+
+With two letters, lengths three and four both give four palindromes. The centre of a length-three word becomes a mirrored pair when the length increases to four.
+
+```python
+letters = set("abba")
+print([len(letters) ** ((k + 1) // 2) for k in range(1, 6)])  # [2, 2, 4, 4, 8]
+```

@@ -20,3 +20,12 @@ What does the exclamation mark mean when it appears before a number?
 Here `!3` counts permutations of three items with no fixed points. Of the six orders of ABC, only BCA and CAB displace every item. Thus `!3 = 2` and `(!3 + 3) × !3 = 10`.
 
 Compare this with `3! = 6`. Cache the smaller derangement counts when extending the calculation to longer lists.
+
+For the empty permutation there is one arrangement that fixes no positions. Starting there rather than at zero makes the recurrence produce the correct single swap for two items.
+
+```python
+d = [1, 0]
+for n in range(2, 6):
+    d.append((n - 1) * (d[-1] + d[-2]))
+print(d)  # [1, 0, 1, 2, 9, 44]
+```

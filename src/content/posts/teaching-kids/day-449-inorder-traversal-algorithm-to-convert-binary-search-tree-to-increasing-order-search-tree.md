@@ -20,3 +20,5 @@ An inorder traversal can turn a search tree into a chain of increasing values.
 Keep a pointer to the last node appended. For each visited node, clear its left link and attach it as the previous node's right child. A dummy head makes the smallest node easy to retrieve.
 
 Save the original right subtree before changing links. A tree with keys 3, 1 and 2 should finish as `1 → 2 → 3`.
+
+When every node has been attached, walk the finished chain using right links only. Each left link should be empty, the values should be in order and the total number of visits should match the original tree size.

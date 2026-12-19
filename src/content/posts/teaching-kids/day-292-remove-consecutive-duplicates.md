@@ -19,3 +19,12 @@ How many characters must go before every pair of neighbours is different?
 Split `XXXYYX` into runs `XXX`, `YY` and `X`. Keep one from each to obtain `XYX`. Keeping two from a single run would leave identical neighbours.
 
 A one-pass solution appends a character only when it differs from the last kept one. The original length minus the result length gives the deletion count.
+
+Keep each run's label and discard the iterator over its copies. The resulting string has one letter for each transition plus the initial letter, if there is one.
+
+```python
+from itertools import groupby
+s = "XXXYYX"
+short = "".join(key for key, _ in groupby(s))
+print(short, len(s) - len(short))  # XYX 3
+```

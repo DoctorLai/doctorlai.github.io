@@ -19,3 +19,5 @@ What part of a word survives every comparison in a list?
 Start with `flower` as the tentative prefix. Comparing with `flow` shortens it to `flow`. Comparing with `flight` leaves `fl`.
 
 The candidate can shrink but never needs to grow. An empty candidate ends the search immediately. Try adding `floor` and then `tree` to the example.
+
+There is a shortcut after sorting the words alphabetically. Any prefix shared by the first and last words must also be shared by every word between them. Compare just `flight` with `flower` to check it.

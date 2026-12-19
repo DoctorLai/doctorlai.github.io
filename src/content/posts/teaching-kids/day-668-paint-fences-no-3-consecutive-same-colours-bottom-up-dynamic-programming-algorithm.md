@@ -20,3 +20,13 @@ A valid fence can end with either one or two posts of its final colour.
 For `k` colours, let `F(n)` count valid paintings. A final run of one contributes `(k - 1)F(n-1)` and a run of two contributes `(k - 1)F(n-2)` for `n ≥ 3`.
 
 Start with `F(1) = k` and `F(2) = k²`. With two colours the next counts are 6 and 10.
+
+The previous two counts are sufficient. Advancing them together makes the storage independent of the fence length.
+
+```python
+k = 2
+previous, current = k, k * k
+for length in range(3, 5):
+    previous, current = current, (k - 1) * (previous + current)
+print(previous, current)  # 6 10
+```

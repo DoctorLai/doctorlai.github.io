@@ -19,3 +19,13 @@ How many multiples of seven must we try when building a sum from threes and seve
 For 13, taking one 7 leaves 6, divisible by 3. For 11, neither zero nor one 7 leaves a multiple of 3.
 
 Three sevens can be replaced by seven threes with no change in total. Testing zero, one and two sevens is enough, provided the remainder is nonnegative.
+
+The replacement argument puts a constant upper bound on the number of trials, even for a very large total. Only the nonnegative remainders are eligible.
+
+```python
+def possible(n):
+    return any(7 * k <= n and (n - 7 * k) % 3 == 0 for k in range(3))
+
+
+print(possible(13), possible(11))  # True False
+```

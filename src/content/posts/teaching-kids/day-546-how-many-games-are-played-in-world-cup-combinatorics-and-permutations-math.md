@@ -20,3 +20,12 @@ How many matches are needed in a tournament with eight groups of four teams?
 Within a group every pair plays once, so four teams give six matches. Eight groups give 48. A knockout stage beginning with 16 teams needs 15 eliminations to leave one winner.
 
 Include a separate third-place match to get 64 games in this format. Which part of the calculation changes if more teams enter the groups?
+
+The group stage depends on the number of pairs within each group. The knockout count depends only on how many teams must leave before a champion remains, even if some teams get a bye.
+
+```python
+from math import comb
+group_games = 8 * comb(4, 2)
+knockout_games = 16 - 1
+print(group_games + knockout_games + 1)  # 64
+```

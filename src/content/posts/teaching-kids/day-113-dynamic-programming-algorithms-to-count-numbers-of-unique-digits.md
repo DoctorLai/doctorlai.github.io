@@ -19,3 +19,9 @@ How many numbers below 100 have no repeated decimal digit?
 The ten one-digit numbers include zero. A two-digit number has nine choices for its first digit and nine for its second, because zero is available again but the first digit is not. That gives 91 numbers.
 
 For three digits the next factor is eight. Why does allowing more than ten positions eventually stop increasing the count?
+
+For length three we get `9 × 9 × 8 = 648` possibilities. Adding the 91 shorter numbers gives 739 below 1,000, which is small enough to check directly.
+
+```python
+print(sum(len(set(str(n))) == len(str(n)) for n in range(1000)))  # 739
+```

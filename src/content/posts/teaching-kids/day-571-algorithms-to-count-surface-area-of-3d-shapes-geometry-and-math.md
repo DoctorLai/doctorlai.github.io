@@ -20,3 +20,5 @@ A stack of cubes hides faces both vertically and horizontally.
 A tower of height 2 has ten exposed faces. Put a single cube beside it and two more faces become hidden, giving `10 + 6 - 2 = 14`.
 
 For neighbouring towers, the number of touching pairs is the smaller height. Count each shared boundary only once and subtract two faces per pair.
+
+An isolated column of height `h` contributes four vertical strips and two end faces, giving `4h + 2` for positive h. A column of height zero has no faces at all. It needs to be skipped before using the formula.

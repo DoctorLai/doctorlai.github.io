@@ -19,3 +19,16 @@ Sorted order tells us which end of a pair to move.
 Look for 9 in `[1, 2, 4, 7, 11]`. The outer pair makes 12. Even the smallest value is too large a partner for 11, so discard 11. Now 1 and 7 make 8, so discard 1.
 
 The remaining ends give 2 and 7. Convert the positions to one-based indices if the exercise requires them.
+
+We can stop when the pointers meet because one entry cannot be its own partner. Only the returned positions need the extra one.
+
+```python
+a = [1, 2, 4, 7, 11]
+i, j = 0, len(a) - 1
+while i < j and a[i] + a[j] != 9:
+    if a[i] + a[j] < 9:
+        i += 1
+    else:
+        j -= 1
+print((i + 1, j + 1) if i < j else None)  # (2, 4)
+```

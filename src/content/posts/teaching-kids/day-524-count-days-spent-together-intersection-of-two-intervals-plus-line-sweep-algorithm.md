@@ -20,3 +20,12 @@ How do we count shared days when both endpoints are included?
 One person visits from 10 to 14 May and another from 13 to 17 May. The later arrival is the 13th and the earlier departure is the 14th, so the overlap lasts two days.
 
 Convert dates to day numbers, then take `max(0, end - start + 1)`. A single shared date should count as one.
+
+Python's date subtraction measures the gap between the two endpoints. We add one because we are counting calendar days, including the first one.
+
+```python
+from datetime import date
+start = max(date(2026, 5, 10), date(2026, 5, 13))
+end = min(date(2026, 5, 14), date(2026, 5, 17))
+print(max(0, (end - start).days + 1))  # 2
+```

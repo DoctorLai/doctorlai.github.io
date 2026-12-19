@@ -20,3 +20,10 @@ Removing zeroes from the wrong end changes the meaning of a number string.
 For `1020300`, Python's `rstrip('0')` produces `10203` while preserving the internal zeroes. A general `replace` would drop those too.
 
 Compare `strip`, `lstrip` and `rstrip` on `001200`. If an application permits an all-zero input, decide whether the empty result should instead be written as `0`.
+
+Printing the three versions together helps reveal which end each method touches. The internal 2 stops the scan from the right.
+
+```python
+s = "001200"
+print(s.strip("0"), s.lstrip("0"), s.rstrip("0"))  # 12 1200 0012
+```

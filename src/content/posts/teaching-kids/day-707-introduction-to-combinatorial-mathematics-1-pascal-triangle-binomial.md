@@ -22,3 +22,10 @@ Why does adding two neighbouring entries in Pascal's triangle count combinations
 Choose two children from a group of five. If one particular child is included, four choices remain for the partner. Otherwise choose two from the other four, giving six choices. The total is ten.
 
 In symbols this is `C(5, 2) = C(4, 1) + C(4, 2)`. The same ten appears as the coefficient of the squared term in the expansion of `(1 + x)⁵`.
+
+Try the complementary choice of three children instead of two. Leaving two people out determines the same group as choosing the other three, which explains the symmetry of a row of Pascal's triangle.
+
+```python
+from math import comb
+print([comb(5, k) for k in range(6)])  # [1, 5, 10, 10, 5, 1]
+```

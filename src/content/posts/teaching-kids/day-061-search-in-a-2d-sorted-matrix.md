@@ -19,3 +19,5 @@ When can a matrix be searched as if it were a single sorted list?
 Take two rows `[1, 4, 6]` and `[8, 9, 11]`. The order continues across the row break, so virtual index 4 is at `divmod(4, 3) = (1, 1)` and holds 9.
 
 Use that conversion for each midpoint. What goes wrong if the second row starts at 5 instead?
+
+A row starting at 5 would come immediately after a 6, so the flattened order would drop at that boundary. Each row being sorted separately is a weaker promise than binary search needs.

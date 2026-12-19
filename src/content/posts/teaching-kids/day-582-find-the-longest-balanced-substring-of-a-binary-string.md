@@ -20,3 +20,5 @@ A balanced binary substring here must have all its zeroes before all its ones.
 For `00011`, the two runs have lengths three and two. Use two characters from each side of the boundary to obtain `0011`, length four.
 
 Each zero-to-one boundary is a candidate. Twice the shorter neighbouring run gives the best length at that boundary, even if the entire string has equal counts in a different order.
+
+A long run of ones before a run of zeroes does not help. The order is part of the condition. Compare `111000` with `000111`: the counts match in both, but only the second forms a balanced block of length six.

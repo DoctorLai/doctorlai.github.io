@@ -20,3 +20,13 @@ One array is enough for 0/1 knapsack if we visit capacities backwards.
 Give a bag capacity 4 and just one item weighing 2 and worth 3. Updating capacity 2 before capacity 4 would let the value 3 feed the same item a second time, producing an impossible 6.
 
 Visit 4 first instead. Every smaller entry used in the update still belongs to the previous round.
+
+In this trace the loop visits capacities 4, 3 and 2. Even the largest capacity can use the single item only once.
+
+```python
+best = [0] * 5
+weight, value = 2, 3
+for capacity in range(4, weight - 1, -1):
+    best[capacity] = max(best[capacity], best[capacity - weight] + value)
+print(best)  # [0, 0, 3, 3, 3]
+```

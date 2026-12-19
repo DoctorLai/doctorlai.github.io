@@ -19,3 +19,5 @@ Breadth-first search can test leaf depths without storing a depth on each node.
 Process the queue one whole level at a time. If a level contains a leaf and a node with children, a deeper leaf must exist, so the answer is already no.
 
 Try a level containing two leaves and nothing else. The queue empties after that level, which is exactly the successful case.
+
+One useful flag is “have I seen a leaf in this batch?” Finish the batch before deciding, since leaves and parents can appear in either order. If the flag is set and the next queue is nonempty, the test fails.

@@ -20,3 +20,5 @@ Can we count reversed pairs by giving both spellings the same key?
 For two letters, put the smaller first. Both `za` and `az` now use the key `az`. Since the input words are distinct, a group of size two must consist of opposite spellings.
 
 A fixed table indexed by the two letters is enough for a fixed alphabet. What changes if repeated words are allowed?
+
+With repeated input words, the pair `ab, ab` would use the same sorted key but would not be a reversal. To handle that variation, keep separate counts for each spelling and take the smaller of the two counts.

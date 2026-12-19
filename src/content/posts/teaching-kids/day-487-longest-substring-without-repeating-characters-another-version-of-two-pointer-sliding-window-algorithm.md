@@ -20,3 +20,15 @@ A last-seen table lets the left edge of a window jump over a duplicate.
 In `abba`, the second b moves the left edge to index 2. The final a was seen at index 0, outside the current window. Its old position must not move the boundary backwards.
 
 Use `left = max(left, last[ch] + 1)` for a previously seen character. The best length is two.
+
+With a default last position of -1, the first visit to a character proposes a left boundary of zero. The `max` protects the distance already covered by the window.
+
+```python
+last = {}
+left = best = 0
+for i, c in enumerate("abba"):
+    left = max(left, last.get(c, -1) + 1)
+    last[c] = i
+    best = max(best, i - left + 1)
+print(best)  # 2
+```

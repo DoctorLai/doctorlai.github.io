@@ -19,3 +19,5 @@ The busiest level of a tree need not have the greatest sum.
 A root worth 8 beats a level containing 6, 5 and -4 because those three nodes total only 7. Finish a whole queue batch before comparing its sum with the best so far.
 
 Initialise from a real level so all-negative trees work. Update only for a strictly larger sum to keep the earliest level on a tie.
+
+Give the root value -4 and its children -1 and -2. Level two wins with -3. A best sum initialised to zero would incorrectly suggest that neither actual level was worth choosing.

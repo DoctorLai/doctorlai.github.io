@@ -20,3 +20,15 @@ Only two letters can change a vowel count when a window moves by one place.
 For `abciiidef` with width three, the opening `abc` contains one vowel. Remove the outgoing letter's contribution and add the next letter's contribution at every step. The window `iii` reaches three.
 
 At that point the search can stop. No window can have more vowels than positions.
+
+The comparison with the vowel set produces a boolean, so the outgoing and incoming contributions are each either zero or one. Include the initial window in the best count before sliding.
+
+```python
+s, k = "abciiidef", 3
+vowels = set("aeiou")
+count = best = sum(c in vowels for c in s[:k])
+for i in range(k, len(s)):
+    count += (s[i] in vowels) - (s[i - k] in vowels)
+    best = max(best, count)
+print(best)  # 3
+```

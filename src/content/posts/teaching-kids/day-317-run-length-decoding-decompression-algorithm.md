@@ -20,3 +20,17 @@ A run length can contain more than one digit.
 In the notation `12a3b`, the first two characters describe a single count of twelve. Accumulate the count with `count = 10 * count + digit` until the letter arrives. Emit that many copies and reset the count.
 
 Check the decoded length before inspecting the letters. This example should produce fifteen characters, not six.
+
+Here the digits are collected before each letter is expanded. Clearing the count after a letter prevents the previous run length leaking into the next one.
+
+```python
+count = 0
+pieces = []
+for c in "12a3b":
+    if c.isdigit():
+        count = count * 10 + int(c)
+    else:
+        pieces.append(c * count)
+        count = 0
+print(len("".join(pieces)))  # 15
+```

@@ -19,3 +19,11 @@ The number of elements above a threshold can equal the threshold itself.
 For `[0, 4, 3, 0, 4]`, exactly three values are at least 3. Raising the threshold can never increase the count, so once the count falls below the threshold there is no larger solution.
 
 Try `[1, 1]`: the count jumps past equality. A search still needs to check its final candidate.
+
+Try each possible count first, before optimising the search. This small reference version shows the point where the two columns agree.
+
+```python
+a = [0, 4, 3, 0, 4]
+counts = [sum(x >= k for x in a) for k in range(len(a) + 1)]
+print(counts)  # [5, 3, 3, 3, 2, 0]
+```

@@ -20,3 +20,5 @@ Why must an undirected graph contain an even number of odd-degree vertices?
 Count all the edge ends. Each ordinary edge adds one at each endpoint, so the sum of all degrees is twice the edge count. Removing the even terms leaves an even sum of odd numbers.
 
 An odd number of odd terms could never produce that sum. Check a star with three leaves: the centre is odd too.
+
+A single extra edge toggles the parity at both its endpoints. It can increase the number of odd vertices by two, decrease it by two or leave it unchanged. Starting from zero makes an odd total impossible.

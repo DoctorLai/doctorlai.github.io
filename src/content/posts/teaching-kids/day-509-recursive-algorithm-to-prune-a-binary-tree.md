@@ -20,3 +20,5 @@ A zero-valued node may have to stay if it leads to a one.
 Start with root 0 and children 0 and 1. The left child can be removed, but the right child keeps the root alive. Looking only at the root's value would erase the entire tree.
 
 Prune both children first. Remove the current node only if its value is zero and both resulting branches are empty.
+
+A useful second test is to run the pruning operation twice. Every remaining subtree already contains a one, so the second pass should leave the tree exactly as it was after the first.

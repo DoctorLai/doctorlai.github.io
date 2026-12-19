@@ -19,3 +19,5 @@ A queue of node pairs keeps two tree traversals in step.
 Begin with the two roots. When a pair agrees, enqueue their left children as one pair and their right children as another. Two missing children need no more work; one missing child is a mismatch.
 
 Never discard empty positions independently from the two queues. That could align nodes that belong on opposite sides.
+
+A useful early exit occurs when one root is missing and the other is present. For two missing roots, the queue has no more pairs to inspect and the result should be true.

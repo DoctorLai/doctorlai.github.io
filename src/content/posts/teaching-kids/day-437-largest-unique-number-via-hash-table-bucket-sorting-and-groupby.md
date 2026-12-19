@@ -20,3 +20,11 @@ What is the largest number that appears exactly once?
 In `[8, 8, 7, 5, 5, 2]`, the maximum value 8 fails the uniqueness test. Seven passes and beats the other singleton, 2.
 
 A counter stores frequencies by value. With a small range use buckets; with a sorted array inspect the lengths of consecutive groups. All three approaches must handle an input with no singletons.
+
+There is no need to sort the singletons if we need just the largest one. A generator feeds qualifying values directly to `max`.
+
+```python
+from collections import Counter
+counts = Counter([8, 8, 7, 5, 5, 2])
+print(max((x for x, count in counts.items() if count == 1), default=-1))  # 7
+```

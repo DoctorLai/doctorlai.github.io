@@ -20,3 +20,18 @@ A lower and upper bound on a maximum can be handled by two simpler counts.
 Count slices whose maximum is at most the upper limit, then subtract those entirely below the lower limit. For `[2, 1, 4]` with limits 2 and 3, the first count is three and the second is one.
 
 On each pass a valid run of length `k` contributes `k` new slices ending at its newest element.
+
+We can run the same counter with two different limits. Passing `low - 1` to the second call ensures that a maximum exactly equal to `low` is retained.
+
+```python
+def at_most(values, limit):
+    run = total = 0
+    for x in values:
+        run = run + 1 if x <= limit else 0
+        total += run
+    return total
+
+
+a = [2, 1, 4]
+print(at_most(a, 3) - at_most(a, 1))  # 2
+```

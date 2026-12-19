@@ -19,3 +19,14 @@ The three largest numbers need not give the largest product.
 In `[-10, -9, 1, 2, 3]`, multiplying the three largest gives 6. Using the two most negative values with 3 gives 270.
 
 After sorting, compare those two candidates. If all numbers are negative, which candidate makes the product closest to zero?
+
+For an all-negative list we want the product closest to zero. Including zero in the input gives another useful test, since it can beat every negative product.
+
+```python
+def best(nums):
+    a = sorted(nums)
+    return max(a[0] * a[1] * a[-1], a[-3] * a[-2] * a[-1])
+
+
+print(best([-9, -5, -3, -2]), best([-9, -5, -3, 0]))  # -30 0
+```

@@ -19,3 +19,11 @@ Does everyone having a neighbour imply that everyone is connected?
 In a group of four, pair 0 with 1 and 2 with 3. Everyone has a friend, yet the graph has two components. To check the weaker condition, collect every endpoint and compare with the full set of people.
 
 An adjacency list or an array of degrees works too. Remember people absent from every edge.
+
+A set of endpoint labels is enough if all the labels are valid. Counting just the number of edges would fail because several edges might involve the very same people.
+
+```python
+edges = [(0, 1), (2, 3)]
+seen = {person for edge in edges for person in edge}
+print(set(range(4)) - seen, set(range(5)) - seen)  # set() {4}
+```

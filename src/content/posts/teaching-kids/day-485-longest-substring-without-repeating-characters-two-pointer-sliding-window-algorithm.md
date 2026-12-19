@@ -20,3 +20,18 @@ What has to leave a window when a repeated letter arrives?
 Read `abcba`. The first three letters are distinct. On the second b, remove a and then the earlier b before admitting the new one. The surviving `cb` can grow to `cba`.
 
 A set records the current characters. Each end of the window moves only forwards, even though one new letter may trigger several removals.
+
+The start may need to move more than once for a single new letter. Removing just one character on every duplicate would leave a repeated b in the middle of the example.
+
+```python
+s = "abcba"
+seen = set()
+left = best = 0
+for right, c in enumerate(s):
+    while c in seen:
+        seen.remove(s[left])
+        left += 1
+    seen.add(c)
+    best = max(best, right - left + 1)
+print(best)  # 3
+```

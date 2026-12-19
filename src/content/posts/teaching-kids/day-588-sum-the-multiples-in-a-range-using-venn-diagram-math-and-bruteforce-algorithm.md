@@ -20,3 +20,11 @@ Adding the multiples of 3, 5 and 7 separately can count the same number several 
 Up to 15 the multiples of 3 sum to 45, those of 5 to 30 and those of 7 to 21. Fifteen appears in two lists, so subtract it once to obtain 81.
 
 For larger limits subtract all pairwise overlaps and restore the triple overlap. Check the formula against a direct loop.
+
+The direct version visits each candidate once. The `any` test accepts 15 on its first matching divisor and never adds a second copy for 5.
+
+```python
+divisors = (3, 5, 7)
+values = [x for x in range(1, 16) if any(x % d == 0 for d in divisors)]
+print(sum(values))  # 81
+```

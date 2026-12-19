@@ -19,3 +19,16 @@ How many multiplications does it take to raise a number to the thirteenth power?
 Square repeatedly to obtain `x²`, `x⁴` and `x⁸`. Since 13 is `8 + 4 + 1`, the answer is `x⁸ × x⁴ × x`.
 
 A recursive version computes the half power once, squares it and includes one extra factor for an odd exponent. The exponent zero returns 1.
+
+Reusing the squared base saves work even in a short loop. For nonnegative exponents, the current low bit tells us whether to include the current power.
+
+```python
+base, exponent = 2, 13
+result = 1
+while exponent:
+    if exponent % 2:
+        result *= base
+    base *= base
+    exponent //= 2
+print(result)  # 8192
+```

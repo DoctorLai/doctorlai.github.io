@@ -19,3 +19,10 @@ Reversing the order of words should leave every word readable.
 Split `red   blue green` into words, reverse the list and join with single spaces. The result is `green blue red`, not a sentence written backwards character by character.
 
 Compare Python's `split()` with `split(' ')` on a string with leading spaces. Which one produces empty words?
+
+With no argument, `split` treats runs of whitespace as separators and trims them at the ends. Splitting on a literal space also reports the empty pieces.
+
+```python
+s = "  red   blue "
+print(s.split(), s.split(" "))  # ['red', 'blue'] ['', '', 'red', '', '', 'blue', '']
+```

@@ -20,3 +20,14 @@ The best buying price must come before the selling price.
 In `[7, 1, 5, 3, 6, 4]`, remember the lowest price seen so far. At 6 the earlier 1 offers a gain of 5. The initial 7 cannot be used as a selling price for that purchase.
 
 Compare testing every pair with keeping just a minimum and a best gain. A falling sequence should allow no trade.
+
+Calculate the possible gain before updating the minimum, so every candidate sale uses a price from an earlier day. Starting at zero lets us decline a losing trade.
+
+```python
+prices = [7, 1, 5, 3, 6, 4]
+low, gain = prices[0], 0
+for price in prices[1:]:
+    gain = max(gain, price - low)
+    low = min(low, price)
+print(gain)  # 5
+```

@@ -20,3 +20,22 @@ A word that matches the beginning of a string can still lead to a dead end.
 For `cars` with dictionary `car`, `ca` and `rs`, taking `car` leaves an unusable s. Taking `ca` leaves `rs`, which succeeds.
 
 Try each matching prefix and cache the answer by the starting index of the remaining suffix. Reaching the end means the entire string was covered.
+
+A cached search can keep just an integer position as its changing argument. The original word and dictionary stay the same from call to call.
+
+```python
+from functools import cache
+
+
+text, words = "cars", ("car", "ca", "rs")
+
+
+@cache
+def split(i):
+    if i == len(text):
+        return True
+    return any(split(i + len(w)) for w in words if text.startswith(w, i))
+
+
+print(split(0))  # True
+```

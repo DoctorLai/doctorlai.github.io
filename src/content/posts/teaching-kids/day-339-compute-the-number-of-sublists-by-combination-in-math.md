@@ -20,3 +20,5 @@ How many nonempty contiguous slices can a list of length four have?
 A slice is determined by two distinct boundaries chosen from the five spaces around and between the items. Choosing two gives ten slices. Counting by length gives the same `4 + 3 + 2 + 1`.
 
 For nine digits the count is 45. Repeated values do not change the number of positions available.
+
+Counting by starting position gives the same result. The first item can start nine slices, the second eight and the last just one. The sum is `9 × 10 / 2`, exactly the boundary count.

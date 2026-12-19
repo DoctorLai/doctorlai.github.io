@@ -19,3 +19,11 @@ A derangement puts every item somewhere other than its starting place.
 For three labelled envelopes, the first letter can go into either wrong envelope. Each choice forces one valid completion, giving two derangements.
 
 For `n` letters, consider whether the displaced letter returns the favour or joins a longer cycle. These cases give `(n - 1) × (D(n - 2) + D(n - 1))`, starting with `D(0) = 1` and `D(1) = 0`.
+
+There are nine ways to misplace all four letters. For just four positions we can afford to test every permutation as an independent check on the recurrence.
+
+```python
+from itertools import permutations
+orders = permutations(range(4))
+print(sum(all(i != x for i, x in enumerate(p)) for p in orders))  # 9
+```

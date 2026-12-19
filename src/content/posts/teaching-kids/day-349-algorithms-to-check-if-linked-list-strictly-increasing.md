@@ -20,3 +20,5 @@ One neighbouring pair can disprove strict ordering in a linked list.
 Move along `1 → 3 → 3 → 8`. The equal threes fail the test even though the values never decrease. Stop as soon as the current value is at least the next one.
 
 A one-node list has no offending pair. There is no need to copy all the values or sort them again.
+
+If we want to explain a failed check, return the position of the first bad pair as well. For `1 → 3 → 3 → 8`, the failure starts at position 1 when counting from zero.

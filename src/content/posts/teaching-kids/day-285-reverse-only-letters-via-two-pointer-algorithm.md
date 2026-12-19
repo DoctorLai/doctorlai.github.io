@@ -19,3 +19,11 @@ How can we reverse letters without moving the punctuation?
 In `a-bC!`, skip the final exclamation mark, then exchange a and C. Skip the hyphen as the pointers approach one another. The result is `C-ba!`.
 
 Only swap when both ends point to letters. Try an input containing no letters at all and check that neither pointer walks outside the string.
+
+A second way to check the result is to extract the letters, reverse that sequence and fill only the letter positions. Punctuation never leaves its original slot.
+
+```python
+s = "a-bC!"
+letters = iter(c for c in reversed(s) if c.isalpha())
+print("".join(next(letters) if c.isalpha() else c for c in s))  # C-ba!
+```

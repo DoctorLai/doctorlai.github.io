@@ -19,3 +19,10 @@ Transposition swaps two coordinates, even when the matrix is not square.
 The rows `[1, 2, 3]` and `[4, 5, 6]` become three rows: `[1, 4]`, `[2, 5]`, `[3, 6]`. The value 3 moves from row 0, column 2 to row 2, column 0.
 
 Allocate the new dimensions in reversed order. Applying the operation twice should restore every entry.
+
+Unpacking the rows into `zip` takes one item from each row at a time. The inner conversion gives ordinary lists instead of tuples.
+
+```python
+matrix = [[1, 2, 3], [4, 5, 6]]
+print([list(column) for column in zip(*matrix)])  # [[1, 4], [2, 5], [3, 6]]
+```

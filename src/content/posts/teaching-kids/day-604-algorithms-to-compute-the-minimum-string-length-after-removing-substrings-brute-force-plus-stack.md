@@ -20,3 +20,15 @@ Removing one adjacent pattern can create another across the gap.
 For `ACDB`, removing `CD` exposes `AB`, which can also disappear. A scan that simply skips the original matches would leave two letters unnecessarily.
 
 Keep the surviving prefix on a stack. When the arriving letter completes an allowed pair with the top, pop that top instead of pushing the new letter.
+
+The final stack is the part of the string that survived every deletion. We never need to move backwards through the input to examine a newly formed pair.
+
+```python
+stack = []
+for c in "ACDB":
+    if stack and stack[-1] + c in ("AB", "CD"):
+        stack.pop()
+    else:
+        stack.append(c)
+print(len(stack))  # 0
+```

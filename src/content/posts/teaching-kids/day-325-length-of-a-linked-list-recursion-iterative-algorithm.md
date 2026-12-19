@@ -20,3 +20,5 @@ A linked list does not provide a final index from which to read its length.
 Move a pointer along `A → B → C`, adding one at each nonempty node. The count reaches three just before the pointer becomes empty.
 
 The recursive rule is one plus the length of the remaining list, with zero for an empty list. Which version keeps a separate call frame for every node?
+
+A useful check is to start the count from the second node. In a nonempty acyclic list the new length should be exactly one smaller, even when the original head was also the tail.

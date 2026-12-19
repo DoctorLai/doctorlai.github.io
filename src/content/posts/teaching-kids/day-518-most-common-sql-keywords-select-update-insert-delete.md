@@ -20,3 +20,5 @@ Reading a row, creating one and changing one are different database operations.
 Imagine a practice table of library loans. `INSERT` records a new loan, `SELECT` lists the open loans and `UPDATE` records the return date. `DELETE` would remove the record itself.
 
 Compare recording a return with deleting the loan. Which approach would still let us count all the books borrowed last month?
+
+Before changing a set of practice records, run a `SELECT` with the same condition. If the results include loans for other books, the condition needs narrowing. This makes it possible to check the intended rows before editing them.

@@ -20,3 +20,5 @@ A dot in a search pattern gives a trie several possible next steps.
 Insert `cat`, `cot` and `cut`. For `c.t`, follow the c edge, try each child for the dot, then look for t. An ordinary character gives at most one branch to explore.
 
 At the end of the pattern check the word-ending marker. A matching prefix such as `c.` is not automatically a complete word.
+
+A dot stands for exactly one character. The pattern `c..` can match `cat`, but `c...` cannot match that same three-letter word. Check the pattern length when testing the wildcard branch.

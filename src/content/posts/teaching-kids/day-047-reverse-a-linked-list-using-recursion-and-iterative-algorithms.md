@@ -19,3 +19,5 @@ The easiest link to lose when reversing a list is the one we still need to follo
 On `A → B → C`, save B before pointing A backwards. Advance the previous and current pointers, then repeat until C becomes the new head.
 
 The recursive version reverses the suffix first. On return, point the old successor back to the current node and clear the current node's old link to avoid a cycle.
+
+After reversing `A → B → C`, follow the links all the way from C. Reaching A is only part of the test: the link after A must be empty, or a traversal may never stop.

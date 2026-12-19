@@ -20,3 +20,16 @@ Rotating a list is a change of starting position, not a sort.
 To rotate `[1, 2, 3, 4, 5]` right by two, split just before 4 and put the suffix first. Seven steps produce the same result because five steps make a full turn.
 
 For an in-place version reverse everything, reverse the first two items, then reverse the rest. Trace all three reversals.
+
+A slice is a convenient reference for the in-place version. Reduce the shift first, taking care not to divide by zero for an empty list.
+
+```python
+def rotate(a, k):
+    if not a:
+        return []
+    k %= len(a)
+    return a[-k:] + a[:-k]
+
+
+print(rotate([1, 2, 3, 4, 5], 7))  # [4, 5, 1, 2, 3]
+```

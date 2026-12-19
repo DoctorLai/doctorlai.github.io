@@ -19,3 +19,21 @@ What belongs inside an object, and what should a caller be allowed to change?
 Give a parking space counter a capacity of two. The first two calls to `park()` can reduce the remaining capacity, but a third must return failure without making the count negative.
 
 Construct a second counter and park a car there. If both counters change, check whether the state belongs to the class or to each instance.
+
+Each call to the constructor creates a fresh counter. Notice how the second car park still has a space after the first one fills up.
+
+```python
+class CarPark:
+    def __init__(self, spaces):
+        self.free = spaces
+
+    def park(self):
+        if not self.free:
+            return False
+        self.free -= 1
+        return True
+
+
+a, b = CarPark(1), CarPark(1)
+print(a.park(), a.park(), b.free)  # True False 1
+```

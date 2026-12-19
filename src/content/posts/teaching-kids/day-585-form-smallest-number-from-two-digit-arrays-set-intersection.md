@@ -20,3 +20,5 @@ A shared digit beats every possible two-digit answer.
 If one list contains 2, 4 and 7 and another contains 4 and 8, their smallest common digit is 4. With no intersection, take the minimum from each list and put the smaller digit first.
 
 For `[5, 7]` and `[2, 9]`, that makes 25 rather than 52. The exercise uses digits from 1 to 9.
+
+A shared digit need not be the smallest digit of either input. For `[1, 7]` and `[2, 7]`, the number 7 still wins over 12. Checking the intersection first prevents that mistake.

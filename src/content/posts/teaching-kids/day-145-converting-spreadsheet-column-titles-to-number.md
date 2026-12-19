@@ -19,3 +19,16 @@ Spreadsheet column labels count from one, not zero.
 Read `AZ` from left to right. A contributes 1. Shift that result by multiplying by 26 and add Z's value of 26. The column number is 52.
 
 The next label is `BA`, worth 53. Treating A as zero would make it impossible to distinguish a leading A from no letter at all.
+
+Reading a title left to right is similar to reading decimal digits. The only changes are the base and the value assigned to each letter.
+
+```python
+def column(title):
+    value = 0
+    for c in title:
+        value = 26 * value + ord(c) - ord("A") + 1
+    return value
+
+
+print(column("Z"), column("AA"), column("AZ"), column("BA"))  # 26 27 52 53
+```

@@ -20,3 +20,12 @@ The longest run can tell a different story from the total number of bits.
 In `1100011` there are four ones and only three zeroes, but the longest run of ones has length two. The three consecutive zeroes win.
 
 Track the current run and a separate maximum for each bit. Try `111` to check that the final run is recorded and the absent bit gets length zero.
+
+Splitting on the opposite digit gives a simple independent measurement of each longest run. A tie should return false because the question asks for a strictly longer segment.
+
+```python
+bits = "1100011"
+ones = max(map(len, bits.split("0")))
+zeros = max(map(len, bits.split("1")))
+print(ones, zeros, ones > zeros)  # 2 3 False
+```

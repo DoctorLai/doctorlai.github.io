@@ -21,3 +21,5 @@ A table of node identifiers and parent identifiers contains enough information t
 A missing parent makes a root. Otherwise an identifier that appears in the parent column has a child and is an inner node. The remaining identifiers are leaves.
 
 Check the root condition first. An existence test for children also avoids the surprising behaviour of `NOT IN` when a subquery contains a null.
+
+Try a table containing just one node. Its parent is null and no other row refers to it, so both “has no parent” and “has no children” are true. Checking for a root first gives the intended label.

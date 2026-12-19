@@ -19,3 +19,5 @@ The sum of the first few even numbers has a simple rectangular picture.
 Pair `2 + 4 + 6 + 8` with twice the sum `1 + 2 + 3 + 4`. Both give 20, the area of a rectangle with sides 4 and 5.
 
 Assume the first `n` even numbers total `n(n+1)`. Add `2(n+1)` and factor the result to obtain the next rectangle.
+
+Factoring out `n + 1` gives `(n + 1)(n + 2)`. For the next rectangle after 4 by 5, the area grows from 20 to 30, exactly ten extra squares.
