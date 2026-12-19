@@ -42,7 +42,7 @@ Google Cloud Certified
 Job Experience
 --------------
 **Senior Software Engineer** at ***Microsoft (Cambridge, UK)*** 
-2021/07 to Present: [Intelligent Network System](https://www.microsoft.com/en-us/research/group/azure-for-operators-afo-research/), [Microsoft Research Cambridge](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/)
+2021/07 to 2026/12: [Intelligent Networked Systems](https://www.microsoft.com/en-us/research/group/ins/), [Microsoft Research Cambridge](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/)
 
 * **Full Stack**: Linux (BASH), C, C++, eBPF, 4G/5G, O-RAN, Azure (AKS/K8S, Azure Functions, Service Bus, CI/Pipeline ...), Python, Go, C#, NodeJS, Rust, Android, WASM etc.
 * **Open Source**:

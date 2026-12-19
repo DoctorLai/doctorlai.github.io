@@ -4,14 +4,16 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- Google Analytics on every page, loaded from [/ga.js](https://doctorlai.github.io/ga.js) so that my other sites can use the same tag. The [privacy policy](https://doctorlai.github.io/privacy) explains what it collects and how to opt out.
+- The homepage, [CV](https://doctorlai.github.io/hello), [Experience](https://doctorlai.github.io/experiences) and [notes](https://doctorlai.github.io/notes) now show December 2026 as the end of my Microsoft Research Cambridge role. I also corrected the team name to Intelligent Networked Systems.
+- Updated the [Cut Picture demo](https://doctorlai.github.io/cut-picture/) and [source code](https://github.com/doctorlai/cut-picture) links on the homepage, on [Projects](https://doctorlai.github.io/projects) and in [the Picture Cutter post](https://doctorlai.github.io/posts/2026/code-is-becoming-cheaper).
 
 ## 2026-12-18
 
 ### Added
 
+- Google Analytics on every page, loaded from [/ga.js](https://doctorlai.github.io/ga.js) so that my other sites can use the same tag. The [privacy policy](https://doctorlai.github.io/privacy) explains what it collects and how to opt out.
 - Links from [30 Days of Codeforces](https://doctorlai.github.io/posts/2026/30-days-of-codeforces) and [ChatGPT's Dot vs Meta's Muse](https://doctorlai.github.io/posts/2026/chatgpt-dot-vs-meta-muse) to their English and Chinese versions, and from [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft) to my Chinese account of how I joined Microsoft Research Cambridge.
 
 ## 2026-12-17
