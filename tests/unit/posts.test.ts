@@ -37,6 +37,12 @@ describe('sortNewestFirst / groupByYear', () => {
     expect(posts.map((post) => post.id)).toEqual(['c', 'a', 'b', 'd']);
   });
 
+  it('keeps lessons in descending day order when two videos share a date', () => {
+    const first = entry('lesson-2', '2020-11-23', { lesson: { day: 2 } });
+    const second = entry('lesson-3', '2020-11-23', { lesson: { day: 3 } });
+    expect(sortNewestFirst([first, second])).toEqual([second, first]);
+  });
+
   it('groups consecutive entries by year', () => {
     expect(groupByYear(posts).map((group) => [group.year, group.entries.map((post) => post.id)])).toEqual([
       [2026, ['c']],

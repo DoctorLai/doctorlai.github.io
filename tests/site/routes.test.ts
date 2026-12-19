@@ -12,6 +12,7 @@ describe('routes', () => {
     '/education',
     '/publication',
     '/projects',
+    '/teaching-kids',
     '/certifications',
     '/cpd',
     '/posts/',

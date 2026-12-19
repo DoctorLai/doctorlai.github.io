@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-316-the-fisher-yates-random-shuffle-algorithm-in-python
+title: "The Fisher–Yates Random Shuffle Algorithm in Python"
+description: "Choosing a random swap partner from the whole array at every step can bias a shuffle."
+date: 2021-10-27
+tags: [Teaching Kids Programming, Arrays]
+lesson:
+  day: 316
+  titleZh: "Fisher-Yates 随机洗牌算法 (Python)"
+  seconds: 1369
+  youtube: "L0x1jePVfaA"
+  bilibili: https://www.bilibili.com/video/BV1c44y1i7F9/
+  xigua: https://www.ixigua.com/7023881688295932430
+  helloacm: https://helloacm.com/teaching-kids-programming-the-fisher-yates-random-shuffle-algorithm-in-python/
+  leetcode: https://leetcode.com/problems/shuffle-an-array/
+---
+
+Choosing a random swap partner from the whole array at every step can bias a shuffle.
+
+For three cards, Fisher–Yates chooses one of three for the last position and one of the remaining two for the middle. The first position is then forced. Six equally likely choice sequences give six orders.
+
+Compare with three unrestricted swaps. Their 27 equally likely choices cannot split evenly among six permutations.
+
+The upper limit of each random choice must include the current position. Otherwise a card could never stay in its starting slot on the very first step, ruling out a perfectly valid outcome.

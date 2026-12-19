@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-182-lowest-sum-of-pair-larger-than-target-via-two-pointer
+title: "Lowest Sum of Pair Larger than Target via Two Pointer"
+description: "A sum just above the target needs the opposite comparison from a sum just below it."
+date: 2021-05-20
+tags: [Teaching Kids Programming, Two pointers]
+lesson:
+  day: 182
+  titleZh: "双指针算法求大于目标的最小两数和"
+  seconds: 582
+  youtube: "C9j513UjUXg"
+  bilibili: https://www.bilibili.com/video/BV1yK4y197kL/
+  helloacm: https://helloacm.com/teaching-kids-programming-lowest-sum-of-pair-larger-than-target-via-two-pointer/
+  practice: https://leetcode.com/problems/two-sum-less-than-k/
+---
+
+A sum just above the target needs the opposite comparison from a sum just below it.
+
+Look for the least sum greater than 10 in `[1, 4, 6, 8]`. The outer sum 9 is too small. Moving the left pointer forward gives 12, a candidate. Moving the right pointer back gives 10, which fails the strict test.
+
+Keep 12. Equality would have changed the answer.
+
+Try a limit greater than every possible pair sum. If no pair qualifies, the loop should leave a distinct “not found” result rather than returning the largest pair it happened to inspect.

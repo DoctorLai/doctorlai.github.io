@@ -1,0 +1,29 @@
+---
+slug: teaching-kids-day-95-confusing-number-validation-algorithm
+title: "Confusing Number Validation Algorithm"
+description: "Turning a number upside down changes both its digits and their order."
+date: 2021-02-22
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 95
+  titleZh: "令人困惑的数字判断算法"
+  seconds: 758
+  youtube: "u6GTvgS0SzQ"
+  bilibili: https://www.bilibili.com/video/BV1zp4y1n7GM/
+  helloacm: https://helloacm.com/teaching-kids-programming-confusing-number-validation-algorithm/
+  practice: https://leetcode.com/problems/confusing-number/
+---
+
+Turning a number upside down changes both its digits and their order.
+
+On a display where 6 and 9 exchange places, 10 becomes 01, which represents 1. The number 69 becomes 69 again, so it is not confusing.
+
+Take digits from the right, map each rotated digit and append it to a new number. Reject an unmappable digit before comparing the result with the original.
+
+In a rotation, reversing the order and changing the digit shapes are separate operations. Doing just the second would incorrectly turn 69 into 96.
+
+```python
+turn = {"0": "0", "1": "1", "6": "9", "8": "8", "9": "6"}
+s = "69"
+print("".join(turn[d] for d in reversed(s)))  # 69
+```

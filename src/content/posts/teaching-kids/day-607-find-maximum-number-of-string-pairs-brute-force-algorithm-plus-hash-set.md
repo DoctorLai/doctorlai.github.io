@@ -1,0 +1,33 @@
+---
+slug: teaching-kids-day-607-find-maximum-number-of-string-pairs-brute-force-algorithm-plus-hash-set
+title: "Find Maximum Number of String Pairs (Brute Force Algorithm + Hash Set)"
+description: "A reversed word tells us exactly which earlier partner to seek."
+date: 2023-06-26
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 607
+  titleZh: "查找最大字符串对数(暴力穷举算法+哈希集)"
+  seconds: 791
+  youtube: "193TKVKgaJo"
+  bilibili: https://www.bilibili.com/video/BV1aM4y177NS/
+  xigua: https://www.ixigua.com/7251170381409878531
+  helloacm: https://helloacm.com/teaching-kids-programming-find-maximum-number-of-string-pairs-brute-force-algorithm-hash-set/
+  leetcode: https://leetcode.com/problems/find-maximum-number-of-string-pairs/
+---
+
+A reversed word tells us exactly which earlier partner to seek.
+
+Read the distinct two-letter words `ab`, `cd`, `ba` and `ef`. On seeing `ba`, its reverse `ab` is already in the set. That completes one pair.
+
+Check before inserting the new word. Otherwise a word such as `aa` could accidentally be counted as its own partner.
+
+The order of the two letters matters while searching. Store the spelling we have seen and look up its reverse, rather than sorting the letters and losing the direction of the match.
+
+```python
+seen = set()
+pairs = 0
+for word in ["ab", "cd", "ba", "ef"]:
+    pairs += word[::-1] in seen
+    seen.add(word)
+print(pairs)  # 1
+```

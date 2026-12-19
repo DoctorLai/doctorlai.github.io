@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-315-image-flood-fill-via-depth-first-search-dfs-and-breadth-first-search-bfs-algorithm
+title: "Image Flood Fill via Depth First Search (DFS) and Breadth First Search (BFS) Algorithm"
+description: "A paint bucket changes a connected patch, not every matching pixel in the picture."
+date: 2021-10-25
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 315
+  titleZh: "图像填充算法 Flood Fill (深度优先和广度优先)"
+  seconds: 1453
+  youtube: "3V6epWHnxs4"
+  bilibili: https://www.bilibili.com/video/BV1Tb4y1a7Sy/
+  xigua: https://www.ixigua.com/7023143711848694302
+  helloacm: https://helloacm.com/teaching-kids-programming-image-flood-fill-via-dfs-and-bfs-algorithm/
+  practice: https://leetcode.com/problems/flood-fill/
+---
+
+A paint bucket changes a connected patch, not every matching pixel in the picture.
+
+Start on a blue cell, remember its original colour and visit matching neighbours above, below, left and right. A separate blue patch beyond a white stripe stays blue.
+
+A queue spreads the colour in layers; a stack follows one branch first. Return immediately if the requested colour already matches and colour is your only visit marker.
+
+Paint the same starting pixel again with its new colour. The second run should leave the picture unchanged. That is a handy test of the stopping condition as well as the result.

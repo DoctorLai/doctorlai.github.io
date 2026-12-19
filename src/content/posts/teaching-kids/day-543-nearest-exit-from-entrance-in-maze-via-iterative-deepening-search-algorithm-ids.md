@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-543-nearest-exit-from-entrance-in-maze-via-iterative-deepening-search-algorithm-ids
+title: "Nearest Exit from Entrance in Maze via Iterative Deepening Search Algorithm (IDS)"
+description: "How can we find the nearest exit while exploring only a limited depth at a time?"
+date: 2022-12-03
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 543
+  titleZh: "迭代加深搜索算法(IDS)找迷宫最近的出口"
+  seconds: 957
+  youtube: "JmtZdwv-Oe8"
+  bilibili: https://www.bilibili.com/video/BV1a14y1K77j/
+  xigua: https://www.ixigua.com/7174788238082015802
+  helloacm: https://helloacm.com/teaching-kids-programming-nearest-exit-from-entrance-in-maze-via-iterative-deepening-search-algorithm-ids/
+  leetcode: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+---
+
+How can we find the nearest exit while exploring only a limited depth at a time?
+
+Try all paths of at most one move, then two, then three. If the first successful limit is three, the shallower failures prove that no closer exit exists.
+
+Avoid revisiting a cell on the same path. A maze with no exit also needs a stopping condition, such as exhausting all possible simple path lengths.
+
+Each new depth limit starts a fresh search. A square reached at the old limit has never had its neighbours explored from that route, so carrying a global visited set into the next round could hide the exit.

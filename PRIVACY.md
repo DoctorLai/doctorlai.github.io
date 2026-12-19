@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Last updated: 18 December 2026_
+_Last updated: 19 December 2026_
 
 This policy explains what happens to your data when you visit [doctorlai.github.io](https://doctorlai.github.io), the personal website of Zhihua Lai.
 
@@ -9,7 +9,7 @@ This policy explains what happens to your data when you visit [doctorlai.github.
 - The site has no accounts, forms or comments.
 - It uses Google Analytics to count visits, which stores cookies in your browser. You can opt out.
 - It is hosted on GitHub Pages, which receives your IP address when it serves a page.
-- The site does not display ads.
+- The site does not run its own ads. Embedded YouTube videos may show ads.
 
 ## Hosting
 
@@ -24,6 +24,10 @@ The site uses [Google Analytics](https://marketingplatform.google.com/about/anal
 ## Advertising
 
 This site no longer loads Google AdSense. If you visited while ads were enabled, you can clear any remaining advertising cookies in your browser settings.
+
+## Teaching videos
+
+The [lesson index](https://doctorlai.github.io/teaching-kids) lists videos without loading any players. Individual lessons embed YouTube in [privacy-enhanced mode](https://support.google.com/youtube/answer/171780). When the player loads, your browser connects to `youtube-nocookie.com`, which receives your IP address and browser information. Playing a video may store data in your browser. [Google's privacy policy](https://policies.google.com/privacy) explains how Google handles this information.
 
 ## Links to other websites
 

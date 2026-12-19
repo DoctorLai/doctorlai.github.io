@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-510-algorithms-to-find-the-lowest-common-ancestor-of-a-binary-search-tree-recursion-plus-iterative
+title: "Algorithms to Find the Lowest Common Ancestor of a Binary Search Tree (Recursion+Iterative)"
+description: "A search tree tells us which way to look for a pair's lowest common ancestor."
+date: 2022-08-14
+tags: [Teaching Kids Programming, Trees]
+lesson:
+  day: 510
+  titleZh: "查找二叉搜索树的最低共同祖先的算法(递归+迭代)"
+  seconds: 993
+  youtube: "K1WDikENRH0"
+  bilibili: https://www.bilibili.com/video/BV1q14y147zT/
+  xigua: https://www.ixigua.com/7132012516707664414
+  helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-lowest-common-ancestor-of-a-binary-search-tree/
+  leetcode: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+---
+
+A search tree tells us which way to look for a pair's lowest common ancestor.
+
+Starting at 8, targets 2 and 6 are both smaller, so descend left. At 4 the targets lie on opposite sides. Their paths split here and no deeper node can contain them both.
+
+If a target equals the current node, stop there too. A loop can follow these comparisons without recursion.
+
+Sorting the two target values first simplifies the comparisons. A root below the smaller target sends us right, and a root above the larger one sends us left. Any root in the closed interval is the answer when both targets exist.

@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-332-introduction-to-kruskals-minimum-spanning-tree-graph-algorithm
+title: "Introduction to Kruskal's Minimum Spanning Tree (Graph Algorithm)"
+description: "Kruskal's algorithm chooses inexpensive edges without letting them close a cycle."
+date: 2021-11-14
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 332
+  titleZh: "Kruskal 最小生成树介绍(图算法)"
+  seconds: 1211
+  youtube: "vQHZ0f0xR7o"
+  bilibili: https://www.bilibili.com/video/BV1iP4y157xi/
+  xigua: https://www.ixigua.com/7030380563320177160
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-kruskals-minimum-spanning-tree-graph-algorithm/
+  practice: https://leetcode.com/problems/min-cost-to-connect-all-points/
+---
+
+Kruskal's algorithm chooses inexpensive edges without letting them close a cycle.
+
+Give triangle ABC edge costs 1, 2 and 3 and connect D to C for 5. After taking the two cheapest triangle edges, A, B and C already belong to one component. Skip the third triangle edge and take the link to D.
+
+A disjoint-set structure tells us whether the next edge really joins two components.
+
+The three chosen edges in the example cost 8 altogether. A tree on four vertices cannot use more than three edges, and the link to D is unavoidable because it is D's only connection.

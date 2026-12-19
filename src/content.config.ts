@@ -104,6 +104,21 @@ const projects = defineCollection({
   }),
 });
 
+const lesson = z.strictObject({
+  day: z.number().int().positive(),
+  titleZh: z.string().min(1),
+  seconds: z.number().int().positive(),
+  youtube: z.string().regex(/^[\w-]{11}$/),
+  bilibili: z.url(),
+  xigua: z.url().optional(),
+  weibo: z.url().optional(),
+  facebook: z.url().optional(),
+  helloacm: z.url(),
+  justyy: z.url().optional(),
+  leetcode: z.url().optional(),
+  practice: z.url().optional(),
+});
+
 /** Blog posts: `src/content/posts/<slug>.md` is published at `/posts/<slug>`. */
 const posts = defineCollection({
   loader: markdownLoader('posts'),
@@ -114,6 +129,7 @@ const posts = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
+    lesson: lesson.optional(),
     /** Drafts are visible in `npm run dev` only. */
     draft: z.boolean().default(false),
   }),

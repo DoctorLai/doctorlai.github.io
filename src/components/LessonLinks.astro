@@ -1,0 +1,54 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import ExternalLink from './ExternalLink.astro';
+
+interface Props {
+  lesson: NonNullable<CollectionEntry<'posts'>['data']['lesson']>;
+}
+
+const { lesson } = Astro.props;
+---
+
+<div class="lesson-links">
+  <div>
+    <strong>Resources</strong>
+    <ExternalLink href={lesson.helloacm}>HelloACM</ExternalLink>
+    {lesson.justyy && <ExternalLink href={lesson.justyy}>JustYY</ExternalLink>}
+    {lesson.leetcode && (
+      <ExternalLink href={lesson.leetcode}>
+        {lesson.leetcode.includes('/articles/') ? 'LeetCode article' : 'LeetCode'}
+      </ExternalLink>
+    )}
+    {lesson.practice && <ExternalLink href={lesson.practice}>LeetCode (related)</ExternalLink>}
+  </div>
+  <div>
+    <strong>Watch</strong>
+    <ExternalLink href={`https://www.youtube.com/watch?v=${lesson.youtube}`}>YouTube</ExternalLink>
+    <ExternalLink href={lesson.bilibili}>Bilibili</ExternalLink>
+    {lesson.xigua && <ExternalLink href={lesson.xigua}>Xigua</ExternalLink>}
+    {lesson.weibo && <ExternalLink href={lesson.weibo}>Weibo</ExternalLink>}
+    {lesson.facebook && <ExternalLink href={lesson.facebook}>Facebook</ExternalLink>}
+  </div>
+</div>
+
+<style>
+  .lesson-links {
+    display: grid;
+    align-content: start;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+  }
+
+  .lesson-links div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.85rem;
+  }
+
+  strong {
+    color: var(--fg-muted);
+    min-width: 5rem;
+    font-size: 0.85rem;
+  }
+</style>

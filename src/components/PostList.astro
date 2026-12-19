@@ -21,6 +21,7 @@ const Heading = headingLevel;
         {post.data.draft && <span class="badge">Draft</span>}
       </Heading>
       <div class="post-meta">
+        {post.data.lesson && <span>Day {post.data.lesson.day}</span>}
         <time datetime={toIsoDate(post.data.date)}>{formatDate(post.data.date)}</time>
         {post.data.tags.length > 0 && (
           <ul class="chips" aria-label="Tags">

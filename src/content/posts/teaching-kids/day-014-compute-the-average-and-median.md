@@ -1,0 +1,29 @@
+---
+slug: teaching-kids-day-14-compute-the-average-and-median
+title: "Compute the Average and Median"
+description: "One unusually large value can pull the mean far away from the median."
+date: 2020-12-04
+tags: [Teaching Kids Programming, Maths]
+lesson:
+  day: 14
+  titleZh: "求平均数和中位数"
+  seconds: 643
+  youtube: "mqKoDE5eUx8"
+  bilibili: https://www.bilibili.com/video/BV1Tz4y1C7ii/
+  helloacm: https://helloacm.com/teaching-kids-programming-compute-the-average-and-median/
+  practice: https://leetcode.com/problems/find-median-from-data-stream/
+---
+
+One unusually large value can pull the mean far away from the median.
+
+For `[2, 3, 4, 5, 86]` the sum is 100 and the mean is 20, yet four observations are below 20. The middle observation is 4.
+
+Replace 86 with 186. How far does each statistic move? With an even number of observations, remember to average the two middle values after sorting.
+
+Replacing 86 with 186 adds 100 to the total, so the mean rises by 20. The same observation still sits in the middle of the sorted list.
+
+```python
+from statistics import mean, median
+values = [2, 3, 4, 5, 186]
+print(mean(values), median(values))  # 40 4
+```

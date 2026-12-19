@@ -5,7 +5,7 @@
 
 export interface DatedEntry {
   id: string;
-  data: { date: Date; draft?: boolean; tags?: string[] };
+  data: { date: Date; draft?: boolean; tags?: string[]; lesson?: { day: number } };
 }
 
 /** Drafts are only rendered by `npm run dev`; production builds leave them out. */
@@ -13,9 +13,14 @@ export function isPublished(entry: DatedEntry, includeDrafts: boolean): boolean 
   return includeDrafts || !entry.data.draft;
 }
 
-/** Newest first; entries sharing a date are ordered by id so the output is deterministic. */
+/** Some teaching days share a date. Keep their order in the post archive and pager. */
 export function sortNewestFirst<T extends DatedEntry>(entries: readonly T[]): T[] {
-  return [...entries].sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
+  return [...entries].sort(
+    (a, b) =>
+      b.data.date.getTime() - a.data.date.getTime() ||
+      (b.data.lesson?.day ?? 0) - (a.data.lesson?.day ?? 0) ||
+      a.id.localeCompare(b.id),
+  );
 }
 
 /** Groups entries (already sorted newest first) by UTC year, keeping their order. */

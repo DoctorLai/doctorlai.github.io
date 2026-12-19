@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-660-remove-duplicates-from-sorted-linked-list-using-hash-set
+title: "Remove Duplicates from Sorted Linked List (Using Hash Set)"
+description: "A set can remove repeated list values even when matching nodes are not neighbours."
+date: 2024-01-21
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 660
+  titleZh: "排序链表中删除重复项(哈希表)"
+  seconds: 476
+  youtube: "Mgktmc6kHI4"
+  bilibili: https://www.bilibili.com/video/BV1M4421A781/
+  xigua: https://www.ixigua.com/7329997925952520754
+  helloacm: https://helloacm.com/teaching-kids-programming-remove-duplicates-from-sorted-linked-list-using-hash-set/
+  leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
+---
+
+A set can remove repeated list values even when matching nodes are not neighbours.
+
+Scan `1 → 2 → 1 → 4`. Remember 1 and 2. At the second 1, point the last retained node directly to 4. Only advance that retained pointer when keeping a new value.
+
+The exercise's sorted input makes the extra set optional. Compare its memory cost with looking at adjacent values alone.
+
+For a list containing a million copies of one number, the set holds just one key. For a million distinct values it holds a million. The neighbour comparison on a sorted input uses the same amount of extra space in both cases.

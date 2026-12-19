@@ -1,0 +1,33 @@
+---
+slug: teaching-kids-day-276-longest-zero-sublist-sum-via-prefix-sum
+title: "Longest Zero Sublist Sum via Prefix Sum"
+description: "A repeated running total marks a stretch whose sum is zero."
+date: 2021-09-03
+tags: [Teaching Kids Programming, Prefix sums]
+lesson:
+  day: 276
+  titleZh: "前缀和算法计算最长零和子列表"
+  seconds: 1710
+  youtube: "RJWPy9ls4Io"
+  bilibili: https://www.bilibili.com/video/BV1Wq4y1T7Fk/
+  helloacm: https://helloacm.com/teaching-kids-programming-longest-zero-sublist-sum-via-prefix-sum/
+  practice: https://leetcode.com/problems/contiguous-array/
+---
+
+A repeated running total marks a stretch whose sum is zero.
+
+For `[1, 1, -1, -1, 1]`, the prefix totals including the starting zero are `0, 1, 2, 1, 0, 1`. The two zeroes are four positions apart.
+
+Store the first position of each total. Replacing it with a later occurrence can only shorten any future interval ending at that same total.
+
+The starting total of zero belongs to the boundary before the first entry. Recording it there lets a winning slice begin at the first item.
+
+```python
+first = {0: 0}
+total = best = 0
+for end, x in enumerate([1, 1, -1, -1, 1], 1):
+    total += x
+    start = first.setdefault(total, end)
+    best = max(best, end - start)
+print(best)  # 4
+```

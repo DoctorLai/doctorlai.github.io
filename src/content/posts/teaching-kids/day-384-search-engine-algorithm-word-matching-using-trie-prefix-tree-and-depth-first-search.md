@@ -1,0 +1,24 @@
+---
+slug: teaching-kids-day-384-search-engine-algorithm-word-matching-using-trie-prefix-tree-and-depth-first-search
+title: "Search Engine Algorithm (Word Matching) using Trie (Prefix Tree) and Depth First Search"
+description: "A dot in a search pattern gives a trie several possible next steps."
+date: 2022-01-14
+tags: [Teaching Kids Programming, Tries]
+lesson:
+  day: 384
+  titleZh: "搜索引擎匹配单词算法+前缀树/字典树(Trie)+深度优先算法(DFS)"
+  seconds: 1853
+  youtube: "YFBekbhXBFU"
+  bilibili: https://www.bilibili.com/video/BV1xq4y1A7X1/
+  xigua: https://www.ixigua.com/7053206707605864967
+  helloacm: https://helloacm.com/teaching-kids-programming-search-engine-algorithm-using-trie-prefix-tree-and-depth-first-search-algorithm/
+  practice: https://leetcode.com/problems/design-add-and-search-words-data-structure/
+---
+
+A dot in a search pattern gives a trie several possible next steps.
+
+Insert `cat`, `cot` and `cut`. For `c.t`, follow the c edge, try each child for the dot, then look for t. An ordinary character gives at most one branch to explore.
+
+At the end of the pattern check the word-ending marker. A matching prefix such as `c.` is not automatically a complete word.
+
+A dot stands for exactly one character. The pattern `c..` can match `cat`, but `c...` cannot match that same three-letter word. Check the pattern length when testing the wildcard branch.

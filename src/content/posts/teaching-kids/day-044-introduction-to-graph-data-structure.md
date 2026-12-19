@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-44-introduction-to-graph-data-structure
+title: "Introduction to Graph Data Structure"
+description: "How many entries should one edge create in a graph?"
+date: 2021-01-02
+tags: [Teaching Kids Programming, Graphs]
+lesson:
+  day: 44
+  titleZh: "数据结构之图的简介"
+  seconds: 1134
+  youtube: "HZUdZ-KObyI"
+  bilibili: https://www.bilibili.com/video/BV1z54y1x7FA/
+  helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-graph-data-structure/
+  practice: https://leetcode.com/problems/find-if-path-exists-in-graph/
+---
+
+How many entries should one edge create in a graph?
+
+For a two-way road between A and B, add B to A's neighbour list and A to B's. A one-way road needs just the first entry. Add an isolated town C with an empty list so it does not disappear.
+
+Now ask whether B can reach A. The answer changes even though the drawing has the same three vertices.
+
+Counting the entries in the neighbour lists is a quick check on an undirected drawing. Three roads with different endpoints should give six entries, even when several roads meet at the same town.

@@ -1,0 +1,31 @@
+---
+slug: teaching-kids-day-547-finding-3-digit-even-numbers-permutations-brute-force
+title: "Finding 3-Digit Even Numbers (Permutations, Brute Force)"
+description: "What makes a three-digit arrangement an even number?"
+date: 2022-12-18
+tags: [Teaching Kids Programming, Combinatorics]
+lesson:
+  day: 547
+  titleZh: "查找3位偶数的算法(排列和穷举)"
+  seconds: 1053
+  youtube: "fFDGGw1QM2Q"
+  bilibili: https://www.bilibili.com/video/BV1SK411q7PD/
+  xigua: https://www.ixigua.com/7179918021144773172
+  helloacm: https://helloacm.com/teaching-kids-programming-finding-3-digit-even-numbers-permutations-brute-force/
+  leetcode: https://leetcode.com/problems/finding-3-digit-even-numbers/
+---
+
+What makes a three-digit arrangement an even number?
+
+The first digit cannot be zero, and the last digit must be even. With tiles `[0, 1, 2]`, the legal results are 102, 120 and 210. Each uses every tile at most once.
+
+For repeated digits, check the frequency requirements of each even number from 100 through 998. This also gives the output in sorted order.
+
+A small permutation check must reject a leading zero before turning the digits into a number. The set also takes care of repeated tiles.
+
+```python
+from itertools import permutations
+answers = {100*a + 10*b + c for a, b, c in permutations([0, 1, 2])
+           if a and c % 2 == 0}
+print(sorted(answers))  # [102, 120, 210]
+```

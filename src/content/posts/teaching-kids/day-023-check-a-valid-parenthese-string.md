@@ -1,0 +1,30 @@
+---
+slug: teaching-kids-day-23-check-a-valid-parenthese-string
+title: "Check a Valid Parenthese String"
+description: "The last bracket opened must be the first one closed."
+date: 2020-12-12
+tags: [Teaching Kids Programming, Stacks and queues]
+lesson:
+  day: 23
+  titleZh: "有效的括号字符串"
+  seconds: 513
+  youtube: "tj85YAqwsRc"
+  bilibili: https://www.bilibili.com/video/BV1yy4y1S7dB/
+  helloacm: https://helloacm.com/teaching-kids-programming-check-a-valid-parenthese-string/
+  leetcode: https://leetcode.com/problems/valid-parentheses/
+---
+
+The last bracket opened must be the first one closed.
+
+Reading `([)]`, push the two opening symbols. The next symbol is `)`, but the top of the stack is `[`. No later character can repair the mismatch.
+
+Reject a closing symbol when the stack is empty too. Finally test `(()`: it never closed the wrong bracket, so why must the final stack be checked?
+
+For just one kind of bracket we can replace the stack with a depth counter. Test for a negative depth during the scan as well as a zero depth at the end.
+
+```python
+depth = 0
+for ch in "(()":
+    depth += 1 if ch == "(" else -1
+print(depth)  # 1
+```

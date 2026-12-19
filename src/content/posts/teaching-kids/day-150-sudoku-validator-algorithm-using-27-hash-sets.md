@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-150-sudoku-validator-algorithm-using-27-hash-sets
+title: "Sudoku Validator/Algorithm using 27 Hash Sets"
+description: "A Sudoku placement must satisfy three independent uniqueness tests."
+date: 2021-04-18
+tags: [Teaching Kids Programming, Hash tables]
+lesson:
+  day: 150
+  titleZh: "用27个哈希集合来验证数独是否有效"
+  seconds: 899
+  youtube: "gjY7CBqNtAs"
+  bilibili: https://www.bilibili.com/video/BV1Dp4y1t7aj/
+  helloacm: https://helloacm.com/teaching-kids-programming-sudoku-validator/
+  practice: https://leetcode.com/problems/valid-sudoku/
+---
+
+A Sudoku placement must satisfy three independent uniqueness tests.
+
+For a digit at zero-based row 5 and column 7, inspect the sets for row 5, column 7 and box `3 × (5 // 3) + 7 // 3 = 5`. A duplicate in any one of them is enough to reject it.
+
+Nine rows, nine columns and nine boxes give 27 sets. Skip empty cells rather than treating blanks as repeated digits.
+
+Occupied cells in the same box can be several rows apart. With zero-based coordinates, `(3, 6)` and `(5, 8)` both map to box 5. Put the same digit in those positions to test the box check independently of the row and column checks.

@@ -1,0 +1,30 @@
+---
+slug: teaching-kids-day-100-climbing-the-stairs-using-dynamic-programming-algorithm
+title: "Climbing the Stairs using Dynamic Programming Algorithm"
+description: "How many different climbs finish on step four?"
+date: 2021-02-27
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 100
+  titleZh: "动态规划算法来计算爬楼梯的方法数"
+  seconds: 843
+  youtube: "KUWh5Ce3ELw"
+  bilibili: https://www.bilibili.com/video/BV1MX4y1V7kD/
+  helloacm: https://helloacm.com/teaching-kids-programming-climbing-the-stairs-using-dynamic-programming-algorithm/
+  practice: https://leetcode.com/problems/climbing-stairs/
+---
+
+How many different climbs finish on step four?
+
+A final one-step move comes from step three; a final two-step move comes from step two. These cases cannot overlap. The counts are 3 and 2, making 5 climbs.
+
+Give step zero one way to be reached: the empty climb. That makes a single jump from the ground count correctly in the recurrence.
+
+Label each climb by its last move and count the two groups separately. The same addition can be performed with only a pair of running totals.
+
+```python
+previous, current = 1, 1
+for step in range(2, 5):
+    previous, current = current, previous + current
+print(current)  # 5
+```

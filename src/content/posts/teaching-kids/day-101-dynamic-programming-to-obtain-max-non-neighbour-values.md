@@ -1,0 +1,30 @@
+---
+slug: teaching-kids-day-101-dynamic-programming-to-obtain-max-non-neighbour-values
+title: "Dynamic Programming to Obtain Max Non-Neighbour Values"
+description: "Choosing a large number now can block two better neighbours."
+date: 2021-02-28
+tags: [Teaching Kids Programming, Dynamic programming]
+lesson:
+  day: 101
+  titleZh: "动态规划算法求解 打家劫舍 问题"
+  seconds: 2093
+  youtube: "iIt1EYMGbYQ"
+  bilibili: https://www.bilibili.com/video/BV1iZ4y1A79V/
+  helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-obtain-max-non-neighbour-values/
+  practice: https://leetcode.com/problems/house-robber/
+---
+
+Choosing a large number now can block two better neighbours.
+
+In `[6, 10, 6]` the middle choice earns 10, but the ends together earn 12. At each position compare skipping it with adding its value to the best result two positions back.
+
+The best prefix totals are 6, 10 and 12. Only the last two totals are needed for the next decision.
+
+The first variable holds the best total before the previous house. Both right-hand expressions are evaluated before either variable changes.
+
+```python
+two_back = one_back = 0
+for amount in [6, 10, 6]:
+    two_back, one_back = one_back, max(one_back, two_back + amount)
+print(one_back)  # 12
+```

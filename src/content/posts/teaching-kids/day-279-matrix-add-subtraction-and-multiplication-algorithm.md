@@ -1,0 +1,23 @@
+---
+slug: teaching-kids-day-279-matrix-add-subtraction-and-multiplication-algorithm
+title: "Matrix Add - Subtraction and Multiplication Algorithm"
+description: "Matrix addition and multiplication use different compatibility tests."
+date: 2021-09-06
+tags: [Teaching Kids Programming, Matrices]
+lesson:
+  day: 279
+  titleZh: "矩阵的加减相乘算法"
+  seconds: 1644
+  youtube: "lBXNRLVyU7Q"
+  bilibili: https://www.bilibili.com/video/BV1U64y1Y7q8/
+  helloacm: https://helloacm.com/teaching-kids-programming-matrix-add-subtraction-and-multiplication-algorithm/
+  practice: https://leetcode.com/problems/sparse-matrix-multiplication/
+---
+
+Matrix addition and multiplication use different compatibility tests.
+
+Two matrices of the same shape can be added entry by entry. To multiply, the length of each row on the left must equal the length of each column on the right.
+
+Multiply row `[2, 3]` by column `[4, 5]` to get 23. Predict the output shape for a two-by-three matrix times a three-by-four matrix.
+
+Each of the two rows on the left meets each of the four columns on the right. That gives eight answers arranged in a two-by-four matrix, with three multiplications in each dot product.
