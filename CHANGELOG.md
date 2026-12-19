@@ -4,6 +4,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- The [CPD timeline](https://doctorlai.github.io/cpd) now lists my 19 December 2026 renewal of [PL-300 — Power BI Data Analyst Associate](https://doctorlai.github.io/certifications#pl-300).
+
+## 2026-12-19
+
 ### Changed
 
 - The homepage, [CV](https://doctorlai.github.io/hello), [Experience](https://doctorlai.github.io/experiences) and [notes](https://doctorlai.github.io/notes) now show December 2026 as the end of my Microsoft Research Cambridge role. I also corrected the team name to Intelligent Networked Systems.
