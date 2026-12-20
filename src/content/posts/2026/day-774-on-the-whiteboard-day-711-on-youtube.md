@@ -2,6 +2,7 @@
 title: 'Teaching Kids Programming: Day 774 on the Whiteboard, Day 711 on YouTube'
 description: The boys and I have reached Day 774. My video editing is 63 lessons behind, and the last one I uploaded was about the halting problem.
 date: 2026-12-19
+updated: 2026-12-20
 tags: [Teaching Kids Programming, LeetCode, Maths]
 ---
 
@@ -17,6 +18,10 @@ Here's a question from that board. If you add the primes in order, starting at 2
 
 I wrote up [the two circled cases on the whiteboard](/posts/2026/optimising-prime-testing#teaching-kids-programming-day-774) for anyone who'd like to try the problem before the video is ready.
 
-The dates in my new [Teaching Kids Programming index](/teaching-kids) are the dates of the lessons. We recorded [Day 711](/posts/teaching-kids-day-711-the-halting-problem-paradox) on 22 June 2025, nearly 18 months ago.
+The dates in my new [Teaching Kids Programming index](/teaching-kids) are the dates of the lessons. We recorded Day 711 on 22 June 2025, nearly 18 months ago.
 
-Of all the topics for my uploads to stop on, it had to be the halting problem.
+Of all the topics for my uploads to stop on, it had to be [the halting problem](/posts/teaching-kids-day-711-the-halting-problem-paradox).
+
+_[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7540204098222989312/) · Related reading: [30 Days of Codeforces: Will I Ever Run Out of Problems?](https://helloacm.com/30-days-of-codeforces-will-i-ever-run-out-of-problems/)_
+
+_This post was also published on [helloacm.com](https://helloacm.com/teaching-kids-programming-day-774-on-the-whiteboard-day-711-on-youtube/) and [教小朋友编程：白板上已经是第774课，YouTube却还停留在第711课](https://justyy.com/archives/73227)._

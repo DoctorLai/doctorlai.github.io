@@ -66,9 +66,7 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
     </div>
     <div>
       <h1 id="intro">{profile.fullName}</h1>
-      <p class="lead">
-        {profile.role} at <ExternalLink href={profile.employer.url}>{profile.employer.name}</ExternalLink>
-      </p>
+      <p class="lead">{profile.role}</p>
       <ul class="chips" aria-label="Focus areas">
         {profile.headline.map((area) => (
           <li class="chip">{area}</li>
