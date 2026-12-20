@@ -6,13 +6,14 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [Day 774 on the Whiteboard, Day 711 on YouTube](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube), on why my uploads are 63 lessons behind, with [our whiteboard](https://doctorlai.github.io/images/teaching-kids-programming-day-774).
-- [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids), a searchable index of 711 videos with English and Chinese titles. Each lesson has its own post with a YouTube player, worked examples, practice links and other places to watch. Many lessons include short Python examples.
+- A [post sitemap](https://doctorlai.github.io/sitemap.xml) with each published post's canonical URL and last modification date.
 
 ## 2026-12-19
 
 ### Added
 
+- [Day 774 on the Whiteboard, Day 711 on YouTube](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube), on why my uploads are 63 lessons behind, with [our whiteboard](https://doctorlai.github.io/images/teaching-kids-programming-day-774).
+- [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids), a searchable index of 711 videos with English and Chinese titles. Each lesson has its own post with a YouTube player, worked examples, practice links and other places to watch. Many lessons include short Python examples.
 - The [CPD timeline](https://doctorlai.github.io/cpd) now lists my 19 December 2026 renewal of [PL-300 — Power BI Data Analyst Associate](https://doctorlai.github.io/certifications#pl-300).
 
 ### Changed
