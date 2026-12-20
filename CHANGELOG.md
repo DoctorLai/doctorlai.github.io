@@ -4,10 +4,9 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Changed
+### Added
 
-- Added three more tags and an extra explanation to each of the 711 [Teaching Kids Programming lessons](https://doctorlai.github.io/teaching-kids). You can now search the lessons by tag, such as `Memoization` or `Binary search trees`.
-- The [post archive](https://doctorlai.github.io/posts/) shows the most popular tags and links to [all tags](https://doctorlai.github.io/posts/tags/).
+- [VBScript Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) and its [Windows command-line walkthrough](https://doctorlai.github.io/VBScript_Obfuscator/) on the homepage and Projects page.
 
 ## 2026-12-20
 
@@ -17,6 +16,8 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- Added three more tags and an extra explanation to each of the 711 [Teaching Kids Programming lessons](https://doctorlai.github.io/teaching-kids). You can now search the lessons by tag, such as `Memoization` or `Binary search trees`.
+- The [post archive](https://doctorlai.github.io/posts/) shows the most popular tags and links to [all tags](https://doctorlai.github.io/posts/tags/).
 - Added publication and related reading links to [Day 774 on the Whiteboard, Day 711 on YouTube](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube), including a link to [the halting problem lesson](https://doctorlai.github.io/posts/teaching-kids-day-711-the-halting-problem-paradox).
 - The homepage now shows just my job title below my name. The homepage, CV and notes link to the [archived Microsoft Research profile](https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/).
 
