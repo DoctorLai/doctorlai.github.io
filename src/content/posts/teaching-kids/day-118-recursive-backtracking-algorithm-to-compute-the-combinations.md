@@ -3,7 +3,8 @@ slug: teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-comb
 title: "Recursive Backtracking Algorithm to Compute the Combinations"
 description: "How do we generate combinations without generating their rearrangements too?"
 date: 2021-03-17
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Combinations, Recursion, Pruning]
 lesson:
   day: 118
   titleZh: "递归组合算法"
@@ -26,3 +27,5 @@ Choosing nothing is a valid combination when the requested size is zero. That gi
 from itertools import combinations
 print(list(combinations([1, 2, 3], 0)))  # [()]
 ```
+
+Suppose we still need three numbers from 1 through 5. Starting with 4 cannot work because only 5 remains. Stopping the first loop at 3 removes that whole unsuccessful branch.

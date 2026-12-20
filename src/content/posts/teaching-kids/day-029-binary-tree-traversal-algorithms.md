@@ -3,7 +3,8 @@ slug: teaching-kids-day-29-binary-tree-traversal-algorithms
 title: "Binary Tree Traversal Algorithms"
 description: "When should we visit a parent relative to its two children?"
 date: 2020-12-18
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Preorder traversal, Inorder traversal, Postorder traversal]
 lesson:
   day: 29
   titleZh: "二叉树的遍例算法"
@@ -21,3 +22,5 @@ Draw A above B on the left and C on the right. Preorder visits `A B C`, inorder 
 Keep the two recursive calls in the same order and move only the line that records the parent. Add a child below B to see how the rule applies at every depth.
 
 If B has a right child D, the inorder sequence is `B D A C`. In postorder D comes before B, because we finish both of B's child positions before recording B itself.
+
+Inorder traversal has an extra use on a binary search tree. The left branch supplies all smaller keys, the parent comes next and the right branch supplies all larger keys. Reading the visits gives sorted order.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-379-longest-path-tree-diameter-in-binary-tree-via-recurs
 title: "Longest Path (Tree Diameter) in Binary Tree via Recursive Depth First Search Algorithm"
 description: "A tree's longest path might lie entirely inside one of its branches."
 date: 2022-01-08
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Tree diameter, Binary trees, Depth-first search]
 lesson:
   day: 379
   titleZh: "二叉树中的最长路径(树的直径)递归深度优先搜索算法(DFS)"
@@ -22,3 +23,5 @@ Return the height in nodes of each subtree. If a node's left and right heights a
 Return just one plus the larger height to the parent. Returning the sum would let a path fork.
 
 A single-node tree has height one when measured in nodes, but its diameter is zero when measured in edges. A chain with five nodes gives another quick check: the height is five and the diameter four.
+
+Put a child under the root and give that child two chains, each three edges long. The longest route through the root has four edges, while joining the two chain ends below it gives six.

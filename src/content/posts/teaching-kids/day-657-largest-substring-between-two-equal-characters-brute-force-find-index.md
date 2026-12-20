@@ -3,7 +3,8 @@ slug: teaching-kids-day-657-largest-substring-between-two-equal-characters-brute
 title: "Largest Substring Between Two Equal Characters (Brute Force, Find/Index)"
 description: "What is the most useful partner for a character near the start of a string?"
 date: 2024-01-05
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Substrings, Last occurrence, Brute force]
 lesson:
   day: 657
   titleZh: "两个相等字符之间的最大子串(穷举/查找索引)"
@@ -27,3 +28,5 @@ For a small alphabet, we can search once per distinct character instead of once 
 s = "cbzxyc"
 print(max((s.rfind(c) - s.find(c) - 1 for c in set(s)), default=-1))  # 4
 ```
+
+An adjacent pair such as `aa` encloses an empty substring, whose length is zero. A word with no matching pair gives `-1`. Testing both cases catches an initial best length of zero.

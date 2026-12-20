@@ -3,7 +3,8 @@ slug: teaching-kids-day-352-find-gene-mutation-groups-via-depth-first-search-alg
 title: "Find Gene Mutation Groups via Depth First Search Algorithm"
 description: "A chain of one-letter changes can connect two strings that differ in several places."
 date: 2021-12-06
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Word transformations]
 lesson:
   day: 352
   titleZh: "找出不同的基因组数(递归深度优先搜索DFS-图论算法)"
@@ -22,3 +23,5 @@ For the toy words `cat`, `cot` and `cog`, put an edge between words that differ 
 Count a group only when starting from a word that has not already been reached. Direct comparison with the first word alone would miss the chain.
 
 Compare the letters at corresponding positions instead of counting which letters each word contains. `cat` and `act` contain the same letters but differ in two positions, so there is no direct edge between them.
+
+In the word graph, `cat` can reach `cog` in two moves through `cot`. Removing `cot` breaks that connection if those are the only three words. The allowed intermediate words matter as much as the endpoints.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-25-enhanced-valid-parenthese-string-algorithm-using-a-st
 title: "Enhanced Valid Parenthese String Algorithm using a Stack"
 description: "Can a stack tell us which closing bracket we expect next?"
 date: 2020-12-14
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Bracket matching, Stacks, LIFO]
 lesson:
   day: 25
   titleZh: "改进版的有效括号算法(堆栈)"
@@ -36,3 +37,5 @@ def balanced(text):
 
 print(balanced("{[]}"), balanced("{[}]"))  # True False
 ```
+
+A useful error message can come from the same stack. Store the opening position alongside the expected closer. When a mismatch occurs, we can point to the opening bracket that still needs a partner.

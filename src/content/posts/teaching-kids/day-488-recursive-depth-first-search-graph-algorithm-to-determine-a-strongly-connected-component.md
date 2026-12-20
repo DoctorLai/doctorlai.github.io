@@ -3,7 +3,8 @@ slug: teaching-kids-day-488-recursive-depth-first-search-graph-algorithm-to-dete
 title: "Recursive Depth First Search Graph Algorithm to Determine a Strongly Connected Component"
 description: "If one city can reach every other city, can everybody get back?"
 date: 2022-06-18
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Strong connectivity, Depth-first search, Graph reversal]
 lesson:
   day: 488
   titleZh: "确定强连通分量的递归深度优先搜索图算法"
@@ -22,3 +23,5 @@ For the directed edges `A → B → C`, starting at A visits everything but C ca
 If both searches cover all cities, every city can reach A and A can reach every city. Joining those routes proves strong connectivity.
 
 Add a single road from C to A in the example. Both searches now reach every vertex. The return route from C to B goes through A, which shows why a direct road between every pair is unnecessary.
+
+Pick a single town as a meeting place. If every town can get there and it can reach every town, a trip from X to Y can always go through the meeting place. That explains why two searches are enough.

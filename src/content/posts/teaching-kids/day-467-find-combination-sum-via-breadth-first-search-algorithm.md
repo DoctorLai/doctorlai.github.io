@@ -3,7 +3,8 @@ slug: teaching-kids-day-467-find-combination-sum-via-breadth-first-search-algori
 title: "Find Combination Sum via Breadth First Search Algorithm"
 description: "A queue can organise sum combinations by how many digits have been chosen."
 date: 2022-05-12
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Combination Sum, Breadth-first search, Distinct digits]
 lesson:
   day: 467
   titleZh: "求组合数列表的广度优先搜索算法"
@@ -22,3 +23,5 @@ Start with an empty path, target 9 and three slots. Extend each path with a larg
 Discard a branch when the remaining positive digits cannot possibly fit its remaining sum.
 
 Suppose the current prefix ends in 5 and two slots remain. The smallest legal continuation is 6 and 7. If the remaining target is below 13, skip the whole branch before adding any children to the queue.
+
+A target reached too early is a dead end. If the queue holds `[2, 7]` for target 9 and we still need one digit, every legal next digit is positive and would overshoot.

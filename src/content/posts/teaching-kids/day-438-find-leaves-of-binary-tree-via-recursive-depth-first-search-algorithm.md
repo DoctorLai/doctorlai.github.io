@@ -3,7 +3,8 @@ slug: teaching-kids-day-438-find-leaves-of-binary-tree-via-recursive-depth-first
 title: "Find Leaves of Binary Tree via Recursive Depth First Search Algorithm"
 description: "Which leaves appear after the original leaves are removed?"
 date: 2022-04-04
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Leaf removal, Tree height, Depth-first search]
 lesson:
   day: 438
   titleZh: "通过递归深度优先搜索算法找到二叉树的叶子"
@@ -22,3 +23,5 @@ Give each leaf removal round zero. A parent is ready one round after the last of
 Append each node to the bucket for its round during a postorder traversal. This simulates repeated pruning without changing a single pointer.
 
 A chain of four nodes takes four rounds because exactly one new leaf appears per round. A perfect tree with seven nodes takes only three. The height determines the number of rounds, not the number of nodes.
+
+Two leaves at different depths can disappear together. A node waits for its last child to disappear, so its removal round depends on the longest path **below** it, regardless of its distance from the root.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-4-reversing-a-list-using-stack
 title: "Reversing a List using Stack"
 description: "A stack can turn arrival order into its exact opposite."
 date: 2020-11-24
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, List reversal, Stacks, LIFO]
 lesson:
   day: 4
   titleZh: "数据结构之堆栈"
@@ -29,3 +30,5 @@ for i in range(len(letters) // 2):
     letters[i], letters[j] = letters[j], letters[i]
 print("".join(letters))  # REGIT
 ```
+
+A stack also works when the letters arrive one at a time. We cannot print the first letter of the reversed word until the last input letter arrives, so we need somewhere to keep the others.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-501-single-source-shortest-path-algorithm-in-a-directed-
 title: "Single Source Shortest Path Algorithm in a Directed Unweighted Graph using Breadth First Search"
 description: "Shipments from the same port can share a single breadth-first search."
 date: 2022-07-18
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Breadth-first search, Single-source shortest paths, Directed graphs]
 lesson:
   day: 501
   titleZh: "单源最短路径SSSP广度优先搜索BFS算法(有向未加权图成本总和)"
@@ -22,3 +23,5 @@ Suppose A ships to both C and D through B. Starting at A discovers B after one v
 Group requests by starting port, run one search per distinct source and look up the destination distances. Do not reuse A's distances for a shipment that starts at C.
 
 Suppose ten shipments leave A and one leaves B. Only two distance tables are needed, even if all eleven destinations are different. Repeating the same request may add to the bill, but it should not require another search.
+
+A word ladder can be read as an unweighted graph. All words one letter away belong in the first layer. There is no need to compare longer routes to a word once that layer has reached it.

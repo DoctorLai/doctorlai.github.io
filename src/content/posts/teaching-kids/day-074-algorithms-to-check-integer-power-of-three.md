@@ -3,7 +3,8 @@ slug: teaching-kids-day-74-algorithms-to-check-integer-power-of-three
 title: "Algorithms to Check Integer Power of Three"
 description: "Repeated exact division reveals whether a number is a power of three."
 date: 2021-02-01
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Powers of three, Divisibility, Integer division]
 lesson:
   day: 74
   titleZh: "整数是否是3的N次方的算法"
@@ -31,3 +32,5 @@ def power_of_three(n):
 
 print([power_of_three(x) for x in (0, 1, 45, 81)])  # [False, True, False, True]
 ```
+
+Test the neighbours of a power as well as the power itself. Both 242 and 244 fail at the first division, while 243 reaches 1 in five divisions. The number of successful divisions gives the exponent.

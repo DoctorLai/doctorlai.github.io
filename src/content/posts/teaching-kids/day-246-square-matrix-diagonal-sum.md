@@ -3,7 +3,8 @@ slug: teaching-kids-day-246-square-matrix-diagonal-sum
 title: "Square Matrix Diagonal Sum"
 description: "The two diagonals of a square sometimes visit the same cell."
 date: 2021-07-23
-tags: [Teaching Kids Programming, Matrices]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Matrices, Diagonals, Square matrices, Double counting]
 lesson:
   day: 246
   titleZh: "方形矩阵对角线之和"
@@ -27,3 +28,5 @@ grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 cells = {(i, i) for i in range(3)} | {(i, 2 - i) for i in range(3)}
 print(sum(grid[r][c] for r, c in cells))  # 25
 ```
+
+For a four-by-four matrix the two diagonals touch eight distinct cells. For five by five they touch nine. An overlap requires a row index equal to its own mirror, which only happens at an odd-sized centre.

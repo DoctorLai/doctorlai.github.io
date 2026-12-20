@@ -3,7 +3,8 @@ slug: teaching-kids-day-419-is-subsequence-algorithm-via-recursion-greedy
 title: "Is Subsequence Algorithm via Recursion (Greedy)"
 description: "A recursive subsequence test has two different reasons to stop."
 date: 2022-03-04
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Subsequences, Strings, Greedy algorithms]
 lesson:
   day: 419
   titleZh: "子序列的递归算法(贪心)"
@@ -34,3 +35,5 @@ def follows(a, b, i=0, j=0):
 
 print(follows("ac", "abc"), follows("ca", "abc"))  # True False
 ```
+
+If the first letters disagree, only the text can advance. Skipping the first required letter would change the question. For example, `bc` is a subsequence of `abc`, but `xbc` is not.

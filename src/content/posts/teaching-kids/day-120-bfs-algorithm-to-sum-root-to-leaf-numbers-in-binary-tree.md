@@ -3,7 +3,8 @@ slug: teaching-kids-day-120-bfs-algorithm-to-sum-root-to-leaf-numbers-in-binary-
 title: "BFS Algorithm to Sum Root to Leaf Numbers in Binary Tree"
 description: "A path of digits can travel through a queue as one running number."
 date: 2021-03-19
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Root-to-leaf paths]
 lesson:
   day: 120
   titleZh: "广度优先算法求根节点到叶子数字之和"
@@ -28,3 +29,5 @@ for digit in (4, 0, 2):
     prefix = 10 * prefix + digit
 print(prefix)  # 402
 ```
+
+Give a node with prefix 23 two leaf children, 1 and 5. Enqueue 231 and 235 separately. Their contribution is 466 because the common prefix belongs to both completed paths.

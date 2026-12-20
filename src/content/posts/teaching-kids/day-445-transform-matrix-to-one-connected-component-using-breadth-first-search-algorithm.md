@@ -3,7 +3,8 @@ slug: teaching-kids-day-445-transform-matrix-to-one-connected-component-using-br
 title: "Transform Matrix to One Connected Component using Breadth First Search Algorithm"
 description: "A queue can count colour regions without changing their original colours."
 date: 2022-04-12
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Connected components, Breadth-first search, Flood fill]
 lesson:
   day: 445
   titleZh: "使用广度优先搜索算法将矩阵转换为一个连通分量"
@@ -22,3 +23,5 @@ Start at an unvisited cell and enqueue only neighbours with the same colour. Mar
 To recolour every other region directly to the final colour, subtract the largest region count from the total. Test a checkerboard where diagonals do not connect.
 
 A solid rectangle has only one region, so the answer is zero regardless of its size. In a two-by-two checkerboard there are four regions and either colour can be kept, giving two changes.
+
+Put the starting cell into the queue and mark it straight away. In a square patch, two different neighbours can discover the opposite corner. Marking on arrival keeps that corner out of the queue a second time.

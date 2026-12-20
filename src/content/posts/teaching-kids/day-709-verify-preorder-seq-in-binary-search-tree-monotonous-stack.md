@@ -3,7 +3,8 @@ slug: teaching-kids-day-709-verify-preorder-seq-in-binary-search-tree-monotonous
 title: "Verify Preorder Seq in Binary Search Tree (Monotonous Stack)"
 description: "How can a stack expose an impossible preorder traversal without rebuilding the tree?"
 date: 2025-06-08
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Binary search trees, Preorder traversal, Monotonic stack]
 lesson:
   day: 709
   titleZh: "单调栈验证二叉搜索树BST先序遍历"
@@ -39,3 +40,5 @@ def valid(order):
 
 print(valid([5, 2, 1, 3, 6]), valid([5, 2, 1, 3, 6, 4]))  # True False
 ```
+
+Move the 4 just before the 6 to get `5, 2, 1, 3, 4, 6`. Now 4 is still allowed in the left subtree of 5. The values are unchanged, but the moment we enter the right subtree has moved.

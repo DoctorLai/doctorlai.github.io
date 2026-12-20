@@ -3,7 +3,8 @@ slug: teaching-kids-day-36-compute-the-intersection-of-the-intervals
 title: "Compute the Intersection of the Intervals"
 description: "An intersection starts at the later start and ends at the earlier end."
 date: 2020-12-25
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Intervals, Intersection, Sorted lists]
 lesson:
   day: 36
   titleZh: "求线段区间相交的算法"
@@ -27,3 +28,5 @@ a, b = (1, 3), (3, 6)
 start, end = max(a[0], b[0]), min(a[1], b[1])
 print((start, end) if start <= end else None)  # (3, 3)
 ```
+
+A long interval can take part in several answers. Against `[2, 9]`, the intervals `[1, 3]` and `[7, 12]` give `[2, 3]` and `[7, 9]`. Moving both pointers after the first match loses the second.

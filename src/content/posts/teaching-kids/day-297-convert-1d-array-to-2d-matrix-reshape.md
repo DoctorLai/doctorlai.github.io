@@ -3,7 +3,8 @@ slug: teaching-kids-day-297-convert-1d-array-to-2d-matrix-reshape
 title: "Convert 1D Array to 2D Matrix (Reshape)"
 description: "Can a single row of numbers fill a requested rectangle exactly?"
 date: 2021-10-02
-tags: [Teaching Kids Programming, Matrices]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Matrices, Arrays, Reshaping, Index mapping]
 lesson:
   day: 297
   titleZh: "把1维数组转换成2维矩阵"
@@ -28,3 +29,5 @@ rows, cols = 2, 3
 assert len(data) == rows * cols
 print([data[i:i + cols] for i in range(0, len(data), cols)])  # [[0, 1, 2], [3, 4, 5]]
 ```
+
+Reshape `[1, 2, 3, 4, 5, 6]` into two rows of three, then into three rows of two. The position of 4 changes, but reading either matrix one row at a time recovers the same six values.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-616-minimum-operations-to-reduce-an-integer-to-0-breadth
 title: "Minimum Operations to Reduce an Integer to 0 (Breadth First Search Algorithm)"
 description: "An operation-count problem becomes a shortest-path problem when every move has equal cost."
 date: 2023-07-28
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Powers of two, Breadth-first search, Shortest paths]
 lesson:
   day: 616
   titleZh: "将整数减至0的最少操作(广度优先搜索算法)"
@@ -22,3 +23,5 @@ From 7, neighbours include 6, 8, 5 and 3. The queue reaches 8 in one step and ze
 Mark previously seen integers. For a classroom search on small inputs, set a finite range and compare the result with the bit-based method.
 
 Make the search layers visible by writing down the newly reached numbers after each round. If the range is capped at 7 for the example, the useful neighbour 8 vanishes. This explains why an upper bound equal to the start can give the wrong answer.
+
+For 9, one route visits 8 and another visits 1 before reaching zero. A visited set lets the queue keep just the first arrival at zero. Both routes have the same length, so neither improves the distance.

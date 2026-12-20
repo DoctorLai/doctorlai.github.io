@@ -3,7 +3,8 @@ slug: teaching-kids-day-618-math-proof-of-the-number-of-odd-degree-vertices-in-a
 title: "Math Proof of the Number of Odd Degree Vertices in a Graph is Even"
 description: "Why must an undirected graph contain an even number of odd-degree vertices?"
 date: 2023-08-04
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Handshaking lemma, Vertex degree, Parity]
 lesson:
   day: 618
   titleZh: "图中奇数度顶点数为偶数的数学证明"
@@ -22,3 +23,5 @@ Count all the edge ends. Each ordinary edge adds one at each endpoint, so the su
 An odd number of odd terms could never produce that sum. Check a star with three leaves: the centre is odd too.
 
 A single extra edge toggles the parity at both its endpoints. It can increase the number of odd vertices by two, decrease it by two or leave it unchanged. Starting from zero makes an odd total impossible.
+
+To fix four odd degrees with two new edges, each odd vertex must be an endpoint exactly once. There are just three ways to pair four labelled vertices. We can check each pairing against the existing edges.

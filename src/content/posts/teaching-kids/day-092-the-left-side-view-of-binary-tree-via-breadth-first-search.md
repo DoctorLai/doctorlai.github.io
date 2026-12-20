@@ -3,7 +3,8 @@ slug: teaching-kids-day-92-the-left-side-view-of-binary-tree-via-breadth-first-s
 title: "The Left Side View of Binary Tree via Breadth First Search"
 description: "The left view of a tree contains one visible node per level."
 date: 2021-02-19
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Left side view, Breadth-first search]
 lesson:
   day: 92
   titleZh: "广度优先算法计算二叉树左视图"
@@ -21,3 +22,5 @@ Process each level from left to right and record its first node. If the root has
 Walking only down left links would miss that node. For the linked right-view exercise, change which end of each level you record.
 
 The two views need not be disjoint. In a tree that has exactly one node at every depth, each level begins and ends with the same node, so both views contain the entire chain.
+
+The order in which we enqueue children decides which node is first. Enqueue right before left and taking the first node of each batch now gives the view from the right.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-421-delete-the-middle-node-of-a-linked-list-fast-and-slo
 title: "Delete the Middle Node of a Linked List (Fast and Slow Pointer)"
 description: "Which link must change when we delete the middle of a list?"
 date: 2022-03-06
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Fast and slow pointers, Middle node, Node deletion]
 lesson:
   day: 421
   titleZh: "删除链表的中间节点(快指针和慢指针)"
@@ -22,3 +23,5 @@ On `A → B → C → D`, advancing one pointer twice as fast places the slow po
 A one-node list has no predecessor. Deleting its middle returns an empty list.
 
 On three nodes the slow pointer finishes on the second, leaving the first and third linked. Try two nodes next: the rule still deletes the second node, so the original head survives both tests.
+
+Number the nodes from zero. The deletion index is `n // 2`, so lengths four and five both remove index 2. Adding a sixth node shifts the deletion one place to the right.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-334-graph-traversal-algorithms-in-dfs-depth-first-search
 title: "Graph Traversal Algorithms in DFS (Depth First Search) or Breadth First Search BFS (Unlock Rooms with Keys)"
 description: "A key can make a previously locked room reachable."
 date: 2021-11-17
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Breadth-first search]
 lesson:
   day: 334
   titleZh: "图的深度优先和广度优先算法(用钥匙访问所有房间) #图论"
@@ -33,3 +34,5 @@ while stack:
             stack.append(key)
 print(sorted(set(range(len(rooms))) - seen))  # [3]
 ```
+
+A key for room 3 inside room 3 cannot help us enter it for the first time. Counting keys without checking whether their rooms are reachable can therefore give a false yes.

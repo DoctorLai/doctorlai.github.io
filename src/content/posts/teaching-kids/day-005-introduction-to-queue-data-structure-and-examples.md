@@ -3,7 +3,8 @@ slug: teaching-kids-day-5-introduction-to-queue-data-structure-and-examples
 title: "Introduction to Queue Data Structure and Examples"
 description: "A queue keeps the oldest unfinished job at the front."
 date: 2020-11-25
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Queues, FIFO, Deque]
 lesson:
   day: 5
   titleZh: "数据结构之队列"
@@ -29,3 +30,5 @@ finished = jobs.popleft()
 jobs.append("D")
 print(finished, jobs[0])  # A B
 ```
+
+For the recent-calls exercise, the queue holds timestamps. A call at time 100 is still inside the window at 3100. At 3101 we can discard it for good because later calls only move the window forwards.

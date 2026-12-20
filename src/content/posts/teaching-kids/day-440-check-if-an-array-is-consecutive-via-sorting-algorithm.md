@@ -3,7 +3,8 @@ slug: teaching-kids-day-440-check-if-an-array-is-consecutive-via-sorting-algorit
 title: "Check if an Array Is Consecutive via Sorting Algorithm"
 description: "What makes a set of numbers consecutive after rearrangement?"
 date: 2022-04-06
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Consecutive integers, Arrays, Duplicate detection]
 lesson:
   day: 440
   titleZh: "通过排序检查数组是否连续"
@@ -30,3 +31,5 @@ def consecutive(a):
 
 print(consecutive([6, 4, 5, 3]), consecutive([1, 2, 2, 4]))  # True False
 ```
+
+Adding 10 to every entry shifts both endpoints by 10 without changing a single gap. A correct test should agree on `[-2, 0, -1]` and `[8, 10, 9]` even though only one list crosses zero.

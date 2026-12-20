@@ -3,7 +3,8 @@ slug: teaching-kids-day-204-max-product-of-two-numbers
 title: "Max Product of Two Numbers"
 description: "A pair of negative numbers can beat the two biggest positive values."
 date: 2021-06-11
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Maximum product, Sorting, Negative numbers]
 lesson:
   day: 204
   titleZh: "数组中最大两数的乘积"
@@ -21,3 +22,5 @@ In `[-8, -7, 2, 5]`, the positive pair gives 10 while the negative pair gives 56
 Can you track the two largest and two smallest entries in one pass? Remember that two positions may carry the same value.
 
 Test with the entries `[-6, -6, 3]`. The answer 36 needs both copies of -6, so converting to a set before looking for the extremes would remove a valid choice.
+
+The three-number exercise adds a choice. In `[-8, -7, 2, 5]`, pair the two negative values with the largest positive one. The product is `56 × 5 = 280`.

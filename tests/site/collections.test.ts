@@ -120,6 +120,18 @@ describe('listing pagination', () => {
 describe('posts', () => {
   const published = posts.filter((post) => !post.draft);
 
+  it('previews the first page of popular tags and links to the full tag index', () => {
+    const $ = page('/posts/');
+    const index = page('/posts/tags/');
+    const popular = index('main .chips a')
+      .map((_, link) => index(link).attr('href'))
+      .get();
+    const links = $('.page-header [aria-label="Tags"] a')
+      .map((_, link) => $(link).attr('href'))
+      .get();
+    expect(links).toEqual([...popular, '/posts/tags/']);
+  });
+
   it('keeps year bookmarks on the original index when a heading moves to a later page', () => {
     const $ = page('/posts/');
     for (const year of new Set(published.map((post) => new Date(post.date).getUTCFullYear()))) {
@@ -193,7 +205,9 @@ describe('/teaching-kids', () => {
   const $ = page('/teaching-kids');
   const rows = $('.lessons > li');
   const lessons = posts
-    .flatMap(({ lesson, slug, title, draft }) => (lesson && !draft ? [{ ...lesson, slug, title }] : []))
+    .flatMap(({ lesson, slug, title, draft, tags = [] }) =>
+      lesson && !draft ? [{ ...lesson, slug, title, tags }] : [],
+    )
     .sort((a, b) => b.day - a.day);
 
   it('lists each published lesson once, newest day first, without loading any players', () => {
@@ -202,9 +216,18 @@ describe('/teaching-kids', () => {
     expect(new Set(lessons.map(({ youtube }) => youtube)).size).toBe(lessons.length);
   });
 
+  it('offers the main lesson topics without adding every specialist tag to the menu', () => {
+    const topics = new Set(lessons.map(({ tags }) => tags[1]));
+    const options = $('.filters option')
+      .slice(1)
+      .map((_, option) => $(option).text())
+      .get();
+    expect(options).toEqual([...topics].sort());
+  });
+
   it.each(lessons.map((lesson, index) => ({ ...lesson, index })))(
     'links day $day to its bilingual post, embedded video, mirrors and resources',
-    ({ index, day, title, titleZh, slug, seconds, youtube, ...urls }) => {
+    ({ index, day, title, titleZh, slug, seconds, youtube, tags, ...urls }) => {
       const row = rows.eq(index);
       const href = row.find('h2 a').attr('href')!;
       expect(href).toBe(`/posts/${slug}`);
@@ -215,6 +238,21 @@ describe('/teaching-kids', () => {
       expect(minutes * 60 + remainder).toBe(seconds);
 
       const post = page(href);
+      expect(tags[0]).toBe('Teaching Kids Programming');
+      expect(tags.length).toBeLessThanOrEqual(5);
+      expect(new Set(tags.map(tagSlug)).size).toBe(tags.length);
+      expect(
+        row
+          .find('.meta .chip')
+          .map((_, chip) => $(chip).text().trim())
+          .get(),
+      ).toEqual(tags.slice(1));
+      expect(
+        post('article .chips a')
+          .map((_, chip) => post(chip).text().trim())
+          .get(),
+      ).toEqual(tags);
+      expect(urls.practice ?? urls.leetcode).toMatch(/^https:\/\/leetcode\.(?:com|cn)\/problems\//);
       expect(post('article [lang="zh-CN"]').text().trim()).toBe(titleZh);
       expect(post('article iframe').attr('src')).toBe(`https://www.youtube-nocookie.com/embed/${youtube}`);
       expect(post(`article a[href="/teaching-kids#day-${day}"]`)).toHaveLength(1);

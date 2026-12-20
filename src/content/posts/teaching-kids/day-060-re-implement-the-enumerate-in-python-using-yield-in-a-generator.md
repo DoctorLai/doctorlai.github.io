@@ -3,7 +3,8 @@ slug: teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a
 title: "Re-implement the enumerate in Python using yield in a Generator"
 description: "Can a loop number items without first building a list of numbered pairs?"
 date: 2021-01-18
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Generators, enumerate, yield]
 lesson:
   day: 60
   titleZh: "Python中enumerate方法和实现"
@@ -31,3 +32,5 @@ def numbered(items, start=0):
 
 print(list(numbered(iter("ab"), 5)))  # [(5, 'a'), (6, 'b')]
 ```
+
+To report all the positions of a target after sorting, enumerate the sorted values. In `[2, 2, 5]` both pairs `(0, 2)` and `(1, 2)` qualify. A single call to `index` would find only the first.

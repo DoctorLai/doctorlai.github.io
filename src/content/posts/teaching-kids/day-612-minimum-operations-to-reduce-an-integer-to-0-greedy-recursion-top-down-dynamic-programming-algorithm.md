@@ -3,7 +3,8 @@ slug: teaching-kids-day-612-minimum-operations-to-reduce-an-integer-to-0-greedy-
 title: "Minimum Operations to Reduce an Integer to 0 (Greedy Recursion/Top Down Dynamic Programming Algorithm)"
 description: "Adding a power of two can be faster than subtracting all the set bits."
 date: 2023-07-14
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Powers of two, Recursion, Memoization]
 lesson:
   day: 612
   titleZh: "将整数减至0的最少操作(贪心递归/自顶向下动态规划算法)"
@@ -22,3 +23,5 @@ For 15, subtracting 8, 4, 2 and 1 takes four moves. Adding 1 makes 16, which dis
 A recursive search can compare rounding toward the neighbouring powers of two and cache the cost of each smaller difference. A power of two itself costs one move.
 
 A useful lower bound is that a positive number which is not a power of two cannot disappear in one move. For 15 we have both that lower bound and a two-move route, so we know the route is optimal.
+
+For 31, adding 1 reaches 32. For 33, subtracting 1 reaches the same 32. The cached cost of finishing from there is one move in either case.

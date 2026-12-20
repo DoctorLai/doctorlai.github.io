@@ -3,7 +3,8 @@ slug: teaching-kids-day-621-find-the-k-th-lucky-number-recursion-algorithm
 title: "Find The K-th Lucky Number (Recursion Algorithm)"
 description: "The last digit of a lucky number can be recovered directly from its rank."
 date: 2023-08-15
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Lucky numbers, Parity, Integer division]
 lesson:
   day: 621
   titleZh: "找到第 K 个幸运数字(递归算法)"
@@ -32,3 +33,5 @@ def lucky(k):
 
 print(lucky(6), lucky(7))  # 88 777
 ```
+
+The two children of rank 4 have ranks 9 and 10. Both begin with 78. Returning through the odd rank appends 7 and through the even rank appends 8, giving 787 and 788.

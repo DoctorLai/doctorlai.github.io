@@ -3,7 +3,8 @@ slug: teaching-kids-day-116-dynamic-programming-to-compute-the-triangle-minimum-
 title: "Dynamic Programming to Compute the Triangle Minimum Path Sum"
 description: "Choosing the smaller child at every step can lead to an expensive finish."
 date: 2021-03-15
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Triangle paths, Minimum path sum, Tabulation]
 lesson:
   day: 116
   titleZh: "动态规划算法求最小路径和"
@@ -29,3 +30,5 @@ for row in reversed(triangle[:-1]):
     cost = [x + min(cost[i], cost[i + 1]) for i, x in enumerate(row)]
 print(cost[0])  # 7
 ```
+
+The bottom-up rule can also recover a route. Mark which of the two children offered the smaller total at each step. Starting at the top, follow those marks to read the choices in order.

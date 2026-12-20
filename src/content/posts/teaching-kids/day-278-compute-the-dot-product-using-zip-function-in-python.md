@@ -3,7 +3,8 @@ slug: teaching-kids-day-278-compute-the-dot-product-using-zip-function-in-python
 title: "Compute the Dot Product using Zip Function in Python"
 description: "A dot product multiplies corresponding entries before adding the products."
 date: 2021-09-05
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Dot product, Vectors, zip]
 lesson:
   day: 278
   titleZh: "在Python中使用Zip函数计算点积"
@@ -26,3 +27,5 @@ The products can be generated one at a time. In Python 3.10 and later the strict
 a, b = [2, 3, 4], [5, 0, -1]
 print(sum(x * y for x, y in zip(a, b, strict=True)))  # 6
 ```
+
+In a sparse vector, every missing entry stands for zero. If the first vector has nonzero entries at positions 2 and 8 and the second at 3 and 8, only position 8 can affect the dot product.

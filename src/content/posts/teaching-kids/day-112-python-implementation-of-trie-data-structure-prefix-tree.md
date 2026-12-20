@@ -3,7 +3,8 @@ slug: teaching-kids-day-112-python-implementation-of-trie-data-structure-prefix-
 title: "Python Implementation of Trie Data Structure (Prefix Tree)"
 description: "A trie shares the work of spelling words with the same prefix."
 date: 2021-03-11
-tags: [Teaching Kids Programming, Tries]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Tries, Prefix search, Strings, Python]
 lesson:
   day: 112
   titleZh: "数据结构Trie(前缀树/字典树)的Python实现"
@@ -21,3 +22,5 @@ Insert `car`, `cart` and `cat`. The first two edges are shared. One branch ends 
 Mark the end of every complete word. Without that mark, searching for `ca` would confuse reaching a valid prefix with finding a word.
 
 A word-ending mark also helps when deleting a key. Removing `car` should clear its mark but keep the three edges leading to `cart`. Only an unused suffix can safely be discarded.
+
+The prefix and word tests can share a walk. After inserting only `train`, following `t`, `r`, `a` succeeds. The prefix test stops there, but the word test still needs an end mark at that node.

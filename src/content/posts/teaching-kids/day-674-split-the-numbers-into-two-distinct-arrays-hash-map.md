@@ -3,7 +3,8 @@ slug: teaching-kids-day-674-split-the-numbers-into-two-distinct-arrays-hash-map
 title: "Split the Numbers into Two Distinct Arrays (Hash Map)"
 description: "Can we split an even-length array into two equal halves with no duplicate inside either half?"
 date: 2024-03-17
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Arrays, Frequency counting, Partitioning]
 lesson:
   day: 674
   titleZh: "把数字分成两组唯一数字的数组(哈希表)"
@@ -33,3 +34,5 @@ def can_split(nums):
 
 print(can_split([1, 1, 2, 3]), can_split([1, 1, 1, 2]))  # True False
 ```
+
+Sorting gives another construction. Put entries at even indices into one half and entries at odd indices into the other. Two copies of a value are now neighbours, so one goes to each side.

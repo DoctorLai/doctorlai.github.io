@@ -3,7 +3,8 @@ slug: teaching-kids-day-52-pascal-triangle-algorithms-and-applications
 title: "Pascal Triangle Algorithms and Applications"
 description: "Each interior number in Pascal's triangle has two parents."
 date: 2021-01-10
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Pascal's triangle, Binomial coefficients, Recurrence relations]
 lesson:
   day: 52
   titleZh: "杨辉三角形(Pascal)的求解算法和应用"
@@ -27,3 +28,5 @@ To build another row, pad the old one on opposite ends and add the two lists pos
 row = [1, 3, 3, 1]
 print([a + b for a, b in zip([0] + row, row + [0])])  # [1, 4, 6, 4, 1]
 ```
+
+Add the entries of each row. The totals go 1, 2, 4, 8 and 16 because every old entry contributes to two new positions, including the two entries at the ends.

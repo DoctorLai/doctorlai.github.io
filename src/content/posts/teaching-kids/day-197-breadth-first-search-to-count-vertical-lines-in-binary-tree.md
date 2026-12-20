@@ -3,7 +3,8 @@ slug: teaching-kids-day-197-breadth-first-search-to-count-vertical-lines-in-bina
 title: "Breadth First Search to Count Vertical Lines in Binary Tree"
 description: "How many different vertical lines pass through a drawn binary tree?"
 date: 2021-06-04
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Horizontal distance]
 lesson:
   day: 197
   titleZh: "广度优先算法数二叉树竖直线"
@@ -21,3 +22,5 @@ Label the root column zero. Subtract one for a left edge and add one for a right
 Carry the column in each queue entry. A set of columns counts lines, while counting the nodes themselves would count the centre line twice.
 
 A right step followed by a left step also returns to zero. Draw both grandchildren on the same vertical line as the root: the three nodes share a column even though they occupy different branches.
+
+To list the nodes instead of just counting lines, keep a list for each column. Breadth-first order puts shallower nodes first. Enqueuing left before right also settles ties within a row.

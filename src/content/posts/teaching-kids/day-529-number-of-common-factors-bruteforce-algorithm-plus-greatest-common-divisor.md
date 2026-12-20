@@ -3,7 +3,8 @@ slug: teaching-kids-day-529-number-of-common-factors-bruteforce-algorithm-plus-g
 title: "Number of Common Factors (Bruteforce Algorithm + Greatest Common Divisor)"
 description: "Every common factor of two positive integers divides their greatest common divisor."
 date: 2022-10-16
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Divisors, Greatest common divisor, Brute force]
 lesson:
   day: 529
   titleZh: "共同因子数(蛮力搜索算法+最大公约数)"
@@ -29,3 +30,5 @@ from math import gcd
 g = gcd(18, 24)
 print([d for d in range(1, g + 1) if g % d == 0])  # [1, 2, 3, 6]
 ```
+
+If the GCD is prime, there are exactly two common factors, 1 and that prime. For 14 and 21 the GCD is 7, so we can answer without listing all the divisors of either input.

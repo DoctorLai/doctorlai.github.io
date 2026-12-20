@@ -3,7 +3,8 @@ slug: teaching-kids-day-69-adding-two-linked-lists
 title: "Adding Two Linked Lists"
 description: "Reversed digit lists put the next carry exactly where we need it."
 date: 2021-01-27
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Addition, Decimal digits, Carry propagation]
 lesson:
   day: 69
   titleZh: "两个单向链表相加的算法(数字倒序)"
@@ -33,3 +34,5 @@ if carry:
     out.append(carry)
 print(out)  # [2, 1, 1]
 ```
+
+Try adding 1 to 999. Once the shorter chain ends, treat its missing digits as zero. The carry continues through the two remaining nines and creates a fourth digit.

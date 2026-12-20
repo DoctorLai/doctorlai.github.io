@@ -3,7 +3,8 @@ slug: teaching-kids-day-447-tree-detection-via-depth-first-search-algorithm-dete
 title: "Tree Detection via Depth First Search Algorithm (Determine a Binary Tree via Recursion)"
 description: "A depth-first tree check must distinguish a return edge from a cycle."
 date: 2022-04-14
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Tree detection, Depth-first search, Cycle detection]
 lesson:
   day: 447
   titleZh: "递归深度优先搜索的树检测算法(确定二叉树)"
@@ -22,3 +23,5 @@ On the path `A–B–C`, B sees A again through the edge it just followed. Ignor
 Reject a repeated non-parent vertex and require every vertex to be visited. The procedure assumes a simple undirected graph.
 
 Put a tick beside each vertex on first entry and leave it there after the recursive call returns. Removing the tick during backtracking would make a later visit to a completed branch look like a first visit.
+
+If every recursive call returns safely but some vertices are still unmarked, we have checked only one component. Two separate paths have no cycles, yet no path connects a vertex in one to a vertex in the other.

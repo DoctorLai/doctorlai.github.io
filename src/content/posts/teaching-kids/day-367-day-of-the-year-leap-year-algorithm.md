@@ -3,7 +3,8 @@ slug: teaching-kids-day-367-day-of-the-year-leap-year-algorithm
 title: "Day of the Year (Leap Year Algorithm)"
 description: "Why can the same calendar date have different day numbers in different years?"
 date: 2021-12-21
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Calendars, Leap years, Day of year]
 lesson:
   day: 367
   titleZh: "一年中的第几天(闰年算法)"
@@ -27,3 +28,5 @@ A century is a particularly good test because the simpler “divisible by four�
 from datetime import date
 print([date(y, 3, 1).timetuple().tm_yday for y in (1900, 2000, 2024)])  # [60, 61, 61]
 ```
+
+Compare 28 February and 1 March in 1900 and 2000. In both years 28 February is day 59. The next March begins on day 60 in 1900 but day 61 in 2000.

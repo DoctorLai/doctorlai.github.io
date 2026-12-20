@@ -3,7 +3,8 @@ slug: teaching-kids-day-258-arithmetic-sequence-permutation
 title: "Arithmetic Sequence Permutation"
 description: "Can we rearrange a list so every step has the same size?"
 date: 2021-08-12
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Arithmetic progressions, Permutations, Adjacent differences]
 lesson:
   day: 258
   titleZh: "等差数列排列"
@@ -27,3 +28,5 @@ from itertools import pairwise
 a = sorted([4, 2, 4, 6])
 print([b - a for a, b in pairwise(a)])  # [2, 0, 2]
 ```
+
+The smallest and largest entries can rule out an answer early. Four integers running from 2 to 12 would need three equal gaps totalling 10. No integer gap can do that.

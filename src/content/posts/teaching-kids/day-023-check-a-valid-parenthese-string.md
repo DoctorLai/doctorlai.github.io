@@ -3,7 +3,8 @@ slug: teaching-kids-day-23-check-a-valid-parenthese-string
 title: "Check a Valid Parenthese String"
 description: "The last bracket opened must be the first one closed."
 date: 2020-12-12
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Balanced brackets, Strings, Stacks]
 lesson:
   day: 23
   titleZh: "有效的括号字符串"
@@ -28,3 +29,5 @@ for ch in "(()":
     depth += 1 if ch == "(" else -1
 print(depth)  # 1
 ```
+
+Compare `([])` with `([)]`. Both contain the same four symbols and reach the same maximum depth. At the third symbol only the top of the stack tells us which closing bracket is legal.

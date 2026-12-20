@@ -3,7 +3,8 @@ slug: teaching-kids-day-323-single-row-keyboard-via-hash-table
 title: "Single-Row Keyboard via Hash Table"
 description: "How far does a finger travel when every key is on one row?"
 date: 2021-11-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Keyboard layout, Index mapping, Absolute difference]
 lesson:
   day: 323
   titleZh: "用哈希表来估计在单行键盘手指移动总时间"
@@ -29,3 +30,5 @@ pos = {c: i for i, c in enumerate("abcde")}
 stops = [0] + [pos[c] for c in "beed"]
 print(sum(abs(a - b) for a, b in pairwise(stops)))  # 5
 ```
+
+The keyboard need not be alphabetical. If z sits next to a, moving between them costs one step despite the gap between their character codes. Compute distances from the supplied layout.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-24-min-number-of-brackets-needed-to-make-a-valid-parenth
 title: "Min Number of Brackets Needed to Make a Valid Parenthese String"
 description: "An unmatched closing parenthesis tells us exactly when an insertion is unavoidable."
 date: 2020-12-13
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Balanced brackets, Greedy algorithms, Minimum insertions]
 lesson:
   day: 24
   titleZh: "修复括号字符串算法"
@@ -33,3 +34,5 @@ for ch in "())(":
         repairs += 1
 print(repairs + opens)  # 2
 ```
+
+There can be several cheapest repairs. For `(()`, inserting `)` at the end gives `(())`, while inserting it just after the first character gives `()()`. Both cost one insertion.

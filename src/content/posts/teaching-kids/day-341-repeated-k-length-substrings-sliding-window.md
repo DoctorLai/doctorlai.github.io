@@ -3,7 +3,8 @@ slug: teaching-kids-day-341-repeated-k-length-substrings-sliding-window
 title: "Repeated K-Length Substrings (Sliding Window)"
 description: "Overlapping windows can reveal a repeated pattern that disjoint chunks miss."
 date: 2021-11-27
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Repeated substrings, Fixed-size windows, Hash sets]
 lesson:
   day: 341
   titleZh: "数重复出现的K长度的子串(滑动窗口算法)"
@@ -31,3 +32,5 @@ for i in range(len(s) - 2):
     starts[s[i:i + 3]].append(i)
 print(starts["aba"])  # [0, 2]
 ```
+
+Keep two sets if the output should list each repeated piece only once. The first records every piece seen, and the second records pieces seen again. A third occurrence then leaves the second set unchanged.

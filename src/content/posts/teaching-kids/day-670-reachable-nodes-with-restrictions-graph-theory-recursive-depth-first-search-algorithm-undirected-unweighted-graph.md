@@ -3,7 +3,8 @@ slug: teaching-kids-day-670-reachable-nodes-with-restrictions-graph-theory-recur
 title: "Reachable Nodes With Restrictions (Graph Theory, Recursive Depth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "A restricted vertex can hide a whole branch of a tree."
 date: 2024-03-03
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Recursion]
 lesson:
   day: 670
   titleZh: "图论: 有限制的访问节点数(递归深度优先搜索算法/无向/无权图)"
@@ -22,3 +23,5 @@ Suppose 0 connects to 1 and 2, while 1 connects to 3. If 1 is restricted, a recu
 Check the restriction before counting a node. Passing the parent down the recursion avoids immediately walking backwards along an undirected edge.
 
 The same reasoning works for a forest if we only want the component containing the starting vertex. On a graph with cycles, remembering only the parent is no longer enough. A path could return through a different neighbour.
+
+Blocking a leaf removes just that leaf. Blocking its parent can also cut off every other child of that parent. Comparing the two counts shows why simply subtracting the number of restricted vertices fails.

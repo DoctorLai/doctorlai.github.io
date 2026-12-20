@@ -3,7 +3,8 @@ slug: teaching-kids-day-667-paint-fences-no-3-consecutive-same-colours-top-down-
 title: "Paint Fences (No 3 Consecutive Same Colours) - Top Down Dynamic Programming Algorithm (Recursion + Memoization)"
 description: "Counting fence colourings requires knowing whether the last colour was already repeated."
 date: 2024-02-22
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Fence painting, Recursion, Memoization]
 lesson:
   day: 667
   titleZh: "给栅栏涂油漆(不能3个连续相同颜色)自顶向下动态规划算法(递归+记忆化搜索)"
@@ -22,3 +23,5 @@ With two colours and three posts there are eight unrestricted paintings. Only th
 Changing colour offers `k - 1` choices. Keeping the same colour is allowed only after a run of one.
 
 For a single colour the first two posts have one possible painting, but three posts have none. This is a particularly good test of the branch that tries to change colour: it has zero alternatives.
+
+Once the current colour has been used twice in a row, the next post has `k - 1` choices. Whichever new colour we choose, the run length resets to one. The names of the colours need not appear in the cache.

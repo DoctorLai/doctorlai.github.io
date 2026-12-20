@@ -3,7 +3,8 @@ slug: teaching-kids-day-562-algorithms-to-solve-a-min-max-binary-tree-game-queue
 title: "Algorithms to Solve a Min Max Binary Tree Game (Queue, Recursion, In-place)"
 description: "Each round of the min-max game halves the number of entries."
 date: 2023-01-30
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Min-max game, Recursion, In-place algorithms]
 lesson:
   day: 562
   titleZh: "解决最小最大二叉树游戏的算法(队列, 递归, In-place)"
@@ -30,3 +31,5 @@ while len(a) > 1:
     a = [(min if i % 2 == 0 else max)(x, y) for i, (x, y) in enumerate(pairs)]
 print(a[0])  # 3
 ```
+
+Trace `[8, 3, 2, 6, 5, 4, 7, 1]`. The first round leaves `[3, 6, 4, 7]`, the second leaves `[3, 7]` and the last leaves 3. The original minimum, 1, disappeared in the very first round.

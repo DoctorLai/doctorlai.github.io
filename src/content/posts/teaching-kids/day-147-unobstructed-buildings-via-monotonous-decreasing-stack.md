@@ -3,7 +3,8 @@ slug: teaching-kids-day-147-unobstructed-buildings-via-monotonous-decreasing-sta
 title: "Unobstructed Buildings via Monotonous Decreasing Stack"
 description: "A building loses its sea view as soon as a taller or equally tall building appears to its right."
 date: 2021-04-15
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Monotonic stack, Visibility, Arrays]
 lesson:
   day: 147
   titleZh: "单调递减堆栈计算未阻碍建筑物"
@@ -31,3 +32,5 @@ for i, h in enumerate(heights):
     visible.append(i)
 print(visible)  # [0, 3, 4]
 ```
+
+Each building enters the stack once. Even if a single tall building removes ten others, none of those ten can be removed again. Across the whole street there are at most as many pops as pushes.

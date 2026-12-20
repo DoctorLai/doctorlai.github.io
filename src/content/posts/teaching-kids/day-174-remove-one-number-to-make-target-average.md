@@ -3,7 +3,8 @@ slug: teaching-kids-day-174-remove-one-number-to-make-target-average
 title: "Remove One Number to Make Target Average"
 description: "Which single value would have to disappear to leave a chosen average?"
 date: 2021-05-12
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Arithmetic mean, Target sums, Element removal]
 lesson:
   day: 174
   titleZh: "去除1个数字凑成平均"
@@ -28,3 +29,5 @@ target = 6
 needed = sum(nums) - target * (len(nums) - 1)
 print(needed, needed in nums)  # 6 True
 ```
+
+Suppose five scores total 42 and we want the remaining four to average 9. They must total 36, so only a score of 6 can work. Two sixes give two possible positions but the same removed value.

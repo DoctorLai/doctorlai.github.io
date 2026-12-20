@@ -3,7 +3,8 @@ slug: teaching-kids-day-151-combination-sum-up-to-target-unique-numbers-by-dp-al
 title: "Combination Sum Up to Target (Unique Numbers) by DP Algorithms"
 description: "Does 1 + 2 count separately from 2 + 1?"
 date: 2021-04-19
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Combination Sum, Ordered sums, Recurrence relations]
 lesson:
   day: 151
   titleZh: "无限(unbounded)背包问题之动态规划算法"
@@ -28,3 +29,5 @@ for total in range(1, 5):
     ways.append(sum(ways[total - x] for x in (1, 2) if x <= total))
 print(ways)  # [1, 1, 2, 3, 5]
 ```
+
+A zero among the choices would let us insert as many zeroes as we like into any successful sum. Excluding zero explains why the number of ordered answers stays finite.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-148-reverse-a-graph-adjacency-list
 title: "Reverse a Graph (Adjacency List)"
 description: "Reversing a directed graph exchanges the questions “where can I go?” and “who can reach me?”"
 date: 2021-04-16
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Directed graphs, Graph reversal, Adjacency lists]
 lesson:
   day: 148
   titleZh: "反转图(邻接列表)"
@@ -30,3 +31,5 @@ for u, neighbours in graph.items():
         back[v].append(u)
 print(back["A"], back["C"])  # [] ['A', 'B']
 ```
+
+A route from A to D becomes a route from D to A in the reversed graph. Starting a search at D after reversal finds every original starting point that could reach D.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-40-fast-and-slow-pointer-to-obtain-the-middle-of-the-lin
 title: "Fast and Slow Pointer to Obtain the Middle of the Linked List"
 description: "Two walkers moving at different speeds can find the middle in one pass."
 date: 2020-12-29
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Fast and slow pointers, Middle node, Single pass]
 lesson:
   day: 40
   titleZh: "快慢指针求单向链表中间的算法"
@@ -21,3 +22,5 @@ Start both pointers at the head of `1 → 2 → 3 → 4 → 5`. Move one by two 
 Repeat with four nodes. Changing the starting position of the fast pointer selects which of the two middle nodes to return.
 
 For four nodes, starting both pointers on the first node picks the third node. Starting the fast pointer one link ahead picks the second, provided the loop continues only while the fast pointer and its successor exist.
+
+After three rounds the fast pointer has followed six links and the slow one has followed three. This two-to-one distance holds at every round, which is why no length counter is needed.

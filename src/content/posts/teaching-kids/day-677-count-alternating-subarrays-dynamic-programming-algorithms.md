@@ -3,7 +3,8 @@ slug: teaching-kids-day-677-count-alternating-subarrays-dynamic-programming-algo
 title: "Count Alternating Subarrays (Dynamic Programming Algorithms)"
 description: "How many alternating subarrays end at the current position?"
 date: 2024-04-21
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Alternating subarrays, Counting, Recurrence relations]
 lesson:
   day: 677
   titleZh: "数交替子数组(自底向上动态规划算法)"
@@ -31,3 +32,5 @@ for i, bit in enumerate(a):
     total += run
 print(total)  # 7
 ```
+
+A fully alternating run of length four contributes `1 + 2 + 3 + 4 = 10` subarrays. With four identical bits only the four singletons survive. These are the largest and smallest counts for that length.

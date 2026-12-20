@@ -3,7 +3,8 @@ slug: teaching-kids-day-298-introduction-to-hash-function
 title: "Introduction to Hash Function"
 description: "How does a dictionary decide where to look for a key?"
 date: 2021-10-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Hash functions, Collisions, Modular arithmetic]
 lesson:
   day: 298
   titleZh: "哈希函数简介"
@@ -21,3 +22,5 @@ Imagine ten numbered buckets and place integer key 23 in bucket `23 % 10 = 3`. K
 Keep the original key alongside its value and check equality inside the bucket. Try updating 23 without disturbing the value stored for 43.
 
 A bucket is more like a shelf number than a book title. The number gets us to the right shelf, but we still check the label on each book there before choosing one.
+
+Try keys 3, 13, 23 and 33. Ten buckets send all four to one place. With eleven buckets they land at 3, 2, 1 and 0. The spacing of the keys matters as well as the number of buckets.

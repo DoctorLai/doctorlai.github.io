@@ -3,7 +3,8 @@ slug: teaching-kids-day-9-3-different-approaches-to-solve-two-sum-problem
 title: "3 Different Approaches to Solve Two-Sum Problem"
 description: "Two Sum asks for two different positions, even if their values are equal."
 date: 2020-11-29
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Two Sum, Arrays, Two pointers]
 lesson:
   day: 9
   titleZh: "使用三种算法来解决Two-Sum问题"
@@ -34,3 +35,5 @@ def pair(nums, target):
 
 print(pair([3], 6), pair([3, 3], 6))  # None (0, 1)
 ```
+
+Negative numbers work without changing the lookup. With target 1 and current value 6, the partner is `1 - 6 = -5`. That is why we cannot discard every value larger than the target.

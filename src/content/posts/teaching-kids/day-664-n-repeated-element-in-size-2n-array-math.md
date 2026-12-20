@@ -3,7 +3,8 @@ slug: teaching-kids-day-664-n-repeated-element-in-size-2n-array-math
 title: "N-Repeated Element in Size 2N Array (Math)"
 description: "Can the sum of the array reveal the value repeated n times?"
 date: 2024-02-04
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Arrays, Duplicate detection, Set sums]
 lesson:
   day: 664
   titleZh: "大小为2N的数组中的N重复元素(数学)"
@@ -28,3 +29,5 @@ nums = [4, 1, 4, 3, 4, 2]
 n = len(nums) // 2
 print((sum(nums) - sum(set(nums))) // (n - 1))  # 4
 ```
+
+If the repeated number is zero, subtracting the two sums gives zero too. That is a valid answer. The promise of exactly one repeated value tells us how to interpret the difference.

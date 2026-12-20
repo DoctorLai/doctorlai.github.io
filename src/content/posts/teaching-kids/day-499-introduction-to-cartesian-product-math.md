@@ -3,7 +3,8 @@ slug: teaching-kids-day-499-introduction-to-cartesian-product-math
 title: "Introduction to Cartesian Product (Math)"
 description: "A Cartesian product contains one entry for each possible pairing."
 date: 2022-07-16
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Cartesian product, Ordered pairs, Sets]
 lesson:
   day: 499
   titleZh: "笛卡尔积(product函数)简介"
@@ -28,3 +29,5 @@ from itertools import product
 pairs = list(product(["Ada", "Ben", "Cai"], ["Art", "Maths"]))
 print(len(pairs), pairs[:2])  # 6 [('Ada', 'Art'), ('Ada', 'Maths')]
 ```
+
+An empty set of subjects gives no pupil-subject pairs, even if there are many pupils. This differs from a left join, which would still keep a row for each pupil.

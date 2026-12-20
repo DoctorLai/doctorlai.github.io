@@ -3,7 +3,8 @@ slug: teaching-kids-day-301-first-number-equal-or-larger-than-target-using-next-
 title: "First Number Equal or Larger Than Target using Next Function"
 description: "“First large enough” is not necessarily “smallest large enough”."
 date: 2021-10-08
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Linear search, Generator expressions, next]
 lesson:
   day: 301
   titleZh: "用next方法找出数组中大于等于目标的第一个数(Python 入门)"
@@ -28,3 +29,5 @@ values = [3, 9, 7, 8]
 matches = ((i, x) for i, x in enumerate(values) if x >= 6)
 print(next(matches, None))  # (1, 9)
 ```
+
+The insertion problem promises sorted input. On `[3, 7, 8, 9]`, the first value at least 6 sits at index 1. If no value qualifies, the correct insertion point is the length of the list.

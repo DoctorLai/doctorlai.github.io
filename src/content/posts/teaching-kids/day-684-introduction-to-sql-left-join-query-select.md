@@ -3,7 +3,8 @@ slug: teaching-kids-day-684-introduction-to-sql-left-join-query-select
 title: "Introduction to SQL Left Join Query (SELECT)"
 description: "How do we keep pupils who have not submitted anything?"
 date: 2024-05-17
-tags: [Teaching Kids Programming, SQL]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, SQL, Left join, Unmatched rows, NULL values]
 lesson:
   day: 684
   titleZh: "SQL左链接(SELECT Left Join数据库查询语句)"
@@ -23,3 +24,5 @@ Put the pupils table on the left of a `LEFT JOIN`. If Ada has two submissions an
 When grouping by pupil, count a non-null submission ID. Counting every joined row would incorrectly give Ben one submission.
 
 If we want to list every pupil but count only marked work, put the mark condition in the join. Filtering the joined result with `WHERE mark IS NOT NULL` would also discard pupils who had nothing marked.
+
+A pupil can have a submission with no mark yet. A missing mark alone cannot distinguish that case from a missing submission. Check the submission ID when the question is whether any work was handed in.

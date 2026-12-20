@@ -3,7 +3,8 @@ slug: teaching-kids-day-511-four-algorithms-to-validate-a-binary-search-tree
 title: "Four Algorithms to Validate a Binary Search Tree"
 description: "Different search-tree validators must enforce the same global order."
 date: 2022-08-16
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Range validation, Inorder traversal]
 lesson:
   day: 511
   titleZh: "判别二叉搜索树的四种算法"
@@ -22,3 +23,5 @@ A node worth 12 below the left child of 10 is invalid even when its own parent i
 Try a recursive range check, a subtree minimum-and-maximum check, a full inorder list and a streaming inorder comparison. Include equal keys when testing strict ordering.
 
 Compare a tree whose root has an equal-valued left child with a valid tree of two distinct values. A nondecreasing inorder check would accept the duplicate. The strict version must reject equality as well as a decrease.
+
+An inorder check can stop at the first offending pair. Remember just the previously visited key and compare it with the current one. Using zero as an initial key would wrongly reject a tree beginning with a negative number.

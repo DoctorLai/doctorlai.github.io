@@ -3,7 +3,8 @@ slug: teaching-kids-day-544-algorithms-to-find-the-pivot-integer-of-the-first-n-
 title: "Algorithms to Find the Pivot Integer of the First N Natural Numbers (Bruteforce Algorithm, Prefix Sum, Binary Search and Math Proof/Solver)"
 description: "A pivot integer turns two triangular sums into one square."
 date: 2022-12-05
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Triangular numbers, Prefix sums, Binary search]
 lesson:
   day: 544
   titleZh: "查找前N个自然数的主元整数的算法(穷举+二分+前缀和+数学)"
@@ -35,3 +36,5 @@ def pivot(n):
 
 print(pivot(8), pivot(9))  # 6 -1
 ```
+
+The linked pivot includes the middle value on both sides. An ordinary array pivot excludes it from both. Subtracting the same value from each side preserves equality, so the two balance tests agree on `[1, 2, ..., n]`.

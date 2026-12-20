@@ -3,7 +3,8 @@ slug: teaching-kids-day-288-leaderboard-algorithm-compute-the-ranking-of-numbers
 title: "Leaderboard Algorithm: Compute the Ranking of Numbers"
 description: "Players with the same score should share a rank."
 date: 2021-09-17
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Dense ranking, Hash tables, Tie handling]
 lesson:
   day: 288
   titleZh: "数组分数排行榜算法"
@@ -27,3 +28,5 @@ scores = [8, 3, 8, 5]
 rank = {s: i for i, s in enumerate(sorted(set(scores), reverse=True))}
 print([rank[s] for s in scores])  # [0, 2, 0, 1]
 ```
+
+The linked ranking exercise starts at one. Scores `9, 9, 6` therefore get ranks `1, 1, 2`. Counting all players above 6 would give 3, while counting distinct higher scores gives the correct next rank.

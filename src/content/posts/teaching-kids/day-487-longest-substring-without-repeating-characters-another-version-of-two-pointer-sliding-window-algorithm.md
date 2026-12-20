@@ -3,7 +3,8 @@ slug: teaching-kids-day-487-longest-substring-without-repeating-characters-anoth
 title: "Longest Substring Without Repeating Characters – Another Version of Two Pointer / Sliding Window Algorithm"
 description: "A last-seen table lets the left edge of a window jump over a duplicate."
 date: 2022-06-16
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Hash tables]
 lesson:
   day: 487
   titleZh: "不重复字符的最长子串(双指针/滑动窗口算法) - 另一种解法"
@@ -32,3 +33,5 @@ for i, c in enumerate("abba"):
     best = max(best, i - left + 1)
 print(best)  # 2
 ```
+
+If the current window starts at 3 and the new letter last appeared at 5, jump straight to 6. Positions 3, 4 and 5 would all leave both copies inside the window.

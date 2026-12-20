@@ -3,7 +3,8 @@ slug: teaching-kids-day-437-largest-unique-number-via-hash-table-bucket-sorting-
 title: "Largest Unique Number via Hash Table, Bucket Sorting & GroupBy"
 description: "What is the largest number that appears exactly once?"
 date: 2022-04-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Frequency counting, Bucket sort, Unique elements]
 lesson:
   day: 437
   titleZh: "通过哈希表、桶排序和 GroupBy 算法获得的最大唯一数"
@@ -28,3 +29,5 @@ from collections import Counter
 counts = Counter([8, 8, 7, 5, 5, 2])
 print(max((x for x, count in counts.items() if count == 1), default=-1))  # 7
 ```
+
+For `[8, 8, 6, 4, 4]`, scan the buckets from the largest value down. The count for 8 is two, the count for 7 is zero and the count for 6 is one. We can stop at 6.

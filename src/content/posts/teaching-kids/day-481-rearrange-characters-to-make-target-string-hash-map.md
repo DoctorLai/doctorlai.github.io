@@ -3,7 +3,8 @@ slug: teaching-kids-day-481-rearrange-characters-to-make-target-string-hash-map
 title: "Rearrange Characters to Make Target String (Hash Map)"
 description: "Which letter limits the number of copies we can make of a word?"
 date: 2022-06-05
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Character rearrangement]
 lesson:
   day: 481
   titleZh: "重新排列字符转换成目标字符串(哈希表)"
@@ -29,3 +30,5 @@ have = Counter("bbboooookkkk")
 need = Counter("book")
 print(min(have[c] // n for c, n in need.items()))  # 2
 ```
+
+After making one copy of `book`, subtract two o's from the stock. Repeating this by hand checks the division rule: five o's allow two full copies with one o left over.

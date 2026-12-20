@@ -3,7 +3,8 @@ slug: teaching-kids-day-542-nearest-exit-from-entrance-in-maze-via-recursive-dep
 title: "Nearest Exit from Entrance in Maze via Recursive Depth First Search Algorithm (DFS)"
 description: "A depth-first maze search must keep looking after finding an exit."
 date: 2022-11-28
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Mazes, Depth-first search, Shortest paths]
 lesson:
   day: 542
   titleZh: "深度优先搜索算法找迷宫入口最近的出口(递归)"
@@ -22,3 +23,5 @@ Imagine two corridors of lengths six and two from the entrance. Exploring the lo
 Keep the best distance found for each square and abandon a visit only when it cannot improve that distance. Exclude the entrance itself.
 
 A useful test maze has two corridors that join before the exit. If the long route reaches the junction first, the short route must still be allowed to update its distance. A permanent yes-or-no visited flag would prevent that improvement.
+
+A square of open cells can send a walk back to where it began. If our best recorded distance to a cell is 3 and a new route takes 5, every possible continuation is already cheaper from the earlier arrival.

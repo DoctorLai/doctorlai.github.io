@@ -3,7 +3,8 @@ slug: teaching-kids-day-656-largest-substring-between-two-equal-characters-hash-
 title: "Largest Substring Between Two Equal Characters (Hash Map)"
 description: "How far apart can two copies of the same character be?"
 date: 2024-01-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Substrings, First occurrence, Index tracking]
 lesson:
   day: 656
   titleZh: "两个相等字符之间的最大子串(哈希表)"
@@ -31,3 +32,5 @@ for i, c in enumerate("abcaad"):
     best = max(best, i - start - 1)
 print(best)  # 3
 ```
+
+In `abaca`, the middle a is useful as a right endpoint but should never replace the first a as a left endpoint. The last a encloses three characters with the first and just one with the middle.

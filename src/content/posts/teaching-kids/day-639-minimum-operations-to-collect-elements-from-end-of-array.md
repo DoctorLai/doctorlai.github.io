@@ -3,7 +3,8 @@ slug: teaching-kids-day-639-minimum-operations-to-collect-elements-from-end-of-a
 title: "Minimum Operations to Collect Elements from End of Array"
 description: "What is the shortest suffix containing every required number?"
 date: 2023-10-20
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Arrays, Hash sets, Suffix search]
 lesson:
   day: 639
   titleZh: "从数组尾部收集元素的最少操作"
@@ -32,3 +33,5 @@ for moves, x in enumerate(reversed(a), 1):
         break
 print(moves)  # 4
 ```
+
+Only the last occurrence of each required number matters. If those positions are 2, 5 and 7 in an eight-item array, we must reach index 2 from the right, taking six items.

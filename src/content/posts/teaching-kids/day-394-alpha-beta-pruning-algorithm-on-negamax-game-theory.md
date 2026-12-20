@@ -3,7 +3,8 @@ slug: teaching-kids-day-394-alpha-beta-pruning-algorithm-on-negamax-game-theory
 title: "Alpha Beta Pruning Algorithm on NegaMax (Game Theory)"
 description: "What happens to a search window when the player changes?"
 date: 2022-01-27
-tags: [Teaching Kids Programming, Game theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Game theory, Negamax, Alpha-beta pruning, Search bounds]
 lesson:
   day: 394
   titleZh: "博弈游戏论: 基于NegaMax负最大搜索的Alpha Beta剪枝算法"
@@ -28,3 +29,5 @@ alpha, beta = 2, 7
 child = (-beta, -alpha)
 print(child, (-child[1], -child[0]))  # (-7, -2) (2, 7)
 ```
+
+Suppose a move improves the lower bound from 2 to 4, with the upper bound still 7. The next child now receives `(-7, -4)`. The narrowed interval lets it discard replies that cannot change our choice.

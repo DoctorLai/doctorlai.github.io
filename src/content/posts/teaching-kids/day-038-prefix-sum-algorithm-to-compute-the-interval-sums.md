@@ -3,7 +3,8 @@ slug: teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums
 title: "Prefix Sum Algorithm to Compute the Interval Sums"
 description: "How can we answer many range-sum questions after one pass?"
 date: 2020-12-27
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Range sum queries, Arrays, Preprocessing]
 lesson:
   day: 38
   titleZh: "前缀求线段区间和算法 Prefix Sum"
@@ -28,3 +29,5 @@ nums = [4, 2, 7, 1]
 prefix = list(accumulate(nums, initial=0))
 print(prefix[3] - prefix[1], sum(nums[1:3]))  # 9 9
 ```
+
+Suppose we add 5 to one entry. Every prefix ending after that entry grows by 5. In a range entirely to its right both endpoints grow equally, so the extra five cancels in the subtraction.

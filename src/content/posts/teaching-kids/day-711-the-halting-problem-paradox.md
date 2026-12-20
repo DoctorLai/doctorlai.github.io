@@ -3,7 +3,8 @@ slug: teaching-kids-day-711-the-halting-problem-paradox
 title: "The Halting Problem - Paradox"
 description: "Could a program always tell us whether another program will eventually stop?"
 date: 2025-06-22
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Halting problem, Undecidability, Self-reference]
 lesson:
   day: 711
   titleZh: "停机问题/悖论"
@@ -24,3 +25,5 @@ Imagine a perfect checker that takes a program and its input. Build a contrary p
 Now give the contrary program its own description. Either prediction contradicts what happens. That rules out a universal checker, not every individual termination test. Compare a finite linked list: revisiting the same node proves a cycle because its next link is fixed.
 
 A timeout does not settle the question either. Two programs can behave identically for the first million steps and then differ on the next one: one stops and the other keeps going. Stopping the experiment tells us how long we waited, not whether the program would ever have finished.
+
+Imagine pausing a program whenever it reaches the top of a loop. Seeing the same line twice proves very little if a counter has changed. Seeing the **entire** state repeat, with no new input and deterministic steps, forces the same future. In the linked-list exercise, the current node already tells us all we need.

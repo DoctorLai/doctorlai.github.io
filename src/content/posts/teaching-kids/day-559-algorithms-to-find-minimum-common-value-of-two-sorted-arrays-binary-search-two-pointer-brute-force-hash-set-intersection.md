@@ -3,7 +3,8 @@ slug: teaching-kids-day-559-algorithms-to-find-minimum-common-value-of-two-sorte
 title: "Algorithms to Find Minimum Common Value of Two Sorted Arrays (Binary Search, Two Pointer, Brute Force, Hash Set Intersection)"
 description: "Two sorted arrays let us stop at the first match."
 date: 2023-01-22
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Array intersection, Sorted arrays, Binary search]
 lesson:
   day: 559
   titleZh: "查找两个排序数组的最小公共值的算法(双指针, 穷举, 哈希集合交集, 二分搜索)"
@@ -27,3 +28,5 @@ A set intersection makes a simple answer to check against the ordered scans. Use
 a, b = [1, 4, 6], [2, 4, 5]
 print(min(set(a).intersection(b), default=-1))  # 4
 ```
+
+When the current entries are 4 and 7, the 4 cannot match anything left in the second array. Advance the first pointer. The first equality is minimal because we discard only values that have no remaining partner.

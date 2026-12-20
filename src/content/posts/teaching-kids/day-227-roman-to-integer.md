@@ -3,7 +3,8 @@ slug: teaching-kids-day-227-roman-to-integer
 title: "Roman to Integer"
 description: "Why does a smaller Roman numeral sometimes subtract instead of add?"
 date: 2021-07-04
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Roman numerals, Parsing, Subtractive notation]
 lesson:
   day: 227
   titleZh: "罗马数字转换到阿拉伯数"
@@ -31,3 +32,5 @@ def read(s):
 
 print(read("XIV"), read("XVI"))  # 14 16
 ```
+
+Read `XIV` as 10, minus 1, plus 5. Only I has a larger neighbour immediately to its right. The last symbol always adds its value because there is no later symbol to compare it with.

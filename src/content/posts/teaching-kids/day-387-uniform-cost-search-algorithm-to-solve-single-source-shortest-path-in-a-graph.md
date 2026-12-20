@@ -3,7 +3,8 @@ slug: teaching-kids-day-387-uniform-cost-search-algorithm-to-solve-single-source
 title: "Uniform Cost Search Algorithm to Solve Single-Source Shortest Path in a Graph"
 description: "The shortest route by cost need not have the fewest stops."
 date: 2022-01-18
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Uniform-cost search, Priority queues, Shortest paths]
 lesson:
   day: 387
   titleZh: "权重图中单源最短路径的统一成本搜索算法(UCS)"
@@ -22,3 +23,5 @@ A direct edge from A to C costs 9. Edges from A to B and B to C cost 2 and 3. A 
 With nonnegative costs, accept a destination when its cheapest entry comes out of the queue, not when it first goes in.
 
 There may be two entries for the same vertex in the heap, one for a newly improved route and one for the old route. Compare the popped cost with the recorded best cost before expanding any neighbours.
+
+The network delay exercise needs the last arrival. If the heap empties with an unvisited vertex, the message never arrived there. The largest **finite** distance would only describe the reachable part of the network.

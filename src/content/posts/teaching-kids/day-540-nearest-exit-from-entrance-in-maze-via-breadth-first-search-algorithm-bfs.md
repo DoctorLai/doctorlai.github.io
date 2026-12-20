@@ -3,7 +3,8 @@ slug: teaching-kids-day-540-nearest-exit-from-entrance-in-maze-via-breadth-first
 title: "Nearest Exit from Entrance in Maze via Breadth First Search Algorithm (BFS)"
 description: "The entrance to a maze may be on the boundary, but it is not an exit for this search."
 date: 2022-11-21
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Mazes, Breadth-first search, Shortest paths]
 lesson:
   day: 540
   titleZh: "广度优先搜索算法找迷宫入口最近的出口"
@@ -22,3 +23,5 @@ Begin at the entrance with distance zero. Each open neighbour joins the queue wi
 Mark cells when adding them so two corridors cannot queue the same square twice. If the queue empties, no exit was reachable.
 
 The smallest awkward maze has just one open square, which is also the entrance. Even though it touches the boundary, the answer is no exit. Adding one neighbouring open boundary square changes the answer to one step.
+
+Imagine that two exits are three moves away. Whichever neighbour order we choose, the queue finishes the first two layers before reaching either exit. The chosen route may change, but its length cannot.

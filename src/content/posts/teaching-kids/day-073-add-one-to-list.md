@@ -3,7 +3,8 @@ slug: teaching-kids-day-73-add-one-to-list
 title: "Add One to List"
 description: "How far can a carry travel when we add just one?"
 date: 2021-01-31
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Addition, Decimal digits, Carry propagation]
 lesson:
   day: 73
   titleZh: "加1算法"
@@ -33,3 +34,5 @@ else:
     digits.insert(0, 1)
 print(digits)  # [1, 0, 0]
 ```
+
+For `[4, 9, 9]` the last two digits become zero and the 4 becomes 5. In a much longer list ending the same way, every digit to the left of that 4 can be left alone.

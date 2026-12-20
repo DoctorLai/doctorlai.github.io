@@ -3,7 +3,8 @@ slug: teaching-kids-day-336-multi-source-breadth-first-search-algorithm-bfs-mini
 title: "Multi-source Breadth First Search Algorithm (BFS: Minimum Number of Moves to Capture the King)"
 description: "Which knight can reach a target square in the fewest moves?"
 date: 2021-11-20
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Multi-source BFS, Knight moves, Shortest paths]
 lesson:
   day: 336
   titleZh: "多源广度优先搜索算法(夺王的最少步数)"
@@ -22,3 +23,5 @@ Put every starting knight into the same queue at distance zero. Their first move
 On a small board, mark each layer with a different number. Stop when the target first appears, or report that the queue ran out.
 
 If we also want to know which knight arrived first, give each starting square its own label. Copy that label to each newly discovered square. Two simultaneous arrivals give a tie, so the queue order can decide which label survives.
+
+All starting squares belong to distance zero. Running one search from each knight separately would keep revisiting the same squares. A shared queue settles each square the first time any knight reaches it.

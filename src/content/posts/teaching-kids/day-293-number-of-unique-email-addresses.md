@@ -3,7 +3,8 @@ slug: teaching-kids-day-293-number-of-unique-email-addresses
 title: "Number of Unique Email Addresses"
 description: "Two differently written email addresses can belong to the same mailbox under the puzzle's rules."
 date: 2021-09-27
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Email addresses, Normalization, Hash sets]
 lesson:
   day: 293
   titleZh: "唯一电子邮件数"
@@ -28,3 +29,5 @@ local, domain = address.split("@")
 name = local.split("+", 1)[0].replace(".", "")
 print(name + "@" + domain)  # ab@example.com
 ```
+
+These are rules for a particular puzzle. In `a@b.co` and `a@bco` the dot is to the right of the at-sign, so deleting it would merge two addresses that should remain separate.

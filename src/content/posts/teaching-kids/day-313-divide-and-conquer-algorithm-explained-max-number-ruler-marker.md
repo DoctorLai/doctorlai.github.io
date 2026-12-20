@@ -3,7 +3,8 @@ slug: teaching-kids-day-313-divide-and-conquer-algorithm-explained-max-number-ru
 title: "Divide and Conquer Algorithm Explained (Max Number, Ruler Marker)"
 description: "Dividing a problem in half still leaves the question of how to combine the answers."
 date: 2021-10-23
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Divide and conquer, Array maximum, Comparison counting]
 lesson:
   day: 313
   titleZh: "分治算法简介 (求最大数, 尺子刻度标记)"
@@ -22,3 +23,5 @@ Split `[8, 2, 5, 9]` into pairs. Their maxima are 8 and 9, and one final compari
 For a ruler, draw the middle mark and recurse on both halves with shorter marks. The same subdivision produces a very different result.
 
 Eight values give four pairwise winners, then two, then one. Adding the comparisons gives seven. The difference from a scan is that the four comparisons in the first round can be done independently.
+
+For a maximum **subarray** the best answer can cross the split. In `[2, 3 | 4, -8]` the two best halves give 5 and 4, while a suffix joined to a prefix gives 9.

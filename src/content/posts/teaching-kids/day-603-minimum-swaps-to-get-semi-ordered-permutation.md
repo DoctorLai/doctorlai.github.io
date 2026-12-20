@@ -3,7 +3,8 @@ slug: teaching-kids-day-603-minimum-swaps-to-get-semi-ordered-permutation
 title: "Minimum Swaps to Get Semi-Ordered Permutation"
 description: "What is the cheapest way to put 1 first and the largest value last using adjacent swaps?"
 date: 2023-06-12
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Permutations, Adjacent swaps, Extrema]
 lesson:
   day: 603
   titleZh: "获得半有序排列的最小交换算法"
@@ -28,3 +29,5 @@ a = [2, 4, 3, 1]
 left, right = a.index(1), a.index(len(a))
 print(left + len(a) - 1 - right - (right < left))  # 4
 ```
+
+Try the smallest reversed permutation, `[2, 1]`. Each number appears one step from its destination, but one swap moves them both. This is the smallest example where adding the distances overcounts.

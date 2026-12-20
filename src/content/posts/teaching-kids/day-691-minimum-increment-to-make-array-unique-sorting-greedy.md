@@ -3,7 +3,8 @@ slug: teaching-kids-day-691-minimum-increment-to-make-array-unique-sorting-greed
 title: "Minimum Increment to Make Array Unique (Sorting/Greedy)"
 description: "How little can we increase a sorted list to make all its entries different?"
 date: 2024-06-14
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Sorting, Distinct integers, Minimum increments]
 lesson:
   day: 691
   titleZh: "使数组变成唯一最小增量的次数(排序/贪心算法)"
@@ -34,3 +35,5 @@ for x in a:
     next_free = placed + 1
 print(cost)  # 4
 ```
+
+Three copies of 4 need three distinct destinations. The least expensive are 4, 5 and 6, costing `0 + 1 + 2 = 3`. Making the first copy larger would only push the later copies farther along.

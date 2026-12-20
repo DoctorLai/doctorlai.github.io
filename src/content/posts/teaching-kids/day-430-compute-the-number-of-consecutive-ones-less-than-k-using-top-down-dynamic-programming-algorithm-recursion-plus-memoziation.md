@@ -3,7 +3,8 @@ slug: teaching-kids-day-430-compute-the-number-of-consecutive-ones-less-than-k-u
 title: "Compute the Number of Consecutive Ones Less than K using Top Down Dynamic Programming Algorithm (Recursion + Memoziation)"
 description: "Counting possible win records requires remembering only the current streak."
 date: 2022-03-25
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Consecutive ones, Memoization, Recursion]
 lesson:
   day: 430
   titleZh: "自顶向下动态规划算法(递归+记忆)计算小于或等于K次连续的数量"
@@ -38,3 +39,5 @@ def ways(left, streak, limit):
 
 print([ways(3, 0, k) for k in range(4)])  # [1, 5, 7, 8]
 ```
+
+With no adjacent wins allowed, a record can start with a loss or with a win followed by a loss. For four games those choices leave three or two games, giving `5 + 3 = 8` records.

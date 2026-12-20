@@ -3,7 +3,8 @@ slug: teaching-kids-day-223-number-of-quadruplets-that-sum-target-via-hash-table
 title: "Number of Quadruplets That Sum Target via Hash Table"
 description: "We can count four-list combinations by joining two tables of pair sums."
 date: 2021-06-30
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Four Sum, Pair sums, Meet in the middle]
 lesson:
   day: 223
   titleZh: "求目标和四元组数(哈希表)"
@@ -21,3 +22,5 @@ Suppose two different pairs from the first lists sum to 5. A pair from the remai
 Store a frequency for each first-pair sum. Looking up the complement for each second pair counts all index choices, including repeated values that a set would lose.
 
 If the other side also has three pairs making 3, those two pairs making 5 can be combined in six ways. Multiplying counts is what lets us work with sums without listing each quadruple.
+
+For a zero target, store just the first table. Whenever a pair from the other two lists sums to `s`, add the frequency of `-s` to the answer. A pair worth 7 needs partners worth `-7`.

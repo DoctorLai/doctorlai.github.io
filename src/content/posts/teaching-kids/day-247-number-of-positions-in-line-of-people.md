@@ -3,7 +3,8 @@ slug: teaching-kids-day-247-number-of-positions-in-line-of-people
 title: "Number of Positions in Line of People"
 description: "How much can we learn about a position from counts in front and behind?"
 date: 2021-07-24
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Position counting, Intervals, Inequalities]
 lesson:
   day: 247
   titleZh: "计算队列中满足两条件的可能位置数"
@@ -26,3 +27,5 @@ For position `p` there are `p - 1` people ahead and `n - p` behind. Listing vali
 n, ahead, behind = 8, 3, 2
 print([p for p in range(1, n + 1) if p - 1 >= ahead and n - p <= behind])  # [6, 7, 8]
 ```
+
+The queue reconstruction exercise changes what counts as a person ahead. A shorter person in front of me takes up a position but does not increase my count of people at least as tall as I am.

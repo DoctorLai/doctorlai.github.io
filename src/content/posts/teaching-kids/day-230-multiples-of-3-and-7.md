@@ -3,7 +3,8 @@ slug: teaching-kids-day-230-multiples-of-3-and-7
 title: "Multiples of 3 and 7"
 description: "How many multiples of seven must we try when building a sum from threes and sevens?"
 date: 2021-07-07
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Multiples, Divisibility, Linear combinations]
 lesson:
   day: 230
   titleZh: "3和7的倍数"
@@ -29,3 +30,5 @@ def possible(n):
 
 print(possible(13), possible(11))  # True False
 ```
+
+For a budget rather than an exact total, a remainder is allowed. With 10 units and prices 7 and 3, buying one expensive item leaves two choices for the cheaper item: buy none or buy one.

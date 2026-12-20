@@ -3,7 +3,8 @@ slug: teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recur
 title: "Finding All Subsets via Backtracking Algorithm (Recursion / Depth First Search)"
 description: "A subset can be built by deciding the fate of one element at a time."
 date: 2022-03-28
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Subsets, Recursion, Depth-first search]
 lesson:
   day: 433
   titleZh: "通过回溯算法查找所有子集(递归/深度优先搜索)"
@@ -22,3 +23,5 @@ For `[a, b]`, a branch that skips a can still choose b or skip it. The branch th
 Append before the take branch and pop afterwards. Store a copy at each leaf so later edits cannot change earlier answers.
 
 At the bottom of the search, an empty path is a completed choice too. Forgetting to save it gives three subsets of two items instead of four, which is easy to miss on a longer input.
+
+Once a subset is complete, save a copy of the path. If every answer points to the same list, undoing the last choice also removes it from the results we thought we had saved.

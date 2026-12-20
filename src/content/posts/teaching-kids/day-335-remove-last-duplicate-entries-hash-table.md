@@ -3,7 +3,8 @@ slug: teaching-kids-day-335-remove-last-duplicate-entries-hash-table
 title: "Remove Last Duplicate Entries (Hash Table)"
 description: "Deleting the last copy of a repeated value is different from removing every duplicate."
 date: 2021-11-18
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Duplicate removal, Last occurrence, Arrays]
 lesson:
   day: 335
   titleZh: "去除数组中最后一个重复数字 (哈希表)"
@@ -30,3 +31,5 @@ freq = Counter(a)
 last = {x: i for i, x in enumerate(a)}
 print([x for i, x in enumerate(a) if freq[x] == 1 or last[x] != i])  # [3, 2, 3, 5]
 ```
+
+Scan `[8, 8, 8]` from the right. Only the first 8 encountered in that direction should disappear. A rule that keeps just one copy of every value would remove two instead.

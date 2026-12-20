@@ -3,7 +3,8 @@ slug: teaching-kids-day-12-how-to-check-if-two-strings-anagrams
 title: "How to Check if Two Strings Anagrams?"
 description: "Two words can use the same letters without being anagrams."
 date: 2020-12-02
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Anagrams, Strings, Frequency counting]
 lesson:
   day: 12
   titleZh: "Anagram字符串判断算法"
@@ -26,3 +27,5 @@ Python's `Counter` lets us compare the two frequency tables directly. Sorting wo
 from collections import Counter
 print(Counter("listen") == Counter("silent"))  # True
 ```
+
+If just one letter occurs too often, the words cannot match. With a table built from the first word, we can stop as soon as a subtraction for the second word would make a count negative.

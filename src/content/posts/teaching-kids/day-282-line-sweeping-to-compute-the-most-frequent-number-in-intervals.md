@@ -3,7 +3,8 @@ slug: teaching-kids-day-282-line-sweeping-to-compute-the-most-frequent-number-in
 title: "Line Sweeping to Compute the Most Frequent Number in Intervals"
 description: "A sweep can count overlapping integer intervals without visiting every integer."
 date: 2021-09-11
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Line sweep, Intervals, Difference arrays]
 lesson:
   day: 282
   titleZh: "通过Line Sweeping算法查找线段区间中出现最频的整数"
@@ -35,3 +36,5 @@ for x in sorted(changes):
         best, position = active, x
 print(position, best)  # 4 2
 ```
+
+The same sweep answers the parking question by measuring stretches with a positive count. From 4 up to but excluding 6, two cars cover the same two integer positions. Those positions contribute two, not four.

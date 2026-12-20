@@ -3,7 +3,8 @@ slug: teaching-kids-day-449-inorder-traversal-algorithm-to-convert-binary-search
 title: "Inorder Traversal Algorithm to Convert Binary Search Tree to Increasing Order Search Tree"
 description: "An inorder traversal can turn a search tree into a chain of increasing values."
 date: 2022-04-17
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Tree transformation]
 lesson:
   day: 449
   titleZh: "中序遍历算法将二叉搜索树转换为升序搜索树"
@@ -22,3 +23,5 @@ Keep a pointer to the last node appended. For each visited node, clear its left 
 Save the original right subtree before changing links. A tree with keys 3, 1 and 2 should finish as `1 → 2 → 3`.
 
 When every node has been attached, walk the finished chain using right links only. Each left link should be empty, the values should be in order and the total number of visits should match the original tree size.
+
+The increasing chain keeps the search order but loses balance. With seven keys a balanced tree can find the largest in three visits. The new chain needs seven visits to reach its last key.

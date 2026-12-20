@@ -3,7 +3,8 @@ slug: teaching-kids-day-273-3-graph-algorithms-does-every-vertex-have-at-least-o
 title: "3 Graph Algorithms: Does Every Vertex Have at least One Edge?"
 description: "Does everyone having a neighbour imply that everyone is connected?"
 date: 2021-08-31
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Isolated vertices, Vertex degree, Connectivity]
 lesson:
   day: 273
   titleZh: "图中每个顶点是否至少有一条边? (三种算法)"
@@ -27,3 +28,5 @@ edges = [(0, 1), (2, 3)]
 seen = {person for edge in edges for person in edge}
 print(set(range(4)) - seen, set(range(5)) - seen)  # set() {4}
 ```
+
+For the town judge exercise, the direction of an edge matters. Count arrows in and out separately. The judge must have an incoming arrow from every other person and no outgoing arrows.

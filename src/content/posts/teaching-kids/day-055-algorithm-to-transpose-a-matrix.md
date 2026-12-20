@@ -3,7 +3,8 @@ slug: teaching-kids-day-55-algorithm-to-transpose-a-matrix
 title: "Algorithm to Transpose a Matrix"
 description: "Transposition swaps two coordinates, even when the matrix is not square."
 date: 2021-01-13
-tags: [Teaching Kids Programming, Matrices]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Matrices, Transposition, Rows and columns, Index mapping]
 lesson:
   day: 55
   titleZh: "矩阵转置的算法"
@@ -26,3 +27,5 @@ Unpacking the rows into `zip` takes one item from each row at a time. The inner 
 matrix = [[1, 2, 3], [4, 5, 6]]
 print([list(column) for column in zip(*matrix)])  # [[1, 4], [2, 5], [3, 6]]
 ```
+
+An uneven list of rows is a useful test of the input contract. With `[1, 2]` and `[3]`, ordinary `zip` silently drops the 2. A rectangular matrix rules out that surprise.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-463-algorithms-to-count-prefixes-of-a-given-string-trie-
 title: "Algorithms to Count Prefixes of a Given String (Trie Data Structure)"
 description: "Many candidate prefixes can share the same path through a trie."
 date: 2022-05-04
-tags: [Teaching Kids Programming, Tries]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Tries, Prefix search, Strings, Word counting]
 lesson:
   day: 463
   titleZh: "计算给定字符串前缀的算法(Trie 数据结构)"
@@ -27,3 +28,5 @@ If there is only one query, a loop over `startswith` may be all we need. A trie 
 words = ["a", "ab", "abc", "b"]
 print(sum("abcd".startswith(w) for w in words))  # 3
 ```
+
+In the query `apples`, the words `app` and `apple` both count. Reaching a terminal node should add to the answer without ending the walk, because a longer prefix may still follow.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-252-greatest-common-divisor-of-strings
 title: "Greatest Common Divisor of Strings"
 description: "What does it mean for one string to divide two others?"
 date: 2021-08-04
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Greatest common divisor, Repeating patterns, Divisibility]
 lesson:
   day: 252
   titleZh: "最大公约字符串算法"
@@ -27,3 +28,5 @@ from math import gcd
 a, b = "ABABAB", "ABAB"
 print(a[:gcd(len(a), len(b))] if a + b == b + a else "")  # AB
 ```
+
+Lengths 12 and 8 leave candidate block lengths 1, 2 and 4. Try the longest first. Repeating its four letters three times and twice gives a direct test against the two original strings.

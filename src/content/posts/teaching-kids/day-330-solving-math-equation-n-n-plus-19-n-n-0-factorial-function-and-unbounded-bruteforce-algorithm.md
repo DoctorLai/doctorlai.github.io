@@ -3,7 +3,8 @@ slug: teaching-kids-day-330-solving-math-equation-n-n-plus-19-n-n-0-factorial-fu
 title: "Solving Math Equation n*n+19*n-n!=0 (Factorial Function and Unbounded Bruteforce Algorithm)"
 description: "How long should a search for a factorial equation continue?"
 date: 2021-11-12
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Factorials, Brute force, Growth rates]
 lesson:
   day: 330
   titleZh: "求n*n+19n-n!=0的解(阶乘函数)"
@@ -33,3 +34,5 @@ for n in range(7):
         answers.append(n)
 print(answers)  # [5]
 ```
+
+For positive `n` we can cancel a factor of `n` and compare `(n - 1)!` with `n + 19`. At 5 both are 24. At 6 the first side jumps to 120 while the second reaches only 25.

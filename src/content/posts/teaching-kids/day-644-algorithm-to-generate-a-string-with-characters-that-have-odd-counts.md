@@ -3,7 +3,8 @@ slug: teaching-kids-day-644-algorithm-to-generate-a-string-with-characters-that-
 title: "Algorithm to Generate a String With Characters That Have Odd Counts"
 description: "An odd length and an even length need slightly different string constructions."
 date: 2023-11-03
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Strings, Frequency counting, Parity]
 lesson:
   day: 644
   titleZh: "生成包含奇数个字符的字符串算法"
@@ -30,3 +31,5 @@ def make_word(n):
 
 print(make_word(1), make_word(5), make_word(6))  # a aaaaa aaaaab
 ```
+
+Adding two copies of an existing letter keeps its count odd. Starting with `a` for odd lengths or `ab` for even lengths, we can build every longer example of the same parity in steps of two.

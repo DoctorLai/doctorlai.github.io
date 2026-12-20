@@ -3,7 +3,8 @@ slug: teaching-kids-day-623-count-pairs-whose-sum-is-less-than-target-two-pointe
 title: "Count Pairs Whose Sum is Less than Target (Two Pointer Algorithm)"
 description: "A sorted pair below the threshold tells us about many smaller pairs too."
 date: 2023-08-21
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Pair counting, Sorting, Pair sums]
 lesson:
   day: 623
   titleZh: "数数组中两数和小于目标值的数对(双指针算法)"
@@ -34,3 +35,5 @@ while i < j:
         j -= 1
 print(total)  # 3
 ```
+
+Equal values still occupy different positions. For `[1, 1, 1]` with target 3, the first 1 contributes two pairs and the second contributes one. Converting the list to a set would lose all three.

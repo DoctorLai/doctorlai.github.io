@@ -3,7 +3,8 @@ slug: teaching-kids-day-366-multiple-strange-coin-flips-toss-bottom-up-dynamic-p
 title: "Multiple Strange Coin Flips/Toss Bottom Up Dynamic Programming Algorithm (Knapsack Variant)"
 description: "A row of probabilities can describe every possible head count after a coin toss."
 date: 2021-12-20
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Coin tosses, Probability, Tabulation]
 lesson:
   day: 366
   titleZh: "背包变种-多个硬币正面概率-由下至上动态规划算法"
@@ -31,3 +32,5 @@ for i in range(1, 4):
     probs[0] /= 2
 print(probs)  # [0.125, 0.375, 0.375, 0.125]
 ```
+
+A coin with head probability one shifts every entry of the distribution one place to the right. A coin with probability zero leaves every entry where it was. These two extremes test the update without any rounding.

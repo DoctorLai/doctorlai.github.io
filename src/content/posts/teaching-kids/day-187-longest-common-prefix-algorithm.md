@@ -3,7 +3,8 @@ slug: teaching-kids-day-187-longest-common-prefix-algorithm
 title: "Longest Common Prefix Algorithm"
 description: "What part of a word survives every comparison in a list?"
 date: 2021-05-25
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Longest common prefix, Character comparison, Linear scan]
 lesson:
   day: 187
   titleZh: "最长公共前缀字符串算法"
@@ -21,3 +22,5 @@ Start with `flower` as the tentative prefix. Comparing with `flow` shortens it t
 The candidate can shrink but never needs to grow. An empty candidate ends the search immediately. Try adding `floor` and then `tree` to the example.
 
 There is a shortcut after sorting the words alphabetically. Any prefix shared by the first and last words must also be shared by every word between them. Compare just `flight` with `flower` to check it.
+
+An empty word forces the answer to be empty, even when all the other words are identical. As soon as the current prefix becomes empty we can stop: the next comparison can only shorten it.

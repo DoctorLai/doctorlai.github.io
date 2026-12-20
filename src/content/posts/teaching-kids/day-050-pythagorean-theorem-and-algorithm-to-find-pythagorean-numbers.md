@@ -3,7 +3,8 @@ slug: teaching-kids-day-50-pythagorean-theorem-and-algorithm-to-find-pythagorean
 title: "Pythagorean Theorem and Algorithm to Find Pythagorean Numbers"
 description: "We can recognise right triangles using only integer arithmetic."
 date: 2021-01-08
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Pythagorean theorem, Right triangles, Perfect squares]
 lesson:
   day: 50
   titleZh: "勾股定理证明和求解算法"
@@ -28,3 +29,5 @@ pairs = [(a, b) for a in range(1, 11) for b in range(a + 1, 11)
          if a * a + b * b in squares]
 print(pairs)  # [(3, 4), (6, 8)]
 ```
+
+In the linked exercise the order of the two legs counts. With a limit of 5 there is only one triangle shape, but `(3, 4, 5)` and `(4, 3, 5)` contribute two answers.

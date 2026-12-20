@@ -3,7 +3,8 @@ slug: teaching-kids-day-306-tower-of-hanoi-via-recursion-math-induction-proof-of
 title: "Tower of Hanoi via Recursion (Math Induction Proof of Minimal Number of Moves)"
 description: "Why does one extra Hanoi disc more than double the work?"
 date: 2021-10-15
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Tower of Hanoi, Mathematical induction, Minimum moves]
 lesson:
   day: 306
   titleZh: "汉诺塔的递归算法和数学归纳法证明最少移动步数"
@@ -22,3 +23,5 @@ Before moving the largest disc, move the smaller stack to the spare peg. Move th
 Both smaller transfers are unavoidable. Starting at zero moves for zero discs, the recurrence gives `2ⁿ - 1`.
 
 Label the pegs A, B and C. With two discs, move the small one from A to B, the large one from A to C, then the small one from B to C. The middle move explains the extra one in the recurrence.
+
+Another way to check seven moves is to count how often each disc travels. In a shortest three-disc solution the largest moves once, the middle disc twice and the smallest four times.

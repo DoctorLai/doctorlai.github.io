@@ -3,7 +3,8 @@ slug: teaching-kids-day-380-check-if-every-row-column-contains-1-n-xor-and-hash-
 title: "Check if Every Row/Column Contains 1-N (XOR and Hash Set)"
 description: "How can we check that every row and column contains exactly the numbers from 1 to n?"
 date: 2022-01-09
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Matrices, XOR, Hash sets]
 lesson:
   day: 380
   titleZh: "检查矩阵每行和每列是否包含1-N自然数"
@@ -28,3 +29,5 @@ grid = [[1, 2, 3], [2, 3, 1], [3, 1, 2]]
 expected = set(range(1, len(grid) + 1))
 print(all(set(line) == expected for line in [*grid, *zip(*grid)]))  # True
 ```
+
+A row check cannot replace the column check. The matrix `[[1, 2], [1, 2]]` passes every row, yet the first column repeats 1 and the second repeats 2.

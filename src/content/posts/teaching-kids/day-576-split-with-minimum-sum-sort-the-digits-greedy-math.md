@@ -3,7 +3,8 @@ slug: teaching-kids-day-576-split-with-minimum-sum-sort-the-digits-greedy-math
 title: "Split With Minimum Sum (Sort the Digits, Greedy, Math)"
 description: "How should a collection of digits be shared between two numbers with the smallest possible sum?"
 date: 2023-03-13
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Digit rearrangement, Sorting, Minimum sum]
 lesson:
   day: 576
   titleZh: "整数最小总和拆分(对数字进行排序+贪心算法+数学)"
@@ -28,3 +29,5 @@ digits = "".join(sorted("4325"))
 a, b = int(digits[::2]), int(digits[1::2])
 print(a, b, a + b)  # 24 35 59
 ```
+
+For an odd count, the longer number has one extra place on the left. With digits 1 through 5, `135 + 24 = 159`. Moving 2 into the hundreds place would increase the sum even if we kept all the same digits.

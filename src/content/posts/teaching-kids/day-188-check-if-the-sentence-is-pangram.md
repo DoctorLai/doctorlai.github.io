@@ -3,7 +3,8 @@ slug: teaching-kids-day-188-check-if-the-sentence-is-pangram
 title: "Check if the Sentence Is Pangram"
 description: "How can we prove that a sentence contains every English letter?"
 date: 2021-05-26
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Pangrams, Hash sets, Strings]
 lesson:
   day: 188
   titleZh: "判别是否是Pangram字符串"
@@ -27,3 +28,5 @@ from string import ascii_lowercase
 sentence = "The quick brown fox jumps over the lazy do"
 print(sorted(set(ascii_lowercase) - set(sentence.lower())))  # ['g']
 ```
+
+A sentence of exactly 26 letters can be a pangram only if every letter appears once. A longer sentence may repeat a letter, which is why counting characters alone cannot certify a pangram.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-152-n-ary-tree-preorder-traversal-using-iterations-or-re
 title: "N-ary Tree Preorder Traversal using Iterations or Recursion"
 description: "Preorder visits a parent before any of its children."
 date: 2021-04-20
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, N-ary trees, Preorder traversal, Recursion]
 lesson:
   day: 152
   titleZh: "先序遍例N叉树的递归和迭代算法"
@@ -31,3 +32,5 @@ while stack:
     stack.extend(reversed(children.get(node, [])))
 print("".join(order))  # ABECD
 ```
+
+Try giving the first child a child of its own. Preorder visits that grandchild before the second child of the root. This small addition distinguishes a stack walk from a queue walk on the same drawing.

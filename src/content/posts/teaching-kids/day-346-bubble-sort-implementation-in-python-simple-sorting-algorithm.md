@@ -3,7 +3,8 @@ slug: teaching-kids-day-346-bubble-sort-implementation-in-python-simple-sorting-
 title: "Bubble Sort Implementation in Python (Simple Sorting Algorithm)"
 description: "What does one complete bubble-sort pass guarantee?"
 date: 2021-12-01
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Bubble sort, Adjacent swaps, Python]
 lesson:
   day: 346
   titleZh: "简单排序之冒泡排序算法 (Python)"
@@ -22,3 +23,5 @@ Scan `[4, 2, 3, 1]`, swapping inverted neighbours. The successive swaps carry 4 
 Shorten the unsorted range after each pass. If a full pass makes no swaps, every neighbouring pair is already in order and the algorithm can stop.
 
 Trace the number of swaps on a sorted list and on a reversed list. A flag lets the first input finish after a single pass, whereas the second needs every neighbouring pair to cross eventually.
+
+During a left-to-right pass, a large value can travel all the way to the end. A small value moving left can advance only one position per pass. Put 1 at the very end of an otherwise sorted list to see the difference.

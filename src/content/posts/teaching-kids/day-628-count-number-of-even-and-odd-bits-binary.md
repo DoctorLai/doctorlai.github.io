@@ -3,7 +3,8 @@ slug: teaching-kids-day-628-count-number-of-even-and-odd-bits-binary
 title: "Count Number of Even and Odd Bits (Binary)"
 description: "An even bit position is different from an even bit value."
 date: 2023-09-04
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Bit positions, Parity, Set bits]
 lesson:
   day: 628
   titleZh: "数整数上奇数和偶数位上的1的个数(二进制)"
@@ -27,3 +28,5 @@ Python writes binary strings with the highest bit first. Reversing that order be
 bits = format(22, "b")[::-1]
 print(bits[::2].count("1"), bits[1::2].count("1"))  # 2 1
 ```
+
+Doubling a nonnegative integer shifts every set bit one position left. The counts at even and odd indices should therefore exchange places. The extra zero at index 0 contributes to neither count.

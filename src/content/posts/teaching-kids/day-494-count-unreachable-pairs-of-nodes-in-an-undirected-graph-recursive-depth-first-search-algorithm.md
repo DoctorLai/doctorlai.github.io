@@ -3,7 +3,8 @@ slug: teaching-kids-day-494-count-unreachable-pairs-of-nodes-in-an-undirected-gr
 title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Recursive Depth First Search Algorithm)"
 description: "Two vertices cannot reach one another exactly when they belong to different components."
 date: 2022-06-30
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Pair counting]
 lesson:
   day: 494
   titleZh: "计算无向图中不可到达的顶点对(递归深度优先搜索算法)"
@@ -28,3 +29,5 @@ from math import comb
 sizes = [3, 2, 1]
 print(comb(sum(sizes), 2) - sum(comb(s, 2) for s in sizes))  # 11
 ```
+
+An isolated vertex is a component of size one. Adding it to a graph of six vertices creates exactly six new unreachable pairs, regardless of how the original vertices were connected.

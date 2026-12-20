@@ -3,7 +3,8 @@ slug: teaching-kids-day-79-compute-the-number-of-set-bits-in-an-integer
 title: "Compute the Number of Set Bits in an Integer"
 description: "How can we count the ones in a binary number without examining all its zeroes?"
 date: 2021-02-06
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Hamming weight, Set bits, Bitwise AND]
 lesson:
   day: 79
   titleZh: "整数二进制表示中1的数量"
@@ -30,3 +31,5 @@ while n:
     count += 1
 print(count, original.bit_count())  # 2 2
 ```
+
+Two numbers can have the same bit count but very different lengths. Both 3 and 1025 have two set bits. Clearing one at a time takes two passes for either value.

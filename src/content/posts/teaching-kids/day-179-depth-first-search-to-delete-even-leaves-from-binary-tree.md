@@ -3,7 +3,8 @@ slug: teaching-kids-day-179-depth-first-search-to-delete-even-leaves-from-binary
 title: "Depth First Search to Delete Even Leaves From Binary Tree"
 description: "Removing one leaf can turn its parent into another removable leaf."
 date: 2021-05-17
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Tree pruning, Depth-first search]
 lesson:
   day: 179
   titleZh: "递归深度优先算法删除二叉树的偶树叶节点"
@@ -21,3 +22,5 @@ Consider a chain with values 3, 4 and 6 from top to bottom. Removing the even le
 Process both children before testing the parent. This postorder walk accounts for all the newly exposed leaves in one traversal.
 
 Change the lowest leaf from 6 to 5. It now survives, which keeps the 4 from becoming a leaf. A change to one descendant can therefore affect every deletion on the path back to the root.
+
+The order of the visits matters. With an even root and two even leaf children, checking the root first leaves it behind. Checking it after both children lets one walk remove the entire tree.

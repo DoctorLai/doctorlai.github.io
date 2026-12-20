@@ -3,7 +3,8 @@ slug: teaching-kids-day-580-k-items-with-the-maximum-sum
 title: "K Items With the Maximum Sum"
 description: "If the available values are 1, 0 and -1, which k items give the greatest sum?"
 date: 2023-03-27
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Top K, Maximum sum, Frequency counting]
 lesson:
   day: 580
   titleZh: "取K项求最大总和"
@@ -30,3 +31,5 @@ def score(ones, zeros, k):
 
 print(score(2, 3, 4), score(2, 3, 7))  # 2 0
 ```
+
+Suppose we have two ones, one zero and plenty of negative ones. The best totals for choosing two, three and four items are 2, 2 and 1. The total can fall because the number of choices is fixed.

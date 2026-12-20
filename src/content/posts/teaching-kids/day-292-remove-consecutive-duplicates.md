@@ -3,7 +3,8 @@ slug: teaching-kids-day-292-remove-consecutive-duplicates
 title: "Remove Consecutive Duplicates"
 description: "How many characters must go before every pair of neighbours is different?"
 date: 2021-09-25
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Adjacent duplicates, Run lengths, Greedy algorithms]
 lesson:
   day: 292
   titleZh: "删掉相邻重复字符"
@@ -28,3 +29,5 @@ s = "XXXYYX"
 short = "".join(key for key, _ in groupby(s))
 print(short, len(s) - len(short))  # XYX 3
 ```
+
+For the fancy-string exercise we may keep **two** copies per run. On `aaabb`, keeping one gives `ab`, while keeping two gives `aabb`. Only the third a has to go under the new rule.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-602-maximum-number-of-space-partitions-by-n-straight-lin
 title: "Maximum Number of Space Partitions by N Straight Lines (Pizza Cutting Problem, Math, DP, Recursion)"
 description: "Why does a third straight cut sometimes create seven pieces instead of six?"
 date: 2023-06-09
-tags: [Teaching Kids Programming, Geometry]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Geometry, Line arrangements, Plane partitioning, Recurrence relations]
 lesson:
   day: 602
   titleZh: "N条直线最大空间分割数(披萨问题)/数学/递归/动态规划算法"
@@ -27,3 +28,5 @@ The first few totals give us a check on the formula. Start with one region befor
 from itertools import accumulate
 print(list(accumulate(range(1, 6), initial=1)))  # [1, 2, 4, 7, 11, 16]
 ```
+
+Two parallel cuts followed by a third crossing both give only six pieces. The first two missed their chance to intersect. In the cake exercise the cuts are restricted to two directions, so parallel lines are part of the problem.

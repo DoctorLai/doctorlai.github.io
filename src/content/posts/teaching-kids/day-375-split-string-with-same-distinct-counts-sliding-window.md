@@ -3,7 +3,8 @@ slug: teaching-kids-day-375-split-string-with-same-distinct-counts-sliding-windo
 title: "Split String with Same Distinct Counts (Sliding Window)"
 description: "How many cuts leave the same number of distinct letters on both sides?"
 date: 2022-01-01
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Strings, Distinct characters, Frequency counting]
 lesson:
   day: 375
   titleZh: "拆分具有相同不同计数的字符串(滑动窗口)"
@@ -28,3 +29,5 @@ s = "aacaba"
 cuts = range(1, len(s))
 print([i for i in cuts if len(set(s[:i])) == len(set(s[i:]))])  # [3, 4]
 ```
+
+In `aaaa` every internal cut leaves one distinct letter on each side. The three answers have different lengths on the left. Equal distinct counts do not require the two pieces to be equally long.

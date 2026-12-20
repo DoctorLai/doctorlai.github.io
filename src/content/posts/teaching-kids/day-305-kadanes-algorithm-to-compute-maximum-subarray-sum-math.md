@@ -3,7 +3,8 @@ slug: teaching-kids-day-305-kadanes-algorithm-to-compute-maximum-subarray-sum-ma
 title: "Kadane's Algorithm to Compute Maximum Subarray Sum (Math)"
 description: "A running sum is useful only while it helps the next element."
 date: 2021-10-14
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Kadane's algorithm, Maximum subarray, Running totals]
 lesson:
   day: 305
   titleZh: "Kadane (卡蛋)算法计算最大子数组之和 (数学)"
@@ -31,3 +32,5 @@ for x in a[1:]:
     best = max(best, end)
 print(end, best)  # -1 6
 ```
+
+For each new value, compare starting a fresh interval with extending the previous one. Every interval ending here belongs to one of those two groups, so we never need to list all its starting positions.

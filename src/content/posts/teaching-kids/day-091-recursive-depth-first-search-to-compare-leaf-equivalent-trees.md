@@ -3,7 +3,8 @@ slug: teaching-kids-day-91-recursive-depth-first-search-to-compare-leaf-equivale
 title: "Recursive Depth First Search to Compare Leaf Equivalent Trees"
 description: "Two very different trees can tell the same story at their leaves."
 date: 2021-02-18
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Leaf sequences, Depth-first search, Recursion]
 lesson:
   day: 91
   titleZh: "递归深度优先算法判断两二叉树是否有相同叶子序列"
@@ -27,3 +28,5 @@ from itertools import zip_longest
 a, b = [2, 5], [2, 5, 8]
 print(all(x == y for x, y in zip_longest(a, b, fillvalue=object())))  # False
 ```
+
+Two trees can have leaves with the same values in different orders. The sequences `[2, 5, 2]` and `[2, 2, 5]` even have matching frequencies. The second visit is enough to tell them apart.

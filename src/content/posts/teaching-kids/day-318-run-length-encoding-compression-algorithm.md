@@ -3,7 +3,8 @@ slug: teaching-kids-day-318-run-length-encoding-compression-algorithm
 title: "Run-Length Encoding/Compression Algorithm"
 description: "Run-length encoding records changes instead of writing every repeated character."
 date: 2021-10-29
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Run-length encoding, Compression, Character counting]
 lesson:
   day: 318
   titleZh: "行程编码/压缩算法 (Run-Length)"
@@ -22,3 +23,5 @@ For `aaaabbc`, count four a's, two b's and one c. With count-first notation this
 Remember to flush the last run even though no new letter follows it. Would this representation save space for `abcdef`?
 
 Six different letters need twelve characters with this count-first spelling. A useful test for any encoder is to decode its output and compare it with the input, even when the encoded result is larger.
+
+The linked in-place version writes the letter first and omits a count of one. A run of twelve b's becomes `b12`. Its three output characters fit inside the twelve input slots.

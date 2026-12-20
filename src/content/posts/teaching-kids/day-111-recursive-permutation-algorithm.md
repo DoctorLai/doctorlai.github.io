@@ -3,7 +3,8 @@ slug: teaching-kids-day-111-recursive-permutation-algorithm
 title: "Recursive Permutation Algorithm"
 description: "A permutation is a sequence of choices without replacement."
 date: 2021-03-10
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Permutations, Recursion, Depth-first search]
 lesson:
   day: 111
   titleZh: "递归全排列算法"
@@ -21,3 +22,5 @@ Choose A from ABC. The two possible orders of the remaining letters give ABC and
 A recursive implementation can swap each candidate into the current position. Why must it swap back before trying the next candidate?
 
 The swap back restores the exact choices available to the next branch. Without it, a later swap may begin with a letter left behind by the preceding branch, causing repeated or missing orders.
+
+With four distinct letters there should be `4 × 3 × 2 × 1 = 24` outputs. Exactly six should start with each letter. Checking those four smaller counts can reveal which branch went wrong.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-26-introduction-to-object-oriented-programming-oop
 title: "Introduction to Object Oriented Programming (OOP)"
 description: "What belongs inside an object, and what should a caller be allowed to change?"
 date: 2020-12-16
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Object-oriented programming, Classes, Encapsulation]
 lesson:
   day: 26
   titleZh: "面向对象编程简介 OOP"
@@ -37,3 +38,5 @@ class CarPark:
 a, b = CarPark(1), CarPark(1)
 print(a.park(), a.park(), b.free)  # True False 1
 ```
+
+For three sizes of parking space, keep three counts inside one car park. A failed attempt to park a large car should leave every count unchanged. Check that a small car can still park afterwards.

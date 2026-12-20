@@ -3,7 +3,8 @@ slug: teaching-kids-day-107-dynamic-programming-to-compute-least-number-of-perfe
 title: "Dynamic Programming to Compute Least Number of Perfect Squares"
 description: "Which square should be the last term in a shortest sum of squares?"
 date: 2021-03-06
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Perfect squares, Unbounded knapsack, Tabulation]
 lesson:
   day: 107
   titleZh: "动态规划算法来求最少完美数之和"
@@ -28,3 +29,5 @@ for n in range(1, 14):
     best.append(1 + min(best[n - s] for s in (1, 4, 9) if s <= n))
 print(best[12:])  # [3, 2]
 ```
+
+For 18, taking the largest possible square first gives `16 + 1 + 1`. Trying 9 as the first square gives `9 + 9`. The table must consider smaller squares even when a larger one fits.

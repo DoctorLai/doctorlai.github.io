@@ -3,7 +3,8 @@ slug: teaching-kids-day-37-hexadecimal-numbers-conversion
 title: "Hexadecimal Numbers Conversion"
 description: "A hexadecimal digit is a short name for four binary digits."
 date: 2020-12-26
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Hexadecimal, Binary numbers, Base conversion]
 lesson:
   day: 37
   titleZh: "十六进制转换"
@@ -26,3 +27,5 @@ Python can check both directions of the conversion. The width in the binary form
 n = int("FE", 16)
 print(n, format(n, "08b"), format(n, "X"))  # 254 11111110 FE
 ```
+
+Try converting `0x20` by hand. The left digit is worth two groups of sixteen, so the value is 32. The zero on the right matters just as much as the zero in decimal 20.

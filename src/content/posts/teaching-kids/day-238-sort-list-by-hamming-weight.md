@@ -3,7 +3,8 @@ slug: teaching-kids-day-238-sort-list-by-hamming-weight
 title: "Sort List by Hamming Weight"
 description: "What happens when the number of one-bits matters more than numeric size?"
 date: 2021-07-15
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Hamming weight, Sorting, Set bits]
 lesson:
   day: 238
   titleZh: "按哈明码算法排序列表"
@@ -26,3 +27,5 @@ The first part of the key counts the ones; the second settles a tie. Rearranging
 a = [5, 8, 3, 0, 2]
 print(sorted(a, key=lambda x: (x.bit_count(), x)))  # [0, 2, 8, 3, 5]
 ```
+
+Two powers of two always tie on bit count. In `[16, 3, 2, 0]`, the zero goes first, then 2 and 16 in numeric order, and finally 3 with its two set bits.

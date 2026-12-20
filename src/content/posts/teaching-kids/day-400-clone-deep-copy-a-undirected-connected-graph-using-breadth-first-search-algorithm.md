@@ -3,7 +3,8 @@ slug: teaching-kids-day-400-clone-deep-copy-a-undirected-connected-graph-using-b
 title: "Clone (Deep Copy) a Undirected Connected Graph using Breadth First Search Algorithm"
 description: "A queue can separate creating a vertex from filling in its outgoing links."
 date: 2022-02-05
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Graph cloning, Breadth-first search, Queues]
 lesson:
   day: 400
   titleZh: "广度优先搜索算法(BFS)克隆(深度拷贝)无向联结图"
@@ -22,3 +23,5 @@ Create a copy of the starting vertex and queue the original. On removal, create 
 In a triangle, two paths reach the same third vertex. They must refer to one clone rather than creating two vertices with identical labels.
 
 A useful check for a copied triangle is to walk from the first vertex around all three edges. We should return to the very same copied vertex, not a fourth object with the same label.
+
+The original graph and its copy should have disjoint sets of nodes. Change one neighbour list in the copy, then count the original edges again. A change there would reveal a list shared between the two graphs.

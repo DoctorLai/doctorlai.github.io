@@ -3,7 +3,8 @@ slug: teaching-kids-day-701-find-the-integer-square-root-brute-force-algorithm
 title: "Find the Integer Square Root (Brute Force Algorithm)"
 description: "When searching for an integer square root, which side of a failed guess is the answer on?"
 date: 2024-09-13
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Integer square root, Perfect squares, Brute force]
 lesson:
   day: 701
   titleZh: "整数平方根(穷举算法)"
@@ -29,3 +30,5 @@ while (root + 1) ** 2 <= n:
     root += 1
 print(root, root ** 2, (root + 1) ** 2)  # 4 16 25
 ```
+
+We can generate successive squares by adding odd numbers. Starting at 0, add 1, 3, 5 and 7 to reach 16. The next addition gives 25, so the root rounded down for any target from 16 through 24 is 4.

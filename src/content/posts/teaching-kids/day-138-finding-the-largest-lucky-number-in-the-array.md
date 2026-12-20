@@ -3,7 +3,8 @@ slug: teaching-kids-day-138-finding-the-largest-lucky-number-in-the-array
 title: "Finding the Largest Lucky Number in the Array"
 description: "A lucky integer is a value that describes its own frequency."
 date: 2021-04-06
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Lucky integers, Frequency counting, Arrays]
 lesson:
   day: 138
   titleZh: "数组中找幸运数的算法"
@@ -27,3 +28,5 @@ from collections import Counter
 counts = Counter([2, 2, 3, 3, 3, 4])
 print(max((v for v, count in counts.items() if v == count), default=-1))  # 3
 ```
+
+In `[1, 2, 2]` both 1 and 2 describe their own counts. Returning the first match would depend on the order of the keys. The word “largest” means we must still compare the matches.

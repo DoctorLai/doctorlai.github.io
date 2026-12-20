@@ -3,7 +3,8 @@ slug: teaching-kids-day-549-finding-3-digit-even-numbers-breadth-first-search-al
 title: "Finding 3-Digit Even Numbers (Breadth First Search Algorithm)"
 description: "A queue groups partial numbers by how many digits they already contain."
 date: 2022-12-27
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Digit permutations, Even numbers, Breadth-first search]
 lesson:
   day: 549
   titleZh: "查找3位偶数的算法(广度优先搜索算法)"
@@ -22,3 +23,5 @@ Start with nonzero hundreds digits. Extend each with an available tens digit, th
 For `[0, 0, 4]` the only answer is 400. Two zero tiles are necessary, but swapping their identities must not create another answer.
 
 A useful queue entry contains a prefix and the counts of its unused digits. Two prefixes can have the same length but different legal endings, so the length alone is not enough to describe the remaining choices.
+
+There are only three layers to build. After the first, a prefix such as 7 represents a hundreds digit. Extending it with 0 gives 70, which can still become the valid answer 702.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-607-find-maximum-number-of-string-pairs-brute-force-algo
 title: "Find Maximum Number of String Pairs (Brute Force Algorithm + Hash Set)"
 description: "A reversed word tells us exactly which earlier partner to seek."
 date: 2023-06-26
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, String reversal, Hash sets, Pair counting]
 lesson:
   day: 607
   titleZh: "查找最大字符串对数(暴力穷举算法+哈希集)"
@@ -31,3 +32,5 @@ for word in ["ab", "cd", "ba", "ef"]:
     seen.add(word)
 print(pairs)  # 1
 ```
+
+A two-letter word made from identical letters is its own reverse. Looking up the reverse before adding the current word stops a lone `aa` from matching itself.

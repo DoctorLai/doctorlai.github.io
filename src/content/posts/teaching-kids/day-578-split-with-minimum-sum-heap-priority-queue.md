@@ -3,7 +3,8 @@ slug: teaching-kids-day-578-split-with-minimum-sum-heap-priority-queue
 title: "Split With Minimum Sum (Heap, Priority Queue)"
 description: "Can a priority queue supply the next digit for a minimum-sum split?"
 date: 2023-03-20
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Priority queues, Decimal digits, Minimum sum]
 lesson:
   day: 578
   titleZh: "整数最小总和拆分算法(堆, 优先队列)"
@@ -32,3 +33,5 @@ for i in range(len(heap)):
     nums[i % 2] = 10 * nums[i % 2] + heappop(heap)
 print(nums, sum(nums))  # [16, 28] 44
 ```
+
+Add a 9 to the example. The first number grows from 16 to 169 and the other stays at 28. This time the very first digit removed from the heap occupies the hundreds place.

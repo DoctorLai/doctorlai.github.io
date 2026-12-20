@@ -3,7 +3,8 @@ slug: teaching-kids-day-225-largest-odd-number-in-string
 title: "Largest Odd Number in String"
 description: "For a decimal integer to be odd, only its last digit has to be odd."
 date: 2021-07-02
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Odd numbers, Decimal digits, Prefix search]
 lesson:
   day: 225
   titleZh: "字符串中的最大奇数"
@@ -32,3 +33,5 @@ def odd_prefix(s):
 
 print(odd_prefix("4205360"))  # 42053
 ```
+
+Leading digits can be even. In `42017`, the final 7 makes the entire number odd. Removing the earlier even digits would only shorten a perfectly good candidate.

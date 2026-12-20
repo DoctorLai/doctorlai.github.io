@@ -3,7 +3,8 @@ slug: teaching-kids-day-434-finding-all-subsets-by-bitmasking-algorithm
 title: "Finding All Subsets by Bitmasking Algorithm"
 description: "What does a binary counter have to do with subsets?"
 date: 2022-03-29
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Subsets, Bitmasks, Binary counting]
 lesson:
   day: 434
   titleZh: "通过位掩码算法查找所有子集"
@@ -28,3 +29,5 @@ letters = "abc"
 mask = 0b101
 print("".join(c for i, c in enumerate(letters) if mask & (1 << i)))  # ac
 ```
+
+With three items, the eight masks run from `000` to `111`. Flipping all three bits swaps a subset with its complement. For example, `101` and `010` choose disjoint groups that together contain every item.

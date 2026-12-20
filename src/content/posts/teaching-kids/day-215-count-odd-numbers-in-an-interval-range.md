@@ -3,7 +3,8 @@ slug: teaching-kids-day-215-count-odd-numbers-in-an-interval-range
 title: "Count Odd Numbers in an Interval Range"
 description: "Counting odd numbers in a range should take the same time for ten numbers or a million."
 date: 2021-06-22
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Odd numbers, Intervals, Integer division]
 lesson:
   day: 215
   titleZh: "数区间里奇数个数"
@@ -29,3 +30,5 @@ def odds(low, high):
 
 print(odds(3, 9), odds(4, 4), odds(5, 5))  # 4 0 1
 ```
+
+An inclusive interval containing an even number of consecutive integers has exactly half odd entries. Pair the first with the second, the third with the fourth and so on. Each pair contributes one odd number.

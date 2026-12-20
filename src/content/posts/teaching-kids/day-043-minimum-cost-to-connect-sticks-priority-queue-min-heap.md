@@ -3,7 +3,8 @@ slug: teaching-kids-day-43-minimum-cost-to-connect-sticks-priority-queue-min-hea
 title: "Minimum Cost to Connect Sticks (Priority Queue/Min Heap)"
 description: "Why connect the two shortest sticks first?"
 date: 2021-01-01
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Min-heaps, Greedy algorithms, Optimal merging]
 lesson:
   day: 43
   titleZh: "贪心算法通过优先队列合并木头求最小代价"
@@ -33,3 +34,5 @@ while len(sticks) > 1:
     heapq.heappush(sticks, joined)
 print(cost, sticks[0])  # 18 13
 ```
+
+Draw each join above its two input sticks. A length at the bottom gets charged once for each join above it. The shorter sticks can afford to sit deeper in the drawing because each extra charge is smaller.

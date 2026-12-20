@@ -3,7 +3,8 @@ slug: teaching-kids-day-496-count-unreachable-pairs-of-nodes-in-an-undirected-gr
 title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Union Find and Disjoint Set Algorithm)"
 description: "What happens to the unreachable-pair count when an edge joins two components?"
 date: 2022-07-06
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Connected components, Union-find, Pair counting]
 lesson:
   day: 496
   titleZh: "计算无向图中不可到达的顶点对(并查集Union Find算法)"
@@ -22,3 +23,5 @@ With five isolated vertices all ten unordered pairs are unreachable. Connecting 
 A disjoint set keeps the component sizes at their representatives. Subtract their product only when a union succeeds. An edge inside an existing component changes nothing.
 
 Suppose a graph has a triangle and an isolated vertex. Only two of the three triangle edges merge distinct components. Subtracting a product for the final edge too would count the same reachable pairs a second time.
+
+A single new edge can change the answer by far more than one. Joining two groups of a hundred vertices removes 10,000 unreachable pairs. The two group sizes tell us the change before we alter either representative.

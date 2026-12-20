@@ -3,7 +3,8 @@ slug: teaching-kids-day-287-evaluate-reverse-polish-notation
 title: "Evaluate Reverse Polish Notation"
 description: "A postfix expression tells us when both operands are ready."
 date: 2021-09-16
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Reverse Polish notation, Expression evaluation, Stacks]
 lesson:
   day: 287
   titleZh: "通过堆栈计算逆波兰表达式(RPN)的算法"
@@ -34,3 +35,5 @@ for token in "8 3 - 2 *".split():
         stack.append(int(token))
 print(stack)  # [10]
 ```
+
+Division adds a rounding choice. For `-7 3 /` the linked problem rounds towards zero and expects `-2`. Python's `-7 // 3` gives `-3`, so a test using only positive operands would miss the difference.

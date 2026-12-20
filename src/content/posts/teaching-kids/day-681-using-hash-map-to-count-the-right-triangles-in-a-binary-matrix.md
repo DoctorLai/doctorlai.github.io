@@ -3,7 +3,8 @@ slug: teaching-kids-day-681-using-hash-map-to-count-the-right-triangles-in-a-bin
 title: "Using Hash Map to Count the Right Triangles in a Binary Matrix"
 description: "A right angle in a binary grid gives us two independent choices."
 date: 2024-05-05
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Right triangles, Binary matrices, Counting]
 lesson:
   day: 681
   titleZh: "使用哈希表数二进制矩阵中的直角三角形"
@@ -23,3 +24,5 @@ At a cell containing 1, suppose its row contains four ones and its column contai
 Count the ones in every row and column first. Sum `(rowCount - 1) × (columnCount - 1)` over occupied corners only.
 
 For an all-one two-by-two grid, each of the four cells has one horizontal partner and one vertical partner. The answer is four. There is no need to divide by three because only one vertex of each triangle is its right angle.
+
+Why count at the right angle? Each qualifying triangle has just one such corner. Choosing the horizontal partner and then the vertical partner fixes the other two vertices without giving a second way to count the same triangle.

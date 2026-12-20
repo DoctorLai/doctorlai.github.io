@@ -3,7 +3,8 @@ slug: teaching-kids-day-136-packing-boxes-algorithm-using-groupby
 title: "Packing Boxes Algorithm using GroupBy"
 description: "Packing equal neighbours into boxes is different from grouping every copy of a value."
 date: 2021-04-04
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, itertools.groupby, Run lengths, Lists]
 lesson:
   day: 136
   titleZh: "GroupBy算法"
@@ -27,3 +28,5 @@ from itertools import groupby
 values = [2, 2, 5, 2]
 print([list(run) for _, run in groupby(values)])  # [[2, 2], [5], [2]]
 ```
+
+For the longest run of a letter in `aabbbbaa`, the two groups of a's have length two each. The four b's win even though the two letters occur equally often overall.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-697-a-simple-digit-game-find-if-digit-game-can-be-won
 title: "A Simple Digit Game: Find if Digit Game Can Be Won"
 description: "Which pile should we choose when the rule separates one-digit numbers from two-digit numbers?"
 date: 2024-07-28
-tags: [Teaching Kids Programming, Game theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Game theory, Decimal digits, Partitioning, Sum comparison]
 lesson:
   day: 697
   titleZh: "一个简单的数字游戏"
@@ -30,3 +31,5 @@ singles = sum(x for x in a if x < 10)
 doubles = sum(a) - singles
 print(singles, doubles, singles != doubles)  # 11 12 True
 ```
+
+A group can win with fewer entries. Against the single value 20, the three one-digit values 4, 5 and 6 total only 15. Counting the sizes of the groups would pick the losing side.

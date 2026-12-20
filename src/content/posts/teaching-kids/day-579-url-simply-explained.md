@@ -3,7 +3,8 @@ slug: teaching-kids-day-579-url-simply-explained
 title: "URL Simply Explained"
 description: "Which piece of a web address tells the browser where to jump on the page?"
 date: 2023-03-25
-tags: [Teaching Kids Programming, Data formats]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Data formats, URLs, Query parameters, Fragments]
 lesson:
   day: 579
   titleZh: "URL简介"
@@ -28,3 +29,5 @@ from urllib.parse import urlsplit
 parts = urlsplit("https://example.org/lessons?day=5#notes")
 print(parts.query, parts.fragment)  # day=5 notes
 ```
+
+In a short-link service, the short path is a lookup key. The stored destination still needs its original query and fragment. Dropping the fragment could land a reader at the top of a long page instead of the requested heading.

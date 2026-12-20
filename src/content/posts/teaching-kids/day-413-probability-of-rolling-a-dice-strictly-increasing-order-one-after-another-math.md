@@ -3,7 +3,8 @@ slug: teaching-kids-day-413-probability-of-rolling-a-dice-strictly-increasing-or
 title: "Probability of Rolling a Dice: Strictly Increasing Order One After Another (Math)"
 description: "How often do three rolls of a fair die arrive in strictly increasing order?"
 date: 2022-02-22
-tags: [Teaching Kids Programming, Probability]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Probability, Dice, Combinations, Increasing sequences]
 lesson:
   day: 413
   titleZh: "掷骰子得到严格递增序列数字的概率(数学)"
@@ -28,3 +29,5 @@ from itertools import product
 rolls = product(range(1, 7), repeat=3)
 print(sum(a < b < c for a, b, c in rolls))  # 20
 ```
+
+For any three distinct faces, all six orders are equally likely and exactly one is increasing. The overall probability is below one sixth because some rolls repeat a face and cannot qualify in any order.

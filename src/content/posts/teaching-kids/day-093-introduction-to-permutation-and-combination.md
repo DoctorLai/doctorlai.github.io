@@ -3,7 +3,8 @@ slug: teaching-kids-day-93-introduction-to-permutation-and-combination
 title: "Introduction to Permutation and Combination"
 description: "Does swapping two chosen items make a different answer?"
 date: 2021-02-20
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Permutations, Combinations, Factorials]
 lesson:
   day: 93
   titleZh: "排列组合算法"
@@ -26,3 +27,5 @@ Python makes the difference easy to measure. The letters are distinct here, so e
 from itertools import combinations, permutations
 print(len(list(combinations("ABC", 2))), len(list(permutations("ABC", 2))))  # 3 6
 ```
+
+For the combinations exercise, write the chosen numbers in increasing order. Once we have chosen 3, only larger numbers can follow it. This prevents a second copy of the same group in a different order.

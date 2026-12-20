@@ -3,7 +3,8 @@ slug: teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-
 title: "Find Insertion Point in Sorted List via bisect_left or bisect_right"
 description: "What can two insertion positions tell us about duplicate values?"
 date: 2021-11-01
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Sorted lists, bisect_left, bisect_right]
 lesson:
   day: 321
   titleZh: "用bisect_left或bisect_right二分查找算法在有序列表中找到插入位置"
@@ -28,3 +29,5 @@ from bisect import bisect_left, bisect_right
 values = [1, 2, 2, 3, 4, 4, 7]
 print(bisect_right(values, 4) - bisect_left(values, 2))  # 5
 ```
+
+To report the last occurrence, subtract one from the right insertion point. Check that the left and right points differ first. Otherwise that subtraction can point to a smaller, unrelated value.

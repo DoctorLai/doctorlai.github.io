@@ -3,7 +3,8 @@ slug: teaching-kids-day-190-k-numbers-greater-than-or-equal-to-k
 title: "K Numbers Greater Than or Equal to K"
 description: "The number of elements above a threshold can equal the threshold itself."
 date: 2021-05-28
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Arrays, Threshold counting, Monotonicity]
 lesson:
   day: 190
   titleZh: "二分查找确定大于或等于K的K个数"
@@ -27,3 +28,5 @@ a = [0, 4, 3, 0, 4]
 counts = [sum(x >= k for x in a) for k in range(len(a) + 1)]
 print(counts)  # [5, 3, 3, 3, 2, 0]
 ```
+
+If the count equals `k`, trying `k + 1` asks for one more qualifying value while tightening the test. The count cannot rise, so there can be at most one solution.

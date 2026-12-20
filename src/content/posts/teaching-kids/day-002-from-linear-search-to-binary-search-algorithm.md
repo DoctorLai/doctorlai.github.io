@@ -3,7 +3,8 @@ slug: teaching-kids-day-2-from-linear-search-to-binary-search-algorithm
 title: "From Linear Search to Binary Search Algorithm"
 description: "How much of a list can we rule out with one comparison?"
 date: 2020-11-23
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Linear search, Sorted arrays, Time complexity]
 lesson:
   day: 2
   titleZh: "线性搜索到二分查找"
@@ -22,3 +23,5 @@ Look for 17 in `[3, 5, 8, 12, 17, 21, 25]`. A linear scan checks five numbers. B
 Swap 5 and 17. Follow the same decisions and notice exactly where the argument for discarding a block fails.
 
 After the swap, 17 is to the left of 12. The first comparison sends us right and discards the answer, even though every subsequent comparison is performed correctly.
+
+Search for 16 in the original list. When the two bounds cross, the gap between 12 and 17 tells us where 16 belongs. Even an unsuccessful search has found something useful.

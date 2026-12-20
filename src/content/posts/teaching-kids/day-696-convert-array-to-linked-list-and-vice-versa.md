@@ -3,7 +3,8 @@ slug: teaching-kids-day-696-convert-array-to-linked-list-and-vice-versa
 title: "Convert Array to Linked List and Vice Versa"
 description: "How can we move from an array to a linked list without losing the order?"
 date: 2024-07-19
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Arrays, List conversion, Tail pointers]
 lesson:
   day: 696
   titleZh: "链表和数组的互相转换"
@@ -23,3 +24,5 @@ Read `[4, 8, 3]` from left to right, attaching each new node after a tail pointe
 Walk the links back into a new array. An empty input should survive that round trip too.
 
 A second construction reads the array backwards and inserts each item at the head. Every insertion then costs constant time and the two reversals of order cancel. Try it on a list with repeated values to check that no copies disappear.
+
+Convert `[4, 4, 1]` to nodes and back. The two fours must occupy different nodes, even though their values match. An empty array should also make the round trip through an empty head.

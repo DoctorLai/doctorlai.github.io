@@ -3,7 +3,8 @@ slug: teaching-kids-day-382-increasing-triplet-subsequence-algorithm
 title: "Increasing Triplet Subsequence Algorithm"
 description: "Do we need the full longest increasing subsequence to detect three increasing values?"
 date: 2022-01-11
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Increasing triplet, Subsequences, Linear scan]
 lesson:
   day: 382
   titleZh: "递增的三元子序列"
@@ -38,3 +39,5 @@ def triplet(nums):
 
 print(triplet([2, 5, 1, 6]), triplet([1, 1, 2]))  # True False
 ```
+
+The triple need not occupy three adjacent positions. In `[3, 1, 4, 2, 5]` no three neighbours increase together, but the entries at indices 0, 2 and 4 give `3, 4, 5`.

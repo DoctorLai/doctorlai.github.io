@@ -3,7 +3,8 @@ slug: teaching-kids-day-232-introducing-the-chain-function-in-python
 title: "Introducing the Chain Function in Python"
 description: "How can we walk through several iterables as if they formed one long sequence?"
 date: 2021-07-09
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Iterators, itertools.chain, Lazy evaluation]
 lesson:
   day: 232
   titleZh: "Python中的chain函数"
@@ -27,3 +28,5 @@ from itertools import chain
 groups = (range(n) for n in [2, 0, 3])
 print(list(chain.from_iterable(groups)))  # [0, 1, 0, 1, 2]
 ```
+
+One level of chaining turns `[[1], [], [2, 3]]` into 1, 2, 3. With `[[1, [2]]]`, the inner `[2]` is still a list. A fully nested iterator needs to remember where to resume each enclosing list.

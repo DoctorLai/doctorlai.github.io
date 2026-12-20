@@ -3,7 +3,8 @@ slug: teaching-kids-day-568-minimum-distance-between-binary-search-tree-bst-node
 title: "Minimum Distance Between Binary Search Tree (BST) Nodes (Recursive Depth First Search + In-Order Traversal Algorithm)"
 description: "The smallest gap in a search tree appears between neighbouring inorder visits."
 date: 2023-02-17
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Minimum difference]
 lesson:
   day: 568
   titleZh: "二叉搜索树(BST)节点间最小距离(递归深度优先搜索+中序遍历算法)"
@@ -28,3 +29,5 @@ from itertools import pairwise
 keys = [1, 4, 6, 12]
 print(min(b - a for a, b in pairwise(keys)))  # 2
 ```
+
+Suppose the sorted keys include `10, 13, 14`. The gap from 10 to 14 is the sum of two smaller gaps. The same argument works between any two non-neighbours, so one of the adjacent gaps must be at least as good.

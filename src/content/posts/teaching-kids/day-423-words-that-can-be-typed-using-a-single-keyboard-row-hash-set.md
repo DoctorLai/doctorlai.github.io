@@ -3,7 +3,8 @@ slug: teaching-kids-day-423-words-that-can-be-typed-using-a-single-keyboard-row-
 title: "Words That Can Be Typed using a Single Keyboard Row (Hash Set)"
 description: "Can a whole word be typed without leaving one keyboard row?"
 date: 2022-03-13
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Keyboard rows, Hash sets, Strings]
 lesson:
   day: 423
   titleZh: "使用单个键盘行敲入的单词(哈希集)"
@@ -29,3 +30,5 @@ words = ["Tree", "Train", "Alaska"]
 accepted = [w for w in words if any(set(w.lower()) <= row for row in rows)]
 print(accepted)  # ['Tree', 'Alaska']
 ```
+
+Look up the row of the first letter, then check every remaining letter against that one row. On `type` they all belong to the top row. Appending an s gives a failure on the last check.

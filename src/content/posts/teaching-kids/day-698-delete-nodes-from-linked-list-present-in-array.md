@@ -3,7 +3,8 @@ slug: teaching-kids-day-698-delete-nodes-from-linked-list-present-in-array
 title: "Delete Nodes From Linked List Present in Array"
 description: "How do we delete every listed value, including a whole run at the head?"
 date: 2024-08-02
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Hash sets, Node deletion, Sentinel nodes]
 lesson:
   day: 698
   titleZh: "从链表中删除存在数组列表里的节点"
@@ -22,3 +23,5 @@ Put the forbidden values in a set. For `2 → 2 → 3 → 4` and forbidden value
 After bypassing a node, check the new successor without advancing the predecessor. Return the dummy's next link.
 
 A useful check is to compare the surviving values with a filtered copy of the original sequence. The actual linked-list solution also needs to preserve their order, including duplicates of any value that was not forbidden.
+
+If every node is forbidden, the dummy node's next link eventually becomes empty. Return that link, not the original head. The same return rule works when the first several nodes are deleted.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-485-longest-substring-without-repeating-characters-two-p
 title: "Longest Substring Without Repeating Characters (Two Pointer / Sliding Window Algorithm)"
 description: "What has to leave a window when a repeated letter arrives?"
 date: 2022-06-12
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Two pointers]
 lesson:
   day: 485
   titleZh: "不重复字符的最长子串(双指针/滑动窗口算法)"
@@ -35,3 +36,5 @@ for right, c in enumerate(s):
     best = max(best, right - left + 1)
 print(best)  # 3
 ```
+
+The left edge can move several places in one step, yet over the entire scan it can pass each character only once. With the right edge also moving forwards, there are at most two full walks along the string.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-671-reachable-nodes-with-restrictions-graph-theory-bread
 title: "Reachable Nodes With Restrictions (Graph Theory, Breadth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "What happens to the breadth-first layers when we close part of a network?"
 date: 2024-03-08
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Reachability, Breadth-first search, Restricted vertices]
 lesson:
   day: 671
   titleZh: "图论: 有限制的访问节点数(广度优先搜索算法/无向/无权图)"
@@ -22,3 +23,5 @@ Start at 0 with neighbours 1, 2 and 3. If 2 is restricted, only 1 and 3 should e
 Count the starting vertex as well. Try restricting every neighbour of 0: the answer should still be one.
 
 Put the blocked vertices into the exclusion set before exploring. If that set also records visits, do not return its size directly: it includes blocked vertices that the queue never reached.
+
+The first queue entry counts too. If every neighbour of 0 is blocked, the search removes just that one entry and finishes. The reachable count is one even though no edge was crossed.

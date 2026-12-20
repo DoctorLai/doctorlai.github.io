@@ -3,7 +3,8 @@ slug: teaching-kids-day-704-generate-binary-strings-without-adjacent-zeros-fibon
 title: "Generate Binary Strings Without Adjacent Zeros (Fibonacci Number Derived Formula, Math and Recursion)"
 description: "Why does Fibonacci arithmetic appear when zeroes may not be adjacent?"
 date: 2025-04-27
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Binary strings, Fibonacci numbers, Recurrence relations]
 lesson:
   day: 704
   titleZh: "生成不带相邻零的二进制字符串: 方案数为斐波那契数列(递归+数学)"
@@ -30,3 +31,5 @@ for length in range(2, 6):
     a, b = b, a + b
 print(b)  # 13
 ```
+
+Use the empty string as the single answer of length zero. Length one has two answers, `0` and `1`. Adding those two counts gives three answers of length two, fixing the starting point of the Fibonacci pattern.

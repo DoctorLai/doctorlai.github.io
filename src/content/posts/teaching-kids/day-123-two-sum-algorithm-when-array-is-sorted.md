@@ -3,7 +3,8 @@ slug: teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted
 title: "Two Sum Algorithm when Array is Sorted"
 description: "Sorted order tells us which end of a pair to move."
 date: 2021-03-22
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Two Sum, Sorted arrays, Linear scan]
 lesson:
   day: 123
   titleZh: "有序数组的双和算法"
@@ -32,3 +33,5 @@ while i < j and a[i] + a[j] != 9:
         j -= 1
 print((i + 1, j + 1) if i < j else None)  # (2, 4)
 ```
+
+If even the smallest entry plus the largest falls short, pairing that smallest entry with anything else will also fall short. That eliminates an entire row of possible pairs in one comparison.

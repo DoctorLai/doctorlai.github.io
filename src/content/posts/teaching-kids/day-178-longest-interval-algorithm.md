@@ -3,7 +3,8 @@ slug: teaching-kids-day-178-longest-interval-algorithm
 title: "Longest Interval Algorithm"
 description: "One long interval can hide several shorter ones."
 date: 2021-05-16
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Intervals, Merging, Overlaps]
 lesson:
   day: 178
   titleZh: "最长线段算法"
@@ -21,3 +22,5 @@ Sort `[1, 6]`, `[2, 3]`, `[5, 8]` and `[10, 12]` by start. The second interval i
 Save the longest merged span when a gap appears, and check the final span after the loop.
 
 For inclusive integer intervals, `[1, 8]` contains eight positions but the endpoints are seven units apart. Check whether the problem wants a count of integer points or a geometric length before subtracting the endpoints.
+
+Consider `[1, 10]`, `[2, 3]` and `[9, 12]`. The last two do not touch each other, yet all three merge. Compare the next start with the furthest end reached, not just the previous interval's end.

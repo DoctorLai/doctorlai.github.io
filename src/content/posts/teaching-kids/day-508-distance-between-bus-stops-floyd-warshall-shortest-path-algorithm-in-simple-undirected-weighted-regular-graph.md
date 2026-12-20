@@ -3,7 +3,8 @@ slug: teaching-kids-day-508-distance-between-bus-stops-floyd-warshall-shortest-p
 title: "Distance Between Bus Stops (Floyd Warshall Shortest Path Algorithm in Simple Undirected Weighted Regular Graph)"
 description: "What would an all-pairs algorithm do on a bus loop?"
 date: 2022-08-06
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Floyd-Warshall, All-pairs shortest paths, Circular routes]
 lesson:
   day: 508
   titleZh: "公共汽车站之间的距离(简单无向加权正则图中的 Floyd Warshall 多源最短路径算法)"
@@ -22,3 +23,5 @@ For four stops, put the adjacent distances in both directions of a four-by-four 
 Compare the result for opposite stops with the two direct sums around the loop. The general algorithm works, but the circular structure permits a simpler calculation.
 
 In a two-way loop the final table should be symmetric, with zeroes down its diagonal. If the distance from A to B differs from the distance from B to A, check that both directions of each road were entered.
+
+If an extra road connects two non-neighbouring stops, the shorter of the two old arcs need no longer be optimal. Add the road in both directions before running the distance updates. The same table can now find the shortcut.

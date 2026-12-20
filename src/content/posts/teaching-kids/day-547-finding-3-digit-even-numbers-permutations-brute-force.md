@@ -3,7 +3,8 @@ slug: teaching-kids-day-547-finding-3-digit-even-numbers-permutations-brute-forc
 title: "Finding 3-Digit Even Numbers (Permutations, Brute Force)"
 description: "What makes a three-digit arrangement an even number?"
 date: 2022-12-18
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Permutations, Even numbers, Brute force]
 lesson:
   day: 547
   titleZh: "查找3位偶数的算法(排列和穷举)"
@@ -29,3 +30,5 @@ answers = {100*a + 10*b + c for a, b, c in permutations([0, 1, 2])
            if a and c % 2 == 0}
 print(sorted(answers))  # [102, 120, 210]
 ```
+
+We can turn the search around and list the 450 even numbers from 100 to 998. For each one, check whether its three digits are available in the required counts. Each answer then appears only once.

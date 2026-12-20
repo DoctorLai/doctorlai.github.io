@@ -39,8 +39,9 @@ so the PDF itself needs the `.pdf` name.
 The post, image and tag listings are split into pages. `itemsPerPage` in
 [`src/data/site.ts`](src/data/site.ts) sets each page size (a positive integer, `20` by default):
 `posts` for `/posts/` and `/posts/tags/<tag>`, `images` for `/images/`, and `tags` for
-`/posts/tags/`. Page one keeps its URL; later pages add `page/2`, `page/3` and so on (e.g.
-`/posts/page/2/` and `/posts/tags/ai/page/2`).
+`/posts/tags/`. The post archive previews the first page of tags, most used first, and links to
+the full tag index. Page one keeps its URL; later pages add `page/2`, `page/3` and so on (e.g.
+`/posts/page/2/` and `/posts/tags/trees/page/2`).
 
 ## Commands
 
@@ -162,19 +163,20 @@ must not resolve to the same ID, whether it comes from their names or explicit `
 Each lesson is a regular post in `src/content/posts/teaching-kids/`. Copy
 [Day 1](src/content/posts/teaching-kids/day-001-recursion-in-five-minutes.md) and set
 `slug: teaching-kids-day-<number>-<title>` so the public URL stays directly under `/posts/`.
-Use the English video title, recording date, `Teaching Kids Programming` tag and a topic tag.
-Write the lesson notes in the body.
+Use the English video title and recording date. Put `Teaching Kids Programming` first in `tags`,
+then the main topic and up to three more specific tags. The main topics populate the topic menu.
+Write the lesson notes in the body and use `updated` for later revisions.
 
 The public index links to the [English table](https://zhihua-lai.com/teaching/). For both titles,
 use the [bilingual table](https://zhihua-lai.com/teaching/ch/) and select only rows labelled
 **教娃编程**. The `lesson` fields are the day number, `titleZh`, duration in `seconds`,
 the 11-character `youtube` video ID, and the `bilibili` and `helloacm` URLs. Include `xigua`,
-`weibo`, `facebook`, `justyy` and `leetcode` URLs when listed. Use `practice` for a related
-LeetCode exercise that wasn't in the archive.
+`weibo`, `facebook`, `justyy` and `leetcode` URLs when listed. If the archive has no LeetCode
+problem or links only to an article, use `practice` for a related LeetCode problem.
 
 The post player, links and `/teaching-kids` index all use this front matter. The build does
 not fetch the external archive. The index lists all days on one page and works without
-JavaScript; JavaScript adds title, day and topic filters.
+JavaScript; JavaScript adds search by day, title or topic tag and a topic filter.
 
 For browsers without Chinese fonts, `public/fonts/teaching-zh.woff2` is a regular-weight
 subset of [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)

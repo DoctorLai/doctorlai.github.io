@@ -3,7 +3,8 @@ slug: teaching-kids-day-113-dynamic-programming-algorithms-to-count-numbers-of-u
 title: "Dynamic Programming Algorithms to Count Numbers of Unique Digits"
 description: "How many numbers below 100 have no repeated decimal digit?"
 date: 2021-03-12
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Unique digits, Permutations, Dynamic programming]
 lesson:
   day: 113
   titleZh: "动态规划算法数不重复数字的数"
@@ -25,3 +26,5 @@ For length three we get `9 × 9 × 8 = 648` possibilities. Adding the 91 shorter
 ```python
 print(sum(len(set(str(n))) == len(str(n)) for n in range(1000)))  # 739
 ```
+
+Ten places are enough to use every decimal digit. An eleventh place would force a repeat, so raising the limit from `10^10` to `10^11` adds no new answers.

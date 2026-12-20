@@ -3,7 +3,8 @@ slug: teaching-kids-day-186-largest-anagram-group
 title: "Largest Anagram Group"
 description: "An anagram group needs a name that ignores letter order but remembers multiplicity."
 date: 2021-05-24
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Anagrams, Sorting, Frequency counting]
 lesson:
   day: 186
   titleZh: "最大的Anagram组的字符串数"
@@ -28,3 +29,5 @@ words = ["tea", "ate", "eat", "teat"]
 groups = Counter(tuple(sorted(word)) for word in words)
 print(max(groups.values(), default=0))  # 3
 ```
+
+A frequency key can avoid sorting. For words over a fixed alphabet, put the count of a in slot zero, b in slot one and so on. Including the zero counts keeps different letters in different slots.

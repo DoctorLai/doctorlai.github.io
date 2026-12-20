@@ -3,7 +3,8 @@ slug: teaching-kids-day-98-introduction-to-dynamic-programming-algorithm
 title: "Introduction to Dynamic Programming Algorithm"
 description: "Why does remembering a Fibonacci answer change the running time so much?"
 date: 2021-02-25
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Fibonacci numbers, Memoization, Overlapping subproblems]
 lesson:
   day: 98
   titleZh: "动态规划算法简介"
@@ -35,3 +36,5 @@ def fib(n):
 
 print(fib(6), fib(6), fib.cache_info().misses)  # 8 8 7
 ```
+
+Clearing the cache between calls is a useful comparison. Computing the same Fibonacci number again will now visit all the smaller inputs that the second call previously skipped.

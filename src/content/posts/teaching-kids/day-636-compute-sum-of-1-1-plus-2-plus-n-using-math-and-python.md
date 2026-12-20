@@ -3,7 +3,8 @@ slug: teaching-kids-day-636-compute-sum-of-1-1-plus-2-plus-n-using-math-and-pyth
 title: "Compute Sum of 1/(1+2+..N) Using Math and Python"
 description: "The reciprocals of triangular numbers hide a telescoping sum."
 date: 2023-10-08
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Triangular numbers, Telescoping sums, Python]
 lesson:
   day: 636
   titleZh: "数学求和Sum(1/(1+2+..N))"
@@ -29,3 +30,5 @@ n = 5
 partial = sum(Fraction(2, k * (k + 1)) for k in range(1, n + 1))
 print(partial, 2 - partial)  # 5/3 1/3
 ```
+
+For the single term at `n = 4`, the triangular number is 10. The difference `2/4 - 2/5` is exactly `1/10`. Writing the next term as `2/5 - 2/6` shows which two fifths cancel.

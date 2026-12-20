@@ -3,7 +3,8 @@ slug: teaching-kids-day-546-how-many-games-are-played-in-world-cup-combinatorics
 title: "How Many Games are Played in World Cup (Combinatorics and Permutations - Math)"
 description: "How many matches are needed in a tournament with eight groups of four teams?"
 date: 2022-12-12
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, World Cup, Combinations, Tournament formats]
 lesson:
   day: 546
   titleZh: "世界杯进行了多少场比赛(组合数学和排列组合)"
@@ -29,3 +30,5 @@ group_games = 8 * comb(4, 2)
 knockout_games = 16 - 1
 print(group_games + knockout_games + 1)  # 64
 ```
+
+A team that gets a bye advances without eliminating anybody. Even with an odd starting count, each game removes one team. A seven-team knockout therefore needs exactly six games.

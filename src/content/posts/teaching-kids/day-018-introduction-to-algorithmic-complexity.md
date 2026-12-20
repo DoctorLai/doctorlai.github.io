@@ -3,7 +3,8 @@ slug: teaching-kids-day-18-introduction-to-algorithmic-complexity
 title: "Introduction to Algorithmic Complexity"
 description: "Counting comparisons makes growth rates visible without a stopwatch."
 date: 2020-12-08
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Time complexity, Big O notation, Linear search]
 lesson:
   day: 18
   titleZh: "算法复杂度初探"
@@ -21,3 +22,5 @@ On a sorted list of 16 entries, a scan might inspect all 16. A binary search tha
 Draw both counts for sizes 8, 16, 32 and 64. What assumption about the input pays for each halving?
 
 In the worst case the scan counts are 8, 16, 32 and 64. The corresponding binary searches take at most 4, 5, 6 and 7 probes, provided the input is already sorted and we can jump straight to its middle.
+
+Inserting a value is a separate cost. Binary search can find the first slot of a sorted array quickly, but making room there might still mean moving every existing entry one place to the right.

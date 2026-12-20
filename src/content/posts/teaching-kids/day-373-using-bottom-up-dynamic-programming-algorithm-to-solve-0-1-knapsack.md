@@ -3,7 +3,8 @@ slug: teaching-kids-day-373-using-bottom-up-dynamic-programming-algorithm-to-sol
 title: "Using Bottom Up Dynamic Programming Algorithm to Solve 0/1 Knapsack"
 description: "Each row of a knapsack table answers questions about one more available item."
 date: 2021-12-28
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Tabulation, Capacity constraints]
 lesson:
   day: 373
   titleZh: "0/1背包问题(由下而上的动态规划算法)"
@@ -22,3 +23,5 @@ For an item weighing 3 and worth 5, the entry at capacity 7 compares the previou
 The two alternatives both read from the previous row. Using the current row for the second alternative would allow us to take another copy.
 
 The table needs a column for capacity zero as well. With positive weights that column stays zero, so an exact fit can safely read the previous row's first entry.
+
+To adapt the table to equal partition, make the capacity half the total and let each item's value equal its weight. A best score exactly equal to capacity then certifies that one group fits the target sum.

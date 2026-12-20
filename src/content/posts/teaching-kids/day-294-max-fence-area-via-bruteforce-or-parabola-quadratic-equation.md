@@ -3,7 +3,8 @@ slug: teaching-kids-day-294-max-fence-area-via-bruteforce-or-parabola-quadratic-
 title: "Max Fence Area via Bruteforce or Parabola Quadratic Equation"
 description: "How much area can 32 units of fence enclose if a wall supplies the fourth side?"
 date: 2021-09-28
-tags: [Teaching Kids Programming, Geometry]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Geometry, Area optimization, Quadratic functions, Brute force]
 lesson:
   day: 294
   titleZh: "通过蛮力算法或抛物线二次方程计算最大围栏面积"
@@ -25,3 +26,5 @@ The two neighbours of the best width give matching areas. This symmetry is visib
 ```python
 print([(x, x * (32 - 2 * x)) for x in (7, 8, 9)])  # [(7, 126), (8, 128), (9, 126)]
 ```
+
+If we widen the enclosure by one unit on both sides, the back fence loses two units. A width of 7 leaves 18 across, giving 126 square units. At 8 by 16 the area reaches 128.

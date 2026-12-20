@@ -3,7 +3,8 @@ slug: teaching-kids-day-45-palindrome-permutation-algorithm
 title: "Palindrome Permutation Algorithm"
 description: "Can we decide whether some rearrangement is a palindrome without trying the permutations?"
 date: 2021-01-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Palindromes, Permutations, Frequency counting]
 lesson:
   day: 45
   titleZh: "回文数排列算法"
@@ -28,3 +29,5 @@ for letter in "carrace":
     odd.symmetric_difference_update({letter})
 print(sorted(odd), len(odd) <= 1)  # ['e'] True
 ```
+
+If the word has even length there is no middle position. The number of odd counts must also be even, so the rule allowing at most one odd count automatically forces it to be zero.

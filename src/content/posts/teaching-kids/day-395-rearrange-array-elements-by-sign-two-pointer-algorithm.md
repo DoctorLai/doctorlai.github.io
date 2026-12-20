@@ -3,7 +3,8 @@ slug: teaching-kids-day-395-rearrange-array-elements-by-sign-two-pointer-algorit
 title: "Rearrange Array Elements by Sign (Two Pointer Algorithm)"
 description: "Positive and negative numbers can take turns without changing order within either group."
 date: 2022-01-29
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Arrays, Alternating signs, Stable ordering]
 lesson:
   day: 395
   titleZh: "按符号重新排列数组元素(双指针算法)"
@@ -30,3 +31,5 @@ out[::2] = [x for x in a if x > 0]
 out[1::2] = [x for x in a if x < 0]
 print(out)  # [3, -2, 1, -5, 2, -4]
 ```
+
+Try `[4, 1, -3, -2]`. The output must start `4, -3`, since each is the first unused value of its sign. Sorting either group would change the order that the problem asks us to preserve.

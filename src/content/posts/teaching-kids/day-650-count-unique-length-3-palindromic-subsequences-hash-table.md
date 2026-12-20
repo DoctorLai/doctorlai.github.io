@@ -3,7 +3,8 @@ slug: teaching-kids-day-650-count-unique-length-3-palindromic-subsequences-hash-
 title: "Count Unique Length-3 Palindromic Subsequences (Hash Table)"
 description: "A three-letter palindrome is determined by its outside letter and its centre."
 date: 2023-11-24
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Palindromes, Subsequences, Distinct characters]
 lesson:
   day: 650
   titleZh: "数长度为3的唯一回文子序列字符串个数(哈希表)"
@@ -28,3 +29,5 @@ s = "aabca"
 left, right = s.index("a"), s.rindex("a")
 print(sorted(set(s[left + 1:right])))  # ['a', 'b', 'c']
 ```
+
+Why use the first and last copies of the outside letter? Every possible middle position lies between those extremes. Moving either end inward can only remove choices, never create a new spelling.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-201-rotate-a-2d-matrix-image-90-degree-anticlockwise
 title: "Rotate a 2D Matrix/Image 90 Degree AntiClockwise"
 description: "Which reversal changes a clockwise matrix rotation into an anticlockwise one?"
 date: 2021-06-08
-tags: [Teaching Kids Programming, Matrices]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Matrices, Anticlockwise rotation, Transposition, Vertical flip]
 lesson:
   day: 201
   titleZh: "逆时针旋转矩阵算法"
@@ -27,3 +28,5 @@ grid = [[1, 2], [3, 4]]
 columns = [list(row) for row in zip(*grid)]
 print(columns[::-1])  # [[2, 4], [1, 3]]
 ```
+
+A useful check is to turn a picture anticlockwise three times. It should match one clockwise turn, which is the direction requested in the linked exercise.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-99-count-number-of-ways-to-walk-in-a-grid-by-dynamic-pro
 title: "Count Number of Ways to Walk in a Grid by Dynamic Programming (Unique Paths)"
 description: "Every path into a grid cell has one last step."
 date: 2021-02-26
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Grid paths, Path counting, Recurrence relations]
 lesson:
   day: 99
   titleZh: "动态规划或组合数学算法来数方格里的走法(唯一的路径)"
@@ -26,3 +27,5 @@ On a three-by-three grid, a route to the opposite corner contains two down steps
 from math import comb
 print(comb(4, 2))  # 6
 ```
+
+If a cell is blocked, put zero in its entry even when a route reaches the cell immediately above it. Later cells will then count only paths that went around the obstacle.

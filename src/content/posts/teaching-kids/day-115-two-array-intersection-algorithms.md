@@ -3,7 +3,8 @@ slug: teaching-kids-day-115-two-array-intersection-algorithms
 title: "Two Array Intersection Algorithms"
 description: "How should duplicates affect an array intersection?"
 date: 2021-03-14
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Array intersection, Sets, Multisets]
 lesson:
   day: 115
   titleZh: "两数组相交算法"
@@ -27,3 +28,5 @@ from collections import Counter
 a, b = Counter([2, 2, 3]), Counter([2, 2, 4])
 print(list((a & b).elements()))  # [2, 2]
 ```
+
+When the two arrays differ greatly in length, store the shorter one. For a distinct intersection, remove each successful match from the set. Later copies then cost a lookup without producing duplicate output.

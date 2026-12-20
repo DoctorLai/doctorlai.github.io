@@ -3,7 +3,8 @@ slug: teaching-kids-day-121-depth-first-search-to-sum-root-to-leaf-numbers-in-bi
 title: "Depth First Search to Sum Root to Leaf Numbers in Binary Tree"
 description: "A depth-first traversal can build a number without assembling a string."
 date: 2021-03-20
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Root-to-leaf paths]
 lesson:
   day: 121
   titleZh: "深度优先算法求根节点到叶子数字之和"
@@ -21,3 +22,5 @@ Carry the prefix down each edge. A 2 followed by 0 and 6 produces `2`, then `20`
 If the root also has a leaf 3 on the right, the other number is 23. The shared 2 belongs in both numbers.
 
 Keep the running number local to each recursive call. Returning from the left branch should bring us back to the parent's prefix, not to the number we just finished at the leaf.
+
+A parent with just one child is a useful test. For a root 2 with a single leaf 7, the answer is 27. Counting the missing branch as a finished path would add a spurious 2.

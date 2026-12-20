@@ -3,7 +3,8 @@ slug: teaching-kids-day-133-find-n-unique-integers-sum-up-to-zero
 title: "Find N Unique Integers Sum up to Zero"
 description: "Pairs of opposite numbers give us a zero sum for free."
 date: 2021-04-01
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Zero sum, Distinct integers, Opposite pairs]
 lesson:
   day: 133
   titleZh: "构建零和独有数组的算法"
@@ -29,3 +30,5 @@ def zero_sum(n):
 
 print(zero_sum(5), zero_sum(6))  # [-4, -2, 0, 2, 4] [-5, -3, -1, 1, 3, 5]
 ```
+
+A one-element answer has to be `[0]`. For any larger size we can extend a smaller answer by adding a positive number larger than every existing magnitude and its negative. This preserves uniqueness and the sum.

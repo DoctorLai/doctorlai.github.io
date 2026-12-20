@@ -3,7 +3,8 @@ slug: teaching-kids-day-329-converting-binary-trees-to-undirectional-graphs-via-
 title: "Converting (Binary) Trees to Undirectional Graphs via DFS and BFS Algorithms"
 description: "A parent link can turn a one-way tree walk into a distance search."
 date: 2021-11-11
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Binary trees, Undirected graphs, Adjacency lists]
 lesson:
   day: 329
   titleZh: "把二叉树变成无向图(深度优先和广度优先算法)"
@@ -22,3 +23,5 @@ If A has children B and C, adding edges both ways lets a walk from B reach C thr
 The new representation permits walking straight back to the previous node. Track visited nodes or carry the parent when exploring the undirected tree.
 
 A tree with seven vertices has six edges. After we give each edge a reverse direction, there should be twelve entries across the neighbour lists. A different count is a good reason to check the conversion.
+
+For the distance exercise, start a queue at the chosen node after adding the parent links. Stop after exactly `k` batches. The remaining queue contains the nodes at distance `k`, including the start when `k` is zero.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-159-escape-maze-by-breadth-first-search-algorithm
 title: "Escape Maze by Breadth First Search Algorithm"
 description: "In an unweighted maze, the first visit to a square can settle its shortest distance."
 date: 2021-04-27
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Mazes, Breadth-first search, Shortest paths]
 lesson:
   day: 159
   titleZh: "广度优先算法找迷宫出路"
@@ -21,3 +22,5 @@ Start with the entrance at distance zero. Mark each open neighbour when it joins
 Draw a corridor that loops back on itself. Marking on insertion prevents two different routes from repeatedly adding the same square.
 
 If the question counts squares rather than moves, a path of four moves visits five squares. The starting distance must reflect that choice. Test a single open square first to settle the convention.
+
+In the nearest-exit exercise, the entrance itself does not count as an exit. Start it at distance zero and test newly reached boundary cells. Otherwise an entrance on the edge would always answer its own question.

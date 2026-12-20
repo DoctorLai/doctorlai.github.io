@@ -3,7 +3,8 @@ slug: teaching-kids-day-552-check-if-there-is-a-path-with-equal-number-of-0s-and
 title: "Check if There is a Path With Equal Number of 0's And 1's (Breadth First Search Algorithm)"
 description: "Why is a visited flag per grid cell insufficient for a balanced path?"
 date: 2023-01-04
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Grid paths, Breadth-first search, State tracking]
 lesson:
   day: 552
   titleZh: "检查是否存在一条0和1数目相等的路径(广度优先搜索算法)"
@@ -22,3 +23,5 @@ Two routes into the same square can have different numbers of ones. A suffix tha
 Merge only states with all three fields equal. A balance larger in magnitude than the number of remaining moves can never return to zero.
 
 At a square with balance 2 and two moves left, both future cells must be zeroes. A single one would make it impossible to recover. Try labelling a small grid with the set of balances that can reach each square.
+
+Imagine reaching a cell with balances 0 and 2, with two moves left. A final zero and one can complete the first route. Two zeroes can complete the second. Keeping just one arrival could discard the only solution.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-21-merge-sort-algorithm-simply-explained-python-recursio
 title: "Merge Sort Algorithm Simply Explained (Python Recursion)"
 description: "Merge sort does the difficult work on the way back up the recursion tree."
 date: 2020-12-11
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Merge sort, Recursion, Divide and conquer]
 lesson:
   day: 21
   titleZh: "归并排序简介 (Python 递归合并)"
@@ -21,3 +22,5 @@ Split `[4, 1, 3, 2]` until each list has one item. The first merges produce `[1,
 At every level the merges handle four values in total. How many levels would there be for eight values?
 
 Eight values need three merge rounds: pairs, groups of four and finally one group of eight. Label equal values with their starting positions and check that the left half wins a tie at every round.
+
+Try five cards instead of a power of two. Splitting into two and three still works: during the final merge each comparison needs only the front card of each sorted pile.

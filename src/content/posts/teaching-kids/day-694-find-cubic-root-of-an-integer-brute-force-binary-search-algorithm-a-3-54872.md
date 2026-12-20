@@ -3,7 +3,8 @@ slug: teaching-kids-day-694-find-cubic-root-of-an-integer-brute-force-binary-sea
 title: "Find Cubic Root of an Integer (Brute Force, Binary Search Algorithm) - a^3=54872"
 description: "Which integer has a cube of 54,872?"
 date: 2024-07-07
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Integer cube root, Perfect cubes, Brute force]
 lesson:
   day: 694
   titleZh: "查找整数的立方根(穷举搜索/二分查找算法, a^3=54872)"
@@ -41,3 +42,5 @@ def cube_root(n):
 
 print(cube_root(54872), cube_root(54873))  # 38 None
 ```
+
+For a rounded-down cube root, a failed equality is still useful. Since `38³ = 54872` and `39³ = 59319`, every integer from 54872 through 59318 has the same floor cube root, 38.

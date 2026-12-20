@@ -3,7 +3,8 @@ slug: teaching-kids-day-388-duplicate-numbers-of-max-distance-in-array-sliding-w
 title: "Duplicate Numbers of Max Distance in Array (Sliding Window/Two Pointer Algorithms)"
 description: "How far back must we look for a nearby duplicate?"
 date: 2022-01-19
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Arrays, Duplicate detection, Two pointers]
 lesson:
   day: 388
   titleZh: "数组中最大距离的重复数(滑动窗口/双指针算法)"
@@ -35,3 +36,5 @@ def nearby(a, k):
 
 print(nearby([1, 2, 3, 1], 2), nearby([1, 2, 3, 1], 3))  # False True
 ```
+
+For `[5, 1, 5, 5]` and a distance limit of one, the first two fives are too far apart. Updating the saved index to 2 lets the final 5 find its neighbour at once.

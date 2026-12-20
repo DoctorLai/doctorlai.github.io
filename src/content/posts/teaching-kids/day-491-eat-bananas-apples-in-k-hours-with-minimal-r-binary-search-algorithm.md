@@ -3,7 +3,8 @@ slug: teaching-kids-day-491-eat-bananas-apples-in-k-hours-with-minimal-r-binary-
 title: "Eat Bananas/Apples in K Hours with Minimal R (Binary Search Algorithm)"
 description: "Why does the required time decrease as the eating speed increases?"
 date: 2022-06-23
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Minimum speed, Monotone predicates, Ceiling division]
 lesson:
   day: 491
   titleZh: "在K小时内用最小R吃香蕉/苹果(二分搜索算法)"
@@ -31,3 +32,5 @@ def hours(speed):
 
 print(hours(3), hours(4))  # 10 8
 ```
+
+Even a very fast eater needs one hour for each nonempty pile. If there are four piles and exactly four hours, the smallest possible speed is the size of the largest pile.

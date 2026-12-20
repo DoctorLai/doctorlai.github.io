@@ -3,7 +3,8 @@ slug: teaching-kids-day-604-algorithms-to-compute-the-minimum-string-length-afte
 title: "Algorithms to Compute the Minimum String Length After Removing Substrings (Brute Force + Stack)"
 description: "Removing one adjacent pattern can create another across the gap."
 date: 2023-06-16
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Strings, Substring removal, Stacks]
 lesson:
   day: 604
   titleZh: "删除子字符串后的最小字符串长度(穷举暴力+堆栈)"
@@ -32,3 +33,5 @@ for c in "ACDB":
         stack.append(c)
 print(len(stack))  # 0
 ```
+
+For `AABB`, the first B removes the second A. The final B can now remove the first A. The stack length goes 1, 2, 1, 0, so the answer is zero without a second scan.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-662-n-repeated-element-in-size-2n-array-hash-map-set
 title: "N-Repeated Element in Size 2N Array (Hash Map/Set)"
 description: "One value fills half the array and every other value appears just once."
 date: 2024-01-28
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Arrays, Duplicate detection, Hash sets]
 lesson:
   day: 662
   titleZh: "大小为2N的数组中的N重复元素(哈希表/集合)"
@@ -35,3 +36,5 @@ def repeated(nums):
 
 print(repeated([5, 1, 5, 2, 3, 5]))  # 5
 ```
+
+A small example shows why the input promise matters. For `[4, 4, 7, 7, 7, 1]` the first repeat is 4, not 7. This list breaks the rule that every other value appears once.

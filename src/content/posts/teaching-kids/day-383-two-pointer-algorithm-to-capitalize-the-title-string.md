@@ -3,7 +3,8 @@ slug: teaching-kids-day-383-two-pointer-algorithm-to-capitalize-the-title-string
 title: "Two Pointer Algorithm to Capitalize the Title String"
 description: "Word length determines which letters get capitalised."
 date: 2022-01-13
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Strings, Capitalization, Word length]
 lesson:
   day: 383
   titleZh: "标题字符串大写的双指针算法"
@@ -28,3 +29,5 @@ words = "a TALE of TWO".split()
 fixed = [w.lower() if len(w) <= 2 else w.capitalize() for w in words]
 print(" ".join(fixed))  # a Tale of Two
 ```
+
+The cutoff is based on length. In `GO TO THE UK`, only `THE` has three letters. The required spelling is `go to The uk`, even though a human editor might keep the initials in capitals.

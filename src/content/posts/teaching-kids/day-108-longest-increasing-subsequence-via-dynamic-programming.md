@@ -3,7 +3,8 @@ slug: teaching-kids-day-108-longest-increasing-subsequence-via-dynamic-programmi
 title: "Longest Increasing Subsequence via Dynamic Programming"
 description: "An increasing subsequence can keep its best length at each possible ending position."
 date: 2021-03-07
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Longest increasing subsequence, Arrays, Sequence reconstruction]
 lesson:
   day: 108
   titleZh: "动态规划算法来求最长递增子序列"
@@ -21,3 +22,5 @@ In `[3, 1, 2, 5, 4]` the lengths ending at successive items are 1, 1, 2, 3 and 3
 Try appending another 4. A strict increase rules out extending the sequence that already ends in 4.
 
 A second table can remember which earlier position supplied each improvement. Start at an index with the largest recorded length and follow those links backwards to recover an actual increasing subsequence.
+
+A large first value need not be part of the answer. In `[9, 1, 2, 3]` the longest chain ending at 9 has length one. Starting again at 1 gives a chain of length three.

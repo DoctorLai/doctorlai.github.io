@@ -3,7 +3,8 @@ slug: teaching-kids-day-101-dynamic-programming-to-obtain-max-non-neighbour-valu
 title: "Dynamic Programming to Obtain Max Non-Neighbour Values"
 description: "Choosing a large number now can block two better neighbours."
 date: 2021-02-28
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Non-adjacent sums, Arrays, House Robber]
 lesson:
   day: 101
   titleZh: "动态规划算法求解 打家劫舍 问题"
@@ -28,3 +29,5 @@ for amount in [6, 10, 6]:
     two_back, one_back = one_back, max(one_back, two_back + amount)
 print(one_back)  # 12
 ```
+
+Keeping just the two totals answers how much we can collect. To find the houses as well, keep the table and walk backwards. After taking a house, skip its neighbour before making the next decision.

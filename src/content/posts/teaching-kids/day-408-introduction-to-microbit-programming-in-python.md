@@ -3,7 +3,8 @@ slug: teaching-kids-day-408-introduction-to-microbit-programming-in-python
 title: "Introduction to Microbit Programming in Python"
 description: "A five-by-five display is a small grid we can program one pixel at a time."
 date: 2022-02-15
-tags: [Teaching Kids Programming, micro:bit]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, micro:bit, Python, LED display, Pixel coordinates]
 lesson:
   day: 408
   titleZh: "Microbit 编程入门简介(Python)"
@@ -28,3 +29,5 @@ On a five-column display, the coordinates on the opposite diagonal add to four. 
 diagonal = [(x, 4 - x) for x in range(5)]
 print(diagonal)  # [(0, 4), (1, 3), (2, 2), (3, 1), (4, 0)]
 ```
+
+To mirror a pattern horizontally, send column `x` to `4 - x` and leave the row alone. The two outside columns swap, while a pixel in the middle column stays where it is.

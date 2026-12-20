@@ -3,7 +3,8 @@ slug: teaching-kids-day-443-top-k-frequent-elements-heap-and-counter
 title: "Top K Frequent Elements (Heap and Counter)"
 description: "A frequent item and a large item need not be the same thing."
 date: 2022-04-09
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Top K, Frequency counting, Priority queues]
 lesson:
   day: 443
   titleZh: "K个出现频率最多的元素(堆和计数器)"
@@ -28,3 +29,5 @@ from collections import Counter
 counts = Counter([9, 1, 1, 2, 2, 2])
 print(counts.most_common(2))  # [(2, 3), (1, 2)]
 ```
+
+Why use a min-heap to find the most frequent values? Its root is the weakest current winner. A new candidate with a smaller count cannot displace anybody, so one comparison can finish that decision.

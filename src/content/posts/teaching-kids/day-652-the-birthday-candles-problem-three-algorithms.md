@@ -3,7 +3,8 @@ slug: teaching-kids-day-652-the-birthday-candles-problem-three-algorithms
 title: "The Birthday Candles Problem (Three Algorithms)"
 description: "Which birthday brings the total number of candles to 231?"
 date: 2023-12-01
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Triangular numbers, Arithmetic series, Inverse functions]
 lesson:
   day: 652
   titleZh: "生日蜡烛问题(三种算法)"
@@ -34,3 +35,5 @@ def age(total):
 
 print(age(231), age(232))  # 21 None
 ```
+
+After 21 birthdays we have used 231 candles. The next total is 253, so every target from 232 through 252 falls in the same gap. Binary search can locate that gap even when there is no exact answer.

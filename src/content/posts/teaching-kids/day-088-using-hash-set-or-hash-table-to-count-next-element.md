@@ -3,7 +3,8 @@ slug: teaching-kids-day-88-using-hash-set-or-hash-table-to-count-next-element
 title: "Using Hash Set or Hash Table to Count Next Element"
 description: "A set can answer a membership question without erasing the duplicates we need to count."
 date: 2021-02-15
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Hash sets, Membership tests, Frequency counting]
 lesson:
   day: 88
   titleZh: "使用哈希表来统计下一元素"
@@ -27,3 +28,5 @@ nums = [1, 1, 2, 4]
 seen = set(nums)
 print(sum(x + 1 in seen for x in nums), sum(x + 1 in seen for x in seen))  # 2 1
 ```
+
+If three copies of 4 share a single 5, all three qualify. Finding a successor does not use it up. In a frequency table we therefore add the count of 4, not the smaller of the two counts.

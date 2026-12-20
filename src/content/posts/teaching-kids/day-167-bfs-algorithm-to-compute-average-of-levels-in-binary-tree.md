@@ -3,7 +3,8 @@ slug: teaching-kids-day-167-bfs-algorithm-to-compute-average-of-levels-in-binary
 title: "BFS Algorithm to Compute Average of Levels in Binary Tree"
 description: "The denominator of a level average must be fixed before processing the level."
 date: 2021-05-05
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Level averages]
 lesson:
   day: 167
   titleZh: "广度优先计算二叉树每层平均值"
@@ -21,3 +22,5 @@ Suppose a queue contains nodes worth 3 and 9. Their average is 6, regardless of 
 Save the initial queue length, pop exactly that many entries and divide their sum by the saved length. The new length belongs to the next calculation.
 
 A level containing only the root has the root's own value as its average. If the next level has values 1 and 2, its average should be 1.5. Integer division would lose the half.
+
+Changing one node by 6 increases its level's average by `6 / count`. On a level of three nodes the increase is 2. Every other level should keep its old average.

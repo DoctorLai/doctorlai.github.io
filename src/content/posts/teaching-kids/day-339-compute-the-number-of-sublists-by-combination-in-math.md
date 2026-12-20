@@ -3,7 +3,8 @@ slug: teaching-kids-day-339-compute-the-number-of-sublists-by-combination-in-mat
 title: "Compute the Number of Sublists by Combination in Math"
 description: "How many nonempty contiguous slices can a list of length four have?"
 date: 2021-11-24
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Subarrays, Combinations, Triangular numbers]
 lesson:
   day: 339
   titleZh: "通过组合数学计算子序列(子列表)总数"
@@ -22,3 +23,5 @@ A slice is determined by two distinct boundaries chosen from the five spaces aro
 For nine digits the count is 45. Repeated values do not change the number of positions available.
 
 Counting by starting position gives the same result. The first item can start nine slices, the second eight and the last just one. The sum is `9 × 10 / 2`, exactly the boundary count.
+
+For the zero-filled exercise, split at each nonzero entry. A run of three zeroes gives six slices and a separate run of two gives three. No valid slice can bridge the gap, so the counts add to nine.

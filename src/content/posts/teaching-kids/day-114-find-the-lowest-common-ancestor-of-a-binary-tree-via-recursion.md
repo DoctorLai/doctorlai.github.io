@@ -3,7 +3,8 @@ slug: teaching-kids-day-114-find-the-lowest-common-ancestor-of-a-binary-tree-via
 title: "Find the Lowest Common Ancestor of a Binary Tree via Recursion"
 description: "Where do the paths from two nodes first meet on the way to the root?"
 date: 2021-03-13
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Lowest common ancestor, Binary trees, Recursion]
 lesson:
   day: 114
   titleZh: "递归算法求二叉树两节点的共同最低祖先"
@@ -22,3 +23,5 @@ Search both child branches. A subtree that contains neither target returns nothi
 When one target is already an ancestor of the other, returning that target immediately works under the assumption that both are present. No ordering of values is needed.
 
 Try asking for one node in the tree and another that is missing. Returning the first target on sight no longer proves both were found. In that variant, count the matched targets as well as recording the candidate ancestor.
+
+Draw A above B and give B two children, C and D. For targets C and D, both A and B are common ancestors. Only B receives a match from each child. A receives the finished answer from one side.

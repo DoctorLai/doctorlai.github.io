@@ -3,7 +3,8 @@ slug: teaching-kids-day-65-convert-a-sorted-list-to-a-balanced-binary-search-tre
 title: "Convert a Sorted List to a Balanced Binary Search Tree"
 description: "Which value should become the root of a balanced search tree?"
 date: 2021-01-23
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Tree balancing, Divide and conquer]
 lesson:
   day: 65
   titleZh: "把有序列表转换成平衡二叉树的递归算法"
@@ -21,3 +22,5 @@ Choose 4 from `[1, 2, 3, 4, 5, 6, 7]`. The values before it form the left subtre
 Pass index bounds instead of copying slices. How many different middle choices are possible when a range contains two values?
 
 For two keys, either key can be the root. Choosing the lower middle consistently makes the result reproducible without changing its height.
+
+Check the result with an inorder walk. It must reproduce the input exactly. That test checks the ordering, while comparing the heights of the two branches at every node checks the balance.

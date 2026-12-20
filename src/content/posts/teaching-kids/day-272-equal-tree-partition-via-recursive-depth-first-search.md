@@ -3,7 +3,8 @@ slug: teaching-kids-day-272-equal-tree-partition-via-recursive-depth-first-searc
 title: "Equal Tree Partition via Recursive Depth First Search"
 description: "Cutting a single tree edge separates one complete subtree from everything else."
 date: 2021-08-30
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Tree partitioning, Subtree sums, Depth-first search]
 lesson:
   day: 272
   titleZh: "通过递归深度优先搜索算法进行等树划分"
@@ -21,3 +22,5 @@ If the node values sum to 20, look for a proper subtree worth 10. Removing its i
 A total of zero needs special care. The root itself always has the full sum, but it has no incoming edge to cut.
 
 Compare a single node worth zero with two zero-valued nodes joined by an edge. Both trees have a total of zero, but only the second has a legal cut. Excluding the root from the candidate list fixes the first case.
+
+With integer values an odd total rules out an equal split immediately. For an even total, a matching subtree is enough: disconnecting it leaves the total minus that same half on the other side.

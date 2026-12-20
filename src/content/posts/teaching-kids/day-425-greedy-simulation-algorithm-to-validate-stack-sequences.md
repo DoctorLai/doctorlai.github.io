@@ -3,7 +3,8 @@ slug: teaching-kids-day-425-greedy-simulation-algorithm-to-validate-stack-sequen
 title: "Greedy/Simulation Algorithm to Validate Stack Sequences"
 description: "How can we tell whether a proposed pop order is possible?"
 date: 2022-03-19
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Stack sequences, Simulation, Greedy algorithms]
 lesson:
   day: 425
   titleZh: "验证出堆栈序列的贪心/模拟算法"
@@ -36,3 +37,5 @@ def valid(order):
 
 print(valid([2, 3, 1]), valid([3, 1, 2]))  # True False
 ```
+
+For three distinct pushes, write out all six possible output orders. Five work, including the original order if we pop each value immediately. The one failure gives a small, complete test of the simulation.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-319-estimate-the-golden-ratio-via-fibonacci-numbers-in-p
 title: "Estimate the Golden Ratio via Fibonacci Numbers in Python"
 description: "Successive Fibonacci ratios give increasingly good guesses for the golden ratio."
 date: 2021-10-30
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Golden ratio, Fibonacci numbers, Convergence]
 lesson:
   day: 319
   titleZh: "黄金分割点的斐波那契数列估值算法"
@@ -31,3 +32,5 @@ for _ in range(5):
     ratios.append(round(b / a, 4))
 print(ratios)  # [2.0, 1.5, 1.6667, 1.6, 1.625]
 ```
+
+Suppose the latest ratio is `r`. Adding the last two Fibonacci numbers makes the next ratio `1 + 1/r`. Starting at 1 gives 2, then 1.5, then about 1.67, alternating around the limit.

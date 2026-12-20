@@ -3,7 +3,8 @@ slug: teaching-kids-day-165-sum-of-three-numbers-less-than-target
 title: "Sum of Three Numbers Less than Target"
 description: "A successful two-pointer comparison can count several triples at once."
 date: 2021-05-03
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Three Sum, Sorting, Triple counting]
 lesson:
   day: 165
   titleZh: "三数小于目标之和"
@@ -27,3 +28,5 @@ from itertools import combinations
 a = [-2, 0, 1, 3]
 print(sum(sum(t) < 2 for t in combinations(a, 3)))  # 2
 ```
+
+Fix the first value at 1 and suppose `1 + 3 + 8` is small enough. Every available value between 3 and 8 can replace 8. The gap between the pointers counts exactly those choices, including 8 itself.

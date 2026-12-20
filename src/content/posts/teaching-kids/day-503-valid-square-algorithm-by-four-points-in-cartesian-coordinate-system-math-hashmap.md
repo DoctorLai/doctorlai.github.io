@@ -3,7 +3,8 @@ slug: teaching-kids-day-503-valid-square-algorithm-by-four-points-in-cartesian-c
 title: "Valid Square Algorithm by Four Points in Cartesian Coordinate System (Math, Hashmap)"
 description: "Can we recognise a square without knowing the order of its four corners?"
 date: 2022-07-28
-tags: [Teaching Kids Programming, Geometry]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Geometry, Squares, Pairwise distances, Hash tables]
 lesson:
   day: 503
   titleZh: "判断平面上四个顶点是否可以组成正方形(笛卡尔坐标系, 数学, 哈希表)"
@@ -29,3 +30,5 @@ points = [(0, 1), (1, 0), (2, 1), (1, 2)]
 pairs = combinations(points, 2)
 print(sorted((x - u)**2 + (y - v)**2 for (x, y), (u, v) in pairs))  # [2, 2, 2, 2, 4, 4]
 ```
+
+A rectangle with sides 2 and 3 has two equal diagonals, but its squared side lengths are 4, 4, 9 and 9. Checking the diagonals alone would therefore accept a shape that is not a square.

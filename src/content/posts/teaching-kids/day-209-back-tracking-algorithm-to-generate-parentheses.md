@@ -3,7 +3,8 @@ slug: teaching-kids-day-209-back-tracking-algorithm-to-generate-parentheses
 title: "Back Tracking Algorithm to Generate Parentheses"
 description: "How can we generate balanced parentheses without first generating all possible strings?"
 date: 2021-06-16
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Balanced brackets, Pruning, Recursion]
 lesson:
   day: 209
   titleZh: "回溯算法生成有效括号"
@@ -21,3 +22,5 @@ For two pairs start with `(`. We may open another pair or close the first. Closi
 The two complete paths spell `(())` and `()()`. A prefix such as `())` never enters the search.
 
 With three pairs the first two positions can be `((` or `()`. Complete the first prefix in three ways and the second in two. Those five completions make a useful test for missing branches.
+
+For a partially built string, the number of unmatched opens is the number of closes still owed. A negative value cannot be repaired by appending more characters because the bad prefix will always come first.

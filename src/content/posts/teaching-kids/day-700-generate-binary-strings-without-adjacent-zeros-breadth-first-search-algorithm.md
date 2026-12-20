@@ -3,7 +3,8 @@ slug: teaching-kids-day-700-generate-binary-strings-without-adjacent-zeros-bread
 title: "Generate Binary Strings Without Adjacent Zeros (Breadth First Search Algorithm)"
 description: "A queue can generate valid binary strings one length at a time."
 date: 2024-08-26
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Binary strings, Breadth-first search, Prefix generation]
 lesson:
   day: 700
   titleZh: "生成不带相邻零的二进制字符串(广度优先搜索算法)"
@@ -30,3 +31,5 @@ for _ in range(5):
     layer = [s + bit for s in layer for bit in "01" if not s.endswith("0") or bit == "1"]
 print(len(layer))  # 13
 ```
+
+The layer for length two is `01, 10, 11`. The middle entry has just one child, `101`, while each of the others has two. The next layer therefore contains five strings.

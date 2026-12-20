@@ -3,7 +3,8 @@ slug: teaching-kids-day-312-area-and-circumferences-of-circle-and-monte-carlo-si
 title: "Area and Circumferences of Circle and Monte Carlo Simulation Algorithm of PI"
 description: "A square and a circle give us a way to estimate pi by counting dots."
 date: 2021-10-22
-tags: [Teaching Kids Programming, Probability]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Probability, Monte Carlo simulation, Pi, Random sampling]
 lesson:
   day: 312
   titleZh: "圆的面积和周长和蒙特卡罗估计圆周率算法的简介"
@@ -27,3 +28,5 @@ Each point supplies one yes-or-no result. For our small sample we can estimate p
 inside, total = 785, 1000
 print(4 * inside / total)  # 3.14
 ```
+
+We can reuse the inside test to sample a whole disc. Pick a point uniformly in the surrounding square and keep it only if it falls inside the circle. Equal areas inside the circle then have equal chances of being chosen.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-591-maximum-number-of-vowels-in-a-substring-of-given-len
 title: "Maximum Number of Vowels in a Substring of Given Length (Sliding Window Algorithm)"
 description: "Only two letters can change a vowel count when a window moves by one place."
 date: 2023-05-06
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Substrings, Vowels, Fixed-size windows]
 lesson:
   day: 591
   titleZh: "给定长度子串中的最大元音数(滑动窗口算法)"
@@ -32,3 +33,5 @@ for i in range(k, len(s)):
     best = max(best, count)
 print(best)  # 3
 ```
+
+In `aezz` with a window of length two, the first window already has both vowels. The next two windows have one and zero. A loop that begins scoring only after the first slide misses the winner.

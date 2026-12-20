@@ -3,7 +3,8 @@ slug: teaching-kids-day-537-minimum-genetic-mutation-via-iterative-deepening-sea
 title: "Minimum Genetic Mutation via Iterative Deepening Search Algorithm"
 description: "How can a depth-first search prove that a word-change route is minimal?"
 date: 2022-11-13
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Word transformations, Iterative deepening, Shortest paths]
 lesson:
   day: 537
   titleZh: "迭代加深搜索算法IDS实现最小遗传变异"
@@ -22,3 +23,5 @@ Try the allowed toy words `pin`, `pan`, `fan`. A limit of zero cannot reach `fan
 Increase the depth limit only after the entire shallower search fails. Reset path-specific bookkeeping for each new attempt.
 
 A simple route through four different words can use at most three changes. If every search up to that limit fails, increasing the limit again cannot help: any route that revisits a word can be shortened by cutting out the loop.
+
+Start with a limit equal to the number of mismatched letters. A move changes just one position, so even an unrestricted route needs at least that many steps. Smaller limits cannot succeed.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-239-redistribute-characters-to-make-all-strings-equal
 title: "Redistribute Characters to Make All Strings Equal"
 description: "Moving characters between words preserves the total count of every letter."
 date: 2021-07-16
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Divisibility]
 lesson:
   day: 239
   titleZh: "重新分配字符以使所有字符串相等"
@@ -28,3 +29,5 @@ words = ["aa", "bb", "ab"]
 counts = Counter("".join(words))
 print(all(n % len(words) == 0 for n in counts.values()))  # True
 ```
+
+Divisibility gives a recipe for building the result. With six a's and three b's across three words, give each word two a's and one b. Writing them in the same order makes all three words `aab`.

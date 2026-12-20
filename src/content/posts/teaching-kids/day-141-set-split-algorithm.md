@@ -3,7 +3,8 @@ slug: teaching-kids-day-141-set-split-algorithm
 title: "Set Split Algorithm"
 description: "An ordering rule can turn a subset problem into a single cut."
 date: 2021-04-09
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Set partitioning, Sorting, Equal sums]
 lesson:
   day: 141
   titleZh: "集合拆分算法"
@@ -21,3 +22,5 @@ If every number in the first group must be smaller than every number in the seco
 Check that the two values across the cut differ. The equal-sum cut of `[2, 2]` fails that extra condition.
 
 Positivity means the prefix sum grows at every step. Once it exceeds half the total there is no reason to try a later cut, even if the next two values would satisfy the ordering rule.
+
+The related exercise drops the ordering rule. In `[1, 2, 3, 4]`, no cut of the sorted list gives two fives, but `{1, 4}` and `{2, 3}` do. That extra freedom changes the algorithm.

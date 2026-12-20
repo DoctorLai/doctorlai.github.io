@@ -3,7 +3,8 @@ slug: teaching-kids-day-386-minimum-moves-to-reach-target-score-with-constraints
 title: "Minimum Moves to Reach Target Score with Constraints (Greedy Algorithm)"
 description: "Doubling is valuable, but what if we are allowed to do it only twice?"
 date: 2022-01-17
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Reverse search, Doubling, Minimum operations]
 lesson:
   day: 386
   titleZh: "限制条件下达到目标数的最小移动次数(贪心算法)"
@@ -22,3 +23,5 @@ To reach 10 from 1, reason backwards. Halve 10 to 5, subtract one to get 4, then
 Reverse those four steps to check the route. When the doubling budget is zero, the remaining distance is simply a count of increments.
 
 Try the same target with no doublings and then with just one. Reaching 10 by increments alone takes nine moves. With one doubling, four increments to reach 5 and a final doubling take five moves.
+
+A doubling late in the journey copies all the earlier increments. If we can double just once to reach 18, building 9 and doubling uses nine moves. Doubling 1 first would still leave sixteen increments.

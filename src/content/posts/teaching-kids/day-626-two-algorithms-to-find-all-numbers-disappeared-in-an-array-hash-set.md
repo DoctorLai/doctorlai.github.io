@@ -3,7 +3,8 @@ slug: teaching-kids-day-626-two-algorithms-to-find-all-numbers-disappeared-in-an
 title: "Two Algorithms to Find All Numbers Disappeared in an Array (Hash Set)"
 description: "Finding missing numbers becomes a set difference when we know the complete range."
 date: 2023-08-30
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Missing numbers, Arrays, Set difference]
 lesson:
   day: 626
   titleZh: "查找数组中所有消失数字的两种算法(哈希集)"
@@ -28,3 +29,5 @@ nums = [2, 2, 3, 3]
 expected = set(range(1, len(nums) + 1))
 print(sorted(expected - set(nums)))  # [1, 4]
 ```
+
+The number of missing values also equals the number of extra copies beyond the first sightings. If a length-six array has just four distinct legal values, we should report exactly two missing numbers.

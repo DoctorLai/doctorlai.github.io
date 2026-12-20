@@ -3,7 +3,8 @@ slug: teaching-kids-day-688-redistribute-items-to-boxes-knapsack-problem-binary-
 title: "Redistribute Items to Boxes (Knapsack Problem, Binary Search Algorithm, Prefix Sum)"
 description: "How many of the largest boxes are needed to hold a given total?"
 date: 2024-05-31
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Binary search, Capacity constraints, Sorting]
 lesson:
   day: 688
   titleZh: "将物品重新分配到箱子中(背包问题/二分搜索算法/前缀和)"
@@ -30,3 +31,5 @@ from itertools import accumulate
 capacity = list(accumulate([7, 4, 3, 1], initial=0))
 print([bisect_left(capacity, load) for load in (0, 11, 12)])  # [0, 2, 3]
 ```
+
+For one shipment we can stop adding capacities as soon as the load fits. The prefix table earns its space when the same boxes are considered for several different loads. Each new load then needs only a boundary search.

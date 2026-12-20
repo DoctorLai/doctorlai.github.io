@@ -3,7 +3,8 @@ slug: teaching-kids-day-409-design-and-develop-an-apple-catching-game-on-microbi
 title: "Design and Develop an Apple Catching Game on Microbit using Python"
 description: "What state does a five-column apple-catching game need?"
 date: 2022-02-17
-tags: [Teaching Kids Programming, micro:bit]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, micro:bit, Python, Game loop, Button input]
 lesson:
   day: 409
   titleZh: "Microbit 游戏编程之吃苹果 (Python)"
@@ -31,3 +32,5 @@ def move(column, step):
 
 print(move(0, -1), move(2, 1), move(4, 1))  # 0 3 4
 ```
+
+Test a catch on the very last tick. If the apple reaches the bottom in the same tick that the bowl moves underneath it, checking the catch before or after reading the button gives different results.

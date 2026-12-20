@@ -3,7 +3,8 @@ slug: teaching-kids-day-695-generate-binary-strings-without-adjacent-zeros-recur
 title: "Generate Binary Strings Without Adjacent Zeros (Recursive Depth First Search Algorithm)"
 description: "When can we append a zero without creating two neighbouring zeroes?"
 date: 2024-07-12
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Binary strings, Depth-first search, Pruning]
 lesson:
   day: 695
   titleZh: "生成不带相邻零的二进制字符串(递归深度优先搜索算法)"
@@ -36,3 +37,5 @@ def strings(n, prefix=""):
 
 print(list(strings(3)))  # ['010', '011', '101', '110', '111']
 ```
+
+Count the four-bit answers by extending the five three-bit strings. All five accept a final 1. Only `011`, `101` and `111` accept a final 0, giving eight answers altogether.

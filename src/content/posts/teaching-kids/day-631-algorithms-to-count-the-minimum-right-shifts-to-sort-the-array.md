@@ -3,7 +3,8 @@ slug: teaching-kids-day-631-algorithms-to-count-the-minimum-right-shifts-to-sort
 title: "Algorithms to Count the Minimum Right Shifts to Sort the Array"
 description: "A rotation can repair a sorted sequence only if the circular order is already right."
 date: 2023-09-18
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Array rotation, Sorted arrays, Minimum shifts]
 lesson:
   day: 631
   titleZh: "对数组进行排序的最小右移的算法"
@@ -29,3 +30,5 @@ start = a.index(min(a))
 rotated = a[start:] + a[:start]
 print((-start) % len(a) if rotated == sorted(a) else -1)  # 2
 ```
+
+If the smallest value is at index 1 of a five-entry list, a right shift moves it to index 2. It takes four right shifts to reach the front. One **left** shift would do the same job.

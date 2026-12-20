@@ -3,7 +3,8 @@ slug: teaching-kids-day-647-algorithms-to-find-the-lexicographically-smallest-pa
 title: "Algorithms to Find the Lexicographically Smallest Palindrome"
 description: "How do we choose the smallest palindrome among all minimum-change repairs?"
 date: 2023-11-12
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Palindromes, Lexicographic order, Greedy algorithms]
 lesson:
   day: 647
   titleZh: "查找字典顺序最小回文字符串的算法"
@@ -30,3 +31,5 @@ for i in range(len(letters) // 2):
     letters[i] = letters[j] = min(letters[i], letters[j])
 print("".join(letters))  # efcfe
 ```
+
+Count the mismatched pairs first. Each such pair needs at least one edit, and changing its larger letter to its smaller one uses exactly that many edits. An already matching pair gets no share of the budget.

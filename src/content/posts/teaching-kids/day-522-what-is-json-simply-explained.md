@@ -3,7 +3,8 @@ slug: teaching-kids-day-522-what-is-json-simply-explained
 title: "What is JSON? Simply Explained"
 description: "JSON gives programs a common way to describe structured data."
 date: 2022-09-23
-tags: [Teaching Kids Programming, Data formats]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Data formats, JSON, Objects, Arrays]
 lesson:
   day: 522
   titleZh: "JSON简介"
@@ -29,3 +30,5 @@ text = '{"day": 522, "topics": ["JSON", "data"], "watched": false}'
 lesson = json.loads(text)
 print(lesson["day"] + 1, lesson["topics"][0], lesson["watched"])  # 523 JSON False
 ```
+
+A useful round trip is to read a JSON value, write it back out and read it again. Compare the two parsed values. Extra spaces or a different order of object keys can change the text without changing the data.

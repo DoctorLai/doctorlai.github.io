@@ -3,7 +3,8 @@ slug: teaching-kids-day-614-minimum-operations-to-reduce-an-integer-to-0-recursi
 title: "Minimum Operations to Reduce an Integer to 0 (Recursion with Math Proof)"
 description: "Why can we ignore a trailing binary zero in this operation-count problem?"
 date: 2023-07-21
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Powers of two, Recursion, Mathematical proof]
 lesson:
   day: 614
   titleZh: "将整数减至0的最少操作(数学证明+另一种递归)"
@@ -22,3 +23,5 @@ For an even target, take an optimal signed sum of powers of two. Any unit terms 
 Doubling a solution also preserves its length, so an even number and its half cost the same. For odd inputs compare removing or adding a unit before halving.
 
 The reduction for an even number gives a free simplification in the calculation. Halving is not one of the puzzle moves; it rescales every power used in a possible solution. Adding a move to the count for this step would overestimate the answer.
+
+Compare 5 and 40. The two moves `5 - 4 - 1` scale to `40 - 32 - 8`. Neither number is a single power of two, so both solutions attain the minimum.

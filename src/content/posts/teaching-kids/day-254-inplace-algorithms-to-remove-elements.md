@@ -3,7 +3,8 @@ slug: teaching-kids-day-254-inplace-algorithms-to-remove-elements
 title: "Inplace Algorithms to Remove Elements"
 description: "Removing a value in place does not require shifting the tail after every match."
 date: 2021-08-07
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Arrays, In-place algorithms, Element removal]
 lesson:
   day: 254
   titleZh: "原地移除目标元素"
@@ -31,3 +32,5 @@ for x in a:
         write += 1
 print(write, a[:write])  # 2 [2, 2]
 ```
+
+If the read and write positions are equal, no deletion has opened a gap yet. Once a gap opens, writes land behind the reader, so no unread value can be overwritten.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-381-longest-path-tree-diameter-in-binary-tree-via-depth-
 title: "Longest Path (Tree Diameter) in Binary Tree via Depth First Search and Breadth First Search Algorithms"
 description: "Why run two traversals to measure the diameter of a tree?"
 date: 2022-01-10
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Tree diameter, Breadth-first search, Depth-first search]
 lesson:
   day: 381
   titleZh: "二叉树中最长路径(直径算法+DFS+BFS) 深度优先搜索+广度优先搜索"
@@ -22,3 +23,5 @@ On the chain `A–B–C–D`, starting at B gives a maximum distance of two. Sta
 Add parent edges before searching from a leaf. In a tree either breadth-first or depth-first traversal can measure distances because every pair has just one simple path.
 
 The first traversal may have several equally distant choices. In a star, every leaf is a possible first endpoint. Starting the second walk at any one of them gives distance two to another leaf.
+
+Save the parent of each vertex on the second walk. Starting at the furthest vertex and following the parent links recovers an actual diameter, so we can check its length by counting edges on the drawing.

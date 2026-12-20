@@ -3,7 +3,8 @@ slug: teaching-kids-day-326-remove-duplicates-from-sorted-array-via-two-pointer-
 title: "Remove Duplicates from Sorted Array via Two Pointer Algorithm"
 description: "A sorted array places all copies of each value next to one another."
 date: 2021-11-06
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Sorted arrays, Duplicate removal, In-place algorithms]
 lesson:
   day: 326
   titleZh: "删除有序列表中的重复元素(双指针算法)"
@@ -22,3 +23,5 @@ Keep the first item and write a new one only when it differs from the last kept 
 The write pointer never passes the read pointer, so an in-place update cannot hide an unread value. Handle an empty input before keeping the first item.
 
 Try passing an already deduplicated prefix through the same operation again. The length and values should stay unchanged. Reading beyond the returned length would reintroduce stale items from the original array.
+
+After reading a run of equal values, the write position advances only once. The gap between the read and write positions measures how many extra copies we have skipped so far.

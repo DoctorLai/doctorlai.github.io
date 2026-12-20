@@ -3,7 +3,8 @@ slug: teaching-kids-day-161-noisy-palindrome-algorithms
 title: "Noisy Palindrome Algorithms"
 description: "Noise can change the apparent shape of a palindrome."
 date: 2021-04-29
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Palindromes, Character filtering, Strings]
 lesson:
   day: 161
   titleZh: "判别嘈杂回文字符串算法"
@@ -27,3 +28,5 @@ text = "a3Bba"
 kept = "".join(c for c in text if "a" <= c <= "z")
 print(kept, kept == kept[::-1])  # aba True
 ```
+
+The linked exercise keeps digits and ignores case. For `a2A`, the two outside letters now match and 2 sits in the middle. Compare the two rules on `a2a3` to see a case where keeping digits changes the answer.

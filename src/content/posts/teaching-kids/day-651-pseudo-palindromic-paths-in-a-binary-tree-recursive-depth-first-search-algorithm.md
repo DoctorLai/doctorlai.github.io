@@ -3,7 +3,8 @@ slug: teaching-kids-day-651-pseudo-palindromic-paths-in-a-binary-tree-recursive-
 title: "Pseudo-Palindromic Paths in a Binary Tree (Recursive Depth First Search Algorithm)"
 description: "A tree path can be rearranged into a palindrome when at most one digit count is odd."
 date: 2023-11-26
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Binary trees, Palindromes, Depth-first search]
 lesson:
   day: 651
   titleZh: "二叉树中的伪回文路径(递归深度优先搜索算法)"
@@ -29,3 +30,5 @@ for digit in [2, 3, 3, 2]:
     mask ^= 1 << digit
 print(mask, mask.bit_count() <= 1)  # 0 True
 ```
+
+A path labelled `2, 3, 3` is not itself a palindrome. It qualifies because we can rearrange it as `3, 2, 3`. The single odd count tells us which digit must go in the middle.

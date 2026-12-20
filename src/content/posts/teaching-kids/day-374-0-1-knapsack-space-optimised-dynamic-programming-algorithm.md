@@ -3,7 +3,8 @@ slug: teaching-kids-day-374-0-1-knapsack-space-optimised-dynamic-programming-alg
 title: "0/1 Knapsack Space Optimised Dynamic Programming Algorithm"
 description: "One array is enough for 0/1 knapsack if we visit capacities backwards."
 date: 2021-12-30
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Space optimization, Reverse iteration]
 lesson:
   day: 374
   titleZh: "0/1背包问题(空间优化的动态规划算法)"
@@ -30,3 +31,5 @@ for capacity in range(4, weight - 1, -1):
     best[capacity] = max(best[capacity], best[capacity - weight] + value)
 print(best)  # [0, 0, 3, 3, 3]
 ```
+
+When the budget has separate slots for zeroes and ones, visit both budgets backwards. A string containing only zeroes leaves the other budget unchanged, so reversing just the ones loop cannot prevent reuse.

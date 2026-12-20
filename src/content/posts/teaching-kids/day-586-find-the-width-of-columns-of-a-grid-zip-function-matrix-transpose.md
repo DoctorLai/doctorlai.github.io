@@ -3,7 +3,8 @@ slug: teaching-kids-day-586-find-the-width-of-columns-of-a-grid-zip-function-mat
 title: "Find the Width of Columns of a Grid (Zip Function, Matrix Transpose)"
 description: "A minus sign takes up a column position too."
 date: 2023-04-17
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Matrices, Transposition, zip]
 lesson:
   day: 586
   titleZh: "网格中列的宽度(zip函数, 矩阵转置)"
@@ -27,3 +28,5 @@ The width of a negative entry includes its sign. Calling `str` before measuring 
 grid = [[-8, 21], [104, -3]]
 print([max(len(str(x)) for x in column) for column in zip(*grid)])  # [3, 2]
 ```
+
+The widest values need not be in the same row. For `[[123, 4], [5, -67]]` the two column widths are both three. Measuring just the longest-looking row would miss one of them.

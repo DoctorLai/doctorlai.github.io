@@ -3,7 +3,8 @@ slug: teaching-kids-day-705-number-of-equivalent-domino-pairs-hash-table-combina
 title: "Number of Equivalent Domino Pairs (Hash Table / Combination)"
 description: "Turning a domino around does not make a new type of tile."
 date: 2025-05-04
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Dominoes, Pair counting, Combinations]
 lesson:
   day: 705
   titleZh: "等效多米诺骨牌对的数量(哈希表/组合数)"
@@ -34,3 +35,5 @@ for a, b in [(2, 5), (5, 2), (3, 3), (2, 5)]:
     seen[key] += 1
 print(pairs)  # 3
 ```
+
+A group of four matching dominoes adds `0 + 1 + 2 + 3 = 6` pairs as the tiles arrive. Choosing two of the four positions directly gives the same six pairs without considering arrival order.

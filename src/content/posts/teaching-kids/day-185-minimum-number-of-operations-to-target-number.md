@@ -3,7 +3,8 @@ slug: teaching-kids-day-185-minimum-number-of-operations-to-target-number
 title: "Minimum Number of Operations to Target Number"
 description: "It is easier to undo a doubling when we know the final number."
 date: 2021-05-23
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Reverse search, Doubling, Minimum operations]
 lesson:
   day: 185
   titleZh: "最少操作转换到目标数字"
@@ -29,3 +30,5 @@ while end > start:
     steps += 1
 print(steps + start - end)  # 3
 ```
+
+If the start is already 10 and the target is 7, three subtractions suffice. A doubling would take us farther away, and subtraction is the only forward move that can reduce the number.

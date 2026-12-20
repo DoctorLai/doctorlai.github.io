@@ -3,7 +3,8 @@ slug: teaching-kids-day-31-backtracking-algorithm-to-solve-n-queen-problem
 title: "Backtracking Algorithm to Solve N-queen Problem"
 description: "A queen threatens more than its column, but we only need three sets to remember the danger."
 date: 2020-12-20
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, N-Queens, Constraint satisfaction, Sets]
 lesson:
   day: 31
   titleZh: "N皇后回溯算法求解"
@@ -28,3 +29,5 @@ down = {r - c for r, c in enumerate(cols)}
 up = {r + c for r, c in enumerate(cols)}
 print(len(set(cols)), len(down), len(up))  # 4 4 4
 ```
+
+The first queen has four possible columns on a four-by-four board. Reflecting the board swaps columns 0 and 3, and 1 and 2. Counting the solutions starting in the left half and doubling gives the full count.

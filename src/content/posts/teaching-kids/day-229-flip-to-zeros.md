@@ -3,7 +3,8 @@ slug: teaching-kids-day-229-flip-to-zeros
 title: "Flip to Zeros"
 description: "If one move flips an entire suffix, which position should we fix first?"
 date: 2021-07-06
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Binary strings, Suffix flips, Parity]
 lesson:
   day: 229
   titleZh: "翻转数字转换为零"
@@ -27,3 +28,5 @@ from itertools import pairwise
 bits = "101"
 print(sum(a != b for a, b in pairwise("0" + bits)))  # 3
 ```
+
+The linked exercise starts with zeroes and builds the target. A suffix flip undoes itself, so we can read any solution backwards. The minimum move count is the same in either direction.

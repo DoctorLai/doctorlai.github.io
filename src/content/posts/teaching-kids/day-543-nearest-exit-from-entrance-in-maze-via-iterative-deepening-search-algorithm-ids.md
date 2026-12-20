@@ -3,7 +3,8 @@ slug: teaching-kids-day-543-nearest-exit-from-entrance-in-maze-via-iterative-dee
 title: "Nearest Exit from Entrance in Maze via Iterative Deepening Search Algorithm (IDS)"
 description: "How can we find the nearest exit while exploring only a limited depth at a time?"
 date: 2022-12-03
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Mazes, Iterative deepening, Shortest paths]
 lesson:
   day: 543
   titleZh: "迭代加深搜索算法(IDS)找迷宫最近的出口"
@@ -22,3 +23,5 @@ Try all paths of at most one move, then two, then three. If the first successful
 Avoid revisiting a cell on the same path. A maze with no exit also needs a stopping condition, such as exhausting all possible simple path lengths.
 
 Each new depth limit starts a fresh search. A square reached at the old limit has never had its neighbours explored from that route, so carrying a global visited set into the next round could hide the exit.
+
+After a search with limit 4 fails, a success at limit 5 must use five moves. If it used fewer, the preceding round would have found it too. This is what turns the first success into a minimum.

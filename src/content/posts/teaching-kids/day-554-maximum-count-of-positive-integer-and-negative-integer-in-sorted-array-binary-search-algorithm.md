@@ -3,7 +3,8 @@ slug: teaching-kids-day-554-maximum-count-of-positive-integer-and-negative-integ
 title: "Maximum Count of Positive Integer and Negative Integer in Sorted Array (Binary Search Algorithm)"
 description: "Zeroes in the middle of a sorted array belong to neither sign count."
 date: 2023-01-08
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Sorted arrays, Upper bound, Lower bound]
 lesson:
   day: 554
   titleZh: "排序数组中正整数和负整数的最大计数(二分查找算法)"
@@ -30,3 +31,5 @@ negative = bisect_left(a, 0)
 positive = len(a) - bisect_right(a, 0)
 print(negative, positive, max(negative, positive))  # 2 1 2
 ```
+
+For `[-3, -1, 0, 0, 6]`, the zero block occupies indices 2 and 3. Its two boundaries tell us there are two negatives and one positive. The larger count is two.

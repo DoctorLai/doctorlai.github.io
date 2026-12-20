@@ -3,7 +3,8 @@ slug: teaching-kids-day-627-further-point-from-origin-hash-map
 title: "Further Point from Origin (Hash Map)"
 description: "Which way should a freely chosen step point if the goal is maximum distance from zero?"
 date: 2023-08-31
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Number line, Maximum distance, Frequency counting]
 lesson:
   day: 627
   titleZh: "离原点最远的点(哈希表)"
@@ -27,3 +28,5 @@ Changing every L to R and every R to L reflects the walk about the origin. The f
 moves = "LL_R_"
 print(abs(moves.count("L") - moves.count("R")) + moves.count("_"))  # 3
 ```
+
+If the fixed steps leave us two places to the left and there are three blanks, filling them all with L gives distance five. No choice can do better because each blank changes the distance by at most one.

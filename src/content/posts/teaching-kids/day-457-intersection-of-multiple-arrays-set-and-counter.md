@@ -3,7 +3,8 @@ slug: teaching-kids-day-457-intersection-of-multiple-arrays-set-and-counter
 title: "Intersection of Multiple Arrays (Set and Counter)"
 description: "How do we keep only values common to every array?"
 date: 2022-04-26
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Array intersection, Hash sets, Frequency counting]
 lesson:
   day: 457
   titleZh: "多个数组的交集算法(集合和计数器)"
@@ -30,3 +31,5 @@ for group in groups[1:]:
     common.intersection_update(group)
 print(sorted(common))  # [3]
 ```
+
+With counters, give each value at most one vote per array. In `[2, 2]` and `[3]`, two votes from the first array would falsely put 2 in the intersection.

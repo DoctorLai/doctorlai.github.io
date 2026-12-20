@@ -3,7 +3,8 @@ slug: teaching-kids-day-663-n-repeated-element-in-size-2n-array-sorting
 title: "N-Repeated Element in Size 2N Array (Sorting)"
 description: "Sorting gathers every copy of the repeated number into one block."
 date: 2024-02-02
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Arrays, Duplicate detection, Adjacent comparisons]
 lesson:
   day: 663
   titleZh: "大小为2N的数组中的N重复元素(排序)"
@@ -22,3 +23,5 @@ For `[7, 2, 7, 3, 1, 7]`, sorting produces `[1, 2, 3, 7, 7, 7]`. Adjacent equali
 Compare the sorting cost with using a set. Does the caller need the original order afterwards?
 
 Neither middle position on its own is a safe choice. In `[1, 1, 2, 3]` the repeated value occupies the left half, while in `[1, 2, 3, 3]` it occupies the right half. Checking neighbours resolves the ambiguity.
+
+With six sorted entries, the repeated block of three must contain index 2 or index 3, counting from zero. If those candidates differ, check their neighbours to discover which belongs to the repeated block.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-587-minimum-amount-of-time-to-fill-cups-greedy-simulatio
 title: "Minimum Amount of Time to Fill Cups (Greedy Simulation Algorithm and Math)"
 description: "How many seconds are needed when two different kinds of cups can be filled together?"
 date: 2023-04-22
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Scheduling, Simulation, Lower bound]
 lesson:
   day: 587
   titleZh: "填满杯子的最短时间(贪心模拟算法和数学)"
@@ -30,3 +31,5 @@ def time_needed(cups):
 
 print(time_needed([5, 2, 1]), time_needed([3, 3, 3]))  # 5 5
 ```
+
+A schedule for demands `[5, 2, 1]` pairs the first type twice with the second and once with the third. Two single fills finish the job in five seconds, meeting the lower bound.

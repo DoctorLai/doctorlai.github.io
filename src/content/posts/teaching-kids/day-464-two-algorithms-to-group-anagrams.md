@@ -3,7 +3,8 @@ slug: teaching-kids-day-464-two-algorithms-to-group-anagrams
 title: "Two Algorithms to Group Anagrams"
 description: "Anagram grouping starts by choosing a key that is independent of character order."
 date: 2022-05-05
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Anagrams, Sorting, Frequency counting]
 lesson:
   day: 464
   titleZh: "两种 Anagram 字符串分组算法"
@@ -30,3 +31,5 @@ for word in ["rat", "tar", "art", "tart"]:
     groups["".join(sorted(word))].append(word)
 print(groups["art"])  # ['rat', 'tar', 'art']
 ```
+
+The empty word has a key too. Two empty words belong in the same group, whether their key is the empty string or a tuple of zero counts.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-668-paint-fences-no-3-consecutive-same-colours-bottom-up
 title: "Paint Fences (No 3 Consecutive Same Colours) - Bottom Up Dynamic Programming Algorithm"
 description: "A valid fence can end with either one or two posts of its final colour."
 date: 2024-02-25
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Fence painting, Tabulation, Recurrence relations]
 lesson:
   day: 668
   titleZh: "给栅栏涂油漆(不能3个连续相同颜色)由下自上动态规划算法"
@@ -30,3 +31,5 @@ for length in range(3, 5):
     previous, current = current, (k - 1) * (previous + current)
 print(previous, current)  # 6 10
 ```
+
+For two colours and four posts there are sixteen unrestricted paintings. Four begin with a triple and four end with a triple. The two solid colours occur in both groups, leaving `16 - 4 - 4 + 2 = 10` valid paintings.

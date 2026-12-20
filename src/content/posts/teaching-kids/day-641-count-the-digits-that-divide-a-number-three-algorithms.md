@@ -3,7 +3,8 @@ slug: teaching-kids-day-641-count-the-digits-that-divide-a-number-three-algorith
 title: "Count the Digits That Divide a Number (Three Algorithms)"
 description: "When a digit occurs twice, should it contribute twice to the divisor count?"
 date: 2023-10-26
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Decimal digits, Divisibility, Remainders]
 lesson:
   day: 641
   titleZh: "数数字中相除的位数(三种算法)"
@@ -28,3 +29,5 @@ n = 121
 digits = map(int, str(n))
 print(sum(d != 0 and n % d == 0 for d in digits))  # 2
 ```
+
+Keep the original number separate from the working copy used to extract digits. For 128 the last digit 8 divides 128 exactly. Testing it after shortening the number to 12 would give the wrong answer.

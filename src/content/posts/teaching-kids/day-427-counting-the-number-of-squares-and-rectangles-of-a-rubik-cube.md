@@ -3,7 +3,8 @@ slug: teaching-kids-day-427-counting-the-number-of-squares-and-rectangles-of-a-r
 title: "Counting the Number of Squares and Rectangles of a Rubik Cube"
 description: "A three-by-three face contains more than nine squares."
 date: 2022-03-21
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Rubik's Cube, Grid counting, Rectangles]
 lesson:
   day: 427
   titleZh: "数N阶魔方正方形和矩形的数量(暴力穷举算法)"
@@ -22,3 +23,5 @@ Count nine unit squares, four squares of side two and the whole face. That gives
 Across six separate faces there are 84 squares and 216 rectangles including squares. How many are nonsquare?
 
 A single face has `36 - 14 = 22` nonsquare rectangles. We get 132 over six faces, counting rectangles confined to a single face and not shapes that fold around an edge.
+
+On a two-by-three grid of ones there are 18 rectangles. Changing the top-left cell to zero removes six: hold that corner fixed and choose either of two heights and any of three widths. Twelve all-one rectangles remain.

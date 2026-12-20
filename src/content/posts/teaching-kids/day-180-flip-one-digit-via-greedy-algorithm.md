@@ -3,7 +3,8 @@ slug: teaching-kids-day-180-flip-one-digit-via-greedy-algorithm
 title: "Flip One Digit via Greedy Algorithm"
 description: "The position of a digit can matter more than the size of the improvement."
 date: 2021-05-18
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Digit replacement, Place value, Maximization]
 lesson:
   day: 180
   titleZh: "贪心翻转一个数字"
@@ -30,3 +31,5 @@ for i, digit in enumerate(digits):
         break
 print("".join(digits))  # 3311
 ```
+
+With only 6 and 9 available, the first 6 from the left offers the biggest gain. Changing it in 669 adds 300. Changing the next one adds only 30.

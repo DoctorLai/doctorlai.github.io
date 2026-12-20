@@ -3,7 +3,8 @@ slug: teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph
 title: "Introduction to Set in Python and the Venn Graph"
 description: "What information disappears when we draw a Venn diagram?"
 date: 2020-11-26
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Sets, Venn diagrams, Python]
 lesson:
   day: 6
   titleZh: "集合和维式图"
@@ -26,3 +27,5 @@ The symmetric difference contains the values in exactly one circle. It excludes 
 left, right = {1, 3}, {1, 2}
 print(sorted(left ^ right))  # [2, 3]
 ```
+
+In the array exercise, try `[2, 2, 7]` and `[2, 2, 2]`. A set intersection gives one 2. If we were pairing up physical cards instead, we could make two pairs.

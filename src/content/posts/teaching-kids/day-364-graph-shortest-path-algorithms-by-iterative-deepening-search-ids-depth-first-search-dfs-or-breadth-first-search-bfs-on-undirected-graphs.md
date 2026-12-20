@@ -3,7 +3,8 @@ slug: teaching-kids-day-364-graph-shortest-path-algorithms-by-iterative-deepenin
 title: "Graph Shortest Path Algorithms by Iterative Deepening Search (IDS), Depth First Search (DFS) or Breadth First Search (BFS) on Undirected Graphs"
 description: "The first path found by depth-first search need not be the shortest."
 date: 2021-12-18
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Shortest paths, Iterative deepening, Breadth-first search]
 lesson:
   day: 364
   titleZh: "无向图上的迭代深化搜索 (IDS)、深度优先搜索 (DFS) 或广度优先搜索 (BFS) 的最短路径算法"
@@ -22,3 +23,5 @@ Imagine a long chain from A to D and a shortcut `A → X → D`. An unlucky dept
 Iterative deepening tries depth limits zero, one, two and so on. It repeats some visits in exchange for keeping a much smaller frontier.
 
 Count the work near the starting point. Iterative deepening revisits its immediate neighbours at every new limit, while a breadth-first queue can remember them all after the first round. The difference is most visible on a wide graph.
+
+In a word ladder each edge changes one letter. The route `hit → hot → dot` uses two edges but contains three words. Check which unit the exercise expects before returning a search depth.

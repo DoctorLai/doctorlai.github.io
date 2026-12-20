@@ -3,7 +3,8 @@ slug: teaching-kids-day-109-using-a-stack-to-remove-all-adjacent-duplicates-in-s
 title: "Using a Stack to Remove All Adjacent Duplicates In String"
 description: "Deleting one adjacent pair can expose a second pair."
 date: 2021-03-08
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Strings, Stacks, Adjacent duplicates]
 lesson:
   day: 109
   titleZh: "使用堆栈来移除相邻相同字符的算法"
@@ -31,3 +32,5 @@ for c in "abbaca":
         stack.append(c)
 print("".join(stack))  # ca
 ```
+
+Pair cancellation differs from keeping one copy of every run. Four a's cancel completely, while five leave one a. The parity of an isolated run predicts its result.

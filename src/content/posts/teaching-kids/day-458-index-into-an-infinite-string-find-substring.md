@@ -3,7 +3,8 @@ slug: teaching-kids-day-458-index-into-an-infinite-string-find-substring
 title: "Index Into an Infinite String (Find Substring)"
 description: "An infinite repeated word needs only a finite index calculation."
 date: 2022-04-27
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Repeating patterns, Modular arithmetic, Index mapping]
 lesson:
   day: 458
   titleZh: "无限长度字符串找子串算法"
@@ -27,3 +28,5 @@ Remainders map each requested position back into the original word. The number o
 s = "abc"
 print("".join(s[i % len(s)] for i in range(4, 9)))  # bcabc
 ```
+
+For a repeating block `abcd`, the pattern `dabc` starts at the last letter of one copy and ends in the next. Testing only complete blocks would miss a match that crosses the join.

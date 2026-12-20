@@ -3,7 +3,8 @@ slug: teaching-kids-day-597-algorithms-to-find-two-smallest-numbers-buy-two-choc
 title: "Algorithms to Find Two Smallest Numbers (Buy Two Chocolates - Heap - Sorting - Linear Scan)"
 description: "Buying the two cheapest chocolates requires two positions, not two distinct prices."
 date: 2023-05-27
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Linear scan, Sorting, Heaps]
 lesson:
   day: 597
   titleZh: "找出最小两个数字的算法(购买巧克力最优算法-堆/排序/线性查找)"
@@ -32,3 +33,5 @@ for price in [4, 2, 2, 7]:
         second = price
 print(first + second)  # 4
 ```
+
+If the cheapest pair costs exactly the budget, the result is zero. If it costs one unit too much, the full budget remains. These cases differ by one in price but require opposite decisions about buying.

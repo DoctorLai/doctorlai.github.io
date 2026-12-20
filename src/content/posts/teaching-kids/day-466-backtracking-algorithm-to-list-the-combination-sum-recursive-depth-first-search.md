@@ -3,7 +3,8 @@ slug: teaching-kids-day-466-backtracking-algorithm-to-list-the-combination-sum-r
 title: "Backtracking Algorithm to List the Combination Sum (Recursive Depth First Search)"
 description: "Which three different digits from 1 through 9 add to 7?"
 date: 2022-05-10
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Combination Sum, Depth-first search, Distinct digits]
 lesson:
   day: 466
   titleZh: "求组合数列表的回溯算法(递归深度优先算法+剪枝)"
@@ -28,3 +29,5 @@ from itertools import combinations
 choices = combinations(range(1, 10), 3)
 print([c for c in choices if sum(c) == 7])  # [(1, 2, 4)]
 ```
+
+The smallest sum of three distinct positive digits is `1 + 2 + 3 = 6`. The largest is `7 + 8 + 9 = 24`. A target outside that interval can be rejected before the first recursive call.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-87-bfs-algorithm-to-compute-the-maximum-depth-of-the-bin
 title: "BFS Algorithm to Compute the Maximum Depth of the Binary Tree"
 description: "We can measure tree depth by counting batches of queue removals."
 date: 2021-02-14
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Tree height, Breadth-first search]
 lesson:
   day: 87
   titleZh: "广度优先算法求二叉树的最大深度"
@@ -21,3 +22,5 @@ Put the root in a queue. Save the current queue size, take exactly that many nod
 For a perfect seven-node tree the batch sizes are 1, 2 and 4. The depth is three, not seven.
 
 A useful check on the batches is that their sizes add up to the total number of nodes. A wide tree and a chain may have the same total while needing very different amounts of queue space.
+
+Keep the root and four nodes in total. A chain gives batch sizes `[1, 1, 1, 1]`, while a root with two children and one grandchild gives `[1, 2, 1]`. Count the batches to distinguish the depths.

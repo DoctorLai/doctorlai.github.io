@@ -3,7 +3,8 @@ slug: teaching-kids-day-160-depth-first-search-to-convert-to-elephant-binary-tre
 title: "Depth First Search to Convert to Elephant Binary Tree"
 description: "How can each tree node remember the weight of everything below it?"
 date: 2021-04-28
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Subtree sums, Depth-first search, Tree transformation]
 lesson:
   day: 160
   titleZh: "深度优先算法转换成大象二叉树"
@@ -21,3 +22,5 @@ In an elephant tree, each new value is the original sum of its subtree. A root 3
 Perform the updates after visiting the children. Their new values are already the complete sums we need, so adding the grandchildren separately would count them twice.
 
 The transformed root provides a useful check: it must contain the sum of all the original values. Applying the transformation twice will generally change the result because the second walk starts with the totals from the first.
+
+The same walk can count repeated subtree sums. A root worth 2 with two leaves worth 3 gives totals 3, 3 and 8. Recording one tally per completed node makes 3 the most frequent sum.

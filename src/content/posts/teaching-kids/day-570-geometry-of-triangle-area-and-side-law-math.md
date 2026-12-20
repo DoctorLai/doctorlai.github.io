@@ -3,7 +3,8 @@ slug: teaching-kids-day-570-geometry-of-triangle-area-and-side-law-math
 title: "Geometry of Triangle Area and Side Law (Math)"
 description: "A triangle's height must be perpendicular to the chosen base."
 date: 2023-02-23
-tags: [Teaching Kids Programming, Geometry]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Geometry, Triangles, Area, Perpendicular height]
 lesson:
   day: 570
   titleZh: "三角形面积几何与边定理(数学)"
@@ -22,3 +23,5 @@ With a base of 8 and height 3, the area is 12. Sliding the top vertex parallel t
 Draw a second copy to form a parallelogram. This gives a geometric reason for the factor of one half.
 
 The perpendicular height can meet an extension of the base outside the triangle. Draw an obtuse triangle and extend the base with a dotted line. The area rule still works even though the altitude falls outside the outline.
+
+With three points on a line the perpendicular height is zero, so the area is zero too. In the largest-triangle exercise we can leave such triples in the search without giving them a special score.

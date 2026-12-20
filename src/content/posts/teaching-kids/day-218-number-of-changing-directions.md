@@ -3,7 +3,8 @@ slug: teaching-kids-day-218-number-of-changing-directions
 title: "Number of Changing Directions"
 description: "How many times does a walk turn from uphill to downhill or back again?"
 date: 2021-06-25
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Turning points, Adjacent differences, Linear scan]
 lesson:
   day: 218
   titleZh: "改变方向的数字"
@@ -28,3 +29,5 @@ heights = [1, 4, 4, 2, 5]
 up = [b > a for a, b in pairwise(heights) if a != b]
 print(sum(a != b for a, b in pairwise(up)))  # 2
 ```
+
+In `[2, 5, 5, 5, 1]` the plateau is one hill. The direction changes only once, from rising to falling. Treating each copy of 5 as a separate peak would count the same hill three times.

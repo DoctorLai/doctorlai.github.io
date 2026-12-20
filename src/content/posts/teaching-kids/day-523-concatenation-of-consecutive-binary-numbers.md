@@ -3,7 +3,8 @@ slug: teaching-kids-day-523-concatenation-of-consecutive-binary-numbers
 title: "Concatenation of Consecutive Binary Numbers"
 description: "Appending a binary number shifts the existing digits by the width of the new one."
 date: 2022-09-25
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Concatenation, Bit shifts]
 lesson:
   day: 523
   titleZh: "计算连续二进制数的串联的值"
@@ -29,3 +30,5 @@ for n in range(1, 4):
     answer = (answer << n.bit_length()) + n
 print(bin(answer), answer)  # 0b11011 27
 ```
+
+Appending 4 is the first step that needs three free bits. Shift 27 by three places and add 4 to obtain 220. In binary the new ending is `100`, including both zeroes.

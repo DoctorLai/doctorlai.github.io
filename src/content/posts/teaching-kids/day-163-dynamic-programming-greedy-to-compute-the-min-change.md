@@ -3,7 +3,8 @@ slug: teaching-kids-day-163-dynamic-programming-greedy-to-compute-the-min-change
 title: "Dynamic Programming / Greedy to Compute the Min Change"
 description: "Does taking the largest available coin always minimise the count?"
 date: 2021-05-01
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Coin change, Dynamic programming, Optimality]
 lesson:
   day: 163
   titleZh: "最少零钱贪心算法"
@@ -30,3 +31,5 @@ for value in (25, 10, 5, 1):
     coins.extend([value] * count)
 print(coins)  # [25, 10, 5, 1]
 ```
+
+For the table version, cover up the last coin of a payment of 6. The amount underneath is 5, 3 or 2. One of those amounts, 3, needs just one coin, so putting the last coin back gives a two-coin payment.

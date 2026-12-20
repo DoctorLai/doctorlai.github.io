@@ -3,7 +3,8 @@ slug: teaching-kids-day-599-introduction-to-units-of-information-byte-kb-mb-gb-t
 title: "Introduction to Units of Information (Byte, KB, MB, GB, TB, PB)"
 description: "Why can two programs report different sizes for the same file?"
 date: 2023-05-31
-tags: [Teaching Kids Programming, Data formats]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Data formats, Bits and bytes, Storage units, Binary prefixes]
 lesson:
   day: 599
   titleZh: "字节(Byte)等信息单元简介"
@@ -22,3 +23,5 @@ A byte contains eight bits. A decimal kilobyte is 1,000 bytes, while a kibibyte 
 Convert a file of 2,097,152 bytes both ways. It is exactly two mebibytes but a little over two megabytes. The UTF-8 exercise explores another distinction: one character can occupy several bytes.
 
 A network speed in megabits per second uses bits, whereas a file size in megabytes uses bytes. Ignoring overhead, a 10 MB file contains 80 megabits and takes four seconds to transfer at 20 megabits per second.
+
+In UTF-8, a euro sign uses three bytes and an ordinary digit uses one. A file containing just `€5` takes four bytes before any line ending. Counting visible characters would predict the wrong size.

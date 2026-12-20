@@ -3,7 +3,8 @@ slug: teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods
 title: "Compute the Sum of the Digits using Three Methods"
 description: "Three ways to sum digits all need to visit the same decimal places."
 date: 2020-12-01
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Digit sums, Integer division, Remainders]
 lesson:
   day: 11
   titleZh: "求数字之和的三种算法"
@@ -29,3 +30,5 @@ while n:
     total += digit
 print(total)  # 12
 ```
+
+The linked exercise repeats the sum until only one digit remains. Starting with 507 gives 12, then 3. Adding the digits once and stopping would answer a different question.

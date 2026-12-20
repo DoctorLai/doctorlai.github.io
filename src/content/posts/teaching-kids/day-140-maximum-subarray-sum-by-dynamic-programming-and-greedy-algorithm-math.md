@@ -3,7 +3,8 @@ slug: teaching-kids-day-140-maximum-subarray-sum-by-dynamic-programming-and-gree
 title: "Maximum Subarray Sum by Dynamic Programming and Greedy Algorithm (Math)"
 description: "A negative running prefix can only hurt the next subarray."
 date: 2021-04-08
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Maximum subarray, Kadane's algorithm, Greedy algorithms]
 lesson:
   day: 140
   titleZh: "求最大子数组和的三种算法(暴力、贪心和动态规划 aka Kadane's卡蛋算法)"
@@ -30,3 +31,5 @@ for x in nums[1:]:
     best = max(best, ending)
 print(best)  # 7
 ```
+
+Test an array made entirely of negative entries, such as `[-8, -2, -5]`. The best nonempty subarray contains only `-2`. Returning zero would quietly allow an empty choice.

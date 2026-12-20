@@ -3,7 +3,8 @@ slug: teaching-kids-day-685-introduction-to-sql-right-join-query-select
 title: "Introduction to SQL Right Join Query (SELECT)"
 description: "What does the word “right” change in a SQL join?"
 date: 2024-05-19
-tags: [Teaching Kids Programming, SQL]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, SQL, Right join, Unmatched rows, NULL values]
 lesson:
   day: 685
   titleZh: "SQL右链接(SELECT Right Join数据库查询语句)"
@@ -23,3 +24,5 @@ Write the submissions table first and the pupils table second. A `RIGHT JOIN` on
 Swap the order of the tables and use a left join instead. Compare the selected columns explicitly, since a wildcard can change their order.
 
 Draw a box around the table whose rows must all survive, then decide which join to use. If that table is on the right, a right join preserves it even when every column from the other table is null.
+
+For a pupil without a submission, the two ID columns behave differently. The pupil's ID is still present, but the submission's copy of that ID is null. Select the ID from the preserved table to identify everyone.

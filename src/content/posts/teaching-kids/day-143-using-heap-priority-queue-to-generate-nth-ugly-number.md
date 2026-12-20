@@ -3,7 +3,8 @@ slug: teaching-kids-day-143-using-heap-priority-queue-to-generate-nth-ugly-numbe
 title: "Using Heap (Priority Queue) to Generate Nth Ugly Number"
 description: "Repeated multiplication produces ugly numbers in the wrong order and often more than once."
 date: 2021-04-11
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Ugly numbers, Priority queues, Duplicate removal]
 lesson:
   day: 143
   titleZh: "生成第N个丑数的堆算法"
@@ -21,3 +22,5 @@ Start a min-heap with 1. Remove the least value and offer its products with 2, 3
 Record values when inserting them so that 6 occupies only one position. The first six removals should be 1, 2, 3, 4, 5 and 6.
 
 Six and ten are useful tests because each has two different parents in the heap search. A heap orders the entries but does nothing to prevent duplicates, so the set and heap serve separate purposes.
+
+We can exclude duplicates without a set by keeping three sorted streams of multiples. When 6 is at the front of both the twos and the threes, output it once and advance both streams.

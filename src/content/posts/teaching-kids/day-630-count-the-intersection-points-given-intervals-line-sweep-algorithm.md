@@ -3,7 +3,8 @@ slug: teaching-kids-day-630-count-the-intersection-points-given-intervals-line-s
 title: "Count the Intersection Points Given Intervals (Line Sweep Algorithm)"
 description: "How many integer positions are covered by at least one parked car?"
 date: 2023-09-15
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Line sweep, Intervals, Covered points]
 lesson:
   day: 630
   titleZh: "数线段间隔的交点数(线扫描算法)"
@@ -29,3 +30,5 @@ for start, end in [(1, 4), (3, 6)]:
     covered.update(range(start, end + 1))
 print(len(covered))  # 6
 ```
+
+Adding a second copy of an interval increases the coverage counts but leaves the number of covered points unchanged. This is a useful check that the final sum counts positions with positive coverage.
