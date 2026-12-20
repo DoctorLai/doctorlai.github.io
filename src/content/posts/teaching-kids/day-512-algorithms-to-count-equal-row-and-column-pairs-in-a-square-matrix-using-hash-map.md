@@ -3,7 +3,8 @@ slug: teaching-kids-day-512-algorithms-to-count-equal-row-and-column-pairs-in-a-
 title: "Algorithms to Count Equal Row and Column Pairs in a Square Matrix using Hash Map"
 description: "A matching row can contribute more than one row-column pair."
 date: 2022-08-18
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Matrices, Row-column matching, Frequency counting]
 lesson:
   day: 512
   titleZh: "使用哈希表统计矩阵相等行和列对的算法"
@@ -29,3 +30,5 @@ grid = [[1, 1], [1, 1]]
 rows = Counter(map(tuple, grid))
 print(sum(rows[column] for column in zip(*grid)))  # 4
 ```
+
+Writing digits side by side makes an unreliable key. Both `[1, 23]` and `[12, 3]` would become `123`. A tuple preserves the boundary between the two entries.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-370-topological-sort-algorithm-on-directed-graphs-course
 title: "Topological Sort Algorithm on Directed Graphs (Course Schedule, BFS)"
 description: "A course with no outstanding prerequisites is ready to take."
 date: 2021-12-24
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Course scheduling, Topological sorting, Breadth-first search]
 lesson:
   day: 370
   titleZh: "有向图的拓扑排序算法(课程安排, 广度优先)"
@@ -22,3 +23,5 @@ Suppose A unlocks B and C, and both must finish before D. Start by queuing A. Ea
 Add a prerequisite from D back to A. If some courses remain after the queue empties, a cycle is blocking progress.
 
 When B and C are both ready, either can be taken first. That means two different course lists may both be correct. Check that each prerequisite comes before its course instead of comparing against just one expected ordering.
+
+A blocked course need not itself lie on a cycle. If A and B require each other and C requires B, all three remain unfinished. Only A and B form the loop.

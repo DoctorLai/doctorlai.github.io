@@ -3,7 +3,8 @@ slug: teaching-kids-day-299-design-a-hash-table
 title: "Design a Hash Table"
 description: "A useful hash table needs different behaviour for inserting and replacing."
 date: 2021-10-04
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Collision handling, Separate chaining, Key-value pairs]
 lesson:
   day: 299
   titleZh: "设计一个哈希表"
@@ -21,3 +22,5 @@ With five buckets, keys 2 and 7 share a bucket. Store both key-value pairs there
 Remove 2, then look up 7. This test checks that deletion does not discard an unrelated neighbour.
 
 Try inserting the same key twice with different values. A lookup should return the second value and the table size should stay the same. This separates replacement from the case of two distinct keys sharing a bucket.
+
+Delete one of two keys sharing a bucket and immediately look up the other. Clearing the whole bucket would make the first test pass and the second fail.

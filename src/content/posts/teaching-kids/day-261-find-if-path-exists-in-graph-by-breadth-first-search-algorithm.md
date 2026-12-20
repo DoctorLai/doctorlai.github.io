@@ -3,7 +3,8 @@ slug: teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search
 title: "Find if Path Exists in Graph by Breadth First Search Algorithm"
 description: "Breadth-first search discovers which vertices are reachable one edge at a time."
 date: 2021-08-18
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Breadth-first search, Reachability, Undirected graphs]
 lesson:
   day: 261
   titleZh: "图: 通过广度优先搜索算法查找两个顶点是否存在路径"
@@ -33,3 +34,5 @@ while queue:
             queue.append(v)
 print(3 in seen, 4 in seen)  # True False
 ```
+
+Mark a vertex when it joins the queue. If two paths lead to the same vertex in the next layer, the second path will see the mark before it adds a duplicate entry.

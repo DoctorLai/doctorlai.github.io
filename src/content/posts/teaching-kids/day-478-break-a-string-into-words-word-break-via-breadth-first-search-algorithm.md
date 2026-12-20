@@ -3,7 +3,8 @@ slug: teaching-kids-day-478-break-a-string-into-words-word-break-via-breadth-fir
 title: "Break a String into Words (Word Break) via Breadth First Search Algorithm"
 description: "Imagine a word boundary as a vertex numbered by its position in the text."
 date: 2022-05-30
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Word Break, Breadth-first search, Reachability]
 lesson:
   day: 478
   titleZh: "广度优先搜索算法将字符串分解为单词"
@@ -22,3 +23,5 @@ For `catsand` with words `cat`, `cats`, `sand` and `and`, position 0 reaches bot
 A breadth-first walk marks each boundary once. If we also record levels, the first visit to the end uses the fewest dictionary words.
 
 Keep the preceding boundary and the word that reached each new position. Starting at the final boundary, follow those records backwards and reverse the words to recover one shortest split rather than just a yes or no.
+
+With `a` and `aa` in the dictionary, boundary 2 can be reached from 0 or from 1. Both arrivals leave the same text ahead. Keep one for a yes-or-no answer, but keep both predecessors if we want to print every split.

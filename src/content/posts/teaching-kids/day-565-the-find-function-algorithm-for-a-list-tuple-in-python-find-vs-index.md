@@ -3,7 +3,8 @@ slug: teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-pyth
 title: "The Find Function/Algorithm for a List/Tuple in Python (Find vs Index)"
 description: "How should a Python search report an item that is not there?"
 date: 2023-02-11
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Linear search, Lists, Tuples]
 lesson:
   day: 565
   titleZh: "Python 列表/元组的查找索引函数(线性搜索算法)"
@@ -28,3 +29,5 @@ items = (7, 4, 7)
 pos = next((i for i, x in enumerate(items) if x == 7), None)
 print(items[pos] if pos is not None else "missing")  # 7
 ```
+
+A search for the first occurrence can stop at the first match. The linked removal problem must continue past it. In `[4, 1, 4]`, reporting index 0 tells us nothing about the second 4.

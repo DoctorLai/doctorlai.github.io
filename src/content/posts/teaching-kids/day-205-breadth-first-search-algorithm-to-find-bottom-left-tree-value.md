@@ -3,7 +3,8 @@ slug: teaching-kids-day-205-breadth-first-search-algorithm-to-find-bottom-left-t
 title: "Breadth First Search Algorithm to Find Bottom Left Tree Value"
 description: "The bottom-left value is the first value on the deepest occupied level."
 date: 2021-06-12
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Bottom-left node]
 lesson:
   day: 205
   titleZh: "广度优先算法求二叉树左下角值"
@@ -21,3 +22,5 @@ In a left-to-right breadth-first traversal, save the first node of each new queu
 An alternative is to queue right children first and keep the very last node visited.
 
 Why does the right-first queue trick work? The last batch still belongs to the deepest level, but its final removal now comes from the leftmost occupied position. It works even when some branches end much earlier than others.
+
+The leftmost node on the last level can belong to the right subtree. Draw a root with a left leaf and a right child that has one child. Following left links from the root stops a level too early.

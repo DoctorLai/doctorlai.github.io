@@ -3,7 +3,8 @@ slug: teaching-kids-day-598-remove-trailing-zeros-from-a-string-strip-lstrip-rst
 title: "Remove Trailing Zeros From a String (strip, lstrip, rstrip)"
 description: "Removing zeroes from the wrong end changes the meaning of a number string."
 date: 2023-05-29
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Trailing zeros, Trimming, Python]
 lesson:
   day: 598
   titleZh: "删除字符串尾巴的零(strip, lstrip, rstrip的实现)"
@@ -27,3 +28,5 @@ Printing the three versions together helps reveal which end each method touches.
 s = "001200"
 print(s.strip("0"), s.lstrip("0"), s.rstrip("0"))  # 12 1200 0012
 ```
+
+The argument to `rstrip` is a set of characters. `rstrip('0')` stops at the first nonzero digit, whereas `rstrip('10')` would also remove trailing ones. That extra character can change the answer.

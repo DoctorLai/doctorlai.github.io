@@ -3,7 +3,8 @@ slug: teaching-kids-day-222-determine-a-armstrong-number
 title: "Determine a Armstrong Number"
 description: "An Armstrong number can be reconstructed from powers of its own digits."
 date: 2021-06-29
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Armstrong numbers, Decimal digits, Exponentiation]
 lesson:
   day: 222
   titleZh: "阿姆斯壮数算法"
@@ -30,3 +31,5 @@ def armstrong(n):
 
 print(armstrong(153), armstrong(154), armstrong(1634))  # True False True
 ```
+
+Every one-digit nonnegative number passes because its exponent is one. For two digits the exponent changes to two: 12 gives `1² + 2² = 5`, so it fails.

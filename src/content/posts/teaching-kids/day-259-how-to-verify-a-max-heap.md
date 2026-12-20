@@ -3,7 +3,8 @@ slug: teaching-kids-day-259-how-to-verify-a-max-heap
 title: "How to Verify a Max Heap?"
 description: "Which comparisons are enough to check an array representation of a max-heap?"
 date: 2021-08-13
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Max-heaps, Arrays, Heap property]
 lesson:
   day: 259
   titleZh: "验证最大堆算法"
@@ -29,3 +30,5 @@ def is_heap(a):
 
 print(is_heap([9, 7, 8, 2, 6]), is_heap([9, 7, 8, 2, 10]))  # True False
 ```
+
+A max-heap does not order siblings. In `[9, 4, 8]` both children pass their comparison with 9. The second largest value is 8, even though it sits after 4 in the array.

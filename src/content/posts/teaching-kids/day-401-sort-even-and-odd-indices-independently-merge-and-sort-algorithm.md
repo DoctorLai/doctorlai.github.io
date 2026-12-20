@@ -3,7 +3,8 @@ slug: teaching-kids-day-401-sort-even-and-odd-indices-independently-merge-and-so
 title: "Sort Even and Odd Indices Independently (Merge and Sort Algorithm)"
 description: "Here the parity of the position matters more than the parity of the value."
 date: 2022-02-06
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Arrays, Index parity, Interleaving]
 lesson:
   day: 401
   titleZh: "对偶数和奇数索引进行独立排序(合并和排序算法)"
@@ -29,3 +30,5 @@ a[::2] = sorted(a[::2])
 a[1::2] = sorted(a[1::2], reverse=True)
 print(a)  # [2, 3, 4, 1, 6]
 ```
+
+Mark the indices over `[8, 1, 2, 9]`. The even slots contain 8 and 2 and the odd slots contain 1 and 9. Filling the two sorted groups back into their own slots gives `[2, 9, 8, 1]`.

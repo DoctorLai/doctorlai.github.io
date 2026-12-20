@@ -3,7 +3,8 @@ slug: teaching-kids-day-507-depth-first-limit-search-and-iterative-deepening-sea
 title: "Depth First/Limit Search and Iterative Deepening Search Algorithm on Unweighted Graph"
 description: "A depth limit can make a depth-first search answer a shortest-path question."
 date: 2022-08-05
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Depth-limited search, Iterative deepening, Shortest paths]
 lesson:
   day: 507
   titleZh: "未加权图上的深度优先/极限搜索和迭代深化搜索算法"
@@ -22,3 +23,5 @@ Try reaching D from A with limits zero, one and two. If the route `A → C → D
 Track the current path to avoid cycles. Reaching a vertex with more depth remaining can make it worth exploring again.
 
 Consider a target three edges from the start. A limit of two should fail even when the search sees the target as a neighbour of the last permitted vertex. Test the limit against the number of edges actually travelled.
+
+A vertex reached in one step has more search budget left than the same vertex reached in three. A simple visited flag can wrongly discard the shorter arrival. Record the best remaining budget or limit the mark to the current path.

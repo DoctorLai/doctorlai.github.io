@@ -3,7 +3,8 @@ slug: teaching-kids-day-407-introduction-to-bash-shell-commands
 title: "Introduction to BASH shell/commands"
 description: "A terminal prompt has a location, even when no folder window is open."
 date: 2022-02-14
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Bash, Command line, Directory navigation]
 lesson:
   day: 407
   titleZh: "BASH命令简介"
@@ -22,3 +23,5 @@ Use `pwd` to see the current directory and `ls` to list its contents. In a pract
 Compare the two outputs of `pwd`. Why does the same relative filename refer to different places after changing directories?
 
 A path starting with a slash is measured from the filesystem root. A relative path starts in the current directory instead. Try predicting where `cd ..` will take you before checking with `pwd`.
+
+For the tenth-line exercise, count line breaks rather than words. A blank line still takes a position. A file with nine lines should produce no tenth line at all.

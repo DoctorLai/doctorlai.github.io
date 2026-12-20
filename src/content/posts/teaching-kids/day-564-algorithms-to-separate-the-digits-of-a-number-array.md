@@ -3,7 +3,8 @@ slug: teaching-kids-day-564-algorithms-to-separate-the-digits-of-a-number-array
 title: "Algorithms to Separate the Digits of a Number Array"
 description: "Separating digits should preserve both the order of the numbers and the order inside each number."
 date: 2023-02-05
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Decimal digits, Strings, Order preservation]
 lesson:
   day: 564
   titleZh: "分隔数组数字的几种算法"
@@ -27,3 +28,5 @@ Nested loops in a comprehension follow the same order as ordinary nested `for` s
 numbers = [12, 305, 4]
 print([int(digit) for n in numbers for digit in str(n)])  # [1, 2, 3, 0, 5, 4]
 ```
+
+Keep an eye on zeroes inside a number. The value 305 must emit three entries, including the middle zero. Without that zero it would produce the same output as 35.

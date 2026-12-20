@@ -3,7 +3,8 @@ slug: teaching-kids-day-257-add-two-big-integers-in-strings
 title: "Add Two Big Integers in Strings"
 description: "Adding long decimal strings is the same column-by-column calculation we use on paper."
 date: 2021-08-10
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Big integers, Addition, Carry propagation]
 lesson:
   day: 257
   titleZh: "高精度加法算法"
@@ -32,3 +33,5 @@ if carry:
     out.append(str(carry))
 print("".join(reversed(out)))  # 1022
 ```
+
+The length of the answer is another check. Two nonnegative inputs of at most four digits each can add up to at most 19998. Only the final carry can require that fifth column.

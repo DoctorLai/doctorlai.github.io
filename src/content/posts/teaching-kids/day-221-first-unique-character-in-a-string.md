@@ -3,7 +3,8 @@ slug: teaching-kids-day-221-first-unique-character-in-a-string
 title: "First Unique Character in a String"
 description: "The first unique character is a question about both frequency and order."
 date: 2021-06-28
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Unique characters]
 lesson:
   day: 221
   titleZh: "字符串中第一个唯一字符"
@@ -28,3 +29,5 @@ word = "swiss"
 freq = Counter(word)
 print(next((i for i, c in enumerate(word) if freq[c] == 1), -1))  # 1
 ```
+
+Try appending w to `swiss`. The old winner now occurs twice and the first unique letter moves to i at index 2. Even the final input character can change a decision near the start.

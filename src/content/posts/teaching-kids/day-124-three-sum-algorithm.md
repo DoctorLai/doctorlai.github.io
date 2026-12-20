@@ -3,7 +3,8 @@ slug: teaching-kids-day-124-three-sum-algorithm
 title: "Three Sum Algorithm"
 description: "Fixing one member of a triple turns Three Sum into a pair search."
 date: 2021-03-23
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Three Sum, Sorting, Pair sums]
 lesson:
   day: 124
   titleZh: "数组三和算法"
@@ -28,3 +29,5 @@ a = [-1, 0, 1, 2, -1, -4]
 triples = {tuple(sorted(t)) for t in combinations(a, 3) if sum(t) == 0}
 print(sorted(triples))  # [(-1, -1, 2), (-1, 0, 1)]
 ```
+
+Three positions and three values are different ways to count. With four zeroes there are four choices of positions but only one value triple, `[0, 0, 0]`. Skip repeated choices when reporting values.

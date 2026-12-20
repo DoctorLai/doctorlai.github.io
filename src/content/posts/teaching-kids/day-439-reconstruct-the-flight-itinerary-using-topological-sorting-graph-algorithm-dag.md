@@ -3,7 +3,8 @@ slug: teaching-kids-day-439-reconstruct-the-flight-itinerary-using-topological-s
 title: "Reconstruct the Flight Itinerary using Topological Sorting Graph Algorithm (DAG)"
 description: "A shuffled itinerary can be reconstructed from the order constraints on its flights."
 date: 2022-04-05
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Topological sorting, Directed acyclic graphs, Itinerary reconstruction]
 lesson:
   day: 439
   titleZh: "使用拓扑排序图论算法 (DAG) 重建飞行路线"
@@ -22,3 +23,5 @@ Given `B → C`, `A → B` and `C → D`, only A has no arriving flight. Follow 
 The no-repeat assumption makes this a chain. If airports can be revisited, an ordering of vertices alone may not account for every ticket.
 
 In a valid chain the departure airport that never occurs as a destination is unique. If that set is empty, the flights could form a cycle. Following the next flight without checking for repeated airports could then go on forever.
+
+Compare `A → B`, `B → A` and `A → C`. The route A, B, A, C uses every ticket once, even though A appears twice. The linked problem needs us to track tickets individually.

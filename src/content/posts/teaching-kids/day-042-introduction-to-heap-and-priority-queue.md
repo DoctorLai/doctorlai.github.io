@@ -3,7 +3,8 @@ slug: teaching-kids-day-42-introduction-to-heap-and-priority-queue
 title: "Introduction to Heap and Priority Queue"
 description: "A priority queue answers a smaller question than a fully sorted list."
 date: 2020-12-30
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Priority queues, Binary heaps, Heap property]
 lesson:
   day: 42
   titleZh: "数据结构之堆和优先队列"
@@ -29,3 +30,5 @@ heapify(jobs)
 first = heappop(jobs)
 print(first, jobs[0])  # 1 2
 ```
+
+The stone exercise needs the largest weight first. In a min-heap, store 9 as `-9` and 4 as `-4`. The smaller stored value represents the heavier stone, so negate it again after removal.

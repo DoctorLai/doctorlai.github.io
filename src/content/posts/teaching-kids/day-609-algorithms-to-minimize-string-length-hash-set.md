@@ -3,7 +3,8 @@ slug: teaching-kids-day-609-algorithms-to-minimize-string-length-hash-set
 title: "Algorithms to Minimize String Length (Hash Set)"
 description: "Why is the shortest possible result just the number of different letters?"
 date: 2023-07-03
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Distinct characters, Hash sets]
 lesson:
   day: 609
   titleZh: "最小化字符串长度的算法(哈希表)"
@@ -27,3 +28,5 @@ Each surviving letter needs a different place in the answer. This gives a quick 
 words = ["abaca", "aaaaa", "abcde"]
 print([len(set(word)) for word in words])  # [3, 1, 5]
 ```
+
+Suppose the counts are four a's, two b's and one c. Every deletion needs another copy of the same letter, so the last a, b and c cannot disappear. We can remove the extras until exactly three characters remain.

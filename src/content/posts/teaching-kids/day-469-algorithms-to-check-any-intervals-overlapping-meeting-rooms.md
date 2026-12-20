@@ -3,7 +3,8 @@ slug: teaching-kids-day-469-algorithms-to-check-any-intervals-overlapping-meetin
 title: "Algorithms to Check Any Intervals Overlapping (Meeting Rooms)"
 description: "Can one person attend every meeting in a schedule?"
 date: 2022-05-14
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Intervals, Meeting rooms, Overlap detection]
 lesson:
   day: 469
   titleZh: "间隔重叠判断算法"
@@ -33,3 +34,5 @@ def free(meetings):
 
 print(free([(1, 4), (4, 6)]), free([(1, 4), (3, 6)]))  # True False
 ```
+
+A meeting starting after the previous one ends is safe only if we have checked all earlier pairs on the way. Once an overlap is found, no later meeting can fix it, so the scan can stop.

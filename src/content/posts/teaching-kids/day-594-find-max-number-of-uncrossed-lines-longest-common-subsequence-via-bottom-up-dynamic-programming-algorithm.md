@@ -3,7 +3,8 @@ slug: teaching-kids-day-594-find-max-number-of-uncrossed-lines-longest-common-su
 title: "Find Max Number of Uncrossed Lines (Longest Common Subsequence) via Bottom Up Dynamic Programming Algorithm"
 description: "An empty prefix makes the first row and column of the matching table easy."
 date: 2023-05-14
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Longest common subsequence, Tabulation, Prefix matching]
 lesson:
   day: 594
   titleZh: "自下而上动态规划算法求最大未交叉线数(最长公共子序列LCS)"
@@ -33,3 +34,5 @@ for x in a:
     row = new
 print(row)  # [0, 1, 2]
 ```
+
+Each table entry can exceed the one immediately above it by at most one. A new item at the end of the first list can take part in only one extra line, even if it matches several positions.

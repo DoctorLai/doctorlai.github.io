@@ -3,7 +3,8 @@ slug: teaching-kids-day-615-minimum-operations-to-reduce-an-integer-to-0-greedy-
 title: "Minimum Operations to Reduce an Integer to 0 (Greedy Based on Binary Bits)"
 description: "A carry can run across a whole block of binary ones."
 date: 2023-07-23
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Powers of two, Greedy algorithms, Carry propagation]
 lesson:
   day: 615
   titleZh: "将整数减至0的最少操作(贪心+位操作+二进制)"
@@ -28,3 +29,5 @@ n = 60
 step = n & -n
 print(step, bin(n), bin(n + step))  # 4 0b111100 0b1000000
 ```
+
+Try a number with separated ones, such as `10100` in binary. Subtracting 4 removes the lowest one, leaving 16. Adding 4 here would create 24, which still needs two moves.

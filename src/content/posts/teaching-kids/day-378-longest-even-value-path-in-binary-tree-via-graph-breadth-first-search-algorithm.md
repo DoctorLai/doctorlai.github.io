@@ -3,7 +3,8 @@ slug: teaching-kids-day-378-longest-even-value-path-in-binary-tree-via-graph-bre
 title: "Longest Even Value Path in Binary Tree via Graph Breadth First Search Algorithm"
 description: "Removing odd-valued nodes turns a tree into a collection of smaller even trees."
 date: 2022-01-06
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Binary trees, Longest path, Breadth-first search]
 lesson:
   day: 378
   titleZh: "二叉树中的最长偶数值路径(图论-图算法-广度优先BFS)"
@@ -22,3 +23,5 @@ Within each remaining component, start a breadth-first search anywhere. A furthe
 The distance counts edges, so add one for a path length measured in vertices. A lone even node contributes one, while an empty forest contributes zero.
 
 Split the path `2–4–7–6–8–10` at the odd value. The two even components have lengths two and three in vertices. A search that starts at 2 and never restarts will overlook the longer one.
+
+Put three even leaves around an even centre. The component contains four vertices, but a simple path can use only three of them. Visiting all three leaves would require returning to the centre.

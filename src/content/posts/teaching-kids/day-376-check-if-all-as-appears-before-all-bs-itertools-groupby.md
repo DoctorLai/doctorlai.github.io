@@ -3,7 +3,8 @@ slug: teaching-kids-day-376-check-if-all-as-appears-before-all-bs-itertools-grou
 title: "Check if All A's Appears Before All B's (itertools.groupby)"
 description: "A run of a's is allowed before a run of b's, but can we ever go back?"
 date: 2022-01-03
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Strings, itertools.groupby, Run lengths]
 lesson:
   day: 376
   titleZh: "字符串A在B前算法(itertools.groupby分组)"
@@ -27,3 +28,5 @@ A word consisting of only one letter cannot contain a b followed by an a. It the
 words = ["aaabb", "aabba", "bbbb", "a"]
 print(["ba" not in word for word in words])  # [True, False, True, True]
 ```
+
+For a streaming check, remember whether a b has appeared. An a before that moment is harmless, while the first a afterwards settles the answer immediately. No earlier character needs to be saved.

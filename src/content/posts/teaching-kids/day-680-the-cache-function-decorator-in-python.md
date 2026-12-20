@@ -3,7 +3,8 @@ slug: teaching-kids-day-680-the-cache-function-decorator-in-python
 title: "The @cache Function Decorator in Python"
 description: "What work does Python's @cache decorator save?"
 date: 2024-05-03
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Decorators, Memoization, functools.cache]
 lesson:
   day: 680
   titleZh: "Python 中的 @cache 缓存函数装饰器"
@@ -37,3 +38,5 @@ values = [square(n) for n in (3, 4, 3)]
 stats = square.cache_info()
 print(values, stats.hits, stats.misses)  # [9, 16, 9] 1 2
 ```
+
+A cache key must describe everything the answer depends on. If a function also reads a changing global price, two calls with the same argument could require different results. Passing the price explicitly keeps those calls distinct.

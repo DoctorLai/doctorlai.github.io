@@ -3,7 +3,8 @@ slug: teaching-kids-day-285-reverse-only-letters-via-two-pointer-algorithm
 title: "Reverse Only Letters via Two Pointer Algorithm"
 description: "How can we reverse letters without moving the punctuation?"
 date: 2021-09-14
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Strings, String reversal, Character filtering]
 lesson:
   day: 285
   titleZh: "双指针算法只反转英文字母"
@@ -27,3 +28,5 @@ s = "a-bC!"
 letters = iter(c for c in reversed(s) if c.isalpha())
 print("".join(next(letters) if c.isalpha() else c for c in s))  # C-ba!
 ```
+
+Two reversals should restore the input. Also compare every non-letter with the character at its original position: reversing the entire string twice would pass the first check while breaking this second rule.

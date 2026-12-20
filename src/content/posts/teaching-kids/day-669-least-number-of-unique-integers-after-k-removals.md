@@ -3,7 +3,8 @@ slug: teaching-kids-day-669-least-number-of-unique-integers-after-k-removals
 title: "Least Number of Unique Integers after K Removals"
 description: "Which deletions actually reduce the number of distinct values?"
 date: 2024-03-01
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Frequency counting, Sorting, Distinct integers]
 lesson:
   day: 669
   titleZh: "删除K个数后获得最少唯一整数的算法"
@@ -22,3 +23,5 @@ For `[4, 4, 4, 6, 6, 7]`, removing two copies of 4 changes nothing about the num
 Sort the frequencies from smallest to largest. Spend the budget on complete groups first; a partial final group does not lower the distinct count.
 
 With a budget of three removals, we can eliminate both the singleton 7 and the two copies of 6. Spending those same three removals on 4 would eliminate only one distinct value.
+
+If the remaining budget is smaller than the next frequency, it is also smaller than every later frequency. Spend the remaining removals within one group. At least one copy survives, so the distinct count stays fixed.

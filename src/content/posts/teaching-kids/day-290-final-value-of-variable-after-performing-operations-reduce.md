@@ -3,7 +3,8 @@ slug: teaching-kids-day-290-final-value-of-variable-after-performing-operations-
 title: "Final Value of Variable After Performing Operations (Reduce)"
 description: "A sequence of increments and decrements can be reduced to a single sum."
 date: 2021-09-21
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, reduce, Strings, Running totals]
 lesson:
   day: 290
   titleZh: "变量自增或自减后的值(Reduce函数)"
@@ -26,3 +27,5 @@ Each operation is worth one step in one of two directions. A generator expressio
 ops = ["++X", "X--", "X++"]
 print(sum(1 if op[1] == "+" else -1 for op in ops))  # 1
 ```
+
+The operations can be rearranged without changing their final total. Pair each increment with a decrement and cross them both out. The unpaired operations tell us the sign and size of the answer.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-256-linked-list-jumps-via-recursion
 title: "Linked List Jumps via Recursion"
 description: "A number in a node can tell us how far its new link should jump."
 date: 2021-08-09
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Recursion, Node jumps, Pointers]
 lesson:
   day: 256
   titleZh: "链表跳跃的递归算法"
@@ -27,3 +28,5 @@ steps = [2, 1, 2, 1]
 jumps = [i + k if i + k < len(steps) else None for i, k in enumerate(steps)]
 print(jumps)  # [2, 2, None, None]
 ```
+
+Suppose every entry is 1. Each new link should then be exactly its old next link. A chain that loses every second node in this test has probably counted the starting node as an extra step.

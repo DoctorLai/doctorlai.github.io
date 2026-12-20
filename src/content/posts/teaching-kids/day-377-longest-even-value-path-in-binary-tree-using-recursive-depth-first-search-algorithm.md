@@ -3,7 +3,8 @@ slug: teaching-kids-day-377-longest-even-value-path-in-binary-tree-using-recursi
 title: "Longest Even Value Path in Binary Tree using Recursive Depth First Search Algorithm"
 description: "The longest all-even path can bend at a node without reaching the root."
 date: 2022-01-05
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Longest path, Depth-first search]
 lesson:
   day: 377
   titleZh: "递归深度优先搜索算法在二叉树中的最长偶数值路径"
@@ -22,3 +23,5 @@ An even node with downward even chains of lengths two and three can join them in
 Return one arm to the caller and update a separate best path. An odd node breaks an arm but its children still need checking.
 
 The path through a node and the path a parent may extend have different lengths. If the parent is odd, we still keep the first result as a candidate, but we cannot attach either child arm to that parent.
+
+Draw a root 2 with leaves 4 and 6. The best path through the root uses both leaves. A path arriving from a new parent above 2 can use only one of those arms without revisiting 2.

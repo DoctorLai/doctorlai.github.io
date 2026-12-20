@@ -3,7 +3,8 @@ slug: teaching-kids-day-154-using-groupby-algorithm-to-compress-string
 title: "Using GroupBy Algorithm to Compress String"
 description: "A run is a sequence of equal characters with no interruption."
 date: 2021-04-22
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Run-length encoding, itertools.groupby, Strings]
 lesson:
   day: 154
   titleZh: "压缩字符串的GroupBy算法"
@@ -27,3 +28,5 @@ from itertools import groupby
 runs = ((ch, len(list(group))) for ch, group in groupby("aaabbba"))
 print("".join(f"{ch}{count}" for ch, count in runs))  # a3b3a1
 ```
+
+The linked compression problem leaves a single letter alone. For `abb`, the output is `ab2`, while an encoding that always writes a count would give `a1b2`. Agree on the spelling before testing the length.

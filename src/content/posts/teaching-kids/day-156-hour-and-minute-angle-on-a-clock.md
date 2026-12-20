@@ -3,7 +3,8 @@ slug: teaching-kids-day-156-hour-and-minute-angle-on-a-clock
 title: "Hour and Minute Angle on a Clock"
 description: "The hour hand keeps moving between the numbered marks."
 date: 2021-04-24
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Clock angles, Geometry, Angular speed]
 lesson:
   day: 156
   titleZh: "时针和分针的角度计算"
@@ -27,3 +28,5 @@ hour, minute = 11, 5
 gap = abs(30 * hour + minute / 2 - 6 * minute)
 print(min(gap, 360 - gap))  # 57.5
 ```
+
+In one minute the long hand gains 6 degrees while the short hand gains half a degree. The gap changes by 5.5 degrees per minute until the hands meet or we switch which arc we measure.

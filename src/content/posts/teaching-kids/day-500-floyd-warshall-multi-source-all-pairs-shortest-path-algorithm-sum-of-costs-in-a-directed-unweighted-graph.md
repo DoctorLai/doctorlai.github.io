@@ -3,7 +3,8 @@ slug: teaching-kids-day-500-floyd-warshall-multi-source-all-pairs-shortest-path-
 title: "Floyd Warshall Multi-source/All Pairs Shortest Path Algorithm (Sum of Costs in a Directed Unweighted Graph)"
 description: "When many shipments share the same network, it can be worth computing all route costs first."
 date: 2022-07-17
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Floyd-Warshall, All-pairs shortest paths, Directed graphs]
 lesson:
   day: 500
   titleZh: "Floyd Warshall 多源/所有顶点对最短路径算法(有向未加权图中的成本总和)"
@@ -22,3 +23,5 @@ Set each port's distance to itself to zero and each direct voyage to one. For ev
 A route `A → B → C` costs two, but the return journey might not exist. Preserve direction when adding the requested shipping costs.
 
 A shipment from a port to itself costs zero voyages. Initialising the diagonal incorrectly can charge it for going around a cycle. Also check that an unreachable destination is handled before summing the costs.
+
+For the city exercise, count other cities whose distance is at most the threshold. Skip the diagonal entry: a city can reach itself for free, but it is not its own neighbour.

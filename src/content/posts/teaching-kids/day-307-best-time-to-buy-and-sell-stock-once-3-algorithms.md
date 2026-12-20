@@ -3,7 +3,8 @@ slug: teaching-kids-day-307-best-time-to-buy-and-sell-stock-once-3-algorithms
 title: "Best Time to Buy and Sell Stock Once (3 Algorithms)"
 description: "The best buying price must come before the selling price."
 date: 2021-10-16
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Stock prices, Maximum profit, Running minimum]
 lesson:
   day: 307
   titleZh: "买卖股票的最佳时机(只能买卖各一次)-三种算法"
@@ -31,3 +32,5 @@ for price in prices[1:]:
     low = min(low, price)
 print(gain)  # 5
 ```
+
+Reverse the order of two prices, 3 and 8. The difference in magnitude is still 5, but a purchase at 8 followed by a sale at 3 loses money. Sorting the input would hide that distinction.

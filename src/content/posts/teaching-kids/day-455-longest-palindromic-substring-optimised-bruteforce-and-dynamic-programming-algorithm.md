@@ -3,7 +3,8 @@ slug: teaching-kids-day-455-longest-palindromic-substring-optimised-bruteforce-a
 title: "Longest Palindromic Substring (Optimised Bruteforce and Dynamic Programming Algorithm)"
 description: "Testing every substring for symmetry repeats the same interior comparisons."
 date: 2022-04-24
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Substrings, Interval DP]
 lesson:
   day: 455
   titleZh: "最长回文子串(优化的暴力搜索和动态规划算法)"
@@ -22,3 +23,5 @@ In `babad`, both `bab` and `aba` are palindromes of length three. An interval is
 Fill the table from short intervals to long ones. Save the start and length of a best interval instead of copying the substring every time.
 
 A tie such as `bab` versus `aba` is a good reason to test more than one property. Check that the answer occurs in the input, reads the same backwards and has length three. Requiring a particular spelling might reject another correct solution.
+
+In `abca` the two a's match but the inside `bc` does not. We can skip a letter to get `aba` as a subsequence. For a substring the gap is forbidden, so the longest answer has length one.

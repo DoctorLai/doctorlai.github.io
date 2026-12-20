@@ -3,7 +3,8 @@ slug: teaching-kids-day-637-divisible-and-non-divisible-sums-difference-brute-fo
 title: "Divisible and Non-divisible Sums Difference (Brute Force Algorithm and Math)"
 description: "Why can we subtract the sum of the multiples twice?"
 date: 2023-10-13
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Divisibility, Arithmetic series, Multiples]
 lesson:
   day: 637
   titleZh: "1到N自然数可被m整除和不可整除的数字之和的差异(穷举+数学)"
@@ -31,3 +32,5 @@ def difference(n, m):
 
 print(difference(10, 3), difference(4, 5))  # 19 10
 ```
+
+Set the divisor to 1. Every number belongs to the group we subtract, leaving the negative of the whole sum. This extreme case catches a formula that subtracts the multiples just once.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-89-recursive-algorithm-to-compute-the-square-root
 title: "Recursive Algorithm to Compute the Square Root"
 description: "How can a recursive call make the square-root problem smaller?"
 date: 2021-02-16
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Integer square root, Divide and conquer, Perfect squares]
 lesson:
   day: 89
   titleZh: "连分数计算开平方算法"
@@ -32,3 +33,5 @@ def root(n):
 
 print([root(x) for x in (24, 25, 26)])  # [4, 5, 5]
 ```
+
+Why only two candidates? If the smaller root is `k`, the original number lies between `(2k)²` and `(2k + 2)²`, excluding the upper endpoint. Its integer root can only be `2k` or `2k + 1`.

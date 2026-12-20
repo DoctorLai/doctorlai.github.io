@@ -3,7 +3,8 @@ slug: teaching-kids-day-300-one-way-jump-game-via-backtracking-dp-and-greedy-alg
 title: "One-way Jump Game via Backtracking - DP and Greedy Algorithm"
 description: "How much of a jump game do we need to remember to decide whether the end is reachable?"
 date: 2021-10-05
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Jump Game, Dynamic programming, Backtracking]
 lesson:
   day: 300
   titleZh: "单向跳跃游戏的几种解法: 回溯+两种动态规划+贪心算法"
@@ -36,3 +37,5 @@ def reachable(a):
 
 print(reachable([2, 3, 1, 1, 4]), reachable([3, 2, 1, 0, 4]))  # True False
 ```
+
+A position that promises a shorter jump than the current record can still be reachable. In `[2, 0, 1, 0]` we can skip the first zero, land on index 2 and reach the end.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-344-algorithms-to-count-numbers-with-odd-number-of-digit
 title: "Algorithms to Count Numbers with Odd Number of Digits"
 description: "The number of digits changes only when we cross a power of ten."
 date: 2021-11-29
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Digit counting, Powers of ten, Integer division]
 lesson:
   day: 344
   titleZh: "数奇数个数字的数"
@@ -27,3 +28,5 @@ Using the absolute value keeps the sign out of the count. The string version als
 numbers = [-100, 0, 34, 777, 1000]
 print([n for n in numbers if len(str(abs(n))) % 2])  # [-100, 0, 777]
 ```
+
+If the task switches from odd to even digit counts, zero still has one digit. Counting the minus sign as a digit would incorrectly put `-7` and 7 in different groups.

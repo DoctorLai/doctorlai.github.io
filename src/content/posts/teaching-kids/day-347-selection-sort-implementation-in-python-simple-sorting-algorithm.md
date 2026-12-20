@@ -3,7 +3,8 @@ slug: teaching-kids-day-347-selection-sort-implementation-in-python-simple-sorti
 title: "Selection Sort Implementation in Python (Simple Sorting Algorithm)"
 description: "Selection sort decides one final position per pass."
 date: 2021-12-02
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Selection sort, Minimum selection, Python]
 lesson:
   day: 347
   titleZh: "简单排序之选择排序算法 (Python)"
@@ -22,3 +23,5 @@ In `[4, 2, 3, 1]` the smallest item is 1. Swap it into the first slot and search
 Even an already sorted list still requires those searches in the usual version. Compare its number of comparisons with its much smaller number of swaps.
 
 With four entries there are three comparisons to find the first minimum, two for the next and one for the third. That makes six comparisons but at most three swaps, since the final item is already in its only possible position.
+
+Label equal scores in `[2a, 2b, 1]`. Swapping the minimum with the first entry gives `[1, 2b, 2a]`. The values are sorted, but this version of selection sort has reversed the two equal scores.

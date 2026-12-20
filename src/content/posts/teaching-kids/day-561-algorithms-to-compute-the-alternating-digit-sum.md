@@ -3,7 +3,8 @@ slug: teaching-kids-day-561-algorithms-to-compute-the-alternating-digit-sum
 title: "Algorithms to Compute the Alternating Digit Sum"
 description: "An alternating digit sum assigns the first plus sign to the most significant digit."
 date: 2023-01-29
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Decimal digits, Alternating sums, Sign changes]
 lesson:
   day: 561
   titleZh: "计算交替数字和的算法"
@@ -27,3 +28,5 @@ Reading the digits as text keeps the most significant one first. The index selec
 digits = list(map(int, "521"))
 print(sum(digits[::2]) - sum(digits[1::2]))  # 4
 ```
+
+Appending a zero on the right should leave the result unchanged. In `5210`, the earlier signs stay fixed and the new term is minus zero. This catches a sign rule that starts at the wrong end.

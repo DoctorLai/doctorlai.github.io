@@ -3,7 +3,8 @@ slug: teaching-kids-day-482-backtracking-algorithm-to-find-factor-combinations-m
 title: "Backtracking Algorithm to Find Factor Combinations (Math, Recursive Depth First Search)"
 description: "How can we list the factor combinations of 12 without counting rearrangements?"
 date: 2022-06-06
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Factor combinations, Depth-first search, Divisibility]
 lesson:
   day: 482
   titleZh: "寻找因子组合的回溯算法(数学,递归深度优先搜索)"
@@ -22,3 +23,5 @@ Choose 2 first and leave 6. We can stop with `[2, 6]` or split 6 into `[2, 3]` t
 Require each new factor to be at least the previous one. The factor 1 must stay out or the recursion would never shrink.
 
 A prime such as 13 has no answer if a combination must contain at least two factors. For a square like 16, include the pair `(4, 4)`: the factors need not be distinct.
+
+We only need to try the smaller member of each factor pair up to the square root. If both factors were larger than that, their product would already exceed the number we are splitting.

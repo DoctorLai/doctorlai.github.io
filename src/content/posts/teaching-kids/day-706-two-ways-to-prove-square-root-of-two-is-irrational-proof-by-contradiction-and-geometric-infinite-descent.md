@@ -3,7 +3,8 @@ slug: teaching-kids-day-706-two-ways-to-prove-square-root-of-two-is-irrational-p
 title: "Two Ways to Prove Square Root of Two is Irrational (proof by contradiction and geometric infinite descent)"
 description: "Could a square with integer sides have an integer diagonal?"
 date: 2025-05-11
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Irrational numbers, Proof by contradiction, Infinite descent]
 lesson:
   day: 706
   titleZh: "证明根号2是个无理数的两种方法(反正法/几何无限下降法)"
@@ -24,3 +25,5 @@ Suppose `a² = 2b²` with a and b sharing no common factor. The square on the le
 There is also a descent argument. A right isosceles triangle with legs b and hypotenuse a would give a smaller one with legs `a - b` and hypotenuse `2b - a`. Check the squares. Positive integer lengths cannot shrink forever.
 
 The inequalities `b < a < 2b` keep both new lengths positive. Substituting `a² = 2b²` into `(2b - a)²` gives `2(a - b)²`, so the smaller triangle really does satisfy the same equation.
+
+An integer square-root routine answers a narrower question. It can show that 2 lies between `1²` and `2²`. That rules out an integer root, but ruling out **every fraction** needs the extra argument about common factors.

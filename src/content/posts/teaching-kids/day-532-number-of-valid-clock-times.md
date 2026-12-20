@@ -3,7 +3,8 @@ slug: teaching-kids-day-532-number-of-valid-clock-times
 title: "Number of Valid Clock Times"
 description: "Sometimes checking every possible answer is simpler than listing all the cases."
 date: 2022-10-26
-tags: [Teaching Kids Programming, Simulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Simulation, Clock times, Wildcards, Brute force]
 lesson:
   day: 532
   titleZh: "数有效时间字符串"
@@ -29,3 +30,5 @@ pattern = "2?:?5"
 valid = [t for t in times if all(p == "?" or p == c for p, c in zip(pattern, t))]
 print(len(valid), valid[0], valid[-1])  # 24 20:05 23:55
 ```
+
+With every digit unknown, there are 24 choices of hour and 60 choices of minute, giving 1,440 times. With no unknown digits there is at most one match. Both extremes fit the same loop.

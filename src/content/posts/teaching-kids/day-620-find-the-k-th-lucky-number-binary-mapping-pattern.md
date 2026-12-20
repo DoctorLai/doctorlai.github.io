@@ -3,7 +3,8 @@ slug: teaching-kids-day-620-find-the-k-th-lucky-number-binary-mapping-pattern
 title: "Find The K-th Lucky Number (Binary Mapping Pattern)"
 description: "How do the digits 7 and 8 encode a position in the list of lucky numbers?"
 date: 2023-08-08
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Lucky numbers, Binary numbers, Index mapping]
 lesson:
   day: 620
   titleZh: "找到第 K 个幸运数字(二进制映射模式)"
@@ -30,3 +31,5 @@ def lucky(k):
 
 print([lucky(k) for k in range(1, 8)])  # ['7', '8', '77', '78', '87', '88', '777']
 ```
+
+At rank 6, `k + 1` is `111` in binary and the answer is 88. Rank 7 takes us to `1000`, which gives 777. Crossing a power of two adds exactly one digit to the answer.

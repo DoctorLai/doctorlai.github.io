@@ -3,7 +3,8 @@ slug: teaching-kids-day-122-sibling-node-in-a-binary-search-tree
 title: "Sibling Node in a Binary Search Tree"
 description: "A sibling is defined by a shared parent, not by a nearby value."
 date: 2021-03-21
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Sibling nodes, Parent links]
 lesson:
   day: 122
   titleZh: "二叉搜索树中寻找兄弟节点"
@@ -21,3 +22,5 @@ In a search tree rooted at 8 with children 4 and 12, the sibling of 4 is 12 even
 When the target is the root or the parent has no second child, there is no sibling to return.
 
 Change the example by removing 12. Finding 4 still succeeds, but checking the other link of its parent now gives `None`. That is different from failing to find 4 at all.
+
+In the cousins exercise, two nodes must have the same depth but **different** parents. Store the parent with each queue entry. A single level then contains everything needed to distinguish cousins from siblings.

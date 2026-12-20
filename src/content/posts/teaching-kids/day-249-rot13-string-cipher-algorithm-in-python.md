@@ -3,7 +3,8 @@ slug: teaching-kids-day-249-rot13-string-cipher-algorithm-in-python
 title: "ROT13 String Cipher Algorithm in Python"
 description: "A rotating alphabet is a useful exercise in wraparound arithmetic."
 date: 2021-07-26
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, ROT13, Modular arithmetic, Python]
 lesson:
   day: 249
   titleZh: "Python 中的 ROT13 字符串密码算法"
@@ -28,3 +29,5 @@ shifted = letters[13:] + letters[:13]
 table = str.maketrans(letters + letters.upper(), shifted + shifted.upper())
 print("Az!".translate(table))  # Nm!
 ```
+
+In the shifting-letters exercise the shift varies by position. A shift of 28 gives the same letter as a shift of 2 because the first 26 steps make one complete trip around the alphabet.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-184-dynamic-programming-to-compute-minimum-number-of-coi
 title: "Dynamic Programming to Compute Minimum Number of Coins"
 description: "A small table can rescue a coin choice that looks good but costs too much."
 date: 2021-05-22
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Coin change, Unbounded knapsack, Tabulation]
 lesson:
   day: 184
   titleZh: "最少零钱硬币数之动态规划算法"
@@ -31,3 +32,5 @@ for total in range(1, 7):
             best[total] = min(best[total], 1 + best[total - c])
 print(best)  # [0, 1, 2, 1, 1, 2, 2]
 ```
+
+With only 4-cent and 6-cent coins, every reachable total is even. Asking for 7 tests the impossible case. The program should report failure instead of treating the marker in the final cell as a real count.

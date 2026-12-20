@@ -3,7 +3,8 @@ slug: teaching-kids-day-135-depth-first-search-to-determine-a-univalue-binary-tr
 title: "Depth First Search to Determine a Univalue Binary Tree"
 description: "A tree has one common value if every edge joins equal values."
 date: 2021-04-03
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Univalue trees]
 lesson:
   day: 135
   titleZh: "深度优先算法检查是否是单值二叉树"
@@ -21,3 +22,5 @@ Check each existing child against its parent and recursively check the child's s
 Draw a root with two matching children and a different grandchild. A test that checks only the first two edges misses the disagreement.
 
 When testing on paper, label each edge with a tick if its endpoints agree. In a nonempty tree of `n` nodes, exactly `n - 1` ticks are needed for success.
+
+A tree containing only its root needs zero comparisons. It passes because there is no second value to disagree with the first. This also gives a stopping rule for the recursive call at each leaf.

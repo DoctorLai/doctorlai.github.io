@@ -3,7 +3,8 @@ slug: teaching-kids-day-80-python-function-to-check-if-valid-ipv4-address
 title: "Python Function to Check If Valid IPv4 Address"
 description: "An IPv4 address must pass both a shape test and a number test."
 date: 2021-02-07
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, IPv4, Input validation, Python]
 lesson:
   day: 80
   titleZh: "IPv4地址字符串验证算法"
@@ -36,3 +37,5 @@ def valid(text):
 
 print(valid("192.168.0.7"), valid("192.168.0.07"))  # True False
 ```
+
+A dot tells us where a field ends, even when the field is empty. In `1..2.3` the split gives four pieces, so counting the pieces alone would let an invalid address through.

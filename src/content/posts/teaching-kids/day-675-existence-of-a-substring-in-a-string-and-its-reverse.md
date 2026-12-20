@@ -3,7 +3,8 @@ slug: teaching-kids-day-675-existence-of-a-substring-in-a-string-and-its-reverse
 title: "Existence of a Substring in a String and Its Reverse"
 description: "What would a two-letter substring look like in the reversed word?"
 date: 2024-03-24
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Substrings, String reversal, Hash sets]
 lesson:
   day: 675
   titleZh: "字串中子字串及其逆序的存在性"
@@ -28,3 +29,5 @@ from itertools import pairwise
 pairs = set(pairwise("cabac"))
 print(any((b, a) in pairs for a, b in pairs))  # True
 ```
+
+The matching pair need not repeat at disjoint positions. In `aba`, the pieces `ab` and `ba` share their middle letter. That overlap is legal because the question asks only whether a pair exists.

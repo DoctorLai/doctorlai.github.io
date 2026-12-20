@@ -3,7 +3,8 @@ slug: teaching-kids-day-355-find-first-recurring-character-using-hash-table-set
 title: "Find First Recurring Character using Hash Table/Set"
 description: "The first character to repeat need not be the first character in the string."
 date: 2021-12-09
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Repeated characters, Hash sets]
 lesson:
   day: 355
   titleZh: "使用哈希表/集合查找第一个重复出现的字符"
@@ -31,3 +32,5 @@ for i, c in enumerate("abccba"):
     seen.add(c)
 print(i, c)  # 3 c
 ```
+
+The first repeated letter and the earliest letter that eventually repeats can differ. In `abbca`, b repeats at index 2, while a started earlier but has to wait until index 4 for its second appearance.

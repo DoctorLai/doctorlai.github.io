@@ -3,7 +3,8 @@ slug: teaching-kids-day-402-remove-one-element-to-make-the-array-strictly-increa
 title: "Remove One Element to Make the Array Strictly Increasing (LIS Algorithms)"
 description: "One failed comparison gives only two possible deletion candidates."
 date: 2022-02-07
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Increasing subsequences, Single deletion, Adjacent comparisons]
 lesson:
   day: 402
   titleZh: "删除一个元素使数组严格递增(最长严格递增子序列算法)"
@@ -22,3 +23,5 @@ For `[1, 2, 10, 5, 7]`, the first violation is 10 followed by 5. Removing an unr
 Check both candidate deletions against the entire increasing condition. Equivalently, a strictly increasing subsequence must contain at least `n - 1` items.
 
 Try `[1, 2, 5, 3, 4]` and `[1, 2, 5, 1, 6]`. In the first list only removing 5 works. In the second we must keep 5 and remove the later 1, so always deleting the larger neighbour would fail.
+
+Two disjoint drops cannot both disappear with one deletion. In `[3, 1, 4, 2]`, removing either member of the first drop leaves `4, 2` together. This gives a quick negative example.

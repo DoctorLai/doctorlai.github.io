@@ -3,7 +3,8 @@ slug: teaching-kids-day-450-kth-smallest-element-in-a-binary-search-tree-bst-via
 title: "Kth Smallest Element in a Binary Search Tree (BST) via Recursive Inorder Traversal Algorithm"
 description: "A recursive inorder walk can stop as soon as it visits the kth value."
 date: 2022-04-18
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Recursion]
 lesson:
   day: 450
   titleZh: "中序遍历算法求二叉搜索树第K小的元素(递归深度优先搜索)"
@@ -22,3 +23,5 @@ For a root of 6 with left subtree containing 2 and 4, the first two visits are 2
 Propagate a found result through the waiting calls. Returning only from the innermost call would let the traversal continue.
 
 A separate check for a small tree is to collect its full inorder sequence once. Compare the recursive result for each `k` with the element at index `k - 1`. Include both the smallest and largest legal ranks.
+
+If the left subtree has already supplied the answer, return it immediately. Continuing into the right subtree would visit larger keys without changing the rank we were asked for.

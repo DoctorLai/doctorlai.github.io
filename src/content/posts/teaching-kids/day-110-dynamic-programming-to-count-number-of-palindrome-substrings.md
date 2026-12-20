@@ -3,7 +3,8 @@ slug: teaching-kids-day-110-dynamic-programming-to-count-number-of-palindrome-su
 title: "Dynamic Programming to Count Number of Palindrome Substrings"
 description: "How many palindromes are in aaa if different positions count separately?"
 date: 2021-03-09
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Substrings, Interval DP]
 lesson:
   day: 110
   titleZh: "动态规划算法数回文子字符串"
@@ -27,3 +28,5 @@ word = "aaa"
 pieces = [word[i:j] for i in range(3) for j in range(i + 1, 4)]
 print(sum(s == s[::-1] for s in pieces))  # 6
 ```
+
+Expanding outwards gives a second way to count. In `abba` there are four single letters, the pair `bb` and the whole word. A search centred only on letters would miss both longer answers.

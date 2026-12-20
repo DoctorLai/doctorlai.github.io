@@ -3,7 +3,8 @@ slug: teaching-kids-day-243-find-the-difference-of-two-almost-same-strings
 title: "Find the Difference of Two Almost Same Strings"
 description: "How can we find an extra letter when the original letters have been shuffled?"
 date: 2021-07-20
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Extra character]
 lesson:
   day: 243
   titleZh: "找出两个几乎相同的字符串的差异"
@@ -27,3 +28,5 @@ from collections import Counter
 extra = Counter("baba") - Counter("abb")
 print(dict(extra))  # {'a': 1}
 ```
+
+Another check is to add the character codes of each word and subtract the smaller total. Every shared copy cancels. This identifies a single extra letter only because the input promises exactly one addition.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-317-run-length-decoding-decompression-algorithm
 title: "Run-Length Decoding/Decompression Algorithm"
 description: "A run length can contain more than one digit."
 date: 2021-10-28
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Run-length decoding, Decompression, Parsing]
 lesson:
   day: 317
   titleZh: "行程解码/解压缩算法 (Run-Length)"
@@ -34,3 +35,5 @@ for c in "12a3b":
         count = 0
 print(len("".join(pieces)))  # 15
 ```
+
+For the list version the counts and values already occupy separate slots. Pairs `(2, 7)` and `(3, 4)` expand to `[7, 7, 4, 4, 4]`. The sum of the counts predicts the output length before expansion.

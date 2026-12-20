@@ -3,7 +3,8 @@ slug: teaching-kids-day-504-distance-between-bus-stops-shortest-distance-in-simp
 title: "Distance Between Bus Stops (Shortest Distance in Simple Undirected Weighted Regular Graph)"
 description: "On a circular bus route there are only two simple directions between two stops."
 date: 2022-07-31
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Circular routes, Weighted graphs, Shortest paths]
 lesson:
   day: 504
   titleZh: "公共汽车站之间的距离(简单无向加权正则图中的最短距离)"
@@ -29,3 +30,5 @@ a, b = sorted((2, 0))
 arc = sum(lengths[a:b])
 print(min(arc, sum(lengths) - arc))  # 3
 ```
+
+Two routes can tie. With four segments of length 2 and stops opposite each other, either direction costs 4. The two directional costs should always add up to the whole circuit.

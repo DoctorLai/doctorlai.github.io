@@ -3,7 +3,8 @@ slug: teaching-kids-day-391-minmax-algorithm-in-game-tree-game-theory-tic-tac-to
 title: "MinMax Algorithm in Game Tree (Game Theory, Tic Tac Toe)"
 description: "A good move must survive the other player's best reply."
 date: 2022-01-23
-tags: [Teaching Kids Programming, Game theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Game theory, Minimax, Game trees, Tic-tac-toe]
 lesson:
   day: 391
   titleZh: "博弈游戏论: Minmax 搜索算法 (井字格游戏 Tic Tac Toe)"
@@ -27,3 +28,5 @@ Notice what changes if the opponent helps us rather than plays against us. Choos
 replies = [[7, 1], [4, 3]]
 print(max(min(branch) for branch in replies))  # 3
 ```
+
+Change only the 7 to 70 in the first branch. The opponent can still choose 1, so our decision stays the same. Raising the 1 to 5 instead would change the guaranteed score enough to reverse the decision.

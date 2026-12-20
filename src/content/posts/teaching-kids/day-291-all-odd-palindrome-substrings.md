@@ -3,7 +3,8 @@ slug: teaching-kids-day-291-all-odd-palindrome-substrings
 title: "All Odd Palindrome Substrings"
 description: "Can a long even palindrome exist without an equal adjacent pair?"
 date: 2021-09-23
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Palindromes, Substrings, Parity]
 lesson:
   day: 291
   titleZh: "所有奇数回文子串"
@@ -32,3 +33,5 @@ def only_odd(s):
 
 print(only_odd("ababa"), only_odd("abba"))  # True False
 ```
+
+The counting exercise asks for more information than this yes-or-no test. In `aba` every palindrome has odd length, but there are four occurrences: the three letters separately and the complete word.

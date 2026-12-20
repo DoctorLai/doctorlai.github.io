@@ -3,7 +3,8 @@ slug: teaching-kids-day-104-dynamic-programming-to-compute-the-derangement-permu
 title: "Dynamic Programming to Compute the Derangement Permutations"
 description: "A derangement puts every item somewhere other than its starting place."
 date: 2021-03-03
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Derangements, Permutations, Dynamic programming]
 lesson:
   day: 104
   titleZh: "动态规划算法求错位排列数(数学, 记忆化递归搜索)"
@@ -27,3 +28,5 @@ from itertools import permutations
 orders = permutations(range(4))
 print(sum(all(i != x for i, x in enumerate(p)) for p in orders))  # 9
 ```
+
+Four letters give another way to see the nine answers. There are three ways to form two swapping pairs. The other six are single cycles: start at A and put the remaining three letters in any order.

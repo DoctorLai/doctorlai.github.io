@@ -3,7 +3,8 @@ slug: teaching-kids-day-479-dynamic-programming-algorithm-to-break-a-string-usin
 title: "Dynamic Programming Algorithm to Break a String using Given Words (Word Break)"
 description: "A prefix table can decide whether a string splits into dictionary words."
 date: 2022-05-31
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Word Break, Strings, Tabulation]
 lesson:
   day: 479
   titleZh: "动态规划算法(由底至上)将字符串分解为单词"
@@ -22,3 +23,5 @@ Mark the empty prefix as valid. For `applepen`, the word `apple` makes position 
 A matching word is useful only when everything before it also works. This is why finding a dictionary suffix alone is insufficient.
 
 Try `xapplepen` with only `apple` and `pen` in the dictionary. The two familiar words are still present, but the prefix table cannot cross the initial x. The final entry must remain false.
+
+The empty prefix starts as reachable. Without that first true entry, even a dictionary containing the entire input would fail: there would be no reachable boundary from which to take the first word.

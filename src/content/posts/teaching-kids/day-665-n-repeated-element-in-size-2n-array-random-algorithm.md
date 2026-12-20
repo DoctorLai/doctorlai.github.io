@@ -3,7 +3,8 @@ slug: teaching-kids-day-665-n-repeated-element-in-size-2n-array-random-algorithm
 title: "N-Repeated Element in Size 2N Array (Random Algorithm)"
 description: "How often will two randomly chosen positions show the same repeated value?"
 date: 2024-02-11
-tags: [Teaching Kids Programming, Probability]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Probability, Arrays, Duplicate detection, Random sampling]
 lesson:
   day: 665
   titleZh: "大小为2N的数组中的N重复元素(随机算法)"
@@ -29,3 +30,5 @@ from fractions import Fraction
 pairs = list(combinations([8, 1, 8, 2, 8, 3], 2))
 print(Fraction(sum(a == b for a, b in pairs), len(pairs)))  # 1/5
 ```
+
+With independent trials and success probability one fifth, the chance of missing twice is `4/5 × 4/5 = 16/25`. Even five trials can all miss, so a fixed trial limit needs a way to finish the search.

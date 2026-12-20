@@ -3,7 +3,8 @@ slug: teaching-kids-day-354-find-gene-mutation-groups-via-unionfind-algorithm-di
 title: "Find Gene Mutation Groups via UnionFind Algorithm (Disjoint Set)"
 description: "A disjoint set can build groups without saving a full graph."
 date: 2021-12-08
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Connected components, Union-find, Word transformations]
 lesson:
   day: 354
   titleZh: "找出不同的基因组数(并查集+UnionFind-图论算法)"
@@ -22,3 +23,5 @@ Begin with separate labels for `cat`, `cot`, `cog` and `sun`. Join the first two
 Count distinct representatives after testing the pairs. A second link inside an existing component must not decrease the count again.
 
 For four toy words we begin with four groups. Two successful joins leave two groups. A third comparison between words already linked through a chain should leave the count unchanged.
+
+A shared representative tells us whether a route exists between two words. It cannot tell us the fewest changes needed. To count those steps, keep the original neighbour links and visit them in layers.

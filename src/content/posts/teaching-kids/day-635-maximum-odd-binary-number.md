@@ -3,7 +3,8 @@ slug: teaching-kids-day-635-maximum-odd-binary-number
 title: "Maximum Odd Binary Number"
 description: "A binary number is odd precisely when its last bit is one."
 date: 2023-10-06
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Parity, Greedy algorithms]
 lesson:
   day: 635
   titleZh: "最大奇数二进制"
@@ -28,3 +29,5 @@ s = "0101"
 ones = s.count("1")
 print("1" * (ones - 1) + "0" * s.count("0") + "1")  # 1001
 ```
+
+Once we reserve the final bit, exchanging any earlier `01` for `10` increases the value. The 1 doubles its contribution by moving one place left. When no such exchange remains, the prefix is as large as possible.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-692-minimum-number-of-chairs-in-the-room-max-prefix-sum
 title: "Minimum Number of Chairs in the Room (Max Prefix Sum)"
 description: "How many chairs must be available if we know the order of entries and exits?"
 date: 2024-06-16
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Running totals, Peak occupancy, Event counting]
 lesson:
   day: 692
   titleZh: "房间内最少椅子数量(最大前缀总和)"
@@ -29,3 +30,5 @@ from itertools import accumulate
 changes = (1 if event == "E" else -1 for event in "EELELL")
 print(max(accumulate(changes, initial=0)))  # 2
 ```
+
+The schedules `EELL` and `ELEL` have the same totals of arrivals and departures. The first needs two chairs and the second needs one. Only the highest running occupancy distinguishes them.

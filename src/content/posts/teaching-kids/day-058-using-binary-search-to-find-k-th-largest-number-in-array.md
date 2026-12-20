@@ -3,7 +3,8 @@ slug: teaching-kids-day-58-using-binary-search-to-find-k-th-largest-number-in-ar
 title: "Using Binary Search to Find K-th Largest Number in Array"
 description: "Can we search for a value even when the array is unsorted?"
 date: 2021-01-16
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Order statistics, Arrays, Threshold counting]
 lesson:
   day: 58
   titleZh: "二分查找算法求第K大数组元素"
@@ -26,3 +27,5 @@ Count elements, including repeated ones, rather than distinct values. On this in
 values = [9, 1, 7, 7, 3]
 print([sum(x >= t for x in values) for t in (7, 8)])  # [3, 1]
 ```
+
+For any candidate `x`, count how many entries are at least `x`. If that count is below `k`, increasing `x` can only make it worse. That one-way change is what makes binary search possible.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-251-implement-the-counter-method-in-python
 title: "Implement the Counter method in Python"
 description: "A counter turns a stream of items into a table of frequencies."
 date: 2021-07-28
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Frequency counting, Dictionaries, collections.Counter]
 lesson:
   day: 251
   titleZh: "Counter方法的实现"
@@ -27,3 +28,5 @@ from collections import Counter
 counts = Counter("cocoa")
 print(counts["o"], counts["z"], "z" in counts)  # 2 0 False
 ```
+
+A tally is easy to check against the source. For `banana` the counts 1, 3 and 2 add to six, the number of characters. The number of keys is only three, the number of different letters.

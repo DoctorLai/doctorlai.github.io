@@ -3,7 +3,8 @@ slug: teaching-kids-day-545-algorithms-to-check-a-circular-sentence
 title: "Algorithms to Check a Circular Sentence"
 description: "A circular sentence has one more boundary than a straight scan might check."
 date: 2022-12-10
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Circular sentences, Words, Character matching]
 lesson:
   day: 545
   titleZh: "检查循环语句的算法"
@@ -28,3 +29,5 @@ words = "apple egg gala".split()
 pairs = zip(words, words[1:] + words[:1])
 print(all(a[-1] == b[0] for a, b in pairs))  # True
 ```
+
+A one-word sentence still has a join to test. The word `level` passes because its last letter meets its first. The word `lesson` fails even though there is no space in it.

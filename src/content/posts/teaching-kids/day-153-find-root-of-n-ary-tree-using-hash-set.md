@@ -3,7 +3,8 @@ slug: teaching-kids-day-153-find-root-of-n-ary-tree-using-hash-set
 title: "Find Root of N-Ary Tree using Hash Set"
 description: "A tree's root is the only node that nobody lists as a child."
 date: 2021-04-21
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, N-ary trees, Root finding, Hash sets]
 lesson:
   day: 153
   titleZh: "用哈希集合找出N叉树根节点的算法"
@@ -29,3 +30,5 @@ for group in children.values():
     nodes.difference_update(group)
 print(sorted(nodes))  # ['A']
 ```
+
+Two nodes can both hold 7. If only one is a child, crossing out the value 7 would also remove the other candidate. Use node identities for the set when labels can repeat.

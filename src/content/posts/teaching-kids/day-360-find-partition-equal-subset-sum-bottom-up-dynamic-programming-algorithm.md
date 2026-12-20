@@ -3,7 +3,8 @@ slug: teaching-kids-day-360-find-partition-equal-subset-sum-bottom-up-dynamic-pr
 title: "Find Partition Equal Subset Sum (Bottom Up Dynamic Programming Algorithm)"
 description: "Can a table of reachable sums show us an equal partition?"
 date: 2021-12-14
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Subset sum, Equal partition, Tabulation]
 lesson:
   day: 360
   titleZh: "数组分成和相等的两个子序列 (由底向上动态规划算法)"
@@ -29,3 +30,5 @@ for x in [2, 3, 5]:
     reachable |= {s + x for s in reachable}
 print(sorted(reachable))  # [0, 2, 3, 5, 7, 8, 10]
 ```
+
+Try the single item 3 with a capacity of 6. An ascending scan could mark 3 and then immediately use that fresh mark to reach 6. That second step has spent the same item twice.

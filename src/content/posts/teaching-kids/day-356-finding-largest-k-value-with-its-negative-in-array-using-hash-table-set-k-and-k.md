@@ -3,7 +3,8 @@ slug: teaching-kids-day-356-finding-largest-k-value-with-its-negative-in-array-u
 title: "Finding Largest K Value with its Negative in Array using Hash Table/Set (K and -K)"
 description: "Which largest magnitude occurs with both signs?"
 date: 2021-12-10
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Opposite pairs, Hash sets, Arrays]
 lesson:
   day: 356
   titleZh: "使用哈希表/集在数组中找到最大的 K 值及其负数(K 和 -K)"
@@ -27,3 +28,5 @@ For the strictly positive version we can reject zero before checking the opposit
 values = {-4, 2, -2, 4, 7, 0}
 print(max((x for x in values if x > 0 and -x in values), default=-1))  # 4
 ```
+
+If 12 arrives before `-12`, the negative entry is the one that completes the pair. Check for the opposite on either kind of arrival and record the magnitude, or scan all positive candidates after building the set.

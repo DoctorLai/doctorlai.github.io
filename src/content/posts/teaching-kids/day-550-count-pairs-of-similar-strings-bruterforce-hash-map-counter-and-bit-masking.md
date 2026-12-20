@@ -3,7 +3,8 @@ slug: teaching-kids-day-550-count-pairs-of-similar-strings-bruterforce-hash-map-
 title: "Count Pairs Of Similar Strings (Bruterforce, Hash Map / Counter and Bit masking)"
 description: "Two words are similar here when they use the same set of letters."
 date: 2022-12-28
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Bitmasks, Hash tables, Pair counting]
 lesson:
   day: 550
   titleZh: "计算相似字符串对(暴力搜索,哈希表/计数器和位掩码)"
@@ -29,3 +30,5 @@ words = ["ab", "baa", "b", "aab"]
 groups = Counter(map(frozenset, words))
 print(sum(n * (n - 1) // 2 for n in groups.values()))  # 3
 ```
+
+Setting the same bit twice does nothing. That is exactly what we want for `ab` and `aab`. Toggling the bit instead would lose the a in the second word and accidentally test parity.

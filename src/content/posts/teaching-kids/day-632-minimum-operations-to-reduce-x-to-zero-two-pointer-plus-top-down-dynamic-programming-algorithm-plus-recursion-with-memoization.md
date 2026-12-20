@@ -3,7 +3,8 @@ slug: teaching-kids-day-632-minimum-operations-to-reduce-x-to-zero-two-pointer-p
 title: "Minimum Operations to Reduce X to Zero (Two Pointer + Top Down Dynamic Programming Algorithm + Recursion with Memoization)"
 description: "Two different sequences of end removals can leave exactly the same middle interval."
 date: 2023-09-22
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Two pointers, Recursion, Memoization]
 lesson:
   day: 632
   titleZh: "将X减为零的最少操作(双指针+自顶向下动态规划算法+带记忆的递归搜索)"
@@ -22,3 +23,5 @@ For `[1, 1, 4, 2, 3]` and target 5, removing 3 then 2 succeeds in two steps. A r
 Equivalently, the untouched middle must total `11 - 5 = 6`. Keeping the longest such middle minimises removals.
 
 Removing the left item and then the right one gives the same remaining interval as doing those moves in the opposite order. For a fixed original target, the amount still needed is therefore determined by the two interval boundaries.
+
+After removing a prefix and suffix, their sum is the original total minus the middle sum. This lets us recover the remaining target from the two boundaries without storing it as a third cache key.

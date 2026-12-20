@@ -3,7 +3,8 @@ slug: teaching-kids-day-646-introduction-to-twos-complement-storing-negative-num
 title: "Introduction to Two's Complement (Storing Negative Numbers)"
 description: "How can the same eight bits mean either 251 or -5?"
 date: 2023-11-10
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Two's complement, Signed integers, Binary numbers]
 lesson:
   day: 646
   titleZh: "计算机中二进制补码简介(存储负整数)"
@@ -27,3 +28,5 @@ Masking with 255 keeps exactly the lowest eight bits. It gives us the unsigned r
 bits = (-5) & 255
 print(format(bits, "08b"), bits, bits - 256)  # 11111011 251 -5
 ```
+
+Interpreting the top bit as worth `-128` gives a second way to read the eight bits. The lower seven bits of `11111011` add to 123, so the signed value is `-128 + 123 = -5`.

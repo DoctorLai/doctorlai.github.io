@@ -3,7 +3,8 @@ slug: teaching-kids-day-600-maximum-number-of-connected-components-in-a-directed
 title: "Maximum Number of Connected Components in a Directed Graph (Detonate the Maximum Bombs) - Recursive Depth First Search Algorithm"
 description: "A directed chain reaction is a reachability question, not a count of undirected components."
 date: 2023-06-02
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Directed graphs, Reachability, Depth-first search]
 lesson:
   day: 600
   titleZh: "有向图中连通分量的最大数量(引爆最多炸弹)-递归深度优先搜索算法"
@@ -22,3 +23,5 @@ Imagine three lights with rules `A → B` and `B → C`. Starting at A lights al
 Run the search from each possible starting point with fresh marks. The largest visited count is the answer.
 
 Suppose two branches from A both lead to C. Adding their reachability counts separately would count C twice. A visited set shared by the branches of this one search prevents the duplicate.
+
+A vertex with no outgoing edges still reaches itself. In a graph of four isolated vertices the best starting point reaches one, which catches a count that begins only when following the first arrow.

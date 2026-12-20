@@ -3,7 +3,8 @@ slug: teaching-kids-day-33-sum-of-first-n-even-numbers-with-mathematic-induction
 title: "Sum of First N Even Numbers (with Mathematic Induction)"
 description: "The sum of the first few even numbers has a simple rectangular picture."
 date: 2020-12-22
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Even numbers, Arithmetic series, Mathematical induction]
 lesson:
   day: 33
   titleZh: "求前N个偶数之和(数学归纳法)"
@@ -21,3 +22,5 @@ Pair `2 + 4 + 6 + 8` with twice the sum `1 + 2 + 3 + 4`. Both give 20, the area 
 Assume the first `n` even numbers total `n(n+1)`. Add `2(n+1)` and factor the result to obtain the next rectangle.
 
 Factoring out `n + 1` gives `(n + 1)(n + 2)`. For the next rectangle after 4 by 5, the area grows from 20 to 30, exactly ten extra squares.
+
+Pair the terms from opposite ends. In `2 + 4 + 6 + 8 + 10`, each outside pair totals 12 and the unpaired middle term is 6. The average term is therefore 6.

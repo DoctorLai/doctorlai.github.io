@@ -3,7 +3,8 @@ slug: teaching-kids-day-134-reverse-bits-of-a-32-bit-integer
 title: "Reverse Bits of a 32-bit Integer"
 description: "Reversing bits depends on the width of the representation."
 date: 2021-04-02
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Bit reversal, Bit shifts, Fixed-width integers]
 lesson:
   day: 134
   titleZh: "反转32位整数位"
@@ -33,3 +34,5 @@ def reverse32(n):
 
 print(reverse32(1), reverse32(reverse32(6)))  # 2147483648 6
 ```
+
+A quick width check is to reverse the integer 1. In eight bits it becomes 128, while in 32 bits it becomes `2^31`. Its only set bit travels to the far end of the chosen width.

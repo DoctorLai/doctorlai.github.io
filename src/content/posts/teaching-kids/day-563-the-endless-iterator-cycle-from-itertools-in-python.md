@@ -3,7 +3,8 @@ slug: teaching-kids-day-563-the-endless-iterator-cycle-from-itertools-in-python
 title: "The Endless Iterator Cycle (from itertools) in Python"
 description: "How can a finite collection supply an endless sequence of operations?"
 date: 2023-02-02
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, itertools.cycle, Iterators, Infinite sequences]
 lesson:
   day: 563
   titleZh: "Python 中的无限循环迭代器(itertools.cycle)"
@@ -27,3 +28,5 @@ An infinite source never reaches the replay stage of `cycle`, so the saved items
 from itertools import cycle, islice
 print(list(islice(cycle(["min", "max"]), 5)))  # ['min', 'max', 'min', 'max', 'min']
 ```
+
+Cycling between `min` and `max` supplies the alternating operations in the game. Restart the cycle for each row. A row containing a single pair should always use `min`, even if the last operation elsewhere was also `min`.

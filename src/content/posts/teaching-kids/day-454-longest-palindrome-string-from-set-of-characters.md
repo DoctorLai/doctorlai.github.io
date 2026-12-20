@@ -3,7 +3,8 @@ slug: teaching-kids-day-454-longest-palindrome-string-from-set-of-characters
 title: "Longest Palindrome String From Set of Characters"
 description: "A palindrome can use every available pair of identical letters."
 date: 2022-04-23
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Palindromes, Frequency counting, Character pairs]
 lesson:
   day: 454
   titleZh: "从给定字符集中构建最长回文字符串"
@@ -30,3 +31,5 @@ pairs = sum(n // 2 for n in counts)
 centre = any(n % 2 for n in counts)
 print(2 * pairs + int(centre))  # 5
 ```
+
+The length does not depend on how we arrange the pairs. Count every even portion of a frequency, then add one if any letter remains. With only distinct letters the longest answer has length one.

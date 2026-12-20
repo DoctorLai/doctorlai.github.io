@@ -3,7 +3,8 @@ slug: teaching-kids-day-175-cartesian-product-in-python-via-depth-first-search-a
 title: "Cartesian Product in Python via Depth First Search Algorithm"
 description: "A Cartesian product makes one independent choice from each group."
 date: 2021-05-13
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Cartesian product, Depth-first search, Python]
 lesson:
   day: 175
   titleZh: "深度优先算法实现笛卡尔积"
@@ -27,3 +28,5 @@ from itertools import product
 choices = list(product(["red", "blue"], ["S", "M", "L"]))
 print(len(choices), choices[0], choices[-1])  # 6 ('red', 'S') ('blue', 'L')
 ```
+
+A phone keypad makes the branching visible. Digit 2 offers three letters and 7 offers four. Each first letter starts four different two-letter answers, giving twelve in total.

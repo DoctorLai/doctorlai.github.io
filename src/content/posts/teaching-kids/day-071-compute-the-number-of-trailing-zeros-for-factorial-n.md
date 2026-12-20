@@ -3,7 +3,8 @@ slug: teaching-kids-day-71-compute-the-number-of-trailing-zeros-for-factorial-n
 title: "Compute the Number of Trailing Zeros for Factorial N"
 description: "A trailing zero needs a pair of factors, 2 and 5."
 date: 2021-01-29
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Factorials, Trailing zeros, Prime factors]
 lesson:
   day: 71
   titleZh: "计算N阶乘尾巴零的个数"
@@ -33,3 +34,5 @@ def zeros(n):
 
 print(zeros(124), zeros(125))  # 28 31
 ```
+
+There is no factorial with exactly five trailing zeroes. At 24 the count is four, and multiplying by 25 adds two more factors of five at once. The count cannot go back down.

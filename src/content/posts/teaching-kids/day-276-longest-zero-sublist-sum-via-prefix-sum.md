@@ -3,7 +3,8 @@ slug: teaching-kids-day-276-longest-zero-sublist-sum-via-prefix-sum
 title: "Longest Zero Sublist Sum via Prefix Sum"
 description: "A repeated running total marks a stretch whose sum is zero."
 date: 2021-09-03
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Zero sum, Subarrays, Hash tables]
 lesson:
   day: 276
   titleZh: "前缀和算法计算最长零和子列表"
@@ -31,3 +32,5 @@ for end, x in enumerate([1, 1, -1, -1, 1], 1):
     best = max(best, end - start)
 print(best)  # 4
 ```
+
+For a binary array, give a zero weight `-1` and a one weight `+1`. Equal numbers of the two symbols then give a sum of zero. The repeated-total test finds the longest balanced stretch.

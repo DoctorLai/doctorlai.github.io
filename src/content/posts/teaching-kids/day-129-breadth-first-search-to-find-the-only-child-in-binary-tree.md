@@ -3,7 +3,8 @@ slug: teaching-kids-day-129-breadth-first-search-to-find-the-only-child-in-binar
 title: "Breadth First Search to Find the Only Child in Binary Tree"
 description: "How can a breadth-first traversal recognise an only child before it even reaches that child?"
 date: 2021-03-28
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Only children]
 lesson:
   day: 129
   titleZh: "广度优先算法找单孩子节点"
@@ -21,3 +22,5 @@ Look at the parent when it leaves the queue. If exactly one child pointer is pre
 A chain of four nodes has three only children. The root never contributes, because it is not anybody's child.
 
 Compare a root that has two leaf children with a three-node chain. Both drawings contain three nodes and two edges, yet the first has no only children and the second has two.
+
+A level with two nodes can contain two only children. Draw a root with two children, then give each of those children just one child. The level size alone cannot tell us who shares a parent.

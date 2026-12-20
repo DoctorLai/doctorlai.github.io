@@ -3,7 +3,8 @@ slug: teaching-kids-day-583-closest-binary-search-tree-value-recursion-plus-inor
 title: "Closest Binary Search Tree Value (Recursion + Inorder Traversal + Binary Search Algorithm)"
 description: "Where can the closest search-tree value lie after an inorder traversal?"
 date: 2023-04-09
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Binary search]
 lesson:
   day: 583
   titleZh: "查找二叉搜索树中最接近的节点(递归+中序遍历+二分搜索算法)"
@@ -28,3 +29,5 @@ target = 7.4
 candidates = [5, 9]
 print(min(candidates, key=lambda x: (abs(x - target), x)))  # 9
 ```
+
+For a single query we can also walk down the tree and keep the nearest key seen. When the current key is below the target, its entire left branch is farther away. Only the right branch can improve the answer.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-193-interval-overlaps-via-two-pointer-algorithm
 title: "Interval Overlaps via Two Pointer Algorithm"
 description: "Two lists of disjoint intervals can be intersected without comparing every pair."
 date: 2021-05-31
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Intervals, Intersection, Sorted lists]
 lesson:
   day: 193
   titleZh: "双指针算法求线段的交集"
@@ -21,3 +22,5 @@ Compare `[1, 4]` and `[3, 7]` to get `[3, 4]`. The first interval ends earlier, 
 Advancing both pointers after the first match would lose that second piece.
 
 If the two intervals finish at the same point, advance both pointers. Neither interval can reach the next one in the opposite list because the intervals in each list are already disjoint.
+
+Only the earlier end matters when deciding which interval to retire. The interval that starts first may stretch well past the other one, so advancing by start time can skip a later overlap.

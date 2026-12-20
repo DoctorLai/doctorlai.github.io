@@ -3,7 +3,8 @@ slug: teaching-kids-day-363-max-profit-of-rod-cutting-unbounded-knapsack-via-bot
 title: "Max Profit of Rod Cutting (Unbounded Knapsack) via Bottom Up Dynamic Programming Algorithm"
 description: "A price table can be extended one unit of rod at a time."
 date: 2021-12-17
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Rod cutting, Unbounded knapsack, Tabulation]
 lesson:
   day: 363
   titleZh: "由底至上动态规划算法的棒材切割最大利润(无界背包)"
@@ -29,3 +30,5 @@ for n in range(2, 5):
     best.append(max(2 + best[n - 1], 5 + best[n - 2]))
 print(best)  # [0, 2, 5, 7, 10]
 ```
+
+Try adding a length-three price of 8. At length four, a three and a one now earn 10, tying two pieces of length two. The best revenue is unique even when the cutting plan is not.

@@ -10,7 +10,7 @@ import { collectTags, groupByYear } from '../../../lib/posts';
 export async function getStaticPaths() {
   const posts = await getPosts();
   const pages = listingPages('/posts/', 'Posts', posts, itemsPerPage.posts);
-  const tags = collectTags(posts);
+  const tags = collectTags(posts).slice(0, itemsPerPage.tags);
   let offset = 0;
   const years = groupByYear(posts).map(({ year, entries }) => {
     const firstPage = 1 + Math.floor(offset / itemsPerPage.posts);
@@ -53,6 +53,11 @@ const { items: posts, pagination, title, years, tags } = Astro.props;
             </a>
           </li>
         ))}
+        <li>
+          <a class="chip" href="/posts/tags/">
+            All tags
+          </a>
+        </li>
       </ul>
     )}
   </header>

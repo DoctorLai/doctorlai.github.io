@@ -3,7 +3,8 @@ slug: teaching-kids-day-633-minimum-operations-to-reduce-x-to-zero-two-pointer-p
 title: "Minimum Operations to Reduce X to Zero (Two Pointer + Sliding Window Algorithm)"
 description: "Can we replace a choice between two ends with one sliding window?"
 date: 2023-09-29
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Two pointers, Subarray sums, Minimum operations]
 lesson:
   day: 633
   titleZh: "将 X 减为零的最少操作(双指针+滑动窗口算法)"
@@ -22,3 +23,5 @@ For `[3, 2, 1, 1, 1]` and target 5, the total is 8. Keep a middle block worth 3.
 Positive entries let us shrink whenever the window exceeds the desired sum. A target equal to the total leaves an empty middle.
 
 If the amount to remove exceeds the entire positive array sum, no window can work. When the desired middle sum is zero, however, keeping an empty window is a real solution. Distinguish that length of zero from “not found”.
+
+Why do the entries need to be positive? If a window is too large, an extra positive entry cannot help. With negative values, a later entry could bring the same window back down to the target.

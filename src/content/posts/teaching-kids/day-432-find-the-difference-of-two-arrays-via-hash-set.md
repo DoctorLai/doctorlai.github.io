@@ -3,7 +3,8 @@ slug: teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set
 title: "Find the Difference of Two Arrays (via Hash Set)"
 description: "An array difference asks about membership, not how many copies appear."
 date: 2022-03-27
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Arrays, Set difference, Hash sets]
 lesson:
   day: 432
   titleZh: "查找两个数组的差异(通过哈希集)"
@@ -27,3 +28,5 @@ Sorting the two sets is helpful when comparing printed results. It changes the p
 a, b = {1, 2, 3}, {2, 4}
 print(sorted(a - b), sorted(b - a))  # [1, 3] [4]
 ```
+
+For `[1, 1, 2]` and `[2, 3]`, the first difference contains 1 just once and the second contains 3. Reversing the inputs should swap the two results without changing their contents.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-84-algorithms-to-determine-a-happy-number
 title: "Algorithms to Determine a Happy Number"
 description: "Repeated digit-square sums can end at 1 or get trapped in a loop."
 date: 2021-02-11
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Happy numbers, Digit sums, Cycle detection]
 lesson:
   day: 84
   titleZh: "快乐数字算法"
@@ -33,3 +34,5 @@ def happy(n):
 
 print(happy(19), happy(2))  # True False
 ```
+
+A three-digit number can produce at most `3 × 9² = 243` in one step. From then on the sequence stays within three digits, so if it never reaches 1 it must eventually repeat.

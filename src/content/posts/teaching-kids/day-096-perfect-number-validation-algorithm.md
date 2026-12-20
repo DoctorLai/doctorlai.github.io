@@ -3,7 +3,8 @@ slug: teaching-kids-day-96-perfect-number-validation-algorithm
 title: "Perfect Number Validation Algorithm"
 description: "A perfect number equals the sum of its positive divisors other than itself."
 date: 2021-02-23
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Perfect numbers, Divisors, Factor pairs]
 lesson:
   day: 96
   titleZh: "完美数验证算法"
@@ -27,3 +28,5 @@ n = 28
 parts = [x for x in range(1, n) if n % x == 0]
 print(parts, sum(parts) == n)  # [1, 2, 4, 7, 14] True
 ```
+
+One is a small trap. It has no positive divisors strictly below itself, so the sum is zero. A search starting with 1 already in the total needs to deal with this input separately.

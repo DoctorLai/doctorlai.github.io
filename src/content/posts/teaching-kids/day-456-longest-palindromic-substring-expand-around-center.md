@@ -3,7 +3,8 @@ slug: teaching-kids-day-456-longest-palindromic-substring-expand-around-center
 title: "Longest Palindromic Substring (Expand Around Center)"
 description: "A palindrome can be centred on a letter or in the gap between two letters."
 date: 2022-04-25
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Palindromes, Substrings, Centre expansion]
 lesson:
   day: 456
   titleZh: "最长回文子串(围绕中心展开)"
@@ -33,3 +34,5 @@ def expand(s, left, right):
 
 print(expand("noon", 1, 2), expand("racecar", 3, 3))  # noon racecar
 ```
+
+On a word of identical letters, nearly every expansion succeeds until it reaches an edge. That is why trying only a linear number of centres can still require a quadratic number of comparisons.

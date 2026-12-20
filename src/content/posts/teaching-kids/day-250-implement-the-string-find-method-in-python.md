@@ -3,7 +3,8 @@ slug: teaching-kids-day-250-implement-the-string-find-method-in-python
 title: "Implement the String Find Method in Python"
 description: "Where is the last possible starting point for a substring?"
 date: 2021-07-27
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Substring search, Linear search, Python]
 lesson:
   day: 250
   titleZh: "字符串查找字符的线性算法"
@@ -27,3 +28,5 @@ text, pattern = "banana", "ana"
 starts = range(len(text) - len(pattern) + 1)
 print([i for i in starts if text.startswith(pattern, i)])  # [1, 3]
 ```
+
+Try `aaab` with pattern `aab`. The first attempt matches two a's before failing. Starting again at index 1 finds the answer, whereas skipping both matched letters loses it.

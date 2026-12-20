@@ -3,7 +3,8 @@ slug: teaching-kids-day-311-remove-a-node-and-subtree-using-depth-first-search-o
 title: "Remove a Node and Subtree using Depth First Search or Breadth First Search Algorithm (Process Kill)"
 description: "How do we find everything below a process in a parent-child hierarchy?"
 date: 2021-10-21
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Subtree removal, Depth-first search, Breadth-first search]
 lesson:
   day: 311
   titleZh: "深度优先和广度优先移除子树节点算法"
@@ -22,3 +23,5 @@ Imagine folders with parent links `A → B`, `A → C` and `B → D`. To list th
 A stack and a queue can visit those descendants in different orders while returning the same set.
 
 An empty child list should not cause the starting item to disappear from the answer. For the branch rooted at D, there is one item to report even though there are no further edges to follow.
+
+Indexing children by parent changes the amount of work. In a chain of ten processes, repeatedly scanning all ten rows to find the next child takes far more lookups than following nine stored links.

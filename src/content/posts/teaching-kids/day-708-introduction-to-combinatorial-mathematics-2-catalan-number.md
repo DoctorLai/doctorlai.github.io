@@ -3,7 +3,8 @@ slug: teaching-kids-day-708-introduction-to-combinatorial-mathematics-2-catalan-
 title: "Introduction to Combinatorial Mathematics 2 (Catalan Number)"
 description: "What do balanced brackets and binary search trees have in common?"
 date: 2025-06-01
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Catalan numbers, Balanced brackets, Binary search trees]
 lesson:
   day: 708
   titleZh: "组合数学: 简介二(Catalan卡特兰组合数)"
@@ -31,3 +32,5 @@ for n in range(1, 6):
     counts.append(sum(counts[left] * counts[n - 1 - left] for left in range(n)))
 print(counts)  # [1, 1, 2, 5, 14, 42]
 ```
+
+For three keys, the middle key as root gives one shape. Either extreme as root leaves two keys on the other side, giving two shapes apiece. The total `2 + 1 + 2` matches the five bracket strings.

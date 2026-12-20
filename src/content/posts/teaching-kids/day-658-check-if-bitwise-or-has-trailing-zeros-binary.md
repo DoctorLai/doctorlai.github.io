@@ -3,7 +3,8 @@ slug: teaching-kids-day-658-check-if-bitwise-or-has-trailing-zeros-binary
 title: "Check if Bitwise OR Has Trailing Zeros (Binary)"
 description: "When does combining several integers with bitwise OR leave a zero at the end?"
 date: 2024-01-07
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Bitwise OR, Trailing zeros, Parity]
 lesson:
   day: 658
   titleZh: "数组是否有两个数进行或位操作后有末尾零(二进制)"
@@ -27,3 +28,5 @@ Try two copies of the same even number. They occupy different positions and may 
 nums = [3, 4, 4]
 print(sum(x % 2 == 0 for x in nums) >= 2)  # True
 ```
+
+Look at the lowest bit alone. Combining a third even number with two even numbers keeps it zero. Adding any odd number sets it to one, and no later OR operation can clear it.

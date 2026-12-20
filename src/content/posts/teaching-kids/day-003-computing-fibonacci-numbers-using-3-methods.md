@@ -3,7 +3,8 @@ slug: teaching-kids-day-3-computing-fibonacci-numbers-using-3-methods
 title: "Computing Fibonacci Numbers using 3 Methods"
 description: "The Fibonacci recurrence is short, but how much work does it do?"
 date: 2020-11-23
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Fibonacci numbers, Recursion, Memoization]
 lesson:
   day: 3
   titleZh: "求斐波那契数列的三种算法"
@@ -28,3 +29,5 @@ for _ in range(5):
     a, b = b, a + b
 print(a)  # 5
 ```
+
+A quick check for a missing step is to print the pair before the first update. It should already describe positions zero and one. After `n` updates the pair describes positions `n` and `n + 1`.

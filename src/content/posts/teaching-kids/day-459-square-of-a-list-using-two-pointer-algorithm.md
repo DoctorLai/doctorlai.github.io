@@ -3,7 +3,8 @@ slug: teaching-kids-day-459-square-of-a-list-using-two-pointer-algorithm
 title: "Square of a List using Two Pointer Algorithm"
 description: "Squaring a sorted list can put a large value at either end."
 date: 2022-04-28
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Sorted arrays, Perfect squares, Merging]
 lesson:
   day: 459
   titleZh: "双指针算法计算列表的平方"
@@ -22,3 +23,5 @@ For `[-5, -2, 1, 4]`, compare the magnitudes of -5 and 4. Write 25 into the last
 Fill backwards until the pointers cross. The finished order is `[1, 4, 16, 25]`, with no second sort.
 
 For an all-negative input, the larger square always comes from the left. For an all-positive input, it comes from the right. Testing both extremes helps catch a pointer that moves in the wrong direction.
+
+For `[-5, -1, 2, 4]`, compare 25 with 16 first. Place 25 in the final slot and advance the left end. Filling from the back lets us use the largest remaining square at every step.

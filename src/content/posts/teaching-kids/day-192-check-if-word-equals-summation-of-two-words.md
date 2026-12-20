@@ -3,7 +3,8 @@ slug: teaching-kids-day-192-check-if-word-equals-summation-of-two-words
 title: "Check if Word Equals Summation of Two Words"
 description: "How can a word represent a decimal number?"
 date: 2021-05-30
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Character encoding, Decimal digits, Addition]
 lesson:
   day: 192
   titleZh: "两单词是否数值相等"
@@ -32,3 +33,5 @@ def value(word):
 
 print(value("acb") + value("c") == value("cd"))  # True
 ```
+
+With the given mapping, `ba` represents 10 and `ab` represents 1. Adding the two digit values would give the same result for both words, losing the information carried by their positions.

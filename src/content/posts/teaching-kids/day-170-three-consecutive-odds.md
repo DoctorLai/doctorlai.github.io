@@ -3,7 +3,8 @@ slug: teaching-kids-day-170-three-consecutive-odds
 title: "Three Consecutive Odds"
 description: "A streak of odd numbers needs just one running counter."
 date: 2021-05-08
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Odd numbers, Run lengths, Parity]
 lesson:
   day: 170
   titleZh: "连续三个奇数"
@@ -34,3 +35,5 @@ def three_odds(nums):
 
 print(three_odds([3, 5, 2, 7, 9, 1]))  # True
 ```
+
+A shortcut is to test the product of each three neighbours for oddness. It works because a single even factor makes the product even. The counter version avoids forming large products.

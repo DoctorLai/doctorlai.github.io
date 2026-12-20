@@ -3,7 +3,8 @@ slug: teaching-kids-day-76-recursive-algorithm-to-cut-trim-a-binary-search-tree
 title: "Recursive Algorithm to Cut/Trim a Binary Search Tree"
 description: "A search tree lets us trim an entire branch after one comparison."
 date: 2021-02-03
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Recursion, Tree pruning]
 lesson:
   day: 76
   titleZh: "裁剪二叉搜索树的递归算法"
@@ -21,3 +22,5 @@ Keep the values from 4 to 8. At a node worth 3, the node and its whole left subt
 At a node inside the interval, keep the node and trim both links. Try a tree whose original root lies outside the interval.
 
 The caller must use the root returned by the trimming function. When all keys are below the lower bound, that return value is empty even if the original root still exists elsewhere in memory.
+
+Trimming does not require reinserting the survivors. If 4 is too small but its right child 7 is allowed, that child can take its place. All the retained keys still obey their ancestors' bounds.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-85-algorithm-to-reverse-words-in-a-sentence
 title: "Algorithm to Reverse Words in a Sentence"
 description: "Reversing the order of words should leave every word readable."
 date: 2021-02-12
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Word reversal, Tokenization, Whitespace]
 lesson:
   day: 85
   titleZh: "反转单词算法"
@@ -26,3 +27,5 @@ With no argument, `split` treats runs of whitespace as separators and trims them
 s = "  red   blue "
 print(s.split(), s.split(" "))  # ['red', 'blue'] ['', '', 'red', '', '', 'blue', '']
 ```
+
+Reversing twice restores the word order. It also shows us what the operation loses: after splitting and joining, a tab between words has already become a single space.

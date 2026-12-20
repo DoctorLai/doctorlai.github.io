@@ -3,7 +3,8 @@ slug: teaching-kids-day-710-minimum-number-of-perfect-squares-via-theorem-guided
 title: "Minimum Number of Perfect Squares via Theorem-guided iterative deepening DFS"
 description: "Why does searching for a sum of squares need at most four depth limits?"
 date: 2025-06-15
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Perfect squares, Iterative deepening, Depth-first search]
 lesson:
   day: 710
   titleZh: "用迭代加深 DFS 求完全平方数的最少数量"
@@ -24,3 +25,5 @@ For 12, no single square works. Trying two leaves no square partner for 1, 4 or 
 Lagrange's four-square theorem caps the search. Legendre's three-square theorem also gives a shortcut: after removing factors of four, a remainder of 7 modulo 8 forces four squares. Try it on 28.
 
 Removing one factor of four from 28 leaves 7, so the three-square test rules out using three or fewer terms. The four squares `25 + 1 + 1 + 1` give a matching construction. That settles both halves of the minimum question.
+
+Trying the same squares in a different order cannot change their sum. Requiring each square to be no larger than the previous one keeps `9 + 4 + 1` but avoids exploring `4 + 9 + 1` as another answer.

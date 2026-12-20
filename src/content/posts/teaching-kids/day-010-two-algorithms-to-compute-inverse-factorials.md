@@ -3,7 +3,8 @@ slug: teaching-kids-day-10-two-algorithms-to-compute-inverse-factorials
 title: "Two Algorithms to Compute Inverse Factorials"
 description: "Given a factorial, can we recover the number that produced it?"
 date: 2020-11-30
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Factorials, Inverse functions, Divisibility]
 lesson:
   day: 10
   titleZh: "求反阶乘的两种算法"
@@ -30,3 +31,5 @@ while product < target:
     product *= n
 print(n if product == target else None)  # None
 ```
+
+Counting trailing zeroes loses information. The factorials from `5!` through `9!` all end in exactly one zero, while `10!` ends in two. An inverse question can therefore have several answers.

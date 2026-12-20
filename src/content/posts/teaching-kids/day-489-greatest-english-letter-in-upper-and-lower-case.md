@@ -3,7 +3,8 @@ slug: teaching-kids-day-489-greatest-english-letter-in-upper-and-lower-case
 title: "Greatest English Letter in Upper and Lower Case"
 description: "We want the largest letter that appears in both cases, not simply the largest character code."
 date: 2022-06-21
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Character case, Strings, Hash sets]
 lesson:
   day: 489
   titleZh: "大写和小写都出现的最大英文字母"
@@ -29,3 +30,5 @@ letters = set("aAbBC")
 pairs = (c for c in reversed(ascii_uppercase) if {c, c.lower()} <= letters)
 print(next(pairs, ""))  # B
 ```
+
+A set built after converting the whole input to lowercase cannot distinguish `aA` from `aa`. Keep the original spellings until both membership tests are complete.

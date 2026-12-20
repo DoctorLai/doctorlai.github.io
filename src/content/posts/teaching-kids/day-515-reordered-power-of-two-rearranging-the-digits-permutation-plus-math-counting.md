@@ -3,7 +3,8 @@ slug: teaching-kids-day-515-reordered-power-of-two-rearranging-the-digits-permut
 title: "Reordered Power of Two (Rearranging the Digits, Permutation + Math Counting)"
 description: "Can the digits of 821 be rearranged into a power of two?"
 date: 2022-08-28
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Powers of two, Digit permutations, Frequency counting]
 lesson:
   day: 515
   titleZh: "重新排序的2次幂(全数字排列+数学计数)"
@@ -28,3 +29,5 @@ target = sorted("821")
 powers = [2**i for i in range(10)]
 print([p for p in powers if sorted(str(p)) == target])  # [128]
 ```
+
+A leading zero cannot be used to shorten a candidate. The digits of 10 can spell `01`, but that is not a valid two-digit power of two. Comparing complete digit counts keeps the extra zero visible.

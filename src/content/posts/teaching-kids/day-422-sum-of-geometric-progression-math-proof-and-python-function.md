@@ -3,7 +3,8 @@ slug: teaching-kids-day-422-sum-of-geometric-progression-math-proof-and-python-f
 title: "Sum of Geometric Progression (Math Proof and Python Function)"
 description: "A shifted copy of a geometric sum can cancel nearly all of its terms."
 date: 2022-03-11
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Geometric series, Mathematical proof, Python]
 lesson:
   day: 422
   titleZh: "等比数列求和公式数学证明及Python实现"
@@ -28,3 +29,5 @@ q, n = 3, 4
 terms = [q ** i for i in range(n)]
 print(terms, sum(terms), (q ** n - 1) // (q - 1))  # [1, 3, 9, 27] 40 40
 ```
+
+When the ratio is one half, four terms give `1 + 1/2 + 1/4 + 1/8 = 15/8`. Each extra term halves the gap to 2. A strip of paper folded repeatedly shows the same pattern.

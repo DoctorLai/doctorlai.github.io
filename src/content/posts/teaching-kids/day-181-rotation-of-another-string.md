@@ -3,7 +3,8 @@ slug: teaching-kids-day-181-rotation-of-another-string
 title: "Rotation of Another String"
 description: "Where does the cut go when we rotate a string?"
 date: 2021-05-19
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, String rotation, Concatenation, Substring search]
 lesson:
   day: 181
   titleZh: "判断两字符串是否是旋转相等"
@@ -29,3 +30,5 @@ def rotation(a, b):
 
 print(rotation("abcde", "cdeab"), rotation("abcde", "bcd"))  # True False
 ```
+
+Check equal lengths before searching the doubled word. The string `bc` occurs in `abcabc`, but rotating `abc` can never remove a letter.

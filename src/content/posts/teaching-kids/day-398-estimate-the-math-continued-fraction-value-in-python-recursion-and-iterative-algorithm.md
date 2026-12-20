@@ -3,7 +3,8 @@ slug: teaching-kids-day-398-estimate-the-math-continued-fraction-value-in-python
 title: "Estimate the Math Continued Fraction Value in Python (Recursion and Iterative Algorithm)"
 description: "A continued fraction can be evaluated from the deepest denominator upwards."
 date: 2022-02-02
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Continued fractions, Iteration, Python]
 lesson:
   day: 398
   titleZh: "数学连分数的求值算法(递归和迭代)"
@@ -30,3 +31,5 @@ for _ in range(5):
     x = 1 + 1 / x
 print(x)  # 13/8
 ```
+
+The linked problem gives the layers as a list. Read `[2, 3, 4]` from the right: 4 becomes `3 + 1/4 = 13/4`, then `2 + 4/13 = 30/13`. The order of the layers matters.

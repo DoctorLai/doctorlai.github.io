@@ -3,7 +3,8 @@ slug: teaching-kids-day-217-bfs-algorithm-to-check-if-two-binary-trees-are-same
 title: "BFS Algorithm to Check If Two Binary Trees are Same"
 description: "A queue of node pairs keeps two tree traversals in step."
 date: 2021-06-24
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Tree equality]
 lesson:
   day: 217
   titleZh: "广度优先算法判断两二叉树是否相等"
@@ -21,3 +22,5 @@ Begin with the two roots. When a pair agrees, enqueue their left children as one
 Never discard empty positions independently from the two queues. That could align nodes that belong on opposite sides.
 
 A useful early exit occurs when one root is missing and the other is present. For two missing roots, the queue has no more pairs to inspect and the result should be true.
+
+Enqueue left with left and right with right, including missing partners. Filtering out empty children separately can turn a lone left child in one tree and a lone right child in the other into a false match.

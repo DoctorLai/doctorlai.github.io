@@ -3,7 +3,8 @@ slug: teaching-kids-day-585-form-smallest-number-from-two-digit-arrays-set-inter
 title: "Form Smallest Number From Two Digit Arrays (Set Intersection)"
 description: "A shared digit beats every possible two-digit answer."
 date: 2023-04-14
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Set intersection, Decimal digits, Minimum value]
 lesson:
   day: 585
   titleZh: "从两位数数组中形成最小数(集合交集)"
@@ -22,3 +23,5 @@ If one list contains 2, 4 and 7 and another contains 4 and 8, their smallest com
 For `[5, 7]` and `[2, 9]`, that makes 25 rather than 52. The exercise uses digits from 1 to 9.
 
 A shared digit need not be the smallest digit of either input. For `[1, 7]` and `[2, 7]`, the number 7 still wins over 12. Checking the intersection first prevents that mistake.
+
+In the no-overlap case, neither list alone can supply both digits. Pick one from each. With positive digits, reducing the tens digit by one saves ten, more than any change to the units digit can cost.

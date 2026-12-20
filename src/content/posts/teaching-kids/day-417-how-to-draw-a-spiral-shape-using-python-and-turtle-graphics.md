@@ -3,7 +3,8 @@ slug: teaching-kids-day-417-how-to-draw-a-spiral-shape-using-python-and-turtle-g
 title: "How to Draw a Spiral Shape using Python and Turtle Graphics?"
 description: "A small change to the length of each turtle step turns a square into a spiral."
 date: 2022-03-01
-tags: [Teaching Kids Programming, Turtle graphics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Turtle graphics, Spirals, Loops, Python]
 lesson:
   day: 417
   titleZh: "画个 Spiral (海龟作图, LOGO语言)"
@@ -26,3 +27,5 @@ Write down the lengths before drawing. If both members of a pair match, the turt
 ```python
 print([5 * (step // 2 + 1) for step in range(8)])  # [5, 5, 10, 10, 15, 15, 20, 20]
 ```
+
+Moving around the outside of a matrix uses the same four headings. For an inward spiral the available distances shrink as edges are used up. A three-by-three grid should finish at the centre after nine visits.

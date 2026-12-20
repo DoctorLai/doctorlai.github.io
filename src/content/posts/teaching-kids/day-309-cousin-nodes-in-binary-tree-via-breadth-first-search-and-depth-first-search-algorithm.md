@@ -3,7 +3,8 @@ slug: teaching-kids-day-309-cousin-nodes-in-binary-tree-via-breadth-first-search
 title: "Cousin Nodes in Binary Tree via Breadth First Search & Depth First Search Algorithm"
 description: "Cousins in a tree share a depth but have different parents."
 date: 2021-10-18
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Cousin nodes, Breadth-first search]
 lesson:
   day: 309
   titleZh: "深度优先和广度优先算法判断二叉树中的表亲节点"
@@ -22,3 +23,5 @@ Give B and C the same parent A. Their children D and E are cousins if D belongs 
 Record the parent with each queued node. A depth-first version can instead save the parent and depth when it finds each target.
 
 If a whole breadth-first level contains only one target, the other target cannot be its cousin at a later level. That gives us an early stopping rule even when we have not visited the whole tree.
+
+Draw a root with children B and C. Give B two children and C one. All three grandchildren share a depth, but only the pairs reaching across the two branches are cousins.

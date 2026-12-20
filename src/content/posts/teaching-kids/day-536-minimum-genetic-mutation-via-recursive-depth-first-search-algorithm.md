@@ -3,7 +3,8 @@ slug: teaching-kids-day-536-minimum-genetic-mutation-via-recursive-depth-first-s
 title: "Minimum Genetic Mutation via Recursive Depth First Search Algorithm"
 description: "A depth-first search can find a chain of allowed word changes, but the first chain need not be shortest."
 date: 2022-11-07
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Word transformations, Depth-first search, Shortest paths]
 lesson:
   day: 536
   titleZh: "递归深度优先搜索算法实现最小遗传突变"
@@ -22,3 +23,5 @@ From `cat` to `cot` a direct change costs one. A different branch can go through
 Track the words on the current path, undo each mark on return and keep the smallest completed distance. Stop exploring paths already as long as the best.
 
 The mark for a word belongs to the current route in this version. Erase it when returning from the branch, otherwise exploring a long route first could prevent a later, shorter route from passing through the same word.
+
+Once we have found a route of length four, a branch that has already taken four steps without reaching the target cannot improve it. Cutting that branch still leaves shorter alternatives available.

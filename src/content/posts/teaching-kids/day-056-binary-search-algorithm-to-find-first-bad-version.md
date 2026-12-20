@@ -3,7 +3,8 @@ slug: teaching-kids-day-56-binary-search-algorithm-to-find-first-bad-version
 title: "Binary Search Algorithm to Find First Bad Version"
 description: "We need the earliest bad version, not just any bad version."
 date: 2021-01-14
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, First bad version, Monotone predicates, Lower bound]
 lesson:
   day: 56
   titleZh: "二分搜索算法查找第一个坏的版本"
@@ -32,3 +33,5 @@ while low < high:
         low = mid + 1
 print(low)  # 4
 ```
+
+With just versions 4 and 5 left, the midpoint is 4. A pass leaves only 5 and a failure leaves only 4. Writing out this tiny case catches a loop that keeps the same two candidates forever.

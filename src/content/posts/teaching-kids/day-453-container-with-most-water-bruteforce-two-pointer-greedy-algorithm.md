@@ -3,7 +3,8 @@ slug: teaching-kids-day-453-container-with-most-water-bruteforce-two-pointer-gre
 title: "Container With Most Water (Bruteforce, Two Pointer/Greedy Algorithm)"
 description: "Which wall can we safely discard when searching for the largest container?"
 date: 2022-04-22
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Container With Most Water, Greedy algorithms, Area optimization]
 lesson:
   day: 453
   titleZh: "装水最多的容器(暴力穷举和双指针/贪心算法)"
@@ -29,3 +30,5 @@ h = [2, 1, 5, 4]
 pairs = combinations(range(len(h)), 2)
 print(max((j - i) * min(h[i], h[j]) for i, j in pairs))  # 6
 ```
+
+Equal-height walls let us discard either end after recording their area. Using either one with a nearer wall would lose width and could never raise the water above that same height.

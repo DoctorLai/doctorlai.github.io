@@ -3,7 +3,8 @@ slug: teaching-kids-day-32-sum-of-first-n-odd-numbers-with-math-induction
 title: "Sum of First N Odd Numbers (with Math Induction)"
 description: "Why do the first few odd numbers add to perfect squares?"
 date: 2020-12-21
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Odd numbers, Perfect squares, Mathematical induction]
 lesson:
   day: 32
   titleZh: "前N个奇数之和(数学归纳法)"
@@ -26,3 +27,5 @@ Here are the first five squares built one border at a time. The consecutive diff
 from itertools import accumulate
 print(list(accumulate(range(1, 10, 2))))  # [1, 4, 9, 16, 25]
 ```
+
+Between `7²` and `8²` the difference is `64 - 49 = 15`. In the picture the new border is two strips of length 8 sharing one corner, so we count that corner only once.

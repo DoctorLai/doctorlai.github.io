@@ -3,7 +3,8 @@ slug: teaching-kids-day-63-recursive-algorithm-to-determine-if-a-binary-tree-is-
 title: "Recursive Algorithm to Determine if a Binary Tree is Symmetric"
 description: "Two branches can have identical values and still fail the mirror test."
 date: 2021-01-21
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Mirror symmetry, Recursion]
 lesson:
   day: 63
   titleZh: "递归算法检查二叉树是否对称"
@@ -21,3 +22,5 @@ Suppose both children are 2 and both have only a left child worth 3. The outer l
 Compare a pair of nodes at a time. Both absent succeeds, exactly one absent fails, and equal values let us recurse on the two crosswise pairs.
 
 Trace the two calls for the grandchildren of a symmetric root. The outer call compares left-left with right-right, whereas the inner one compares left-right with right-left. Pairing the two left children would test equality instead.
+
+Two equal grandchildren on the same side of their respective parents can be misleading. Draw both as left children and then move one to the right. The list of values stays fixed while the symmetry changes.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-582-find-the-longest-balanced-substring-of-a-binary-stri
 title: "Find the Longest Balanced Substring of a Binary String"
 description: "A balanced binary substring here must have all its zeroes before all its ones."
 date: 2023-04-03
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Binary strings, Balanced substrings, Run lengths]
 lesson:
   day: 582
   titleZh: "查找二进制字符串的最长平衡子串"
@@ -22,3 +23,5 @@ For `00011`, the two runs have lengths three and two. Use two characters from ea
 Each zero-to-one boundary is a candidate. Twice the shorter neighbouring run gives the best length at that boundary, even if the entire string has equal counts in a different order.
 
 A long run of ones before a run of zeroes does not help. The order is part of the condition. Compare `111000` with `000111`: the counts match in both, but only the second forms a balanced block of length six.
+
+In `001110001`, the first run of zeroes can pair with two of the next three ones to form `0011`. The second run has only a single `1` after it, so the best we can form there is `01`.

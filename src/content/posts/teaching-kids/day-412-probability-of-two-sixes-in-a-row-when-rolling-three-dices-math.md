@@ -3,7 +3,8 @@ slug: teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three
 title: "Probability of Two Sixes in a Row when Rolling Three Dices (Math)"
 description: "Two overlapping chances to roll consecutive sixes are not independent."
 date: 2022-02-21
-tags: [Teaching Kids Programming, Probability]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Probability, Dice, Overlapping events, Inclusion-exclusion]
 lesson:
   day: 412
   titleZh: "掷骰子三次得到两个六的概率(数学)"
@@ -28,3 +29,5 @@ from itertools import product
 rolls = product(range(1, 7), repeat=3)
 print(sum(a == b == 6 or b == c == 6 for a, b, c in rolls))  # 11
 ```
+
+Look at the middle roll first. It has to be a six. Of the 36 possibilities for the outside rolls, 25 have no six at all. That leaves eleven successful triples without counting the overlap separately.

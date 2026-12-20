@@ -3,7 +3,8 @@ slug: teaching-kids-day-61-search-in-a-2d-sorted-matrix
 title: "Search in a 2D Sorted Matrix"
 description: "When can a matrix be searched as if it were a single sorted list?"
 date: 2021-01-19
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Matrices, Sorted arrays, Index mapping]
 lesson:
   day: 61
   titleZh: "有序矩阵里搜索算法"
@@ -21,3 +22,5 @@ Take two rows `[1, 4, 6]` and `[8, 9, 11]`. The order continues across the row b
 Use that conversion for each midpoint. What goes wrong if the second row starts at 5 instead?
 
 A row starting at 5 would come immediately after a 6, so the flattened order would drop at that boundary. Each row being sorted separately is a weaker promise than binary search needs.
+
+Test the first item of the second row. Its flat index is exactly the row width, so the quotient must be 1 and the remainder 0. This catches a mix-up between row count and column count.

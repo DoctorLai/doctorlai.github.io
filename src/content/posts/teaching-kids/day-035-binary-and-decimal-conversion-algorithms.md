@@ -3,7 +3,8 @@ slug: teaching-kids-day-35-binary-and-decimal-conversion-algorithms
 title: "Binary and Decimal Conversion Algorithms"
 description: "Why do the remainders in decimal-to-binary conversion come out backwards?"
 date: 2020-12-24
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Decimal numbers, Base conversion]
 lesson:
   day: 35
   titleZh: "二进制和十进制数字的转换算法"
@@ -28,3 +29,5 @@ for bit in "1101":
     value = 2 * value + int(bit)
 print(value)  # 13
 ```
+
+A linked list with the most significant bit first lets us use exactly the same rule. Reading `1`, `0`, `1` gives running values 1, 2 and 5. We never need the length of the list.

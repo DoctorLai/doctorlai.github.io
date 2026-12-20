@@ -3,7 +3,8 @@ slug: teaching-kids-day-475-partition-list-to-pairs-that-are-divisible-by-k-hash
 title: "Partition List to Pairs that Are Divisible by K (Hash Map)"
 description: "Which remainders can be paired to make a sum divisible by k?"
 date: 2022-05-24
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Divisibility, Modular arithmetic, Pair matching]
 lesson:
   day: 475
   titleZh: "划分数组成可被K整除的数对(数学, 哈希表)"
@@ -28,3 +29,5 @@ k = 6
 partners = [(r, (-r) % k) for r in range(k)]
 print(partners)  # [(0, 0), (1, 5), (2, 4), (3, 3), (4, 2), (5, 1)]
 ```
+
+With divisor 6, remainders 1 and 5 must occur equally often. Two ones and one five leave a one stranded even if the rest of the array forms perfect pairs.

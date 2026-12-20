@@ -3,7 +3,8 @@ slug: teaching-kids-day-424-algorithms-to-rotate-an-array
 title: "Algorithms to Rotate an Array"
 description: "Rotating a list is a change of starting position, not a sort."
 date: 2022-03-17
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Array rotation, Slicing, Modular arithmetic]
 lesson:
   day: 424
   titleZh: "旋转数组的算法"
@@ -33,3 +34,5 @@ def rotate(a, k):
 
 print(rotate([1, 2, 3, 4, 5], 7))  # [4, 5, 1, 2, 3]
 ```
+
+Rotations add. Moving a five-item list right by two and then by three must restore the input. That test catches a shift that accidentally duplicates an item at the join.

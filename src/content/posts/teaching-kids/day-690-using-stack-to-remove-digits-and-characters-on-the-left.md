@@ -3,7 +3,8 @@ slug: teaching-kids-day-690-using-stack-to-remove-digits-and-characters-on-the-l
 title: "Using Stack to Remove Digits and Characters on the Left"
 description: "A digit can cancel the nearest surviving letter to its left."
 date: 2024-06-09
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Stacks, Strings, Character removal]
 lesson:
   day: 690
   titleZh: "通过堆栈算法来移除字符串中的数字和其左边的字符"
@@ -33,3 +34,5 @@ for c in "abc12":
         stack.append(c)
 print("".join(stack))  # a
 ```
+
+A letter already removed cannot be used again. In `a1bc2`, the first digit removes a and the second removes c, leaving b. The stack always exposes the closest letter still available.

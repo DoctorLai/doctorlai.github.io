@@ -3,7 +3,8 @@ slug: teaching-kids-day-271-dp-number-of-unique-binary-search-trees-catalan-numb
 title: "DP: Number of Unique Binary Search Trees (Catalan Numbers)"
 description: "How many different search-tree shapes can hold the keys 1, 2 and 3?"
 date: 2021-08-29
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Binary search trees, Catalan numbers, Dynamic programming]
 lesson:
   day: 271
   titleZh: "计算唯一二叉搜索树数量的动态规划算法(Catalan数)"
@@ -29,3 +30,5 @@ for size in range(1, 5):
     counts.append(sum(counts[i] * counts[size - 1 - i] for i in range(size)))
 print(counts)  # [1, 1, 2, 5, 14]
 ```
+
+The empty subtree needs a count of one. When the smallest key is the root, there is exactly one way to leave its left side empty. Multiplying by zero here would erase every such tree.

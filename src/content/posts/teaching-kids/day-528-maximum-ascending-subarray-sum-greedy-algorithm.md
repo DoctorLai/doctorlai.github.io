@@ -3,7 +3,8 @@ slug: teaching-kids-day-528-maximum-ascending-subarray-sum-greedy-algorithm
 title: "Maximum Ascending Subarray Sum (Greedy Algorithm)"
 description: "A strictly ascending subarray has to restart at a tie or a fall."
 date: 2022-10-11
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Ascending subarrays, Greedy algorithms, Running totals]
 lesson:
   day: 528
   titleZh: "最大升序子数组和(贪心算法)"
@@ -31,3 +32,5 @@ for i in range(1, len(a)):
     best = max(best, current)
 print(best)  # 22
 ```
+
+The positive-input rule matters. Extending a rising run of positive numbers always increases its sum. If negative numbers were allowed, the ascending run `[-5, 1, 2]` would be worse than its suffix `[1, 2]`.

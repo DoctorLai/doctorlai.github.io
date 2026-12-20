@@ -3,7 +3,8 @@ slug: teaching-kids-day-316-the-fisher-yates-random-shuffle-algorithm-in-python
 title: "The Fisher–Yates Random Shuffle Algorithm in Python"
 description: "Choosing a random swap partner from the whole array at every step can bias a shuffle."
 date: 2021-10-27
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Fisher-Yates shuffle, Random permutations, Python]
 lesson:
   day: 316
   titleZh: "Fisher-Yates 随机洗牌算法 (Python)"
@@ -22,3 +23,5 @@ For three cards, Fisher–Yates chooses one of three for the last position and o
 Compare with three unrestricted swaps. Their 27 equally likely choices cannot split evenly among six permutations.
 
 The upper limit of each random choice must include the current position. Otherwise a card could never stay in its starting slot on the very first step, ruling out a perfectly valid outcome.
+
+How likely is a particular card to finish second in a three-card shuffle? It must escape the first draw, with probability `2/3`, then win the next, with probability `1/2`. Multiplying gives `1/3`.

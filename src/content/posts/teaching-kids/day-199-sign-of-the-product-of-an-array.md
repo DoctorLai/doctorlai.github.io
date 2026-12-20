@@ -3,7 +3,8 @@ slug: teaching-kids-day-199-sign-of-the-product-of-an-array
 title: "Sign of the Product of an Array"
 description: "Can we tell whether a product is negative without multiplying anything?"
 date: 2021-06-06
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Product sign, Parity, Negative numbers]
 lesson:
   day: 199
   titleZh: "求数组乘积的符号值"
@@ -35,3 +36,5 @@ def sign(values):
 
 print(sign([-2, 5, -7, -3]), sign([-2, 0, -7]))  # -1 0
 ```
+
+Inserting two copies of `-1` changes the sign twice, so the final answer stays the same. Inserting a single zero overrides all the earlier sign changes.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-57-sorting-a-linked-list-using-merge-sort-divide-and-con
 title: "Sorting a Linked List using Merge Sort (Divide and Conquer)"
 description: "Merge sort suits a linked list because merging only needs the two front nodes."
 date: 2021-01-15
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Merge sort, Divide and conquer, Recursion]
 lesson:
   day: 57
   titleZh: "对一个单向链表进行归并排序的算法"
@@ -21,3 +22,5 @@ Use slow and fast pointers to cut `4 → 1 → 3 → 2` into two halves. Break t
 On a two-node list check that both pieces really get shorter. Forgetting the cut can send the original list back into recursion.
 
 Merging can reuse the nodes rather than allocate a second list of values. The recursive version still needs space for the pending splits, so it isn't quite a constant-space sort.
+
+We can also start with runs of one node and merge adjacent runs in passes of size 1, 2, 4 and so on. That gives the same sorted list without a stack of recursive calls.

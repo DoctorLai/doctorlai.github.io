@@ -3,7 +3,8 @@ slug: teaching-kids-day-244-concatenation-of-arrays
 title: "Concatenation of Arrays"
 description: "Repeating an array twice gives every original position two destinations."
 date: 2021-07-21
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Concatenation, Index mapping, Repetition]
 lesson:
   day: 244
   titleZh: "数组的串联"
@@ -28,3 +29,5 @@ b = a + a
 b[0].append(2)
 print(b)  # [[1, 2], [1, 2]]
 ```
+
+For an input of length `n`, output positions `i` and `i + n` hold the same value for every original index `i`. Checking this rule catches a reversed second half even when the output length is correct.

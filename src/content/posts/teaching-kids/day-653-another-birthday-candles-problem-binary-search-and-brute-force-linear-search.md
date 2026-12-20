@@ -3,7 +3,8 @@ slug: teaching-kids-day-653-another-birthday-candles-problem-binary-search-and-b
 title: "Another Birthday Candles Problem (Binary Search and Brute Force / Linear Search)"
 description: "What if a birthday cake has one candle for each digit of the age?"
 date: 2023-12-03
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Digit counting, Linear search, Running totals]
 lesson:
   day: 653
   titleZh: "另一个生日蜡烛问题(两种算法: 二分搜索与线性/穷举搜索)"
@@ -30,3 +31,5 @@ def candles(age):
 
 print([candles(age) for age in (9, 10, 99, 100)])  # [9, 11, 189, 192]
 ```
+
+The first nine birthdays use nine candles. Ages 10 through 99 add `90 × 2 = 180`, bringing the total to 189. Grouping by digit length lets us skip those ninety individual additions.

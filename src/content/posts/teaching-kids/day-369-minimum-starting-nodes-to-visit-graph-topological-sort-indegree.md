@@ -3,7 +3,8 @@ slug: teaching-kids-day-369-minimum-starting-nodes-to-visit-graph-topological-so
 title: "Minimum Starting Nodes to Visit Graph (Topological Sort, Indegree)"
 description: "Which vertices in a directed acyclic graph must be starting points?"
 date: 2021-12-23
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Topological sorting, Indegree]
 lesson:
   day: 369
   titleZh: "访问图的最少起始节点(拓扑排序、入度)"
@@ -28,3 +29,5 @@ edges = [("A", "C"), ("B", "C"), ("C", "D")]
 incoming = {v for _, v in edges}
 print(sorted(set("ABCD") - incoming))  # ['A', 'B']
 ```
+
+A directed cycle shows why the promise matters. In `A → B → C → A`, every vertex has an incoming edge. The rule would choose no start, yet starting at any one vertex would visit all three.

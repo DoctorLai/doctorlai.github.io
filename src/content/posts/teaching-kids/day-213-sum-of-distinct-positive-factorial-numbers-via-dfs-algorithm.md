@@ -3,7 +3,8 @@ slug: teaching-kids-day-213-sum-of-distinct-positive-factorial-numbers-via-dfs-a
 title: "Sum of Distinct Positive Factorial Numbers via DFS Algorithm"
 description: "A take-or-skip tree makes the distinctness rule explicit."
 date: 2021-06-20
-tags: [Teaching Kids Programming, Backtracking]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Backtracking, Factorials, Subset sum, Depth-first search]
 lesson:
   day: 213
   titleZh: "不同正阶乘数之和的递归深度优先解法"
@@ -34,3 +35,5 @@ def possible(n, choices):
 
 print(possible(9, [6, 2, 1]), possible(4, [6, 2, 1]))  # True False
 ```
+
+For a fixed target, reaching the same remaining sum with the same unused factorials gives the same subproblem. Remembering that pair of values is enough to reuse an answer.

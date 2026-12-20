@@ -3,7 +3,8 @@ slug: teaching-kids-day-189-remove-one-letter-to-transform-to-another
 title: "Remove One Letter to Transform to Another"
 description: "One deletion can put two strings back in step."
 date: 2021-05-27
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Strings, Subsequences, Single deletion]
 lesson:
   day: 189
   titleZh: "从一个字符串移除一个字符变成另一个字符串"
@@ -21,3 +22,5 @@ Compare `plane` with `pane`. After the matching p, the l disagrees with a. Skip 
 First check that the lengths differ by exactly one. If all compared letters match, the extra character may simply be at the end.
 
 A spare letter at the end is easy to overlook. If `s` has exactly one more character than `t`, checking that `t` is a subsequence of `s` already accounts for that case.
+
+In the one-edit exercise the strings can also have the same length. Then deletion is impossible. Exactly one mismatched position permits a replacement, while two identical strings require zero edits.

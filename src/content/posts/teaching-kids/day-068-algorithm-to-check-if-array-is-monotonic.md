@@ -3,7 +3,8 @@ slug: teaching-kids-day-68-algorithm-to-check-if-array-is-monotonic
 title: "Algorithm to Check If Array is Monotonic"
 description: "Equal neighbours tell us nothing about the direction of a sequence."
 date: 2021-01-26
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Monotonicity, Adjacent comparisons, Linear scan]
 lesson:
   day: 68
   titleZh: "单调数组的两种算法"
@@ -27,3 +28,5 @@ values = [4, 4, 2, 2, 1]
 pairs = list(zip(values, values[1:]))
 print(all(a <= b for a, b in pairs) or all(a >= b for a, b in pairs))  # True
 ```
+
+A constant list such as `[4, 4, 4]` is both nondecreasing and nonincreasing. Requiring exactly one of the two tests to succeed would incorrectly reject it.

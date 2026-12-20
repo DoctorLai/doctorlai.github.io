@@ -3,7 +3,8 @@ slug: teaching-kids-day-100-climbing-the-stairs-using-dynamic-programming-algori
 title: "Climbing the Stairs using Dynamic Programming Algorithm"
 description: "How many different climbs finish on step four?"
 date: 2021-02-27
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Climbing stairs, Fibonacci numbers, Recurrence relations]
 lesson:
   day: 100
   titleZh: "动态规划算法来计算爬楼梯的方法数"
@@ -28,3 +29,5 @@ for step in range(2, 5):
     previous, current = current, previous + current
 print(current)  # 5
 ```
+
+With moves of one or two steps, the five climbs to step four are `1111`, `112`, `121`, `211` and `22`. Three use exactly one double step because it can be placed in three different positions.

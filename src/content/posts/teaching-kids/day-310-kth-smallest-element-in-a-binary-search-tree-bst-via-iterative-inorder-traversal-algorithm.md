@@ -3,7 +3,8 @@ slug: teaching-kids-day-310-kth-smallest-element-in-a-binary-search-tree-bst-via
 title: "Kth Smallest Element in a Binary Search Tree (BST) via Iterative Inorder Traversal Algorithm"
 description: "Which node does an inorder traversal visit in position k?"
 date: 2021-10-19
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Order statistics]
 lesson:
   day: 310
   titleZh: "通过迭代中序遍历算法在二叉搜索树中找第K个最小元素"
@@ -22,3 +23,5 @@ For a search tree rooted at 5 with left child 3 and right child 8, the stack ini
 Decrement the counter on a visit, not when pushing a node that is still waiting for its left subtree.
 
 Compare asking for the smallest and the largest keys. The smallest needs only the first left-hand descent, while the largest is the final inorder visit. A single routine can take very different amounts of time for these two requests.
+
+On a very uneven tree, even the smallest key might take many steps to find. A chain leaning left makes us push every node before the first pop. A chain leaning right needs only the root for that first answer.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-399-clone-deep-copy-a-undirected-connected-graph-using-r
 title: "Clone (Deep Copy) a Undirected Connected Graph using Recursive Depth First Search Algorithm"
 description: "Why must a graph clone be recorded before cloning its neighbours?"
 date: 2022-02-03
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Graph cloning, Depth-first search, Hash tables]
 lesson:
   day: 399
   titleZh: "递归深度优先搜索算法(DFS)克隆(深度拷贝)无向联结图"
@@ -22,3 +23,5 @@ Take two vertices A and B connected in both directions. While copying A, the rec
 Insert the empty clone first, then populate its neighbour list. Test that changing a cloned label leaves the original untouched.
 
 Consider two distinct vertices that both carry the label A. If the map uses the label as its key, those vertices collapse into one. Use the original node's identity to preserve the structure.
+
+Draw the cycle `A–B–D–C–A`. From A we can reach D through either B or C. Both routes in the clone must reach the **same** copy of D. Creating a separate D for each route would break the cycle.

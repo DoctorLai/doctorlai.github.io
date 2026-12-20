@@ -3,7 +3,8 @@ slug: teaching-kids-day-20-quicksort-algorithm-simply-explained-python
 title: "QuickSort Algorithm Simply Explained (Python)"
 description: "Quicksort makes progress by putting values on the correct side of a pivot."
 date: 2020-12-10
-tags: [Teaching Kids Programming, Sorting]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sorting, Quicksort, Partitioning, Divide and conquer]
 lesson:
   day: 20
   titleZh: "快排序算法 (Python)"
@@ -21,3 +22,5 @@ With pivot 4, split `[4, 1, 6, 4, 2]` into `[1, 2]`, `[4, 4]` and `[6]`. Sort th
 Try an all-equal input. Sending every equal element back into a recursive call can leave a subproblem exactly as large as the original.
 
 A poor pivot can leave almost the whole input on one side. Choosing the first item of an already sorted list gives a recursion chain of sizes `n`, `n - 1`, `n - 2` and so on, costing quadratic work.
+
+Shuffle seven distinct cards and compare two choices of pivot. The smallest card leaves six on one side. The fourth smallest leaves three on each side, so the longest remaining pile is half as long.

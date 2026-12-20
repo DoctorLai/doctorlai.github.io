@@ -3,7 +3,8 @@ slug: teaching-kids-day-442-binary-search-algorithm-and-exponential-formula-math
 title: "Binary Search Algorithm and Exponential Formula (MATH) to Solve Equation x^x=2^2048"
 description: "How do we solve x^x = 2^2048 without building enormous trial powers?"
 date: 2022-04-08
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Logarithms, Exponential equations, Powers of two]
 lesson:
   day: 442
   titleZh: "通过数学或二分搜索算法求解方程 x^x=2^2048"
@@ -26,3 +27,5 @@ Once we suspect the answer is 256, Python can check the original equality withou
 ```python
 print(256**256 == 2**2048)  # True
 ```
+
+Bracket the answer before searching. At 128 the product `x log₂(x)` is 896, and at 512 it is 4608. The target lies between them, so no guess outside that interval is needed.

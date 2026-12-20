@@ -3,7 +3,8 @@ slug: teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-pyth
 title: "Re-implement the zip and zip_longest Function in Python"
 description: "What should happen when two iterators have different lengths?"
 date: 2021-01-17
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Iterators, zip, zip_longest]
 lesson:
   day: 59
   titleZh: "Python中zip和zip_longest的实现"
@@ -27,3 +28,5 @@ from itertools import zip_longest
 pairs = zip_longest([1, 2, 3], [None], fillvalue="-")
 print(list(pairs))  # [(1, None), (2, '-'), (3, '-')]
 ```
+
+Alternating the letters of `abc` and `XY` should give `aXbYc`. Using an empty string as the fill value keeps the final c without adding an extra visible character.

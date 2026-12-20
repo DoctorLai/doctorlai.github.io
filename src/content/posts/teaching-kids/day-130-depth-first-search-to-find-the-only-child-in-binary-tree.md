@@ -3,7 +3,8 @@ slug: teaching-kids-day-130-depth-first-search-to-find-the-only-child-in-binary-
 title: "Depth First Search to Find the Only Child in Binary Tree"
 description: "Each parent can contribute either zero or one to the only-child count."
 date: 2021-03-29
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Only children]
 lesson:
   day: 130
   titleZh: "深度优先算法找单孩子节点"
@@ -26,3 +27,5 @@ A compact test compares the two facts “left is missing” and “right is miss
 links = [(None, None), ("B", None), ("D", "E"), (None, "F")]
 print(sum((left is None) != (right is None) for left, right in links))  # 2
 ```
+
+A tree with seven nodes and six edges can have zero only children or six. The first picture is a perfect tree with three levels. The second is a chain, with one child at every non-leaf.

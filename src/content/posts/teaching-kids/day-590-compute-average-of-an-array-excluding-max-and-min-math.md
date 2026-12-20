@@ -3,7 +3,8 @@ slug: teaching-kids-day-590-compute-average-of-an-array-excluding-max-and-min-ma
 title: "Compute Average of an Array Excluding Max and Min (Math)"
 description: "How can we average the middle salaries without sorting them?"
 date: 2023-05-01
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Arithmetic mean, Extrema, Linear scan]
 lesson:
   day: 590
   titleZh: "计算不包括最大值和最小值的数组的平均值(数学)"
@@ -27,3 +28,5 @@ With three salaries there is only one survivor. That makes a convenient check on
 a = [4000, 3000, 1000, 2000]
 print((sum(a) - min(a) - max(a)) / (len(a) - 2))  # 2500.0
 ```
+
+Add the same amount to every salary. The highest and lowest positions stay the same, and the average of the remaining salaries must increase by that amount. This checks the divisor as well as the sum.

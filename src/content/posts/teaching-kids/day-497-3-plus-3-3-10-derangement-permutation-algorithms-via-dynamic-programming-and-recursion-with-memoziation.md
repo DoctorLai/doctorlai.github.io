@@ -3,7 +3,8 @@ slug: teaching-kids-day-497-3-plus-3-3-10-derangement-permutation-algorithms-via
 title: "(!3+3)*!3=10 – Derangement Permutation Algorithms via Dynamic Programming and Recursion with Memoziation"
 description: "What does the exclamation mark mean when it appears before a number?"
 date: 2022-07-13
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Derangements, Dynamic programming, Memoization]
 lesson:
   day: 497
   titleZh: "(!3+3)*!3=10 动态规划算法求错位排列数(数学, 记忆化递归搜索)"
@@ -29,3 +30,5 @@ for n in range(2, 6):
     d.append((n - 1) * (d[-1] + d[-2]))
 print(d)  # [1, 0, 1, 2, 9, 44]
 ```
+
+An ordinary factorial counts all assignments. For three items, list the six permutations and cross out every row that keeps even one item in place. This explains why `!3` and `3!` have different values.

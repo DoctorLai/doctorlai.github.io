@@ -3,7 +3,8 @@ slug: teaching-kids-day-365-multiple-strange-coin-flips-toss-top-down-dynamic-pr
 title: "Multiple Strange Coin Flips/Toss Top Down Dynamic Programming Algorithm (Knapsack Variant)"
 description: "How likely are we to see exactly one head from two differently weighted coins?"
 date: 2021-12-19
-tags: [Teaching Kids Programming, Probability]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Probability, Coin tosses, Dynamic programming, Memoization]
 lesson:
   day: 365
   titleZh: "背包变种-多个硬币正面概率-由上至下动态规划算法"
@@ -27,3 +28,5 @@ The events “first head, second tail” and “first tail, second head” canno
 a, b = 0.2, 0.7
 print(round(a * (1 - b) + (1 - a) * b, 2))  # 0.62
 ```
+
+If we still need three heads but only two coins remain, that branch has probability zero. If we need zero heads, the remaining coins must all land tails. Reaching the target early does not guarantee success.

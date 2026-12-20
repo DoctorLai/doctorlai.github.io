@@ -3,7 +3,8 @@ slug: teaching-kids-day-619-faulty-keyboard-with-an-inverse-key-two-algorithms
 title: "Faulty Keyboard with an Inverse Key (Two Algorithms)"
 description: "An unusual keyboard reverses everything typed so far whenever it sees i."
 date: 2023-08-07
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, String reversal, Deque, Simulation]
 lesson:
   day: 619
   titleZh: "带有反向键的故障键盘/两种算法/双头队列"
@@ -29,3 +30,5 @@ for key in "abici":
     typed = typed[::-1] if key == "i" else typed + key
 print(typed)  # cab
 ```
+
+Two consecutive presses of the reverse key cancel. Inserting `ii` anywhere in the input must leave the final text unchanged. This gives a test for the direction flag even when the buffer is empty.

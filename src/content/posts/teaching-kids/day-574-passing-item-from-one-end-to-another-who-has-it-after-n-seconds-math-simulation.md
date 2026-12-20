@@ -3,7 +3,8 @@ slug: teaching-kids-day-574-passing-item-from-one-end-to-another-who-has-it-afte
 title: "Passing Item From One End to Another (Who Has It After N Seconds: Math/Simulation)"
 description: "Passing an object down a line and back creates a repeating pattern."
 date: 2023-03-05
-tags: [Teaching Kids Programming, Simulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Simulation, Periodic motion, Modular arithmetic, Direction changes]
 lesson:
   day: 574
   titleZh: "将物品从一端传递到另一端(N秒后在谁手上: 数学+仿真算法)"
@@ -32,3 +33,5 @@ def holder(n, seconds):
 
 print([holder(4, t) for t in range(7)])  # [1, 2, 3, 4, 3, 2, 1]
 ```
+
+After 100 seconds with four people, sixteen complete trips account for 96 seconds. The next three seconds take the object to person 4, and the last one brings it back to person 3.

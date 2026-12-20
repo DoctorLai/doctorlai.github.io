@@ -3,7 +3,8 @@ slug: teaching-kids-day-308-restore-the-word-from-rules-hash-map
 title: "Restore the Word from Rules (Hash Map)"
 description: "Adjacent-letter rules can reveal an entire word even when they arrive out of order."
 date: 2021-10-17
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, String reconstruction, Successor links, Ordering]
 lesson:
   day: 308
   titleZh: "从规则来反推单词 (哈希表)"
@@ -31,3 +32,5 @@ while word[-1] in after:
     word += after[word[-1]]
 print(word)  # ABCD
 ```
+
+In the array exercise, an adjacent pair does not tell us which element comes first. Store both directions, start at an endpoint with one neighbour and skip the element we just came from.

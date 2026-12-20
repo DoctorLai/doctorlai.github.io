@@ -3,7 +3,8 @@ slug: teaching-kids-day-535-minimum-genetic-mutation-via-breadth-first-search-al
 title: "Minimum Genetic Mutation via Breadth First Search Algorithm"
 description: "Changing one letter at a time gives an unweighted shortest-path puzzle."
 date: 2022-11-06
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Word transformations, Breadth-first search, Shortest paths]
 lesson:
   day: 535
   titleZh: "通过广度优先搜索算法实现最小遗传突变"
@@ -22,3 +23,5 @@ Use toy words `cat`, `cot`, `cog` and `dog`. With only these spellings allowed, 
 Remember which words have already entered the queue. A missing link may make a destination unreachable even if the endpoints differ in only a few places.
 
 A word differing in two positions needs at least two moves. That lower bound does not guarantee that an intermediate word is allowed. Removing `cot` from the example breaks the only first step out of `cat`.
+
+Write the previous word beside each new word as it joins the queue. Reading those notes backwards from `dog` recovers a route. Checking that neighbours differ in exactly one position verifies each step.

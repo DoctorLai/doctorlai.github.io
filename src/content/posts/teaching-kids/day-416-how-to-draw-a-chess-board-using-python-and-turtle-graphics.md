@@ -3,7 +3,8 @@ slug: teaching-kids-day-416-how-to-draw-a-chess-board-using-python-and-turtle-gr
 title: "How to Draw a Chess Board using Python and Turtle Graphics?"
 description: "A chessboard pattern needs no separate colour variable for every square."
 date: 2022-02-28
-tags: [Teaching Kids Programming, Turtle graphics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Turtle graphics, Chessboard, Parity, Python]
 lesson:
   day: 416
   titleZh: "画个国际象棋棋盘(海龟作图, LOGO语言, 实心方块)"
@@ -30,3 +31,5 @@ def draw_row(r):
 
 print(draw_row(0), draw_row(1))  # .#.#.#.# #.#.#.#.
 ```
+
+In chess notation, a1 is dark. Number the files a through h from 1 to 8. The sum for c5 is `3 + 5 = 8`, even like the sum for a1, so c5 is dark too.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-228-reverse-sublists-to-convert-to-target
 title: "Reverse Sublists to Convert to Target"
 description: "What changes when we can reverse any contiguous part of a list as often as we like?"
 date: 2021-07-05
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Subarray reversal, Adjacent swaps, Multisets]
 lesson:
   day: 228
   titleZh: "反向子列表转换为目标"
@@ -26,3 +27,5 @@ A mismatch in the counts gives a quick negative answer. Both inputs below use th
 from collections import Counter
 print(Counter([1, 1, 2]) == Counter([2, 2, 1]))  # False
 ```
+
+The swap argument gives a construction as well. Find the next required value somewhere in the unused suffix and reverse the block from the current position to that value. The finished prefix stays untouched.

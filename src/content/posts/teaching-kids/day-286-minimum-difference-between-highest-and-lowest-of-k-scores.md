@@ -3,7 +3,8 @@ slug: teaching-kids-day-286-minimum-difference-between-highest-and-lowest-of-k-s
 title: "Minimum Difference Between Highest and Lowest of K Scores"
 description: "To choose a close group of scores, sort before looking at differences."
 date: 2021-09-15
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Sorting, Fixed-size windows, Minimum difference]
 lesson:
   day: 286
   titleZh: "从数组中找出K个数，求最高和最低的最小差异"
@@ -28,3 +29,5 @@ k = 2
 gaps = [scores[i + k - 1] - scores[i] for i in range(len(scores) - k + 1)]
 print(min(gaps))  # 2
 ```
+
+Why can the chosen scores be neighbours in sorted order? If we skipped a score between the two extremes, replacing an extreme with the skipped score could only keep or shrink the spread.

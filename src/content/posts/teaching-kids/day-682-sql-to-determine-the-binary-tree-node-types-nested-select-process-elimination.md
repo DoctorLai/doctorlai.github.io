@@ -3,7 +3,8 @@ slug: teaching-kids-day-682-sql-to-determine-the-binary-tree-node-types-nested-s
 title: "SQL to Determine the Binary Tree Node Types (Nested Select - Process Elimination)"
 description: "A table of node identifiers and parent identifiers contains enough information to classify each node."
 date: 2024-05-10
-tags: [Teaching Kids Programming, SQL]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, SQL, Binary trees, Subqueries, Node classification]
 lesson:
   day: 682
   titleZh: "SQL 确定二叉树节点类型(嵌套选择-过程消除)"
@@ -23,3 +24,5 @@ A missing parent makes a root. Otherwise an identifier that appears in the paren
 Check the root condition first. An existence test for children also avoids the surprising behaviour of `NOT IN` when a subquery contains a null.
 
 Try a table containing just one node. Its parent is null and no other row refers to it, so both “has no parent” and “has no children” are true. Checking for a root first gives the intended label.
+
+Consider nodes `(1, NULL)`, `(2, 1)` and `(3, 2)`, written as ID and parent. The parent column contains 1 and 2. After identifying 1 as the root, only 2 is an inner node and 3 is a leaf.

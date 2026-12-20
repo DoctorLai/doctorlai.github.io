@@ -3,7 +3,8 @@ slug: teaching-kids-day-320-top-down-and-bottom-up-dynamic-programming-algorithm
 title: "Top Down and Bottom Up Dynamic Programming Algorithm to Type N letters on a 2-keys Keyboard"
 description: "How many key presses does it take to produce nine copies of a letter?"
 date: 2021-10-31
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Two Keys Keyboard, Minimum operations, Divisors]
 lesson:
   day: 320
   titleZh: "至顶向下或由下至上的动态规划算法计算用2键键盘敲N个A的最佳方案数"
@@ -22,3 +23,5 @@ Start with one A. Copy all and paste twice to make three. Repeat that block to m
 For a target length, consider the length just before the final copy. It must divide the target, which narrows the dynamic programming choices.
 
 Compare nine letters with seven. A last copied block for seven can only have size one if any pasting follows it. Copying the single A and pasting six times is therefore unavoidable.
+
+For six letters, copying once at length one and pasting twice gives three. Copy those three and paste once. The five operations come in blocks of sizes three and two, matching the factors of six.

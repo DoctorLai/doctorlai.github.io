@@ -3,7 +3,8 @@ slug: teaching-kids-day-103-dynamic-programming-algorithm-to-count-bits-for-n-in
 title: "Dynamic Programming Algorithm to Count Bits for N Integers"
 description: "The bit count for a number can reuse the result for a smaller one."
 date: 2021-03-02
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Bit manipulation, Hamming weight, Recurrence relations]
 lesson:
   day: 103
   titleZh: "动态规划算法求比特位计数"
@@ -28,3 +29,5 @@ for i in range(1, 9):
     counts.append(counts[i >> 1] + (i & 1))
 print(counts)  # [0, 1, 1, 2, 1, 2, 2, 3, 1]
 ```
+
+The counts in positions 8 through 15 repeat those in positions 0 through 7 with one added. The extra one is the leading bit worth 8, while the last three bits run through the same patterns again.

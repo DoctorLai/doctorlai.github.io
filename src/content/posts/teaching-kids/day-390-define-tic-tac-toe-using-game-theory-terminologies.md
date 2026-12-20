@@ -3,7 +3,8 @@ slug: teaching-kids-day-390-define-tic-tac-toe-using-game-theory-terminologies
 title: "Define Tic Tac Toe using Game Theory Terminologies"
 description: "What information describes a turn of tic-tac-toe completely?"
 date: 2022-01-22
-tags: [Teaching Kids Programming, Game theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Game theory, Tic-tac-toe, Game states, Legal moves]
 lesson:
   day: 390
   titleZh: "博弈游戏论: 定义井字格游戏 Tic Tac Toe"
@@ -22,3 +23,5 @@ Use a three-by-three board with 1 for one player, -1 for the other and zero for 
 The state also needs the player to move. If no winning line exists and there are no empty squares, the outcome is a draw.
 
 A board has three rows, three columns and two diagonals to check. Testing all eight lines catches a completed diagonal even when no row or column has three matching marks.
+
+After a move in the top middle square, only its row and column can contain a new winning line. A move in the centre can affect four lines because it belongs to both diagonals as well.

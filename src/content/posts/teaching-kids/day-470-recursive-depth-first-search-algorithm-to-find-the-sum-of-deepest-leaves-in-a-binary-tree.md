@@ -3,7 +3,8 @@ slug: teaching-kids-day-470-recursive-depth-first-search-algorithm-to-find-the-s
 title: "Recursive Depth First Search Algorithm to Find the Sum of Deepest Leaves in a Binary Tree"
 description: "A depth-first traversal may discover a deeper leaf after adding several shallower ones."
 date: 2022-05-15
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Deepest leaves]
 lesson:
   day: 470
   titleZh: "递归深度优先搜索算法在二叉树中找到最深叶子的总和"
@@ -22,3 +23,5 @@ Keep the deepest level seen and its running leaf sum. A deeper leaf replaces bot
 Try a left leaf worth 9 and two deeper right-hand leaves worth 2 and 3. The final result is 5, not 14.
 
 Visit the deeper branch first and then swap the two branches. Both walks should produce five. If the second walk includes the shallower 9, the depth check is missing from the addition step.
+
+Equal depths need a different update from greater depths. The first leaf at a new depth replaces the old sum. A second leaf at that depth adds to it, even when its value is negative.

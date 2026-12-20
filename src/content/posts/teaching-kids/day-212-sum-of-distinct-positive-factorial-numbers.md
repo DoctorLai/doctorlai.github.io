@@ -3,7 +3,8 @@ slug: teaching-kids-day-212-sum-of-distinct-positive-factorial-numbers
 title: "Sum of Distinct Positive Factorial Numbers"
 description: "Which factorial should we try first when each positive factorial may be used only once?"
 date: 2021-06-19
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Factorials, Subset sum, Distinct terms]
 lesson:
   day: 212
   titleZh: "不同正阶乘数之和"
@@ -30,3 +31,5 @@ for i in range(4, 0, -1):
         left -= factorial(i)
 print(left == 0)  # True
 ```
+
+The same choice works for distinct powers of three. The smaller powers below 27 add up to only `1 + 3 + 9 = 13`. A target of 28 therefore forces 27, leaving 1.

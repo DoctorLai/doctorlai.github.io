@@ -3,7 +3,8 @@ slug: teaching-kids-day-303-introduction-to-knn-machine-learning-algorithm-knn-i
 title: "Introduction to KNN Machine Learning Algorithm (KNN In Python)"
 description: "How can nearby examples help us guess the label of a new point?"
 date: 2021-10-10
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Machine learning, K-nearest neighbours, Classification]
 lesson:
   day: 303
   titleZh: "KNN机器学习算法简介 - KNN的Python实现"
@@ -30,3 +31,5 @@ near = sorted(points, key=lambda p: abs(p[0] - 5))
 votes = Counter(label for _, label in near[:3])
 print(near[0][1], votes.most_common(1)[0][0])  # red blue
 ```
+
+To choose the closest points to the origin, compare squared distances. The points `(3, 4)` and `(0, 5)` tie at 25. Taking square roots would keep exactly the same order.

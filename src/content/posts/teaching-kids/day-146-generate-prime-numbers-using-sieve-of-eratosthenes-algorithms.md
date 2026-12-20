@@ -3,7 +3,8 @@ slug: teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-a
 title: "Generate Prime Numbers using Sieve of Eratosthenes Algorithms"
 description: "Why does the sieve start crossing off multiples of a prime at its square?"
 date: 2021-04-14
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Prime numbers, Sieve of Eratosthenes, Multiples]
 lesson:
   day: 146
   titleZh: "Eratosthenes质数算法"
@@ -33,3 +34,5 @@ for p in range(2, isqrt(limit) + 1):
             prime[multiple] = False
 print([i for i, keep in enumerate(prime) if keep])  # [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 ```
+
+The linked problem counts primes **below** a limit. With limit 11 the answer is four: 2, 3, 5 and 7. Raising the limit to 12 is what finally admits 11.

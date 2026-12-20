@@ -3,7 +3,8 @@ slug: teaching-kids-day-648-algorithms-to-find-the-vertex-of-zero-indegree-in-a-
 title: "Algorithms to Find the Vertex of Zero Indegree in a Directed Acyclic Graph"
 description: "In a complete set of match results, which team has no incoming defeat?"
 date: 2023-11-17
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Indegree, Adjacency matrices]
 lesson:
   day: 648
   titleZh: "在有向无环图中查找零入度顶点的算法"
@@ -22,3 +23,5 @@ Draw an arrow from each winner to the team it beat. If A beats B and C and B bea
 Ignore the diagonal. A team's entry against itself is not a victory or a loss.
 
 In a complete table, two distinct teams cannot both be unbeaten because their own match gives one of them a defeat. That is the part of the argument that fails when the schedule is incomplete.
+
+To find a candidate in a complete table, compare two teams and discard the loser. After `n - 1` comparisons only one team remains. A final scan of its results checks that it really is unbeaten.

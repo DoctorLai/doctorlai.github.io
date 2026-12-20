@@ -3,7 +3,8 @@ slug: teaching-kids-day-461-all-elements-in-two-binary-search-trees-parallel-ite
 title: "All Elements in Two Binary Search Trees (Parallel Iterative Inorder Traversal Algorithm)"
 description: "Two search trees can supply their numbers as two sorted streams."
 date: 2022-05-01
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Merging]
 lesson:
   day: 461
   titleZh: "两二叉搜索树的所有元素(并行中序遍例算法)"
@@ -27,3 +28,5 @@ The two traversals behave like sorted iterators. With list inputs we can test th
 from heapq import merge
 print(list(merge([1, 3, 8], [2, 3, 5])))  # [1, 2, 3, 3, 5, 8]
 ```
+
+If the first traversal runs out early, the second one is already in sorted order. Append its remaining values directly. An empty tree at the start is just the earliest possible instance of this case.

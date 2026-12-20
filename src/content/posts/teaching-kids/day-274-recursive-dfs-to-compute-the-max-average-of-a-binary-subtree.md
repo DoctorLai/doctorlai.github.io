@@ -3,7 +3,8 @@ slug: teaching-kids-day-274-recursive-dfs-to-compute-the-max-average-of-a-binary
 title: "Recursive DFS to Compute the Max Average of a Binary SubTree"
 description: "A subtree average needs two pieces of information from each child."
 date: 2021-09-01
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Subtree averages, Depth-first search, Node counting]
 lesson:
   day: 274
   titleZh: "通过递归深度优先搜索算法计算最大平均子二叉树"
@@ -21,3 +22,5 @@ Return the sum and node count together. A subtree totalling 12 over three nodes 
 A simple average of the three averages would give each branch the same weight. Compare the actual average at every possible root.
 
 Even a leaf can be the winning subtree. For a root worth -5 with leaves -2 and -8, the largest average is -2, so initialising the best average to zero would invent a result.
+
+Keep each sum and count as integers while comparing candidates. A sum of 7 over 3 nodes beats 9 over 4 nodes because `7 × 4 = 28` exceeds `9 × 3 = 27`.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-248-count-of-sublists-with-same-first-and-last-values
 title: "Count of Sublists with Same First and Last Values"
 description: "Each new occurrence can close several sublists with matching ends."
 date: 2021-07-25
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Subarrays, Pair counting, Frequency counting]
 lesson:
   day: 248
   titleZh: "首尾相同字列表数"
@@ -31,3 +32,5 @@ for value in [2, 1, 2]:
     answer += seen[value]
 print(answer)  # 4
 ```
+
+With three equal entries there are six matching sublists: three singletons, two pairs of neighbours and the whole list. In the good-pairs exercise the two indices must differ, so only three answers remain.

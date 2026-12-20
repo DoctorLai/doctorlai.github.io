@@ -3,7 +3,8 @@ slug: teaching-kids-day-484-closest-leaf-in-binary-tree-breadth-depth-first-sear
 title: "Closest Leaf in Binary Tree (Breadth/Depth First Search Algorithm in a Graph)"
 description: "The closest leaf to a node need not be below that node."
 date: 2022-06-09
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Binary trees, Breadth-first search, Closest leaf]
 lesson:
   day: 484
   titleZh: "二叉树中的最近叶子节点(图的广度/深度优先搜索算法)"
@@ -22,3 +23,5 @@ Give a target a long chain of descendants and a sibling that is a leaf. Walking 
 Record parent links, then search outwards from the target in breadth-first order. Identify leaves by their original children, not by the number of neighbours in the new graph.
 
 One exception to watch for is a root with exactly one child. It has only one neighbour in the undirected picture, but it is not a leaf of the original tree. A single-node tree, on the other hand, has a leaf at distance zero.
+
+A target that is already a leaf has distance zero. Check the current node before queuing its neighbours. Otherwise the search can walk away from the very answer it should return.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-435-cascading-algorithm-to-find-all-subsets
 title: "Cascading Algorithm to Find All Subsets"
 description: "We can double a collection of subsets every time a new item arrives."
 date: 2022-03-30
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Subsets, Iteration, Doubling]
 lesson:
   day: 435
   titleZh: "查找所有子集的级联算法"
@@ -29,3 +30,5 @@ for letter in "ab":
     subsets += [group + [letter] for group in subsets]
 print(subsets)  # [[], ['a'], ['b'], ['a', 'b']]
 ```
+
+Count the subsets containing the newest item. Each has a partner made by removing that item, so exactly half the subsets include it. This holds after every doubling step.

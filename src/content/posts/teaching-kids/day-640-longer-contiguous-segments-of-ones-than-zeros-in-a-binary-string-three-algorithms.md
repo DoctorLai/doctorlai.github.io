@@ -3,7 +3,8 @@ slug: teaching-kids-day-640-longer-contiguous-segments-of-ones-than-zeros-in-a-b
 title: "Longer Contiguous Segments of Ones than Zeros in a Binary String (Three Algorithms)"
 description: "The longest run can tell a different story from the total number of bits."
 date: 2023-10-22
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Binary strings, Run lengths, Consecutive ones]
 lesson:
   day: 640
   titleZh: "判断二进制中最长连续的1比最长连续0更长(三种算法)"
@@ -29,3 +30,5 @@ ones = max(map(len, bits.split("0")))
 zeros = max(map(len, bits.split("1")))
 print(ones, zeros, ones > zeros)  # 2 3 False
 ```
+
+Reversing a binary string changes the order of its runs but keeps their lengths. The answer should stay the same. Swapping every zero with a one instead exchanges the two records.

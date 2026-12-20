@@ -3,7 +3,8 @@ slug: teaching-kids-day-14-compute-the-average-and-median
 title: "Compute the Average and Median"
 description: "One unusually large value can pull the mean far away from the median."
 date: 2020-12-04
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Statistics, Arithmetic mean, Median]
 lesson:
   day: 14
   titleZh: "求平均数和中位数"
@@ -27,3 +28,5 @@ from statistics import mean, median
 values = [2, 3, 4, 5, 186]
 print(mean(values), median(values))  # 40 4
 ```
+
+Suppose the next value arrives after we have thrown away the list. A running sum and a count still give the new mean. For the median we need to know how the new value fits among the old ones.

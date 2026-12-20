@@ -3,7 +3,8 @@ slug: teaching-kids-day-533-determine-if-two-events-have-conflict-intersections-
 title: "Determine if Two Events Have Conflict (Intersections of Two Intervals)"
 description: "Does a meeting ending at exactly the next meeting's start count as a conflict?"
 date: 2022-10-30
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Intervals, Overlap detection, Scheduling]
 lesson:
   day: 533
   titleZh: "判断两个事件是否有冲突(两个区间是否有交集)"
@@ -32,3 +33,5 @@ first = ("10:00", "11:00")
 second = ("11:00", "12:00")
 print(overlap(first, second), overlap(first, ("11:01", "12:00")))  # True False
 ```
+
+Looking only for an endpoint of the first event inside the second can miss a conflict. The interval `09:00–13:00` contains `10:00–11:00`, yet neither outer endpoint falls inside the shorter event.

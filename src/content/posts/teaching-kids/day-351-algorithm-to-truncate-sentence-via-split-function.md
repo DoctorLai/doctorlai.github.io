@@ -3,7 +3,8 @@ slug: teaching-kids-day-351-algorithm-to-truncate-sentence-via-split-function
 title: "Algorithm to Truncate Sentence via Split Function"
 description: "Counting words is not the same as counting spaces."
 date: 2021-12-05
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Tokenization, Slicing, Word counting]
 lesson:
   day: 351
   titleZh: "截断句子的拆分算法 (Split)"
@@ -30,3 +31,5 @@ def first_words(s, k):
 
 print(first_words("read the next chapter", 3))  # read the next
 ```
+
+If the goal is to preserve the exact spaces, stop at the separator after the last requested word and take a slice of the original sentence. Splitting and rejoining would change the spacing.

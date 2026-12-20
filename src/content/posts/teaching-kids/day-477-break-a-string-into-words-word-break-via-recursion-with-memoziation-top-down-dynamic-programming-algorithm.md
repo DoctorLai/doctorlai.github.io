@@ -3,7 +3,8 @@ slug: teaching-kids-day-477-break-a-string-into-words-word-break-via-recursion-w
 title: "Break a String into Words (Word Break) via Recursion with Memoziation - Top Down Dynamic Programming Algorithm"
 description: "A word that matches the beginning of a string can still lead to a dead end."
 date: 2022-05-29
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Word Break, Recursion, Memoization]
 lesson:
   day: 477
   titleZh: "记忆化搜索/递归深度优先将字符串分解为单词-由顶至下的动态规划算法"
@@ -39,3 +40,5 @@ def split(i):
 
 print(split(0))  # True
 ```
+
+A dictionary word may be used more than once. With just `go` in the dictionary, `gogo` succeeds because the second call starts two positions later with the same word still available.

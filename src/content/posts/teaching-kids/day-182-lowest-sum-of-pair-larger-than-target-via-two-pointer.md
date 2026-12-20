@@ -3,7 +3,8 @@ slug: teaching-kids-day-182-lowest-sum-of-pair-larger-than-target-via-two-pointe
 title: "Lowest Sum of Pair Larger than Target via Two Pointer"
 description: "A sum just above the target needs the opposite comparison from a sum just below it."
 date: 2021-05-20
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Pair sums, Sorting, Lower bound]
 lesson:
   day: 182
   titleZh: "双指针算法求大于目标的最小两数和"
@@ -21,3 +22,5 @@ Look for the least sum greater than 10 in `[1, 4, 6, 8]`. The outer sum 9 is too
 Keep 12. Equality would have changed the answer.
 
 Try a limit greater than every possible pair sum. If no pair qualifies, the loop should leave a distinct “not found” result rather than returning the largest pair it happened to inspect.
+
+To reuse a solver for the largest sum below a limit, negate the numbers and the limit before sorting. A sum of 12 just above 11 becomes `-12` just below `-11`. Negate the result once more to recover the original sum.

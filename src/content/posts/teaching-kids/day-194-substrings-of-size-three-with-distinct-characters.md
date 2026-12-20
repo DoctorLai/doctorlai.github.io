@@ -3,7 +3,8 @@ slug: teaching-kids-day-194-substrings-of-size-three-with-distinct-characters
 title: "Substrings of Size Three with Distinct Characters"
 description: "How many three-letter windows contain three different characters?"
 date: 2021-06-01
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Fixed-size windows]
 lesson:
   day: 194
   titleZh: "具有不同字符的大小为3的子字符串"
@@ -26,3 +27,5 @@ A set makes a compact test of one window. There are two fewer starting positions
 s = "abcaab"
 print([i for i in range(len(s) - 2) if len(set(s[i:i + 3])) == 3])  # [0, 1]
 ```
+
+For a wider window, store a count for each letter. When the first a leaves `aabc`, the remaining `abc` still contains an a. Only a count that falls to zero should remove a letter from the table.

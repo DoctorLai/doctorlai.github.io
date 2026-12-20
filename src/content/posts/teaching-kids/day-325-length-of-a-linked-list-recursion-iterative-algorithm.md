@@ -3,7 +3,8 @@ slug: teaching-kids-day-325-length-of-a-linked-list-recursion-iterative-algorith
 title: "Length of a Linked List (Recursion / Iterative Algorithm)"
 description: "A linked list does not provide a final index from which to read its length."
 date: 2021-11-05
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, List length, Recursion, Iteration]
 lesson:
   day: 325
   titleZh: "单向双向链接求长度的递归和迭代算法"
@@ -22,3 +23,5 @@ Move a pointer along `A → B → C`, adding one at each nonempty node. The coun
 The recursive rule is one plus the length of the remaining list, with zero for an empty list. Which version keeps a separate call frame for every node?
 
 A useful check is to start the count from the second node. In a nonempty acyclic list the new length should be exactly one smaller, even when the original head was also the tail.
+
+After measuring a list of length `n`, starting at the head and moving `n // 2` links finds the second middle for an even length. With six nodes that means three moves to node four.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-66-divide-and-conquer-algorithm-to-merge-k-sorted-linked
 title: "Divide and Conquer Algorithm to Merge K Sorted Linked List"
 description: "Why merge sorted lists in pairs instead of adding them to one growing list?"
 date: 2021-01-24
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Divide and conquer, K-way merge, Sorted lists]
 lesson:
   day: 66
   titleZh: "合并K个有序单向链表的分治算法"
@@ -28,3 +29,5 @@ from itertools import islice
 stream = merge([1, 7], [2, 4], [3, 6])
 print(list(islice(stream, 4)))  # [1, 2, 3, 4]
 ```
+
+If one list is empty, pass its partner through unchanged. With five nonempty lists, pairing produces three lists, then two, then one. No item takes part in more than three merges.

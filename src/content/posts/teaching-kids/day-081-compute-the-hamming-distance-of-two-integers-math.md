@@ -3,7 +3,8 @@ slug: teaching-kids-day-81-compute-the-hamming-distance-of-two-integers-math
 title: "Compute the Hamming Distance of Two Integers (Math)"
 description: "Each differing bit contributes exactly one to the Hamming distance."
 date: 2021-02-08
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Hamming distance, XOR, Set bits]
 lesson:
   day: 81
   titleZh: "计算两整数的汉明距离的算法"
@@ -25,3 +26,5 @@ The numbers 7 and 8 are neighbours on the number line. In binary, however, movin
 ```python
 print((7 ^ 8).bit_count())  # 4
 ```
+
+A set bit in the XOR identifies a position where a flip is unavoidable. Flipping it once fixes that position without disturbing any other. Counting those bits therefore gives the minimum number of flips.

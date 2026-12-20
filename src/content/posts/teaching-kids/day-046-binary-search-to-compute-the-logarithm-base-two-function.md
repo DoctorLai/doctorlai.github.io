@@ -3,7 +3,8 @@ slug: teaching-kids-day-46-binary-search-to-compute-the-logarithm-base-two-funct
 title: "Binary Search to Compute the Logarithm Base Two Function"
 description: "The integer part of a base-two logarithm is a boundary between two powers."
 date: 2021-01-04
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Logarithms, Powers of two, Boundary search]
 lesson:
   day: 46
   titleZh: "二分算法求解对数函数y=log2(x)"
@@ -26,3 +27,5 @@ For a positive Python integer, the position of the highest one-bit gives an inde
 numbers = [15, 16, 19]
 print([n.bit_length() - 1 for n in numbers])  # [3, 4, 4]
 ```
+
+Think of the answer `k` as the label on a bucket containing integers from `2^k` through `2^(k+1) - 1`. For example, everything from 32 to 63 has label 5.

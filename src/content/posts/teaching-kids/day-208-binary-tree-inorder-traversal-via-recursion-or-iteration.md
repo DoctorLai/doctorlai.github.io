@@ -3,7 +3,8 @@ slug: teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-itera
 title: "Binary Tree Inorder Traversal via Recursion or Iteration"
 description: "An inorder traversal postpones a parent until its left branch is finished."
 date: 2021-06-15
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Inorder traversal, Recursion, Stacks]
 lesson:
   day: 208
   titleZh: "中序遍例二叉树的递归和迭代算法"
@@ -21,3 +22,5 @@ For root B with children A and C, push B, then A, while following left links. Po
 The stack holds the parents whose turn has not arrived. This order is sorted only when the tree also satisfies the search-tree rule.
 
 The stack never needs to contain all nodes just because we visit all nodes. It holds a path of unfinished work, so a balanced tree needs far fewer pending entries than a chain leaning entirely left.
+
+In a right-leaning chain the root is visited immediately, and the stack can empty between successive nodes. A left-leaning chain of the same length fills the stack before the first value is printed.

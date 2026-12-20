@@ -3,7 +3,8 @@ slug: teaching-kids-day-541-minimum-cuts-to-divide-a-circle-math-geometry
 title: "Minimum Cuts to Divide a Circle (Math, Geometry)"
 description: "Why can six equal slices take fewer cuts than five?"
 date: 2022-11-27
-tags: [Teaching Kids Programming, Geometry]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Geometry, Circles, Diameters, Parity]
 lesson:
   day: 541
   titleZh: "分割圆的最小割数(数学/几何)"
@@ -22,3 +23,5 @@ A diameter draws two opposite radii in one cut. Six equally spaced boundaries co
 One slice is the special case. The circle already has the required shape without a cut.
 
 Draw the boundaries for three and four equal slices on two paper circles. Going from three slices to four actually reduces the number of cuts, because four boundary rays can share two straight lines.
+
+For odd `n` greater than one, a ray directly opposite a boundary would land halfway through a slice. A diameter would cut that slice again. Drawing five equal sectors makes this easy to see.

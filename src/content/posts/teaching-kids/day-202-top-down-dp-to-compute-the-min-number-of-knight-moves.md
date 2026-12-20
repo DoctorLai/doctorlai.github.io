@@ -3,7 +3,8 @@ slug: teaching-kids-day-202-top-down-dp-to-compute-the-min-number-of-knight-move
 title: "Top Down DP to Compute the Min Number of Knight Moves"
 description: "A knight's best next move may briefly take it away from the target."
 date: 2021-06-09
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Knight moves, Memoization, Symmetry]
 lesson:
   day: 202
   titleZh: "动态规划算法求骑士回原点的最少步数"
@@ -21,3 +22,5 @@ Reflect a target into the first quadrant to reduce duplicate states. A final mov
 Check the awkward cases by hand: `(0, 0)` costs no moves, `(1, 2)` costs one and `(1, 1)` costs two. A recursion must not cycle near the origin.
 
 On an unbounded board, a route to `(1, 1)` goes through `(2, -1)`. The intermediate point lies outside the rectangle between the start and destination. Restricting every step to that rectangle would lose a shortest route.
+
+A knight changes square colour on every move. Two squares of the same colour must be an even number of moves apart. This gives a quick check on a proposed distance before tracing the route.

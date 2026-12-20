@@ -3,7 +3,8 @@ slug: teaching-kids-day-676-latest-time-you-can-obtain-after-replacing-character
 title: "Latest Time You Can Obtain After Replacing Characters (Decision Tree)"
 description: "The latest time on a clock numbered 00 through 11 is 11:59, not 23:59."
 date: 2024-04-19
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Clock times, Decision trees, Wildcards]
 lesson:
   day: 676
   titleZh: "替换字符后可以获得的最晚时间(决策树)"
@@ -32,3 +33,5 @@ def fits(t):
 
 print(next(t for t in times if fits(t)))  # 09:52
 ```
+
+For `1?:?9` the largest legal hour is 11 and the latest matching minute is 59. For `?8:?9`, the same minute works, but the hour must be 08 because 18 is outside the twelve-hour range.

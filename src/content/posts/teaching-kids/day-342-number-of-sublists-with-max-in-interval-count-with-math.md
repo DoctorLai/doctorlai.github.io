@@ -3,7 +3,8 @@ slug: teaching-kids-day-342-number-of-sublists-with-max-in-interval-count-with-m
 title: "Number of Sublists with Max in Interval (Count with Math)"
 description: "A lower and upper bound on a maximum can be handled by two simpler counts."
 date: 2021-11-28
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Subarrays, Bounded maximum, Counting]
 lesson:
   day: 342
   titleZh: "数最大值在区间内的子列表数 (子序列, 数学)"
@@ -35,3 +36,5 @@ def at_most(values, limit):
 a = [2, 1, 4]
 print(at_most(a, 3) - at_most(a, 1))  # 2
 ```
+
+With an upper bound of 3, the next 4 ends every active slice. Restart the count at zero there. On the other hand, each smaller value extends all active slices and starts one new singleton.

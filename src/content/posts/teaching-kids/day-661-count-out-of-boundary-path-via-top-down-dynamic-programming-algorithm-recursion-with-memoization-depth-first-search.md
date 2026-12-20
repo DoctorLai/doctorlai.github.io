@@ -3,7 +3,8 @@ slug: teaching-kids-day-661-count-out-of-boundary-path-via-top-down-dynamic-prog
 title: "Count Out of Boundary Path via Top Down Dynamic Programming Algorithm (Recursion with Memoization/Depth First Search)"
 description: "How many different ways can a walker leave a grid within a move budget?"
 date: 2024-01-26
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Grid paths, Path counting, Memoization]
 lesson:
   day: 661
   titleZh: "自上而下动态规划算法计算出边界路径/带记忆的递归/深度优先搜索"
@@ -22,3 +23,5 @@ From a corner of a two-by-two grid, two moves lead out immediately. The other tw
 Count a path once when it first leaves. Cache by row, column and remaining moves so repeated visits with different budgets stay distinct.
 
 Which condition should we test first? A move that leaves the board on the very last step is a success. Check whether the position is outside before rejecting a state with no moves left.
+
+On a one-cell board, all four first moves leave the grid. A budget of three moves still gives four answers. Each path ends at its first exit, so we must not count imaginary steps outside.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-672-reachable-nodes-with-restrictions-graph-theory-union
 title: "Reachable Nodes With Restrictions (Graph Theory, Union Find, Disjoint Set, Undirected/Unweighted Graph)"
 description: "We can answer a reachability question by joining only the permitted edges."
 date: 2024-03-10
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Reachability, Union-find, Restricted vertices]
 lesson:
   day: 672
   titleZh: "图论: 有限制的访问节点数(并查集算法/无向/无权图)"
@@ -22,3 +23,5 @@ For edges `(0, 1)`, `(1, 2)` and `(0, 3)`, restricting 1 removes the first two e
 Read the size at the representative of 0. Counting all unrestricted vertices would incorrectly include the stranded vertex 2.
 
 The choices of representative in a disjoint set do not have to match the starting labels. If 0 is attached under 3, the group size now belongs to 3. Follow the representative links before reading it.
+
+Two allowed vertices may still belong to different groups. Before joining an edge, check **both** endpoints. Testing only the first would make the answer depend on which way the same undirected edge was written.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-480-find-numbers-in-at-least-two-arrays-out-of-three-has
 title: "Find Numbers in At Least Two Arrays Out of Three (Hash Set)"
 description: "How can we distinguish two occurrences from membership in two arrays?"
 date: 2022-06-01
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Array intersection, Hash sets, Membership tests]
 lesson:
   day: 480
   titleZh: "找出至少出现在2个数组的数(哈希集合)"
@@ -27,3 +28,5 @@ The three pairwise intersections can share an element. Combining them with set u
 a, b, c = {1, 2, 4}, {2, 3, 4}, {3, 4}
 print(sorted((a & b) | (b & c) | (c & a)))  # [2, 3, 4]
 ```
+
+For a value present in all three arrays, the answer is still one copy. If the requirement changes to **exactly** two arrays, subtract the three-way intersection from the result.

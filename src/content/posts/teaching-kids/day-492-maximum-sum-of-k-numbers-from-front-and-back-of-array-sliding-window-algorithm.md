@@ -3,7 +3,8 @@ slug: teaching-kids-day-492-maximum-sum-of-k-numbers-from-front-and-back-of-arra
 title: "Maximum Sum of K Numbers from Front and Back of Array (Sliding Window Algorithm)"
 description: "Taking cards from the ends leaves one contiguous block behind."
 date: 2022-06-26
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Arrays, Maximum sum, Fixed-size windows]
 lesson:
   day: 492
   titleZh: "从数组前后取K个数最大和(滑动窗口算法)"
@@ -32,3 +33,5 @@ for i in range(width, len(a)):
     least = min(least, window)
 print(sum(a) - least)  # 12
 ```
+
+For a fixed number of picks, every possible middle window corresponds to a legal play. Remove everything before it from the left and everything after it from the right. This explains why the window scan misses no choices.

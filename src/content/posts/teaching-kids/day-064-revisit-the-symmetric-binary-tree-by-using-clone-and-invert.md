@@ -3,7 +3,8 @@ slug: teaching-kids-day-64-revisit-the-symmetric-binary-tree-by-using-clone-and-
 title: "Revisit the Symmetric Binary Tree by Using Clone and Invert"
 description: "What would happen if we compared a tree with its reflection?"
 date: 2021-01-22
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Tree cloning, Tree inversion, Mirror symmetry]
 lesson:
   day: 64
   titleZh: "二叉树的复制反转相等对称算法"
@@ -21,3 +22,5 @@ Clone the tree, invert the clone, then compare corresponding nodes of the origin
 Try using two references to the original instead of making a clone. Inverting through one reference also changes the other, so even a lopsided tree would pass.
 
 A shallow copy of the root does not solve the sharing problem if its children are mutable. Change a grandchild in the copy and inspect the original before trusting the mirror test.
+
+The copy gives us a picture we can inspect, at the cost of one new node per original node. To answer only yes or no, we can compare opposite branches directly and stop at the first mismatch.

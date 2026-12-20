@@ -3,7 +3,8 @@ slug: teaching-kids-day-331-silver-ratio-and-pell-numbers-metal-quadratic-equati
 title: "Silver Ratio and Pell Numbers (Metal Quadratic Equation)"
 description: "What changes when we double the most recent term in a Fibonacci-style rule?"
 date: 2021-11-13
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Silver ratio, Pell numbers, Quadratic equations]
 lesson:
   day: 331
   titleZh: "白银比例和佩尔数列(贵金属分割)"
@@ -30,3 +31,5 @@ for _ in range(9):
     a, b = b, 2 * b + a
 print(round(b / a, 5), round(1 + sqrt(2), 5))  # 2.41421 2.41421
 ```
+
+The ratio rule explains the name “silver” by comparison with the golden ratio. A Fibonacci step gives `1 + 1/r` from the previous ratio `r`. Doubling the latest term changes just the 1 at the front to 2.

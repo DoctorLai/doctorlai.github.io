@@ -3,7 +3,8 @@ slug: teaching-kids-day-219-dp-algorithms-to-compute-the-maximum-non-adjacent-tr
 title: "DP Algorithms to Compute the Maximum Non-Adjacent Tree Sum"
 description: "Choosing a tree node prevents us from choosing its children, but not its grandchildren."
 date: 2021-06-26
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Tree DP, Independent sets, Subtree sums]
 lesson:
   day: 219
   titleZh: "动态规划算法求二叉树最大非相邻节点之和"
@@ -21,3 +22,5 @@ Return two sums from every subtree: the best including the root and the best exc
 For a root worth 5 with leaves 4 and 3, skipping the root earns 7.
 
 At a leaf worth 4, the two returned values are 4 for taking it and 0 for skipping it. An empty branch returns two zeroes. Starting from those cases, the parent can make both decisions without visiting the same child again.
+
+On a chain worth `4 → 5 → 4`, choosing the middle node gives 5. Choosing the root and grandchild gives 8. Taking a node rules out its child but leaves the grandchild available.

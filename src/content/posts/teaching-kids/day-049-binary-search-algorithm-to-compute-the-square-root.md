@@ -3,7 +3,8 @@ slug: teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root
 title: "Binary Search Algorithm to Compute the Square Root"
 description: "An integer square root need not have a square equal to the input."
 date: 2021-01-07
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Integer square root, Perfect squares, Boundary search]
 lesson:
   day: 49
   titleZh: "二分搜索算法求根号的值"
@@ -28,3 +29,5 @@ n = 26
 r = isqrt(n)
 print(r, r * r <= n < (r + 1) ** 2)  # 5 True
 ```
+
+For 99, the two bounds are `9² = 81` and `10² = 100`. Although 10 is much closer to the real root, the integer square root is 9 because the rule is to round down.

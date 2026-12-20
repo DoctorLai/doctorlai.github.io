@@ -3,7 +3,8 @@ slug: teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-m
 title: "Progressive Stairs via Simulation - Binary Search or Math"
 description: "How many complete staircase rows can eight coins fill?"
 date: 2021-10-09
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Triangular numbers, Simulation, Boundary search]
 lesson:
   day: 302
   titleZh: "搭建自然数阶梯的仿真, 二分, 和数学算法"
@@ -34,3 +35,5 @@ def stairs(coins):
 
 print([stairs(c) for c in (5, 6, 7, 10)])  # [2, 3, 3, 4]
 ```
+
+Subtract the cost of the complete rows to check the remainder. After building `k` rows, there must be at least zero coins left but fewer than `k + 1`, or another row would fit.

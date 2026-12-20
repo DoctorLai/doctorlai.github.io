@@ -3,7 +3,8 @@ slug: teaching-kids-day-539-minimum-sum-of-four-digit-number-after-splitting-dig
 title: "Minimum Sum of Four Digit Number After Splitting Digits"
 description: "Which digits should occupy the two tens places when we split a four-digit number?"
 date: 2022-11-20
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Digit rearrangement, Sorting, Place value]
 lesson:
   day: 539
   titleZh: "拆分数字后四位数字的最小和"
@@ -27,3 +28,5 @@ Instead of building the two numbers, compare how often each digit contributes. B
 a, b, c, d = sorted(map(int, "2932"))
 print(10 * (a + b) + c + d)  # 52
 ```
+
+Exchange a tens digit 7 with a units digit 2. The tens contribution falls by 50 while the units contribution rises by 5. The saving of 45 shows why smaller digits belong in the tens places.

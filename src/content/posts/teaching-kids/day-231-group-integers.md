@@ -3,7 +3,8 @@ slug: teaching-kids-day-231-group-integers
 title: "Group Integers"
 description: "Equal-sized groups of identical numbers impose a divisibility condition."
 date: 2021-07-08
-tags: [Teaching Kids Programming, Number theory]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Number theory, Greatest common divisor, Frequency counting, Divisibility]
 lesson:
   day: 231
   titleZh: "数字分组"
@@ -26,3 +27,5 @@ The greatest common divisor also gives the largest possible group size. Changing
 from math import gcd
 print(gcd(6, 9), gcd(6, 7))  # 3 1
 ```
+
+Suppose there are twelve cards of one kind and eighteen of another. A common group size can be 2, 3 or 6. Finding the GCD gives 6, and its divisors give all the smaller choices.

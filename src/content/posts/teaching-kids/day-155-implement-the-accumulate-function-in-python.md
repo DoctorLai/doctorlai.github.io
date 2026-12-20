@@ -3,7 +3,8 @@ slug: teaching-kids-day-155-implement-the-accumulate-function-in-python
 title: "Implement the Accumulate Function in Python"
 description: "What does an accumulating iterator remember between yields?"
 date: 2021-04-23
-tags: [Teaching Kids Programming, Python]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Python, Prefix sums, Generators, itertools.accumulate]
 lesson:
   day: 155
   titleZh: "Python的accumulate函数的实现"
@@ -27,3 +28,5 @@ from itertools import accumulate
 values = [4, 1, 6]
 print(list(accumulate(values)), list(accumulate(values, max)))  # [4, 5, 11] [4, 4, 6]
 ```
+
+A running total can be undone. Starting with totals `[4, 5, 11]`, keep the first value and subtract neighbouring totals to recover 1 and 6. This checks that no input was skipped.

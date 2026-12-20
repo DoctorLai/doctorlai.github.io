@@ -3,7 +3,8 @@ slug: teaching-kids-day-530-recursive-algorithm-to-count-and-say-a-number-string
 title: "Recursive Algorithm to Count and Say a Number String"
 description: "Count and Say describes consecutive runs, not overall character frequencies."
 date: 2022-10-18
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Count and Say, Run-length encoding, Recursion]
 lesson:
   day: 530
   titleZh: "数数字字符串的递归算法"
@@ -29,3 +30,5 @@ s = "111221"
 parts = [str(len(list(group))) + digit for digit, group in groupby(s)]
 print("".join(parts))  # 312211
 ```
+
+Each step reads the previous spelling as a sequence of characters. In `1211`, the groups are a single 1, a single 2 and two 1s. Writing those descriptions in order gives `111221`.

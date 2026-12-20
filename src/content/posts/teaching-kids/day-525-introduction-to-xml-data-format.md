@@ -3,7 +3,8 @@ slug: teaching-kids-day-525-introduction-to-xml-data-format
 title: "Introduction to XML Data Format"
 description: "An XML document describes a hierarchy using opening and closing tags."
 date: 2022-10-01
-tags: [Teaching Kids Programming, Data formats]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Data formats, XML, Elements, Hierarchical data]
 lesson:
   day: 525
   titleZh: "XML数据格式简介"
@@ -28,3 +29,5 @@ from xml.etree import ElementTree as ET
 lesson = ET.fromstring("<lesson><day>525</day></lesson>")
 print(lesson.tag, int(lesson.findtext("day")) + 1)  # lesson 526
 ```
+
+If the text inside an element contains an ordinary less-than sign, write it as `&lt;` in the XML source. The reader then gets a character instead of trying to begin another tag.

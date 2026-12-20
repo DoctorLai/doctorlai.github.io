@@ -3,7 +3,8 @@ slug: teaching-kids-day-275-recursive-depth-first-search-to-count-the-surrounded
 title: "Recursive Depth First Search to Count the Surrounded Islands"
 description: "Land touching the boundary cannot be completely surrounded by water."
 date: 2021-09-02
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Islands, Depth-first search, Flood fill]
 lesson:
   day: 275
   titleZh: "递归深度优先搜索算法数内陆数"
@@ -21,3 +22,5 @@ Start flood fills from land on all four borders and mark everything connected to
 Try a centre square with a thin channel of land to an edge. Even if most of it looks enclosed, the whole component must be excluded.
 
 There is a second useful border case: a grid with only one row. Every cell is already on the boundary, so no land component can be completely surrounded, however long the row is.
+
+A single narrow channel to the edge is enough to open a whole island. Trace the border fill along that channel. Once it reaches the interior it must keep going until the entire connected patch is marked.

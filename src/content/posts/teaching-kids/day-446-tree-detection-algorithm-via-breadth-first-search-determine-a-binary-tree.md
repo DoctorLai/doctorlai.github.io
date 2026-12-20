@@ -3,7 +3,8 @@ slug: teaching-kids-day-446-tree-detection-algorithm-via-breadth-first-search-de
 title: "Tree Detection Algorithm via Breadth First Search (Determine a Binary Tree)"
 description: "How do we recognise an undirected tree with breadth-first search?"
 date: 2022-04-13
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Tree detection, Breadth-first search, Cycle detection]
 lesson:
   day: 446
   titleZh: "广度优先搜索的树检测算法(确定二叉树)"
@@ -22,3 +23,5 @@ Start from one vertex and queue each neighbour with its parent. Reaching the par
 After the queue empties, compare the visited count with the number of vertices. Two disconnected paths are still not one tree.
 
 There is another check we can make before any traversal. A tree with `n` vertices must have `n - 1` edges. That count alone is insufficient: a triangle and an isolated vertex have three edges on four vertices.
+
+A single vertex with no edges is already a tree. The initial queue entry supplies one visit, no cycle is found and the visited count matches the vertex count.

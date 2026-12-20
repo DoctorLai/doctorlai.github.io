@@ -3,7 +3,8 @@ slug: teaching-kids-day-269-disjoint-set-find-if-path-exists-in-graph-via-union-
 title: "Disjoint Set: Find if Path Exists in Graph via Union Find"
 description: "When many reachability questions share the same undirected graph, we can group connected vertices once."
 date: 2021-08-26
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Union-find, Connected components, Reachability]
 lesson:
   day: 269
   titleZh: "并查集: 图中两个顶点的连通性"
@@ -21,3 +22,5 @@ Join 0 with 1 and 2 with 3. Their representatives differ until we process the ed
 Path compression shortens future lookups. Notice that these sets tell us whether a route exists, not which edges form it.
 
 A redundant edge provides a useful test of the union operation. If both endpoints already have the same representative, joining them again should leave the number and size of the components unchanged.
+
+The links in a disjoint-set forest record groups, not routes on the original map. Two towns may have the same representative without a direct road between them. Use the original edges if the answer must list the journey.

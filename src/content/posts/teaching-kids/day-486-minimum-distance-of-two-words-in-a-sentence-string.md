@@ -3,7 +3,8 @@ slug: teaching-kids-day-486-minimum-distance-of-two-words-in-a-sentence-string
 title: "Minimum Distance of Two Words in a Sentence/String"
 description: "The most recent occurrence of the other word is the only one that can give the closest match so far."
 date: 2022-06-13
-tags: [Teaching Kids Programming, Two pointers]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Two pointers, Word distance, Strings, Index tracking]
 lesson:
   day: 486
   titleZh: "一个句子中两个单词的最小距离"
@@ -22,3 +23,5 @@ In `red green blue red`, the first red and blue have one word between them. The 
 Keep two last-seen indices. Subtract one from their absolute difference when measuring intervening words rather than steps between positions.
 
 If one word never appears, no finite gap is meaningful. Keep the best result unset until a pair has actually been seen. In particular, zero is a valid result for neighbouring words and cannot signal failure.
+
+In the linked problem, adjacent words have distance one because it asks for the difference between indices. The number of words **between** them is zero. The same two positions answer both questions.

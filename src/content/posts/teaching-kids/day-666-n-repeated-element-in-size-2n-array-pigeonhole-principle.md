@@ -3,7 +3,8 @@ slug: teaching-kids-day-666-n-repeated-element-in-size-2n-array-pigeonhole-princ
 title: "N-Repeated Element in Size 2N Array (Pigeonhole Principle)"
 description: "How far apart can all copies of a value be if it fills half the array?"
 date: 2024-02-19
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Duplicate detection, Pigeonhole principle, Index distance]
 lesson:
   day: 666
   titleZh: "大小为2N的数组中的N重复元素(鸽巢原理)"
@@ -34,3 +35,5 @@ def repeat(nums):
 
 print(repeat([9, 1, 2, 9]), repeat([4, 1, 4, 2, 3, 4]))  # 9 4
 ```
+
+The smallest span for `n` copies separated by at least three places is `3(n - 1)` index steps. The whole array offers only `2n - 1`. Comparing them explains exactly why the argument starts at `n = 3`.

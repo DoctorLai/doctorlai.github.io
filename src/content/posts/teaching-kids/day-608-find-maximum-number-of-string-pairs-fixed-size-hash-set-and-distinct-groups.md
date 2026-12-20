@@ -3,7 +3,8 @@ slug: teaching-kids-day-608-find-maximum-number-of-string-pairs-fixed-size-hash-
 title: "Find Maximum Number of String Pairs (Fixed-size Hash Set and Distinct Groups)"
 description: "Can we count reversed pairs by giving both spellings the same key?"
 date: 2023-06-30
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, String reversal, Grouping, Pair counting]
 lesson:
   day: 608
   titleZh: "查找最大字符串对数(固定大小哈希集+分组)"
@@ -22,3 +23,5 @@ For two letters, put the smaller first. Both `za` and `az` now use the key `az`.
 A fixed table indexed by the two letters is enough for a fixed alphabet. What changes if repeated words are allowed?
 
 With repeated input words, the pair `ab, ab` would use the same sorted key but would not be a reversal. To handle that variation, keep separate counts for each spelling and take the smaller of the two counts.
+
+For distinct lowercase two-letter words, a group with two different letters can have at most two members. There are only two orders for those letters. That is why one full group contributes exactly one pair.

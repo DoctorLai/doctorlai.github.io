@@ -3,7 +3,8 @@ slug: teaching-kids-day-428-left-right-side-view-of-a-binary-tree-using-dfs-bfs-
 title: "Left/Right Side View of a Binary Tree using DFS/BFS Algorithm"
 description: "The two side views of a tree are the ends of its occupied levels."
 date: 2022-03-22
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Side views, Breadth-first search]
 lesson:
   day: 428
   titleZh: "使用深度/广度优先搜索算法计算二叉树的左/右视图"
@@ -22,3 +23,5 @@ With root A and children B and C, the first two left-view entries are A and B. I
 A queue can record both ends of each batch. A depth-first walk can instead choose its visiting order and record the first arrival at each depth.
 
 A handy test is to mirror the whole tree and compute the left view again. The result should be the old right view in the same top-to-bottom order. Reversing the original left-view list would reverse the depths instead.
+
+In a tree with only one child at each step, every level has just one visible node. The left and right views therefore agree even if the chain zigzags from side to side.

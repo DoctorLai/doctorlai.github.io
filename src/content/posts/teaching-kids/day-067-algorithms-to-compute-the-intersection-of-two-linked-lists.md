@@ -3,7 +3,8 @@ slug: teaching-kids-day-67-algorithms-to-compute-the-intersection-of-two-linked-
 title: "Algorithms to Compute the Intersection of Two Linked Lists"
 description: "Two linked lists intersect only if they share an actual node."
 date: 2021-01-25
-tags: [Teaching Kids Programming, Linked lists]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Linked lists, Intersection, Two pointers, Node identity]
 lesson:
   day: 67
   titleZh: "求两条单向链表交点的算法"
@@ -21,3 +22,5 @@ Draw `A → B → X → Y` and `C → X → Y`. The first pointer has one extra 
 Another way to cancel the difference is to switch each pointer to the other head at the end. Compare references, not the labels on the boxes.
 
 If the lists are disjoint, both pointers eventually reach the empty link together after switching heads. That shared `None` means no intersection; it is not a node to include in the result.
+
+After two singly linked lists meet they cannot split again: the shared node has only one next link. Two nonempty lists that end at different nodes therefore cannot intersect.

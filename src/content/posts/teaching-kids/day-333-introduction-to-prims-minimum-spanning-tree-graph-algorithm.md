@@ -3,7 +3,8 @@ slug: teaching-kids-day-333-introduction-to-prims-minimum-spanning-tree-graph-al
 title: "Introduction to Prim's Minimum Spanning Tree (Graph Algorithm)"
 description: "Prim's algorithm grows one connected tree from a starting vertex."
 date: 2021-11-15
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Prim's algorithm, Minimum spanning trees, Greedy algorithms]
 lesson:
   day: 333
   titleZh: "Prim's 最小生成树介绍(图算法)"
@@ -22,3 +23,5 @@ From A, suppose the edges to B and C cost 4 and 7. Take B for 4. If B reaches C 
 Keep crossing edges in a min-heap and discard a candidate whose far endpoint has already joined the tree. The priority is the edge cost, not the full distance from A.
 
 A shortest-path calculation on the same triangle would assign C a distance of 5 from A through B. Prim's candidate edge for C costs just 1. The two algorithms can use a similar heap while giving the numbers in it different meanings.
+
+Start the algorithm at a different vertex and record the chosen edges. Their order can change. On a connected graph the final cost must agree with the cost found by sorting all edges and applying Kruskal's rule.

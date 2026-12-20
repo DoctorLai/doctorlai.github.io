@@ -3,7 +3,8 @@ slug: teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation
 title: "Finding Real Roots of a Quadratic Equation"
 description: "How many times does a quadratic curve cross the horizontal axis?"
 date: 2021-09-30
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Quadratic equations, Discriminant, Real roots]
 lesson:
   day: 296
   titleZh: "计算一元二次方程的实数根"
@@ -25,3 +26,5 @@ Substitution is a simple check for proposed roots. With small integer roots we c
 ```python
 print([x for x in range(-5, 6) if x * x - 5 * x + 6 == 0])  # [2, 3]
 ```
+
+A double root is easy to miss in a drawing. The curve `y = (x - 3)²` meets the axis at 3 and turns back upwards. Looking only for a change of sign would miss it.

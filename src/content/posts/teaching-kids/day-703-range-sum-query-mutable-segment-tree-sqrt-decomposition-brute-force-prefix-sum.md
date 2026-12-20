@@ -3,7 +3,8 @@ slug: teaching-kids-day-703-range-sum-query-mutable-segment-tree-sqrt-decomposit
 title: "Range Sum Query (Mutable) Segment Tree / SQRT Decomposition / Brute Force / Prefix Sum"
 description: "How often do the numbers change between range-sum queries?"
 date: 2024-11-04
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Range sum queries, Segment trees, Square root decomposition]
 lesson:
   day: 703
   titleZh: "计算区间和的几种算法: 穷举/SQRT分解/前缀和/线段树"
@@ -22,3 +23,5 @@ For `[2, 1, 4, 3]`, a prefix table answers a sum with one subtraction, but chang
 Block sums update one block and scan the query boundaries. A segment tree updates one path and answers a query with a small collection of complete segments. Try counting additions for the same workload.
 
 For a concrete update, replace the 1 at index 1 by 6. The sum from index 1 through 3 grows from 8 to 13, but a query starting at index 2 is unaffected. Use both queries to check that an update reaches exactly the intended ranges.
+
+In a segment tree, replacing one value changes one leaf and its ancestors. With eight entries the affected sums cover blocks of sizes 1, 2, 4 and 8. The other half of the tree needs no work.

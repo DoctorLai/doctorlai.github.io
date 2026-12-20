@@ -3,7 +3,8 @@ slug: teaching-kids-day-322-greedy-algorithm-to-find-longest-increasing-subseque
 title: "Greedy Algorithm to Find Longest Increasing Subsequence in O(NLogN) via Binary Search"
 description: "A smaller tail leaves more room to extend an increasing subsequence."
 date: 2021-11-02
-tags: [Teaching Kids Programming, Binary search]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Binary search, Longest increasing subsequence, Greedy algorithms, Lower bound]
 lesson:
   day: 322
   titleZh: "贪心二分查找算法找出数组中的最长递增子序列 O(NLogN)"
@@ -31,3 +32,5 @@ for value in [2, 3, 4, 1]:
     tails[i:i + 1] = [value]
 print(tails, len(tails))  # [1, 3, 4] 3
 ```
+
+Repeated values expose a subtle choice of boundary. Replace the first tail **at least** as large as the new value. On `[2, 2, 2]` that keeps the length at one, as strict increase requires.

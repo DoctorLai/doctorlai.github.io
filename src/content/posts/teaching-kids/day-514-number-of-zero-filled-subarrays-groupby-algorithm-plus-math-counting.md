@@ -3,7 +3,8 @@ slug: teaching-kids-day-514-number-of-zero-filled-subarrays-groupby-algorithm-pl
 title: "Number of Zero-Filled Subarrays (GroupBy Algorithm + Math Counting)"
 description: "A run of three zeroes contains more than three zero-filled subarrays."
 date: 2022-08-24
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Zero-filled subarrays, Run lengths, Triangular numbers]
 lesson:
   day: 514
   titleZh: "零填充子数组的数量(GroupBy 算法 + 数学计数)"
@@ -30,3 +31,5 @@ for x in [0, 0, 0, 7, 0]:
     answer += streak
 print(answer)  # 7
 ```
+
+A single nonzero entry can separate many potential answers. Changing the centre of five zeroes to 1 leaves two runs of two. The total falls from fifteen to six because every slice crossing the centre is lost.

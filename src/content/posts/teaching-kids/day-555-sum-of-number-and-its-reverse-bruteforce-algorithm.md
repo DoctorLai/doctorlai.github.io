@@ -3,7 +3,8 @@ slug: teaching-kids-day-555-sum-of-number-and-its-reverse-bruteforce-algorithm
 title: "Sum of Number and Its Reverse (Bruteforce Algorithm)"
 description: "Can a number be written as an integer plus its digit reversal?"
 date: 2023-01-12
-tags: [Teaching Kids Programming, Maths]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Maths, Digit reversal, Addition, Brute force]
 lesson:
   day: 555
   titleZh: "数字和它的逆之和(穷举算法)"
@@ -28,3 +29,5 @@ target = 121
 choices = (n for n in range(target + 1) if n + int(str(n)[::-1]) == target)
 print(next(choices, None))  # 29
 ```
+
+Reversing a positive integer with trailing zeroes shortens it. For 120 the reversed value is 21, so 141 has a witness even though the two addends have different lengths.

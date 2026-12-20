@@ -3,7 +3,8 @@ slug: teaching-kids-day-54-logarithm-algorithm-to-compute-the-power-x-n-function
 title: "Logarithm Algorithm to Compute the Power x^n Function"
 description: "How many multiplications does it take to raise a number to the thirteenth power?"
 date: 2021-01-12
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Exponentiation by squaring, Divide and conquer, Time complexity]
 lesson:
   day: 54
   titleZh: "幂函数的Log(N)求解算法"
@@ -32,3 +33,5 @@ while exponent:
     exponent //= 2
 print(result)  # 8192
 ```
+
+For a negative exponent, take the reciprocal of the base first. Computing `2` to the power `-3` becomes cubing `1/2`, which gives `1/8`. Zero has no reciprocal.

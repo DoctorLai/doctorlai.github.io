@@ -3,7 +3,8 @@ slug: teaching-kids-day-678-greedy-algorithm-to-redistribute-items-to-boxes-knap
 title: "Greedy Algorithm to Redistribute Items to Boxes (Knapsack Problem)"
 description: "When items can be redistributed freely, their original containers no longer matter."
 date: 2024-04-26
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Capacity constraints, Sorting, Minimum boxes]
 lesson:
   day: 678
   titleZh: "将物品重新分配到盒子的贪心算法(背包问题)"
@@ -22,3 +23,5 @@ Suppose the total is eight apples and the available box capacities are 2, 5, 1 a
 Sort capacities from largest to smallest. No other choice of the same number of boxes can provide more space than that prefix.
 
 Suppose the apples instead came in sealed bags of four. The boxes of capacity 5 and 3 would still hold eight loose apples, but the smaller box could not accept either bag. The permission to redistribute individual items is essential.
+
+Change the load from eight apples to nine. The two largest boxes fall short by one, so even the smallest extra box is enough. The algorithm needs to minimise the count, not the unused space.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-242-maximum-number-of-words-you-can-type
 title: "Maximum Number of Words You Can Type"
 description: "One broken key is enough to make a whole word impossible to type."
 date: 2021-07-19
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Broken keyboard, Strings, Hash sets]
 lesson:
   day: 242
   titleZh: "可以敲的最多单词数"
@@ -27,3 +28,5 @@ broken = set("r")
 words = "blue sky red kite".split()
 print([w for w in words if broken.isdisjoint(w)])  # ['blue', 'sky', 'kite']
 ```
+
+Count usable words by position. If `red` appears twice and all three keys work, it contributes twice. A set is useful for the broken keys, but making a set of the words can lose part of the answer.

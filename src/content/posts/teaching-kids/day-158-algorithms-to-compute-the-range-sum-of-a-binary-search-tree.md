@@ -3,7 +3,8 @@ slug: teaching-kids-day-158-algorithms-to-compute-the-range-sum-of-a-binary-sear
 title: "Algorithms to Compute the Range Sum of a Binary Search Tree"
 description: "A range sum in a search tree can skip branches that cannot contribute."
 date: 2021-04-26
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary search trees, Range sum queries, Tree pruning]
 lesson:
   day: 158
   titleZh: "二叉搜索树区间求和的算法"
@@ -21,3 +22,5 @@ For an inclusive interval from 6 to 10, a node worth 5 rules out its entire left
 Test a value equal to either endpoint so a strict comparison does not silently drop it.
 
 A useful extreme test is an interval whose endpoints are the same. With distinct keys the answer is either that one key or zero. A tree entirely inside the interval should give the sum of every key.
+
+At a key equal to the lower limit, include its value but skip its left branch. With distinct keys everything on that side is strictly too small. The upper limit gives the mirror case.

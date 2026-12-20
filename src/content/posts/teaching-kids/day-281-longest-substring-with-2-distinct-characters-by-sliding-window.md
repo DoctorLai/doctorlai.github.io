@@ -3,7 +3,8 @@ slug: teaching-kids-day-281-longest-substring-with-2-distinct-characters-by-slid
 title: "Longest Substring with 2 Distinct Characters by Sliding Window"
 description: "How far can a window grow if it may contain only two different letters?"
 date: 2021-09-09
-tags: [Teaching Kids Programming, Sliding window]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Frequency counting]
 lesson:
   day: 281
   titleZh: "通过滑动窗口算法求具有最多2个不同字符的最长子串"
@@ -21,3 +22,5 @@ In `abccb`, adding c to `ab` creates a third letter. Remove the a and continue g
 Count occurrences within the window. Removing one c does not remove c from the set of active letters until its count reaches zero.
 
 In the window `bccb`, losing the first b still leaves both letters present. We remove b from the frequency table only after the second b leaves. Counting keys that have fallen to zero would keep the window too small.
+
+When a third letter arrives, one removal may not be enough. In `aabc`, removing the first a still leaves `abc`. Removing the second finally gives a legal window again.

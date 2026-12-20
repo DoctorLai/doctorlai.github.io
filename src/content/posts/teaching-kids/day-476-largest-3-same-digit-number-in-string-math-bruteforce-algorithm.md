@@ -3,7 +3,8 @@ slug: teaching-kids-day-476-largest-3-same-digit-number-in-string-math-bruteforc
 title: "Largest 3-Same-Digit Number in String (Math, Bruteforce Algorithm)"
 description: "A run of three zeroes is a valid three-digit substring even though its numeric value is zero."
 date: 2022-05-26
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Repeated digits, Substrings, Brute force]
 lesson:
   day: 476
   titleZh: "字符串中最大的3位数字(数学, 穷举暴力)"
@@ -28,3 +29,5 @@ s = "1000222777"
 triples = (str(d) * 3 for d in range(9, -1, -1))
 print(next((t for t in triples if t in s), ""))  # 777
 ```
+
+A run of four 7s supplies two overlapping copies of `777`. Both are valid windows, but the exercise asks for the largest value, so there is no need to store them separately.

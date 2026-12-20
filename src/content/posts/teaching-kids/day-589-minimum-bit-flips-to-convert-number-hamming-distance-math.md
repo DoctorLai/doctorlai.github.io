@@ -3,7 +3,8 @@ slug: teaching-kids-day-589-minimum-bit-flips-to-convert-number-hamming-distance
 title: "Minimum Bit Flips to Convert Number (Hamming Distance, Math)"
 description: "Which bit positions need to change to turn 10 into 7?"
 date: 2023-04-30
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Hamming distance, XOR, Set bits]
 lesson:
   day: 589
   titleZh: "转换数字的最小位翻转(汉明距离)"
@@ -27,3 +28,5 @@ The XOR result is a useful picture of the work still to do. Display it with the 
 difference = 10 ^ 7
 print(format(difference, "04b"), difference.bit_count())  # 1101 3
 ```
+
+The highest set bit matters too. Going from 0 to 16 changes only one position even though the written binary representation grows from one character to five. Leading zeroes do not count as extra flips.

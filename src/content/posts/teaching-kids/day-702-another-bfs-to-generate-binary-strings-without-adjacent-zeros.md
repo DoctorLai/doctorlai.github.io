@@ -3,7 +3,8 @@ slug: teaching-kids-day-702-another-bfs-to-generate-binary-strings-without-adjac
 title: "Another BFS to Generate Binary Strings Without Adjacent Zeros"
 description: "Do we need to carry a full string in every queue entry?"
 date: 2024-09-20
-tags: [Teaching Kids Programming, Stacks and queues]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Stacks and queues, Binary strings, Breadth-first search, Bit manipulation]
 lesson:
   day: 702
   titleZh: "生成不带相邻零的二进制字符串: 另一种广度优先搜索算法BFS"
@@ -28,3 +29,5 @@ width = 3
 values = [2, 3, 5, 6, 7]
 print([format(n, f"0{width}b") for n in values])  # ['010', '011', '101', '110', '111']
 ```
+
+A nonempty prefix with an odd numeric value ends in 1, so either bit may follow. For value zero we need to check the length: the empty prefix may accept a zero, but the one-bit prefix `0` may not.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-173-depth-first-search-algorithm-to-determine-sum-binary
 title: "Depth First Search Algorithm to Determine Sum Binary Tree"
 description: "Checking a sum tree recursively requires both a local equality and two valid branches."
 date: 2021-05-11
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Sum trees, Depth-first search, Recursion]
 lesson:
   day: 173
   titleZh: "深度优先算法检查是否是Sum二叉树"
@@ -21,3 +22,5 @@ A node worth 7 above 3 and 4 passes its local test. If that 3 sits above 1 and 1
 Use the children's own values for the equality, not their subtree totals. Which nodes can return true immediately?
 
 Short-circuiting helps here. If the parent already fails its equality, neither recursive call can change the result, and a failure in the left subtree makes checking the right subtree unnecessary.
+
+A leaf ends the check successfully without comparing its value with zero. Otherwise every nonzero leaf would fail for having two missing children, and almost every useful example would be rejected.

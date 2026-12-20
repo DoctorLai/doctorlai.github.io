@@ -3,7 +3,8 @@ slug: teaching-kids-day-157-remove-vowels-from-a-string
 title: "Remove Vowels from a String"
 description: "Deleting letters is easier if we collect the characters we want to keep."
 date: 2021-04-25
-tags: [Teaching Kids Programming, Strings]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Strings, Vowels, Character filtering, Sets]
 lesson:
   day: 157
   titleZh: "删除字符串中的元音字符的算法"
@@ -26,3 +27,5 @@ Lowercase only the character used in the test. That way an uppercase consonant s
 text = "Apple Pie"
 print("".join(c for c in text if c.lower() not in "aeiou"))  # ppl P
 ```
+
+Try deleting the vowels twice. The second pass must leave the first result unchanged. If it removes another letter, the first pass probably skipped a neighbour after a deletion.

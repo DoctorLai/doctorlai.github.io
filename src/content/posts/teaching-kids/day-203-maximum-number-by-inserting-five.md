@@ -3,7 +3,8 @@ slug: teaching-kids-day-203-maximum-number-by-inserting-five
 title: "Maximum Number by Inserting Five"
 description: "Inserting a digit into a negative number reverses the choice we want to make."
 date: 2021-06-10
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Digit insertion, Negative numbers, Place value]
 lesson:
   day: 203
   titleZh: "插入5后的最大数值"
@@ -27,3 +28,5 @@ s = "923"
 options = [int(s[:i] + "5" + s[i:]) for i in range(len(s) + 1)]
 print(max(options), max(-x for x in options))  # 9523 -5923
 ```
+
+Compare inserting 5 in 23 with inserting it in `-23`. The best positive result is 523. For the negative input we want the smaller magnitude, so the best result is `-235`.

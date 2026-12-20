@@ -3,7 +3,8 @@ slug: teaching-kids-day-94-compute-the-max-product-of-3-numbers-in-the-array
 title: "Compute the Max Product of 3 Numbers in the Array"
 description: "The three largest numbers need not give the largest product."
 date: 2021-02-21
-tags: [Teaching Kids Programming, Arrays]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Arrays, Maximum product, Negative numbers, Extrema]
 lesson:
   day: 94
   titleZh: "数组中最大三数的乘积"
@@ -30,3 +31,5 @@ def best(nums):
 
 print(best([-9, -5, -3, -2]), best([-9, -5, -3, 0]))  # -30 0
 ```
+
+A full sort is optional. Keep the three largest and the two smallest values seen so far, including repeated values. When the scan ends, those five slots contain everything needed for the two products.

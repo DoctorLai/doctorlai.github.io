@@ -3,7 +3,8 @@ slug: teaching-kids-day-30-greedy-algorithm-of-buying-cars
 title: "Greedy Algorithm of Buying Cars"
 description: "If every car counts equally, which car should we buy first?"
 date: 2020-12-19
-tags: [Teaching Kids Programming, Greedy algorithms]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Greedy algorithms, Sorting, Budget constraints, Selection]
 lesson:
   day: 30
   titleZh: "贪心算法买车"
@@ -31,3 +32,5 @@ for price in sorted([7, 2, 4, 3]):
     bought += 1
 print(bought, budget)  # 3 1
 ```
+
+Suppose your basket includes a car costing 8 but leaves out one costing 5. Swap them. The number bought stays the same and the bill falls by 3. Repeating such swaps leads to the cheapest basket of that size.

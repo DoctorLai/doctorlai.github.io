@@ -3,7 +3,8 @@ slug: teaching-kids-day-277-prefix-sum-algorithm-to-find-the-middle-index-in-arr
 title: "Prefix Sum Algorithm to Find the Middle Index in Array"
 description: "What does the middle index exclude from the sum on each side?"
 date: 2021-09-04
-tags: [Teaching Kids Programming, Prefix sums]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Prefix sums, Equilibrium index, Arrays, Running totals]
 lesson:
   day: 277
   titleZh: "前缀和算法计算数组中间索引"
@@ -35,3 +36,5 @@ def pivot(a):
 
 print(pivot([2, 3, -1, 8, 4]), pivot([99]))  # 3 0
 ```
+
+More than one position may balance the sums. In `[0, 0, 0]` every position works. Searching from left to right and stopping at the first success returns the required leftmost one.

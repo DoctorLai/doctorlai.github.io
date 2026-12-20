@@ -3,7 +3,8 @@ slug: teaching-kids-day-132-longest-consecutive-run-of-1s-in-binary
 title: "Longest Consecutive Run of 1s in Binary"
 description: "The longest run of ones can be measured one bit at a time."
 date: 2021-03-31
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Consecutive ones, Run lengths]
 lesson:
   day: 132
   titleZh: "求整数二进制中最大连续1的个数"
@@ -26,3 +27,5 @@ Splitting at zeroes gives an independent check on the running counter. Adjacent 
 bits = "11011101"
 print(max(map(len, bits.split("0"))))  # 3
 ```
+
+End the input with its longest run, as in `101111`. Updating the record only when a zero arrives would miss the last four ones. Updating it on each one avoids a separate end check.

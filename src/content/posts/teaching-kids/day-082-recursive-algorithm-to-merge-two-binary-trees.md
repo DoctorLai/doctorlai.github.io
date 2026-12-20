@@ -3,7 +3,8 @@ slug: teaching-kids-day-82-recursive-algorithm-to-merge-two-binary-trees
 title: "Recursive Algorithm to Merge Two Binary Trees"
 description: "Merging two trees means lining up positions, not sorting their values."
 date: 2021-02-09
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Tree merging, Recursion]
 lesson:
   day: 82
   titleZh: "递归算法合并两个二叉树"
@@ -21,3 +22,5 @@ Roots worth 2 and 5 produce a root worth 7. If only the first tree has a left ch
 Decide whether to copy a surviving branch or reuse it. Changing a reused node later will also change an input tree.
 
 A quick check is to add up all the values in each tree. The merged total should equal the sum of the two input totals, whether or not any of their child positions overlap.
+
+Picture two roots, one with only a left child and one with only a right child. The output has three nodes. Only the root position needs an addition; each child comes straight from one input.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-340-python-function-to-find-the-mode-in-an-array-most-fr
 title: "Python Function to Find the Mode in an Array (Most Frequent Number)"
 description: "The mode is a value with the largest count, not the largest value."
 date: 2021-11-25
-tags: [Teaching Kids Programming, Hash tables]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Hash tables, Mode, Frequency counting, Python]
 lesson:
   day: 340
   titleZh: "数组中的众数的计算 (Mode, 数学)"
@@ -27,3 +28,5 @@ Python's `multimode` reports every winner in first-appearance order. Reversing t
 from statistics import multimode
 print(multimode([7, 3, 7, 2, 3]))  # [7, 3]
 ```
+
+For the two most frequent values, use the same table but keep the two biggest **counts**. In `[9, 2, 2, 4, 4, 4]`, the winners are 4 and 2; the largest value appears only once.

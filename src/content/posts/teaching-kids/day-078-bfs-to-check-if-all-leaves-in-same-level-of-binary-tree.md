@@ -3,7 +3,8 @@ slug: teaching-kids-day-78-bfs-to-check-if-all-leaves-in-same-level-of-binary-tr
 title: "BFS to Check if All Leaves in Same Level of Binary Tree"
 description: "Breadth-first search can test leaf depths without storing a depth on each node."
 date: 2021-02-05
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Leaf depth]
 lesson:
   day: 78
   titleZh: "广度优先算法检查二叉树的叶子节点是否为同一层"
@@ -21,3 +22,5 @@ Process the queue one whole level at a time. If a level contains a leaf and a no
 Try a level containing two leaves and nothing else. The queue empties after that level, which is exactly the successful case.
 
 One useful flag is “have I seen a leaf in this batch?” Finish the batch before deciding, since leaves and parents can appear in either order. If the flag is set and the next queue is nonempty, the test fails.
+
+The queue can also produce the list of values at each depth. Save the values from one batch together before starting the next. A level with just one node still gets its own list.

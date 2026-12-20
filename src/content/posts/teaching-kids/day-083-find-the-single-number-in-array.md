@@ -3,7 +3,8 @@ slug: teaching-kids-day-83-find-the-single-number-in-array
 title: "Find the Single Number in Array"
 description: "Pairs disappear when we combine their bits with XOR."
 date: 2021-02-10
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, XOR, Arrays, Unpaired elements]
 lesson:
   day: 83
   titleZh: "寻找数组中的单一元素算法"
@@ -27,3 +28,5 @@ from functools import reduce
 from operator import xor
 print(reduce(xor, [4, 2, 7, 2, 4, 4]))  # 3
 ```
+
+Cancellation does not depend on neighbours. In `[8, 3, 5, 8, 3]`, move the equal values together on paper. XOR gives the same result in either order, leaving 5.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-410-simple-ai-algorithm-of-decision-rules-trees-in-micro
 title: "Simple AI Algorithm of Decision Rules/Trees in Microbit Apple Catching Game"
 description: "A player can make a useful decision using just two positions."
 date: 2022-02-18
-tags: [Teaching Kids Programming, micro:bit]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, micro:bit, Decision trees, Rule-based AI, Game programming]
 lesson:
   day: 410
   titleZh: "Microbit抓苹果游戏中决策规则/树的简单AI算法"
@@ -23,3 +24,5 @@ If the apple is in column 1 and the bowl is in column 3, move left. If the apple
 Trace the gap after every tick. If the apple cannot move sideways, the absolute gap falls by one until it reaches zero. Can the bowl always get there in time?
 
 The starting gap tells us exactly how many sideways moves are needed. If the bowl is three columns away and only two moves remain before the catch, even a perfect decision at each tick arrives too late.
+
+The two comparisons can be replaced by a tiny table. For a negative, zero or positive value of `apple_column - bowl_column`, move by `-1`, `0` or `1` respectively. The size of the gap never changes the step size.

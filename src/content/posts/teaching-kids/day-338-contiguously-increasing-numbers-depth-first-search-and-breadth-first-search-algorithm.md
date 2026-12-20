@@ -3,7 +3,8 @@ slug: teaching-kids-day-338-contiguously-increasing-numbers-depth-first-search-a
 title: "Contiguously Increasing Numbers (Depth First Search and Breadth First Search Algorithm)"
 description: "A number with consecutive increasing digits has at most one legal extension."
 date: 2021-11-22
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Sequential digits, Depth-first search, Breadth-first search]
 lesson:
   day: 338
   titleZh: "连续增加的数字(深度优先搜索、广度优先搜索算法)"
@@ -28,3 +29,5 @@ digits = "123456789"
 values = [int(digits[i:i + 3]) for i in range(7)]
 print([x for x in values if 200 <= x <= 500])  # [234, 345, 456]
 ```
+
+A starting digit of 7 gives 78 and 789, then stops. Appending zero would wrap around the digit sequence, whereas the rule requires the next digit to be exactly one larger.

@@ -3,7 +3,8 @@ slug: teaching-kids-day-362-max-profit-of-rod-cutting-unbounded-knapsack-via-top
 title: "Max Profit of Rod Cutting (Unbounded Knapsack) via Top Down Dynamic Programming Algorithm"
 description: "Should a rod be sold whole or split into smaller pieces?"
 date: 2021-12-16
-tags: [Teaching Kids Programming, Dynamic programming]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Dynamic programming, Rod cutting, Unbounded knapsack, Memoization]
 lesson:
   day: 362
   titleZh: "自顶向下动态规划算法的棒材切割最大利润(无界背包)"
@@ -39,3 +40,5 @@ def revenue(n):
 
 print(revenue(3), revenue(4))  # 7 10
 ```
+
+A cut fee changes the decision. If each cut costs 2, selling the length-three rod as a two and a one earns only `5 + 2 - 2 = 5`. Selling it whole now wins with 6.

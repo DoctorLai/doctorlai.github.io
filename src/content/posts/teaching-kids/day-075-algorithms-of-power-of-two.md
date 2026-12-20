@@ -3,7 +3,8 @@ slug: teaching-kids-day-75-algorithms-of-power-of-two
 title: "Algorithms of Power of Two"
 description: "A positive power of two has exactly one set bit."
 date: 2021-02-02
-tags: [Teaching Kids Programming, Bit manipulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Bit manipulation, Powers of two, Set bits, Bitwise AND]
 lesson:
   day: 75
   titleZh: "整数是否为2次冪的算法"
@@ -29,3 +30,5 @@ def power_of_two(n):
 
 print([n for n in range(17) if power_of_two(n)])  # [1, 2, 4, 8, 16]
 ```
+
+In binary, subtracting one from `10000` gives `01111`. There is no shared one-bit. Starting with `10100` instead gives `10011`, so the leading one survives the AND.

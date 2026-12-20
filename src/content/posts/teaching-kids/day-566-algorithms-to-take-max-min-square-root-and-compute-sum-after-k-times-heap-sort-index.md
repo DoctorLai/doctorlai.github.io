@@ -3,7 +3,8 @@ slug: teaching-kids-day-566-algorithms-to-take-max-min-square-root-and-compute-s
 title: "Algorithms to Take Max/Min, Square Root, and Compute Sum after K times (Heap, Sort, Index)"
 description: "Repeatedly changing the largest pile is a good reason to use a heap."
 date: 2023-02-12
-tags: [Teaching Kids Programming, Heaps]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Heaps, Max-heaps, Integer square root, Priority queues]
 lesson:
   day: 566
   titleZh: "获取数组最大值将其变成平方根K次后求和算法"
@@ -31,3 +32,5 @@ for _ in range(2):
     piles[i] = isqrt(piles[i])
 print(piles, sum(piles))  # [5, 3, 4] 12
 ```
+
+A heap needs to be repaired after every replacement. With piles 16 and 15 the first choice changes 16 to 4, so the next choice is 15. Keeping the same pile on top would shrink 4 again.

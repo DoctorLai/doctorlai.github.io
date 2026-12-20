@@ -3,7 +3,8 @@ slug: teaching-kids-day-1-recursion-in-five-minutes
 title: "Recursion in Five Minutes"
 description: "What does a recursive call leave unfinished?"
 date: 2020-11-22
-tags: [Teaching Kids Programming, Recursion]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Recursion, Call stack, Base cases, Python]
 lesson:
   day: 1
   titleZh: "五分钟讲递归"
@@ -31,3 +32,5 @@ def total(n):
 
 print(total(4))  # 10
 ```
+
+The call stack holds a separate `n` for each unfinished addition. When `total(1)` returns, the caller still remembers its own `n` is 2. That is how the right number gets added on the way back.

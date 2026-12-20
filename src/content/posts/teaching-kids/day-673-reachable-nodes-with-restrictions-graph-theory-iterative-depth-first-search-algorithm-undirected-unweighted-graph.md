@@ -3,7 +3,8 @@ slug: teaching-kids-day-673-reachable-nodes-with-restrictions-graph-theory-itera
 title: "Reachable Nodes With Restrictions (Graph Theory, Iterative Depth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "What does a depth-first traversal need when we replace recursion with a stack?"
 date: 2024-03-15
-tags: [Teaching Kids Programming, Graphs]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Stacks]
 lesson:
   day: 673
   titleZh: "图论: 有限制的访问节点数(迭代深度优先搜索算法/无向/无权图)"
@@ -34,3 +35,5 @@ while stack:
             stack.append(v)
 print(sorted(seen))  # [0, 2]
 ```
+
+Push neighbours in reverse order to imitate a recursive walk that visits the first listed child first. For a reachability count either order works. It is the set of visited vertices that should agree.

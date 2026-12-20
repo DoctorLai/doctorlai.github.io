@@ -3,7 +3,8 @@ slug: teaching-kids-day-127-palindrome-count-algorithm
 title: "Palindrome Count Algorithm"
 description: "How many length-five palindromes can we build from just a and b if letters may repeat?"
 date: 2021-03-26
-tags: [Teaching Kids Programming, Combinatorics]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Combinatorics, Palindromes, Strings, Product rule]
 lesson:
   day: 127
   titleZh: "通过指定字符串构造回文字符串算法"
@@ -26,3 +27,5 @@ With two letters, lengths three and four both give four palindromes. The centre 
 letters = set("abba")
 print([len(letters) ** ((k + 1) // 2) for k in range(1, 6)])  # [2, 2, 4, 4, 8]
 ```
+
+With a fixed bag of letters the free choices change. For `aabb`, choosing `ab` as the left half forces `ba` on the right. The only other choice is `ba`, giving `baab`.

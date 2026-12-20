@@ -3,7 +3,8 @@ slug: teaching-kids-day-200-rotate-a-2d-matrix-image-90-degree-clockwise
 title: "Rotate a 2D Matrix/Image 90 Degree Clockwise"
 description: "A clockwise quarter turn sends the top row to the right edge."
 date: 2021-06-07
-tags: [Teaching Kids Programming, Matrices]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Matrices, Clockwise rotation, Transposition, Horizontal flip]
 lesson:
   day: 200
   titleZh: "顺时针旋转矩阵算法"
@@ -26,3 +27,5 @@ Flipping the row order before transposing gives the same clockwise turn. The bot
 grid = [[1, 2], [3, 4]]
 print([list(row) for row in zip(*grid[::-1])])  # [[3, 1], [4, 2]]
 ```
+
+A two-row, three-column picture needs three rows and two columns after a quarter turn. Its old bottom-left cell becomes the new top-left cell. This corner check also works when the picture is square.

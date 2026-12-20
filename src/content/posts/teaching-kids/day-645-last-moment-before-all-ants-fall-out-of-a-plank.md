@@ -3,7 +3,8 @@ slug: teaching-kids-day-645-last-moment-before-all-ants-fall-out-of-a-plank
 title: "Last Moment Before All Ants Fall Out of a Plank"
 description: "When two identical ants meet and reverse, what changes if we ignore their names?"
 date: 2023-11-05
-tags: [Teaching Kids Programming, Simulation]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Simulation, Collisions, Invariants, Travel time]
 lesson:
   day: 645
   titleZh: "计算所有蚂蚁从木板上掉下来之前的最后一刻"
@@ -29,3 +30,5 @@ left, right = [3], [2]
 distances = left + [length - x for x in right]
 print(max(distances))  # 8
 ```
+
+The passing-through picture works for the time when the plank becomes empty. If we ask **which named ant** falls last, we must keep track of the label exchanges too.

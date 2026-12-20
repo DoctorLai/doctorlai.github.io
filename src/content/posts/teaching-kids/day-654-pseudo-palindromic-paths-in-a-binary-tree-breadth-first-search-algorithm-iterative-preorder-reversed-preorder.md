@@ -3,7 +3,8 @@ slug: teaching-kids-day-654-pseudo-palindromic-paths-in-a-binary-tree-breadth-fi
 title: "Pseudo-Palindromic Paths in a Binary Tree (Breadth First Search Algorithm, Iterative Preorder/Reversed Preorder)"
 description: "A queue entry can carry the parity history of one tree path."
 date: 2023-12-08
-tags: [Teaching Kids Programming, Trees]
+updated: 2026-12-20
+tags: [Teaching Kids Programming, Trees, Palindromes, Breadth-first search, Bitmasks]
 lesson:
   day: 654
   titleZh: "二叉树中的伪回文路径(广度优先搜索算法, 迭代先序遍历/反向先序遍历)"
@@ -22,3 +23,5 @@ Start with the root and its digit bit toggled. For every child, copy the parent'
 A stack processes these same entries in a different order. Try reversing the order of the children and verify that the final count is unchanged.
 
 A path ending beside another leaf may differ by only the final digit. Start both child calculations with the unchanged parent mask. Reusing a mask already toggled for the first child would make the second path depend on visit order.
+
+Suppose the path so far contains 2 and 3. A leaf labelled 2 leaves just 3 unmatched, while a leaf labelled 4 leaves three unmatched digits. One parent can therefore lead to both a success and a failure.

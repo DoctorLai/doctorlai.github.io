@@ -10,7 +10,7 @@ const lessons = (await getPosts())
     lesson ? [{ id, title, lesson, date, topics: tags.filter((tag) => tag !== 'Teaching Kids Programming') }] : [],
   )
   .sort((a, b) => b.lesson.day - a.lesson.day);
-const topics = [...new Set(lessons.flatMap(({ topics }) => topics))].sort();
+const mainTopics = [...new Set(lessons.flatMap(({ topics }) => topics.slice(0, 1)))].sort();
 const minutes = Math.floor(lessons.reduce((total, { lesson }) => total + lesson.seconds, 0) / 60);
 const first = lessons.at(-1);
 ---
@@ -41,13 +41,13 @@ const first = lessons.at(-1);
   <div class="filters" hidden>
     <label>
       Search lessons
-      <input type="search" placeholder="Day, English or Chinese title" />
+      <input type="search" placeholder="Day, tag, English or Chinese title" />
     </label>
     <label>
       Topic
       <select>
         <option value="">All topics</option>
-        {topics.map((topic) => (
+        {mainTopics.map((topic) => (
           <option>{topic}</option>
         ))}
       </select>
@@ -91,18 +91,18 @@ const first = lessons.at(-1);
   const search = filters.querySelector('input')!;
   const topic = filters.querySelector('select')!;
   const count = filters.querySelector('output')!;
-  const rows = Array.from(document.querySelectorAll<HTMLLIElement>('.lessons li'), (item) => ({
-    item,
-    title: item.querySelector('h2')!.textContent.toLowerCase(),
-    topics: item.dataset.topics!.split('|'),
-  }));
+  const rows = Array.from(document.querySelectorAll<HTMLLIElement>('.lessons li'), (item) => {
+    const topics = item.dataset.topics!.split('|');
+    const text = [item.querySelector('h2')!.textContent, ...topics].join('\n').toLowerCase();
+    return { item, topics, text };
+  });
 
   function filterLessons() {
     const query = search.value.trim().toLowerCase();
     const day = /^(?:day\s*)?0*(\d+)$/.exec(query)?.[1];
     let shown = 0;
-    for (const { item, title, topics } of rows) {
-      const matches = day ? item.dataset.day === day : title.includes(query);
+    for (const { item, text, topics } of rows) {
+      const matches = day ? item.dataset.day === day : text.includes(query);
       item.hidden = !matches || (topic.value !== '' && !topics.includes(topic.value));
       if (!item.hidden) shown++;
     }
