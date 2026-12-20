@@ -10,7 +10,7 @@ Zhihua Lai (PhD)
 
 - **Version** 24-September-2026 - Not Recommend, use this instead: [https://doctorlai.github.io/](https://doctorlai.github.io/)
 - **Source** [https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md](https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md)
-- Microsoft Research Profile: [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
+- Microsoft Research Profile: [Archived on 12 December 2026](https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/)
 - Linkedin: [https://www.linkedin.com/in/doctorlai/](https://www.linkedin.com/in/doctorlai/)
 - Github: [https://github.com/doctorlai](https://github.com/doctorlai)
 - Github Microsoft: [https://github.com/doctorlai-msrc](https://github.com/doctorlai-msrc)

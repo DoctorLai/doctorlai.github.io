@@ -10,9 +10,9 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 19 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 20 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
-- **Microsoft Research Profile:** [https://www.microsoft.com/en-us/research/people/zhihualai/](https://www.microsoft.com/en-us/research/people/zhihualai/)
+- **Microsoft Research Profile:** [Archived on 12 December 2026](https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/)
 - **ORCID iD:** [https://orcid.org/0009-0005-6429-7194](https://orcid.org/0009-0005-6429-7194)
 
 ---

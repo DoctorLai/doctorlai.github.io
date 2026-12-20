@@ -90,7 +90,10 @@ export const profile = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/doctorlai' },
     { label: 'GitHub', href: 'https://github.com/doctorlai' },
     { label: 'GitHub (Microsoft)', href: 'https://github.com/doctorlai-msrc' },
-    { label: 'Microsoft Research', href: 'https://www.microsoft.com/en-us/research/people/zhihualai/' },
+    {
+      label: 'Microsoft Research (archived)',
+      href: 'https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/',
+    },
     { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=4eFmN7AAAAAJ' },
     { label: 'ORCID', href: orcidUrl },
     { label: 'zhihua-lai.com', href: 'https://zhihua-lai.com' },
