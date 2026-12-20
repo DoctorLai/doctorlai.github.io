@@ -215,6 +215,13 @@
   category: tools
   demo: 'https://doctorlai.github.io/cpp-coding-exercise/'
 
+- id: vbscript-obfuscator
+  name: VBScript Obfuscator
+  url: 'https://github.com/DoctorLai/VBScript_Obfuscator'
+  description: A Windows command-line tool written in VBScript, with an online walkthrough.
+  category: tools
+  demo: 'https://doctorlai.github.io/VBScript_Obfuscator/'
+
 - id: prompts
   name: Prompts
   url: 'https://github.com/doctorlai/prompts'
