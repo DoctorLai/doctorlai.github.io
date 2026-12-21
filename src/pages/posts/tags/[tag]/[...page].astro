@@ -20,7 +20,7 @@ export async function getStaticPaths() {
 const { tag, items: posts, pagination, title } = Astro.props;
 ---
 
-<BaseLayout title={title} description={`Posts by Zhihua Lai tagged ${tag.name}.`}>
+<BaseLayout title={title} description={`Posts by Zhihua Lai tagged ${tag.name}.`} keywords={[tag.name]}>
   <header class="page-header">
     <p>
       <a href="/posts/">← All posts</a> · <a href="/posts/tags/">All tags</a>

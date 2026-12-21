@@ -6,9 +6,15 @@ import MarkdownDocument from '../layouts/MarkdownDocument.astro';
 
 <MarkdownDocument
   title="Zhihua Lai 赖智华 · 中文简介"
-  description="赖智华的精选著作、微软证书和开源项目。"
+  description="赖智华的中文简介，包括无线通信领域的论文和著作、微软认证及开源项目。"
+  keywords={['赖智华', '无线通信', '学术论文', '微软认证', '开源项目']}
   lang="zh-CN"
   hiddenHeading="赖智华 Zhihua Lai"
 >
+  <p>
+    <a href="/" hreflang="en" lang="en">
+      English profile
+    </a>
+  </p>
   <Content />
 </MarkdownDocument>

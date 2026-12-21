@@ -11,6 +11,7 @@ beforeAll(assertBuilt);
 interface Post {
   slug?: string;
   title: string;
+  description: string;
   date: string;
   tags?: string[];
   draft?: boolean;
@@ -145,9 +146,11 @@ describe('posts', () => {
     }
   });
 
-  it.each(published)('publishes "$title" with its own page', ({ title }) => {
+  it.each(published)('publishes "$title" with its own page', ({ title, description, tags = [] }) => {
     const $ = linkedPage('/posts/', POST_LINKS, title);
     expect($('h1').text()).toContain(title);
+    expect($('meta[name="description"]').attr('content')).toContain(description);
+    expect($('meta[name="keywords"]').attr('content')?.split(/,\s*/)).toEqual(expect.arrayContaining(tags));
   });
 
   it.each(published)('includes "$title" in the RSS feed', ({ title }) => {
@@ -254,6 +257,8 @@ describe('/teaching-kids', () => {
       ).toEqual(tags);
       expect(urls.practice ?? urls.leetcode).toMatch(/^https:\/\/leetcode\.(?:com|cn)\/problems\//);
       expect(post('article [lang="zh-CN"]').text().trim()).toBe(titleZh);
+      expect(post('meta[name="description"]').attr('content')).toContain(titleZh);
+      expect(post('meta[name="keywords"]').attr('content')).toContain(titleZh);
       expect(post('article iframe').attr('src')).toBe(`https://www.youtube-nocookie.com/embed/${youtube}`);
       expect(post(`article a[href="/teaching-kids#day-${day}"]`)).toHaveLength(1);
       for (const url of [`https://www.youtube.com/watch?v=${youtube}`, ...Object.values(urls)]) {
