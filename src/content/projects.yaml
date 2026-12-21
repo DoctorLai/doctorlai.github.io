@@ -222,6 +222,13 @@
   category: tools
   demo: 'https://doctorlai.github.io/VBScript_Obfuscator/'
 
+- id: php-logo-interpreter
+  name: PHP Logo Interpreter
+  url: 'https://github.com/DoctorLai/PHPLogoInterpreter'
+  description: A Logo interpreter that uses PHP and GD to draw turtle graphics.
+  category: tools
+  demo: 'https://doctorlai.github.io/PHPLogoInterpreter/'
+
 - id: prompts
   name: Prompts
   url: 'https://github.com/doctorlai/prompts'
