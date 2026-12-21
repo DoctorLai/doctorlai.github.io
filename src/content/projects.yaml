@@ -220,14 +220,18 @@
   url: 'https://github.com/DoctorLai/VBScript_Obfuscator'
   description: A Windows command-line tool written in VBScript, with an online walkthrough.
   category: tools
-  demo: 'https://doctorlai.github.io/VBScript_Obfuscator/'
+  demo:
+    - 'https://doctorlai.github.io/VBScript_Obfuscator/'
+    - 'https://isvbscriptdead.com/vbs-obfuscator/'
 
 - id: php-logo-interpreter
   name: PHP Logo Interpreter
   url: 'https://github.com/DoctorLai/PHPLogoInterpreter'
   description: A Logo interpreter that uses PHP and GD to draw turtle graphics.
   category: tools
-  demo: 'https://doctorlai.github.io/PHPLogoInterpreter/'
+  demo:
+    - 'https://doctorlai.github.io/PHPLogoInterpreter/'
+    - 'https://steakovercooked.com/Software.Logo'
 
 - id: prompts
   name: Prompts
