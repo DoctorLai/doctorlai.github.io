@@ -76,8 +76,26 @@ coverage report as a pull request comment when permissions allow.
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
 `README.md`, every project, publication, certification, CPD event, post and image is published, the RSS feed
-only links to existing pages, and each content page has one `h1`, a title, a description and a
+only links to existing pages, and each content page has one `h1`, a title, a description, keywords and a
 canonical URL. The site-wide sitemap omits redirects and the 404 page.
+
+## Languages and page metadata
+
+The English profile (`/`) and Chinese profile (`/ch`) link to each other and declare both URLs
+with `hreflang`. Open `/ch` to see the Chinese text in View Source. Translating `/` in the browser
+changes the displayed text, not the HTML that GitHub Pages serves.
+
+`BaseLayout` writes the description and keywords into the HTML at build time. Keywords combine
+the author's name with the page's `keywords` list, or its title if the list is empty or omitted.
+Posts use their `tags`. Bilingual lessons also include `lesson.titleZh` in the description and
+keywords on the post page.
+
+For browsers without Chinese fonts, the Chinese profile, its homepage link and the lesson
+titles share `public/fonts/teaching-zh.woff2`, a regular-weight subset of
+[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) under the
+[SIL Open Font License](public/fonts/OFL.txt). When adding Chinese characters, keep the
+characters from all three sources in the subset. Use FontTools (`pyftsubset` and
+`fonttools varLib.instancer` with `wght=400`). This is not a build dependency.
 
 ## Editing content
 
@@ -177,12 +195,6 @@ problem or links only to an article, use `practice` for a related LeetCode probl
 The post player, links and `/teaching-kids` index all use this front matter. The build does
 not fetch the external archive. The index lists all days on one page and works without
 JavaScript; JavaScript adds search by day, title or topic tag and a topic filter.
-
-For browsers without Chinese fonts, `public/fonts/teaching-zh.woff2` is a regular-weight
-subset of [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)
-under the [SIL Open Font License](public/fonts/OFL.txt). When adding new Chinese characters,
-include them in the subset using FontTools (`pyftsubset` and `fonttools varLib.instancer`
-with `wght=400`). This is not a build dependency.
 
 ### Images
 

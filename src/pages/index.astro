@@ -58,7 +58,11 @@ const person = {
 const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
 ---
 
-<BaseLayout title={`${profile.fullName} · ${profile.role}`} type="profile">
+<BaseLayout
+  title={`${profile.fullName} · ${profile.role}`}
+  keywords={[profile.role, ...profile.headline]}
+  type="profile"
+>
   <script type="application/ld+json" slot="head" set:html={personJsonLd} />
   <section class="hero" aria-labelledby="intro">
     <div class="avatar" aria-hidden="true">
@@ -79,6 +83,9 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
       <div class="button-row">
         <a class="button primary" href="/hello">
           View CV
+        </a>
+        <a class="button" href="/ch" hreflang="zh-CN" lang="zh-CN">
+          中文简介
         </a>
         {profile.links.map((link) => (
           <ExternalLink class="button" href={link.href}>

@@ -24,12 +24,14 @@ interface Props {
 const { post, newer, older } = Astro.props;
 const { lesson } = post.data;
 const title = lesson ? `Day ${lesson.day}: ${post.data.title}` : post.data.title;
+const description = lesson ? `${post.data.description} ${lesson.titleZh}` : post.data.description;
+const keywords = lesson ? [...post.data.tags, lesson.titleZh] : post.data.tags;
 const { Content, headings } = await render(post);
 const sections = headings.filter((heading) => heading.depth === 2);
 const minutes = readingTimeMinutes(post.body ?? '');
 ---
 
-<BaseLayout title={title} description={post.data.description} type="article">
+<BaseLayout title={title} description={description} keywords={keywords} type="article">
   <Fragment slot="head">
     <meta property="article:published_time" content={post.data.date.toISOString()} />
     {post.data.updated && <meta property="article:modified_time" content={post.data.updated.toISOString()} />}

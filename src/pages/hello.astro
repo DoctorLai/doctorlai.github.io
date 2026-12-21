@@ -5,6 +5,10 @@ import MarkdownDocument from '../layouts/MarkdownDocument.astro';
 import { profile } from '../data/profile';
 ---
 
-<MarkdownDocument title={`${profile.fullName} · CV`} description={`Curriculum vitae of ${profile.fullName}.`}>
+<MarkdownDocument
+  title={`${profile.fullName} · CV`}
+  description={`CV of ${profile.fullName}: software engineering experience, publications, patents and certifications.`}
+  keywords={['CV', profile.role, ...profile.headline]}
+>
   <Content />
 </MarkdownDocument>

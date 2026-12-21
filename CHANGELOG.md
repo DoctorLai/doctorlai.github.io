@@ -6,12 +6,14 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- Additional live demos for [VBScript Obfuscator](https://isvbscriptdead.com/vbs-obfuscator/) and [PHP Logo Interpreter](https://steakovercooked.com/Software.Logo) on the homepage and Projects page.
+- Language links between the [English](https://doctorlai.github.io/) and [Chinese](https://doctorlai.github.io/ch) profiles. The Chinese profile now uses a fallback font on devices without Chinese fonts.
+- Page keywords in the static HTML. [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lessons include their Chinese titles in both the description and keywords.
 
 ## 2026-12-21
 
 ### Added
 
+- Additional live demos for [VBScript Obfuscator](https://isvbscriptdead.com/vbs-obfuscator/) and [PHP Logo Interpreter](https://steakovercooked.com/Software.Logo) on the homepage and Projects page.
 - [PHP Logo Interpreter](https://github.com/DoctorLai/PHPLogoInterpreter) and its [live demo](https://doctorlai.github.io/PHPLogoInterpreter/) on the homepage and Projects page.
 
 ## 2026-12-20

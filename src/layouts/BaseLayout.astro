@@ -9,6 +9,7 @@ import { canonicalPath } from '../lib/paths';
 interface Props {
   title: string;
   description?: string;
+  keywords?: readonly string[];
   /** Language of the page content, e.g. `zh-CN` for the Chinese page. */
   lang?: string;
   /** Pin the light colour scheme (used by the CV and the other original markdown pages). */
@@ -24,6 +25,7 @@ interface Props {
 const {
   title,
   description = profile.description,
+  keywords,
   lang = 'en',
   lightOnly = false,
   type = 'website',
@@ -32,6 +34,7 @@ const {
 const path = canonicalPath(Astro.url.pathname);
 const canonicalUrl = new URL(path, Astro.site).href;
 const pageTitle = path === '/' || title.includes(profile.name) ? title : `${title} · ${profile.fullName}`;
+const pageKeywords = [profile.name, ...(keywords?.length ? keywords : [title])].join(', ');
 const adsenseScript =
   ads && adsense.enabled
     ? `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`
@@ -46,10 +49,17 @@ const adsenseScript =
     <script is:inline async src="/ga.js"></script>
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    <meta name="keywords" content={pageKeywords} />
     <meta name="author" content={profile.name} />
     <meta name="color-scheme" content={lightOnly ? 'light' : 'light dark'} />
     <meta name="generator" content={Astro.generator} />
     <link rel="canonical" href={canonicalUrl} />
+    {(path === '/' || path === '/ch') && (
+      <>
+        <link rel="alternate" hreflang="en" href={new URL('/', Astro.site).href} />
+        <link rel="alternate" hreflang="zh-CN" href={new URL('/ch', Astro.site).href} />
+      </>
+    )}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${profile.name} · Posts`} href="/rss.xml" />

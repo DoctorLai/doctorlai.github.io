@@ -7,15 +7,16 @@ import BaseLayout from './BaseLayout.astro';
 interface Props {
   title: string;
   description: string;
+  keywords: readonly string[];
   lang?: string;
   /** Page heading for screen readers, for documents that do not start with their own `# heading`. */
   hiddenHeading?: string;
 }
 
-const { title, description, lang, hiddenHeading } = Astro.props;
+const { hiddenHeading, ...metadata } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} lang={lang} lightOnly>
+<BaseLayout {...metadata} lightOnly>
   <article class="document markdown-body">
     {hiddenHeading && <h1 class="visually-hidden">{hiddenHeading}</h1>}
     {/* The documents carry a Jekyll-era `.markdown-body > h1:first-of-type { display: none }`

@@ -65,10 +65,14 @@ describe.each(htmlFiles)('%s', (file) => {
 });
 
 describe.each(contentPages)('%s', (file) => {
-  it('has a title, a description, a language and a canonical URL that serves this page', () => {
+  it('has a title, description, keywords, language and canonical URL that serves this page', () => {
     const $ = page(file);
     expect($('title').text().trim()).not.toBe('');
-    expect($('meta[name="description"]').attr('content')?.trim()).toBeTruthy();
+    for (const name of ['description', 'keywords']) {
+      const meta = $(`head meta[name="${name}"]`);
+      expect(meta, name).toHaveLength(1);
+      expect(meta.attr('content')?.trim(), name).toBeTruthy();
+    }
     expect($('html').attr('lang')).toBeTruthy();
 
     const canonical = new URL($('link[rel="canonical"]').attr('href')!);
@@ -107,6 +111,28 @@ describe.each(contentPages)('%s', (file) => {
     const scripts = page(file)('script[src="/ga.js"]');
     expect(scripts).toHaveLength(1);
     expect(scripts.is('head > script[async]')).toBe(true);
+  });
+});
+
+describe('profile languages', () => {
+  it('links the two profiles for readers and declares both language URLs on each page', () => {
+    const english = page('/');
+    const chinese = page('/ch');
+    expect(english('main a[hreflang="zh-CN"][href="/ch"]').text()).toMatch(/\p{Script=Han}/u);
+    expect(chinese('main a[hreflang="en"][href="/"]')).toHaveLength(1);
+    for (const $ of [english, chinese]) {
+      expect($('link[rel="alternate"][hreflang="en"]').attr('href')).toBe(`${SITE}/`);
+      expect($('link[rel="alternate"][hreflang="zh-CN"]').attr('href')).toBe(`${SITE}/ch`);
+    }
+  });
+
+  it('includes Chinese headings and metadata in the static HTML', () => {
+    const $ = page('/ch');
+    expect($('html').attr('lang')).toBe('zh-CN');
+    expect($('article h2').text()).toMatch(/\p{Script=Han}/u);
+    for (const name of ['description', 'keywords']) {
+      expect($(`head meta[name="${name}"]`).attr('content')).toMatch(/\p{Script=Han}/u);
+    }
   });
 });
 

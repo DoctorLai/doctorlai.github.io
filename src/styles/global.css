@@ -802,14 +802,16 @@ a.chip:hover {
 /* ---------------------------------------------------------------- posts & prose */
 
 @font-face {
-  font-family: 'Lesson Chinese';
+  font-family: 'Noto Sans SC Subset';
   src: url('/fonts/teaching-zh.woff2') format('woff2');
   font-display: swap;
   unicode-range: U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
 }
 
-.lesson-zh {
-  font-family: var(--font-sans), 'Lesson Chinese';
+.lesson-zh,
+.button[lang='zh-CN'],
+html[lang='zh-CN'] .markdown-body {
+  font-family: var(--font-sans), 'Noto Sans SC Subset';
 }
 
 .article-header,
