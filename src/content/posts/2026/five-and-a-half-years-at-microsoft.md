@@ -5,7 +5,7 @@ date: 2026-12-13
 tags: [Microsoft, Microsoft Research, Career, Work Anniversary]
 ---
 
-![A tall clear crystal with an angled top and a blue tint near the bottom, on a clear bevelled base engraved with "Zhihua Lai", "July 2026", the Microsoft logo and the number 5, standing on an office desk by a window.](../../images/microsoft-5-year-anniversary-crystal.jpg)
+[![A tall clear crystal with an angled top and a blue tint near the bottom, on a clear bevelled base engraved with "Zhihua Lai", "July 2026", the Microsoft logo and the number 5, standing on an office desk by a window.](../../images/microsoft-5-year-anniversary-crystal.jpg)](/images/microsoft-5-year-anniversary-crystal)
 
 _My five-year service award from Microsoft_
 

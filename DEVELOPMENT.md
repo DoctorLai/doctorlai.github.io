@@ -169,8 +169,8 @@ Every published post is listed under `/posts/` (grouped by year, with links to j
 and in the RSS feed, and gets links to the newer and older post at its bottom. Posts are sorted by
 `date`, not by folder. Each tag gets a page at `/posts/tags/<tag>`; symbols are spelled out in the
 URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `draft: true` to
-preview a post with `npm run dev` without publishing it. Images used in a post can sit next to it
-(`![Alt](./image.png)`) and are optimised during the build.
+preview a post with `npm run dev` without publishing it. Add each post image to the
+[gallery](#images) before publishing.
 
 No post or gallery source file may be named `index.md`, even with a `slug:` override. The resolved
 entry ID must not end in an `index` segment or be a page path such as `page/2`, post IDs must not
@@ -205,9 +205,15 @@ It is published at `/images/<path>` and in the gallery at `/images/`, with resiz
 generated automatically. If only the month is known, write `date: 'YYYY-MM'`; the gallery shows
 the month and year without adding a day.
 
-Embedding an image in a post does not list it in the gallery. To use one file in both places,
-keep the asset beside its gallery entry and reference it from the post (for example,
-`../../images/cut-picture-open-source-tools.png` from a post in `2026/`).
+Keep one copy of the image beside its gallery entry. Embed that file in the post using a
+relative path and link it to its gallery page. For example, from a post in `2026/`:
+
+```md
+[![Cut Picture previews six tiles.](../../images/cut-picture-open-source-tools.png)](/images/cut-picture-open-source-tools)
+```
+
+In the gallery caption, link back to each post that uses the image. The site tests check
+both directions and that the post and gallery page display the same image.
 
 Production builds exclude `draft: true` posts and gallery entries before collecting their images.
 Media used by a **published** entry still ships, as does anything in `public/`. Drafts are not

@@ -272,6 +272,21 @@ describe('/teaching-kids', () => {
 describe('images', () => {
   const published = images.filter((image) => !image.draft);
 
+  it('links every published post image to the same image in the gallery and back', () => {
+    const gallery = new Set(listingLinks('/images/', '.gallery a', '.caption strong').map(({ href }) => href));
+    for (const { href: post } of listingLinks('/posts/', POST_LINKS)) {
+      const $ = page(post);
+      for (const image of $('article .prose img')) {
+        const href = $(image).closest('a').attr('href')!;
+        expect(gallery, `${post}: ${$(image).attr('src')}`).toContain(href);
+        const entry = page(href);
+        expect(entry('figure img').attr('src'), href).toBe($(image).attr('src'));
+        const backlinks = entry(`.prose a[href="${post}"], .prose a[href^="${post}#"]`);
+        expect(backlinks.length, `Link from ${href} to ${post}`).toBeGreaterThan(0);
+      }
+    }
+  });
+
   it.each(published)('publishes "$title" with an optimised, described image', ({ title, alt, date }) => {
     const $ = linkedPage('/images/', '.gallery a', title, '.caption strong');
     const image = $('figure img');
