@@ -25,6 +25,13 @@
   category: steem
   demo: 'https://doctorlai.github.io/steem-posts/'
 
+- id: steem-reblogger-service
+  name: Steem Reblogger Service
+  url: 'https://github.com/DoctorLai/SteemRebloggerService'
+  description: Automatically reblog, upvote and comment on Steem posts with selected tags.
+  category: steem
+  demo: 'https://doctorlai.github.io/SteemRebloggerService/'
+
 - id: cut-picture
   name: Cut Picture
   url: 'https://github.com/doctorlai/cut-picture'

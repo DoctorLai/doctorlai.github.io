@@ -90,11 +90,12 @@ the author's name with the page's `keywords` list, or its title if the list is e
 Posts use their `tags`. Bilingual lessons also include `lesson.titleZh` in the description and
 keywords on the post page.
 
-For browsers without Chinese fonts, the Chinese profile, its homepage link and the lesson
-titles share `public/fonts/teaching-zh.woff2`, a regular-weight subset of
+For browsers without Chinese fonts, the site's sans-serif stack falls back to
+`public/fonts/teaching-zh.woff2`, a regular-weight subset of
 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) under the
-[SIL Open Font License](public/fonts/OFL.txt). When adding Chinese characters, keep the
-characters from all three sources in the subset. Use FontTools (`pyftsubset` and
+[SIL Open Font License](public/fonts/OFL.txt). When adding Chinese characters, include the
+characters and punctuation from the built pages' `<main>` text, including post credits,
+lesson titles and the Chinese profile. Use FontTools (`pyftsubset` and
 `fonttools varLib.instancer` with `wght=400`). This is not a build dependency.
 
 ## Editing content
