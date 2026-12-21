@@ -49,4 +49,6 @@ Perhaps I'm not old enough to appreciate fishing yet. Looking at those two keybo
 
 _Adapted from the original article, with resized images: [HelloACM](https://helloacm.com/about/), [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/)._
 
+_[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7540908570414866432/)_
+
 _This post was first published on [helloacm.com](https://helloacm.com/weekend-coffee-and-coding-at-costa-a-hobby-for-life/) and [周末去 Costa 喝咖啡刷题：一个可以坚持一辈子的爱好](https://justyy.com/archives/73236)._
