@@ -9,7 +9,7 @@ The first thing I do before going out for coffee on a Sunday is make myself a co
 
 While my wife is at church, I walk into the city centre. It's about 20 minutes from the church to Costa. I spend half an hour to an hour there solving a few LeetCode problems, then walk back. I've been doing this most weekends since last year.
 
-![An illustration of my table at Costa, with LeetCode open on an iPad, a white keyboard and a red travel mug.](./leetcode-at-costa.jpg)
+[![An illustration of my table at Costa, with LeetCode open on an iPad, a white keyboard and a red travel mug.](../../images/leetcode-at-costa.jpg)](/images/leetcode-at-costa)
 
 I used to go to [Kanto](https://justyy.com/archives/70770) as well. Costa has more room to spread out, and I could easily spend tens of pounds on pastries at Kanto.
 
@@ -23,7 +23,7 @@ When the boys were little, we'd meet up with friends at soft play centres. While
 
 All I needed was a cheap Bluetooth keyboard and my phone turned sideways.
 
-![A phone displaying C++ code in landscape mode, propped on a box and a thick green book behind a small Bluetooth keyboard.](./leetcode-phone-keyboard.jpg)
+[![A phone displaying C++ code in landscape mode, propped on a box and a thick green book behind a small Bluetooth keyboard.](../../images/leetcode-phone-keyboard.jpg)](/images/leetcode-phone-keyboard)
 
 If you zoom in, you can see I was solving *Maximum Binary Tree*. And the book I was using to prop up my phone? *Cracking the Coding Interview*.
 
@@ -37,7 +37,7 @@ I can spend most of my time at Costa puzzling over a problem and then, once I sp
 
 That's the bit I'd still want to do even if I knew I'd never have another coding interview.
 
-![A blue-backlit mechanical keyboard in front of my iPad and its white keyboard, with a travel mug beside them at Costa.](./costa-mechanical-keyboard.jpg)
+[![A blue-backlit mechanical keyboard in front of my iPad and its white keyboard, with a travel mug beside them at Costa.](../../images/costa-mechanical-keyboard.jpg)](/images/costa-mechanical-keyboard)
 
 I've recently upgraded to a mechanical keyboard that works over USB or Bluetooth. Yes, the iPad in the photo already has a keyboard.
 

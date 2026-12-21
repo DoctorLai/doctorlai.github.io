@@ -4,8 +4,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- The three images from [Weekend Coffee and Coding at Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa), the [LeetCode streak screenshot](https://doctorlai.github.io/images/leetcode-longest-daily-streaks) and the [AdSense chart](https://doctorlai.github.io/images/adsense-earnings-in-the-last-3-years) are now in [Images](https://doctorlai.github.io/images/).
+
 ### Changed
 
+- Each image in a post now opens its gallery page, which links back to every post that uses it.
 - Added a LinkedIn link to [Weekend Coffee and Coding at Costa: A Hobby for Life](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa).
 
 ## 2026-12-21

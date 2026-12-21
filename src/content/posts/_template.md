@@ -10,5 +10,6 @@ tags: [notes]
 # draft: true   # preview locally; the post and its draft-only media are omitted from the site build
 ---
 
-Write the post in Markdown. Put images next to the post and reference them relatively, e.g.
-`![Alt text](./diagram.png)`; they are optimised automatically.
+Write the post in Markdown. Keep each image beside its entry in `src/content/images/`.
+Link the image to its gallery page, e.g. `[![Alt text](../images/diagram.png)](/images/diagram)`.
+Adjust the relative path for nested posts and link back to the post from the gallery caption.

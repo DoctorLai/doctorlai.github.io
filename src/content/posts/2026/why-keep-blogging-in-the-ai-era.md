@@ -25,9 +25,9 @@ I previously wrote an article about this: [The Rise of ChatGPT Has Significantly
 
 <figure>
 
-[![adsense-earnings-in-the-last-3-years Why Keep Blogging in the AI Era? My Google AdSense Revenue Continues to Decline](./adsense-earnings-in-the-last-3-years.jpg)](https://helloacm.com/why-keep-blogging-in-the-ai-era-my-google-adsense-revenue-continues-to-decline/adsense-earnings-in-the-last-3-years/)
+[![A line chart of estimated AdSense earnings, with several peaks above £21 in 2024 and values mostly below £7 in 2026.](../../images/adsense-earnings-in-the-last-3-years.jpg)](/images/adsense-earnings-in-the-last-3-years)
 
-<figcaption>Adsense Earnings Rapidly Declines in the Last 3 Years.</figcaption>
+<figcaption>Estimated Google AdSense earnings from 2024 to 2026.</figcaption>
 </figure>
 
 It seems that this trend is continuing.
