@@ -6,6 +6,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- Additional live demos for [VBScript Obfuscator](https://isvbscriptdead.com/vbs-obfuscator/) and [PHP Logo Interpreter](https://steakovercooked.com/Software.Logo) on the homepage and Projects page.
+
+## 2026-12-21
+
+### Added
+
 - [PHP Logo Interpreter](https://github.com/DoctorLai/PHPLogoInterpreter) and its [live demo](https://doctorlai.github.io/PHPLogoInterpreter/) on the homepage and Projects page.
 
 ## 2026-12-20
