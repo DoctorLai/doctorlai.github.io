@@ -6,12 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [VBScript Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) and its [Windows command-line walkthrough](https://doctorlai.github.io/VBScript_Obfuscator/) on the homepage and Projects page.
+- [PHP Logo Interpreter](https://github.com/DoctorLai/PHPLogoInterpreter) and its [live demo](https://doctorlai.github.io/PHPLogoInterpreter/) on the homepage and Projects page.
 
 ## 2026-12-20
 
 ### Added
 
+- [VBScript Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) and its [Windows command-line walkthrough](https://doctorlai.github.io/VBScript_Obfuscator/) on the homepage and Projects page.
 - A [post sitemap](https://doctorlai.github.io/sitemap.xml) with each published post's canonical URL and last modification date.
 
 ### Changed
