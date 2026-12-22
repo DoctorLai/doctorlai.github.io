@@ -93,7 +93,9 @@
   url: 'https://github.com/DoctorLai/llm-telegram-bot'
   description: Simple Telegram bot to run LLM inference.
   category: tools
-  demo: 'https://t.me/justyy_llm_bot'
+  demo:
+    - 'https://t.me/justyy_llm_bot'
+    - 'https://doctorlai.github.io/llm-telegram-bot/'
 
 - id: simple-steem-docker
   name: Simple Steem Docker Utility
@@ -122,12 +124,14 @@
   url: 'https://github.com/DoctorLai/health-checks'
   description: A simple health check tool.
   category: tools
+  demo: 'https://doctorlai.github.io/health-checks/'
 
 - id: similar-string
   name: Similar Score of Sentence String
   url: 'https://github.com/DoctorLai/SimilarString'
   description: Compute the similarity score between two strings.
   category: tools
+  demo: 'https://doctorlai.github.io/SimilarString/'
 
 - id: pricefeed
   name: Steem Witness Price Feed Publishing Tool
@@ -183,7 +187,9 @@
   url: 'https://github.com/DoctorLai/LogoTurtle'
   description: Logo programming (turtle graphics) in a Chrome extension.
   category: extensions
-  demo: 'https://steakovercooked.com/Software.Logo'
+  demo:
+    - 'https://steakovercooked.com/Software.Logo'
+    - 'https://doctorlai.github.io/LogoTurtle/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/logo-turtle-graphics/dcoeaobaokbccdcnadncifmconllpihp'
 
 - id: simplified-traditional-chinese

@@ -4,9 +4,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Changed
+### Added
 
-- Refreshed the [Chinese profile](https://doctorlai.github.io/ch) with work history, teaching and research highlights, Chinese navigation and project descriptions. The project links, publication list, certifications and lesson count now come from the same records as the English site.
+- Live demo links to the online tutorials for [Simple Health Check Tool](https://doctorlai.github.io/health-checks/), [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/) and [LogoTurtle](https://doctorlai.github.io/LogoTurtle/) on the homepage, Projects page and Chinese profile.
+- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for those four projects, [Base64 Converter](https://doctorlai.github.io/base64-converter/sitemap.xml), [ROT47 Cipher Converter](https://doctorlai.github.io/rot47-converter/sitemap.xml) and [YAML ↔ JSON Converter](https://doctorlai.github.io/yaml-json-converter/sitemap.xml).
 
 ## 2026-12-22
 
@@ -14,6 +15,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemaps for [Awesome Steem](https://doctorlai.github.io/awesome-steem/sitemap.xml), [C++ Coding Exercises](https://doctorlai.github.io/cpp-coding-exercise/sitemap.xml), [Prompts](https://doctorlai.github.io/prompts/sitemap.xml) and [Steem Posts](https://doctorlai.github.io/steem-posts/sitemap.xml).
 - Comments and reactions on individual posts and programming lessons via [Giscus](https://giscus.app/) and [GitHub Discussions](https://github.com/doctorlai/doctorlai.github.io/discussions).
+
+### Changed
+
+- Refreshed the [Chinese profile](https://doctorlai.github.io/ch) with work history, teaching and research highlights, Chinese navigation and project descriptions. The project links, publication list, certifications and lesson count now come from the same records as the English site.
 
 ## 2026-12-21
 
