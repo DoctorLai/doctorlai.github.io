@@ -137,6 +137,7 @@ export const profile = {
   otherCertifications: [
     {
       issuer: 'Google Cloud',
+      code: 'PR000309',
       name: 'Generative AI Leader',
       /** Issue date on the credential, as `YYYY-MM-DD`. */
       earned: '2026-03-27',

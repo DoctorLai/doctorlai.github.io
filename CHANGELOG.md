@@ -4,14 +4,15 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemaps for [Awesome Steem](https://doctorlai.github.io/awesome-steem/sitemap.xml), [C++ Coding Exercises](https://doctorlai.github.io/cpp-coding-exercise/sitemap.xml), [Prompts](https://doctorlai.github.io/prompts/sitemap.xml) and [Steem Posts](https://doctorlai.github.io/steem-posts/sitemap.xml).
+- Refreshed the [Chinese profile](https://doctorlai.github.io/ch) with work history, teaching and research highlights, Chinese navigation and project descriptions. The project links, publication list, certifications and lesson count now come from the same records as the English site.
 
 ## 2026-12-22
 
 ### Added
 
+- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemaps for [Awesome Steem](https://doctorlai.github.io/awesome-steem/sitemap.xml), [C++ Coding Exercises](https://doctorlai.github.io/cpp-coding-exercise/sitemap.xml), [Prompts](https://doctorlai.github.io/prompts/sitemap.xml) and [Steem Posts](https://doctorlai.github.io/steem-posts/sitemap.xml).
 - Comments and reactions on individual posts and programming lessons via [Giscus](https://giscus.app/) and [GitHub Discussions](https://github.com/doctorlai/doctorlai.github.io/discussions).
 
 ## 2026-12-21

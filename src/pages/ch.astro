@@ -1,20 +1,327 @@
 ---
-// Rendered from ch.md (Chinese profile).
 import { Content } from '../../ch.md';
-import MarkdownDocument from '../layouts/MarkdownDocument.astro';
+import ExternalLink from '../components/ExternalLink.astro';
+import ProjectLinks from '../components/ProjectLinks.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import { certificationNamesZh, projectDescriptionsZh, rolesZh } from '../data/chinese';
+import { profile, projectCategories } from '../data/profile';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCertifications, getExperiences, getPosts, getProjects, getPublications } from '../lib/content';
+import { toIsoDate } from '../lib/dates';
+import { PAPER_TYPES } from '../lib/publications';
+
+const [roles, posts, projects, publications] = await Promise.all([
+  getExperiences(),
+  getPosts(),
+  getProjects(),
+  getPublications(),
+]);
+const lessons = posts.filter(({ data }) => data.lesson);
+publications.sort((a, b) => b.data.year - a.data.year);
+const papers = publications.filter(({ data }) => PAPER_TYPES.includes(data.type));
+const patents = publications.filter(({ data }) => data.type === 'patent');
+const selected = publications.filter(({ data }) => data.selected);
+const otherPapers = papers.filter(({ data }) => !data.selected);
+const exams = getCertifications();
+const experts = exams.filter((exam) => exam.level === 'Expert');
+const categories = { web: '网页工具与游戏', extensions: 'Chrome 扩展', steem: 'Steem 区块链', tools: '开发工具与代码' };
+const month = new Intl.DateTimeFormat('zh-CN', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'long', timeZone: 'UTC' });
 ---
 
-<MarkdownDocument
-  title="Zhihua Lai 赖智华 · 中文简介"
-  description="赖智华的中文简介，包括无线通信领域的论文和著作、微软认证及开源项目。"
-  keywords={['赖智华', '无线通信', '学术论文', '微软认证', '开源项目']}
+<BaseLayout
+  title={`赖智华 · ${profile.name} · 中文简介`}
+  description="赖智华，常居英国剑桥的软件工程师、计算机科学博士。这里记录了我的工作经历、无线通信研究、开源项目、专业认证和教孩子编程的故事。"
+  keywords={['赖智华', '软件工程', '分布式系统', '机器学习基础设施', '无线通信', '开源项目', '微软认证', '教娃编程']}
   lang="zh-CN"
-  hiddenHeading="赖智华 Zhihua Lai"
+  type="profile"
 >
-  <p>
-    <a href="/" hreflang="en" lang="en">
-      English profile
-    </a>
-  </p>
-  <Content />
-</MarkdownDocument>
+  <article>
+    <header class="page-header">
+      <h1>
+        赖智华 <span lang="en">{profile.fullName}</span>
+      </h1>
+      <p>高级软件工程师 · 计算机科学博士 · 英国剑桥</p>
+      <p>
+        我写过模拟无线电波传播的程序，参与过云存储服务的开发，也为研究人员搭建过机器学习实验平台。工作之余，我喜欢做算法题、写开源工具，和两个儿子一起在白板上学编程。
+      </p>
+      <div class="button-row">
+        <a class="button primary" href="/hello">
+          英文简历
+        </a>
+        <a class="button" href="/hello.pdf">
+          简历 PDF
+        </a>
+        <a class="button" href="/" hreflang="en" lang="en">
+          English profile
+        </a>
+        <a class="button" href="#联系">
+          联系方式
+        </a>
+      </div>
+    </header>
+
+    <nav class="stats" aria-label="个人简介导航">
+      <a class="stat" href="#精选著作文章">
+        <strong>{papers.length}</strong>
+        <span>论文、报告与书籍章节</span>
+      </a>
+      <a class="stat" href="#开源">
+        <strong>{projects.length}</strong>
+        <span>项目与工具</span>
+      </a>
+      <a class="stat" href="#微软证书">
+        <strong>{exams.length}</strong>
+        <span>微软认证考试</span>
+      </a>
+      <a class="stat" href="/teaching-kids">
+        <strong>{lessons.length}</strong>
+        <span>编程教学视频</span>
+      </a>
+    </nav>
+
+    <section class="section" aria-labelledby="工作经历">
+      <SectionHeader id="工作经历" title="工作经历" href="/experiences" linkLabel="详细经历" />
+      <ol class="timeline">
+        {roles.map(({ id, data }) => (
+          <li>
+            <h3>
+              <a href={`/experiences#${id}`} lang="en">
+                {data.company}
+              </a>{' '}
+              · {rolesZh[id]?.role ?? data.role}
+            </h3>
+            <p class="when">
+              <time datetime={data.start}>{month.format(new Date(data.start))}</time>
+              {data.end ? (
+                <>
+                  {' '}
+                  至 <time datetime={data.end}>{month.format(new Date(data.end))}</time>
+                </>
+              ) : (
+                '至今'
+              )}
+            </p>
+            <p>{rolesZh[id]?.summary ?? data.summary}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <section class="section" aria-labelledby="精选著作文章">
+      <SectionHeader id="精选著作文章" title="精选论文与著作" href="/publication" linkLabel="完整目录" />
+      <p>
+        我的研究从室内外无线信号传播建模延伸到 5G 和 6G 无线接入网。除了论文和著作，目录还收录了
+        <a href="/publication#patent">{patents.length} 项专利及申请</a>。
+      </p>
+      <ul class="dated-list">
+        {selected.map(({ id, data }) => (
+          <li>
+            <span class="year">{data.year}</span>
+            <a href={`/publication#${id}`} lang="en">
+              {data.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+      {otherPapers.length > 0 && (
+        <details>
+          <summary>查看其余 {otherPapers.length} 篇论文和报告</summary>
+          <ul class="dated-list">
+            {otherPapers.map(({ id, data }) => (
+              <li>
+                <span class="year">{data.year}</span>
+                <a href={`/publication#${id}`} lang="en">
+                  {data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </section>
+
+    <section class="section" aria-labelledby="开源">
+      <SectionHeader id="开源" title="开源项目与工具" href="/projects" linkLabel="项目详情" />
+      <div class="link-columns">
+        {projectCategories.map(({ id }) => (
+          <div>
+            <h3>{categories[id]}</h3>
+            <ul class="link-list">
+              {projects
+                .filter(({ data }) => data.category === id)
+                .map((project) => (
+                  <li>
+                    <ExternalLink href={project.data.url}>{project.data.name}</ExternalLink>
+                    <span>
+                      {projectDescriptionsZh[project.id] ?? project.data.description}{' '}
+                      <ProjectLinks
+                        name={project.data.name}
+                        demos={project.data.demo}
+                        chromeWebStore={project.data.chromeWebStore}
+                        lang="zh-CN"
+                      />
+                    </span>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="微软证书">
+      <SectionHeader id="微软证书" title="微软认证" href="/certifications" linkLabel="认证详情" />
+      <p>
+        我通过了 {exams.length} 门微软认证考试，其中 {experts.length} 门为专家级。按考试编号统计，续证不重复计数。
+        AI-900 和 AI-901 共用一个证书链接，但通过日期不同，分别计入。<a href="/cpd">查看考试和续证记录</a>。
+      </p>
+      <details>
+        <summary>查看全部 {exams.length} 项认证和证书链接</summary>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">考试与通过日期</th>
+              <th scope="col">认证名称与证书编号</th>
+            </tr>
+          </thead>
+          <tbody>
+            {exams.map((exam) => (
+              <tr>
+                <th scope="row">
+                  <a href={`/certifications#${exam.code.toLowerCase()}`}>{exam.code}</a>
+                  <time datetime={toIsoDate(exam.earned)}>{date.format(exam.earned)}</time>
+                </th>
+                <td>
+                  {certificationNamesZh[exam.code] && <strong>{certificationNamesZh[exam.code]}</strong>}
+                  <span lang="en">{exam.name}</span>
+                  <ExternalLink
+                    href={exam.credential.url}
+                    aria-label={`验证 ${exam.code} 证书 ${exam.credential.label}`}
+                  >
+                    {exam.credential.label}
+                  </ExternalLink>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
+    </section>
+
+    <section class="section" aria-labelledby="google云认证">
+      <SectionHeader id="google云认证" title="Google Cloud 认证" href="/certifications#other" linkLabel="证书详情" />
+      {profile.otherCertifications.map((cert) => (
+        <p>
+          <time datetime={cert.earned}>{date.format(new Date(cert.earned))}</time> · {cert.code} ·
+          <ExternalLink href={cert.url} lang="en">
+            {cert.issuer} · {cert.name}
+          </ExternalLink>
+        </p>
+      ))}
+    </section>
+
+    <section class="section" aria-labelledby="联系">
+      <SectionHeader id="联系" title="联系方式与个人主页" />
+      <p>电子邮箱：{profile.email}</p>
+      <div class="button-row">
+        {profile.links.map(({ label, href }) => (
+          <ExternalLink class="button" href={href} lang="en">
+            {label}
+          </ExternalLink>
+        ))}
+      </div>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  article {
+    overflow-wrap: anywhere;
+  }
+
+  h1 span {
+    display: inline-block;
+    font-size: 0.65em;
+    color: var(--fg-muted);
+  }
+
+  .page-header p + p,
+  .button-row {
+    margin-top: 1rem;
+  }
+
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .stat {
+    text-decoration: none;
+  }
+
+  .stat:hover {
+    border-color: var(--accent);
+  }
+
+  .link-columns h3 {
+    text-transform: none;
+  }
+
+  .prose {
+    margin-top: 2.25rem;
+  }
+
+  details {
+    margin-top: 1rem;
+  }
+
+  summary {
+    color: var(--accent);
+    cursor: pointer;
+  }
+
+  table {
+    width: 100%;
+    margin-top: 1rem;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 0.65rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  th:first-child {
+    width: 12rem;
+  }
+
+  th time,
+  td span {
+    display: block;
+    font-weight: 400;
+    color: var(--fg-muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 48rem) {
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+    }
+
+    .stat {
+      padding: 0.75rem;
+    }
+
+    th:first-child {
+      width: 37%;
+    }
+  }
+</style>

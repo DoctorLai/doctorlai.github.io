@@ -22,7 +22,8 @@ the certificates shown in the gallery, retains its original rights.
 | `/teaching-kids`                                                | `src/content/posts/teaching-kids/*.md`                   |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
-| `/microsoft-certifications`, `/notes`, `/ch`                    | `microsoft-certifications.md`, `notes.md`, `ch.md`       |
+| `/microsoft-certifications`, `/notes`                           | `microsoft-certifications.md`, `notes.md`                |
+| `/ch`                                                           | `src/pages/ch.astro`, `ch.md` and shared portfolio data  |
 | `/changes`                                                      | `CHANGELOG.md`                                           |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
@@ -86,6 +87,12 @@ The English profile (`/`) and Chinese profile (`/ch`) link to each other and dec
 with `hreflang`. Open `/ch` to see the Chinese text in View Source. Translating `/` in the browser
 changes the displayed text, not the HTML that GitHub Pages serves.
 
+Edit [ch.md](ch.md) for the Chinese account of education, teaching, awards and community work.
+The [Chinese profile](src/pages/ch.astro) reads work dates, publications, project links, credentials
+and the lesson count from the same sources as the English site. Add Chinese labels and summaries in
+[`src/data/chinese.ts`](src/data/chinese.ts) by navigation path, role ID, project ID or exam code.
+New entries still appear in English until translated.
+
 `BaseLayout` writes the description and keywords into the HTML at build time. Keywords combine
 the author's name with the page's `keywords` list, or its title if the list is empty or omitted.
 Posts use their `tags`. Bilingual lessons also include `lesson.titleZh` in the description and
@@ -95,7 +102,7 @@ For browsers without Chinese fonts, the site's sans-serif stack falls back to
 `public/fonts/teaching-zh.woff2`, a regular-weight subset of
 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) under the
 [SIL Open Font License](public/fonts/OFL.txt). When adding Chinese characters, include the
-characters and punctuation from the built pages' `<main>` text, including post credits,
+characters and punctuation from the built pages, including navigation, post credits,
 lesson titles and the Chinese profile. Use FontTools (`pyftsubset` and
 `fonttools varLib.instancer` with `wght=400`). This is not a build dependency.
 
@@ -110,7 +117,8 @@ before Astro adds them to its collections.
 - **Certifications** – add one row per exam code in `microsoft-certifications.md`, using the name shown
   on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
   AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
-  `README.md` and the exam table in `ch.md` by hand. Certifications from other issuers (currently
+  `README.md` by hand. The exam table on `/ch` uses the same records as `/certifications`;
+  add the Chinese name to `certificationNamesZh`. Certifications from other issuers (currently
   Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
   `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
   [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),

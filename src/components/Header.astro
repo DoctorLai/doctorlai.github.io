@@ -1,11 +1,19 @@
 ---
+import { navigationZh } from '../data/chinese';
 import { initials, navigation, profile } from '../data/profile';
 import { getImages, getPosts } from '../lib/content';
 import { canonicalPath, isCurrentSection, isExternalUrl } from '../lib/paths';
 import ExternalLink from './ExternalLink.astro';
 
+interface Props {
+  chinese: boolean;
+}
+
+const { chinese } = Astro.props;
 const published = { posts: (await getPosts()).length, images: (await getImages()).length };
-const items = navigation.filter((item) => !item.collection || published[item.collection] > 0);
+const items = navigation
+  .filter((item) => !item.collection || published[item.collection] > 0)
+  .map((item) => ({ ...item, label: chinese ? (navigationZh[item.href] ?? item.label) : item.label }));
 const pathname = Astro.url.pathname;
 
 function current(href: string): 'page' | 'true' | undefined {
@@ -22,7 +30,7 @@ function current(href: string): 'page' | 'true' | undefined {
       </span>
       <span>{profile.name}</span>
     </a>
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav" aria-label={chinese ? '主导航' : 'Main'}>
       <ul>
         {items.map((item) => (
           <li>
@@ -32,7 +40,7 @@ function current(href: string): 'page' | 'true' | undefined {
                 <span class="external-mark" aria-hidden="true">
                   ↗
                 </span>
-                <span class="visually-hidden"> (opens in a new tab)</span>
+                <span class="visually-hidden">{chinese ? '（在新标签页打开）' : ' (opens in a new tab)'}</span>
               </ExternalLink>
             ) : (
               <a href={item.href} aria-current={current(item.href)}>

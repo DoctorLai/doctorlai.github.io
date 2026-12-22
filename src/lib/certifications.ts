@@ -3,7 +3,7 @@
  *
  * That markdown file stays the single source of truth: it is still published unchanged at
  * `/microsoft-certifications`. Count one certification per exam code, even when two codes share
- * a credential URL. The CV and Chinese table are maintained separately.
+ * a credential URL. The Chinese profile also uses these rows; the CV lists a selection by hand.
  */
 
 export type CertificationLevel = 'Expert' | 'Associate' | 'Fundamentals';

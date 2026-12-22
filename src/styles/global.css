@@ -808,10 +808,6 @@ a.chip:hover {
   unicode-range: U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
 }
 
-html[lang='zh-CN'] .markdown-body {
-  font-family: var(--font-sans);
-}
-
 .article-header,
 .post-list,
 .pager {

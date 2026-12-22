@@ -7,23 +7,30 @@ interface Props {
   name: string;
   demos: readonly string[];
   chromeWebStore?: string;
+  lang?: 'en' | 'zh-CN';
 }
 
-const { name, demos, chromeWebStore } = Astro.props;
+const { name, demos, chromeWebStore, lang } = Astro.props;
+const chinese = lang === 'zh-CN';
+const demoLabel = chinese ? `${name} 在线演示` : `Live demo of ${name}`;
 ---
 
 {demos.length === 1 ? (
-  <ExternalLink class="demo-link" href={demos[0]} aria-label={`Live demo of ${name}`}>
-    Live demo
+  <ExternalLink class="demo-link" href={demos[0]} aria-label={demoLabel}>
+    {chinese ? '在线演示' : 'Live demo'}
   </ExternalLink>
 ) : (
   demos.length > 1 && (
     <span class="demo-links">
-      Live demos:{' '}
+      {chinese ? '在线演示：' : 'Live demos: '}
       {demos.map((href, index) => (
         <>
-          {index > 0 && ', '}
-          <ExternalLink class="demo-link" href={href} aria-label={`Live demo of ${name} at ${displayHost(href)}`}>
+          {index > 0 && (chinese ? '、' : ', ')}
+          <ExternalLink
+            class="demo-link"
+            href={href}
+            aria-label={`${demoLabel}${chinese ? '：' : ' at '}${displayHost(href)}`}
+          >
             {displayHost(href)}
           </ExternalLink>
         </>
@@ -34,8 +41,12 @@ const { name, demos, chromeWebStore } = Astro.props;
 {chromeWebStore && (
   <>
     {demos.length > 0 && ' '}
-    <ExternalLink class="store-link" href={chromeWebStore} aria-label={`Chrome Web Store listing for ${name}`}>
-      Chrome Web Store
+    <ExternalLink
+      class="store-link"
+      href={chromeWebStore}
+      aria-label={chinese ? `${name} 在 Chrome 应用商店的页面` : `Chrome Web Store listing for ${name}`}
+    >
+      {chinese ? 'Chrome 应用商店' : 'Chrome Web Store'}
     </ExternalLink>
   </>
 )}
