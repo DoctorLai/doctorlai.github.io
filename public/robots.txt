@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://doctorlai.github.io/sitemap-index.xml
-Sitemap: https://doctorlai.github.io/sitemap.xml

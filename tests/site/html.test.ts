@@ -1,7 +1,8 @@
 import { runInNewContext } from 'node:vm';
+import { load } from 'cheerio';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
-import { adsense, comments } from '../../src/data/site';
+import { adsense, comments, projectSitemaps } from '../../src/data/site';
 import { assertBuilt, builtFiles, isPublicFile, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
 
 beforeAll(assertBuilt);
@@ -199,10 +200,25 @@ describe('sitemap', () => {
   const sitemap = read('/sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 
-  it('advertises both the post sitemap and the site-wide index to crawlers', () => {
+  it('advertises the site index, post sitemap and project sitemaps to crawlers', () => {
     const lines = read('/robots.txt').split(/\r?\n/);
-    expect(lines).toContain(`Sitemap: ${SITE}/sitemap.xml`);
-    expect(lines).toContain(`Sitemap: ${SITE}/sitemap-index.xml`);
+    expect(lines).toContain('User-agent: *');
+    expect(lines).toContain('Allow: /');
+    const expected = [`${SITE}/sitemap-index.xml`, `${SITE}/sitemap.xml`, ...projectSitemaps];
+    expect(lines.filter((line) => line.startsWith('Sitemap: ')).sort()).toEqual(
+      expected.map((url) => `Sitemap: ${url}`).sort(),
+    );
+  });
+
+  it('indexes the local and same-origin project sitemaps exactly once', () => {
+    const xml = load(read('/sitemap-index.xml'), { xml: true });
+    expect(xml('sitemapindex').attr('xmlns')).toBe('http://www.sitemaps.org/schemas/sitemap/0.9');
+    const locations = xml('sitemapindex > sitemap > loc')
+      .map((_, loc) => xml(loc).text())
+      .get();
+    expect(locations.sort()).toEqual([`${SITE}/sitemap-0.xml`, ...projectSitemaps].sort());
+    expect(new Set(locations).size).toBe(locations.length);
+    for (const url of locations) expect(new URL(url).origin, url).toBe(SITE);
   });
 
   it('lists the canonical URL of every page except 404', () => {
