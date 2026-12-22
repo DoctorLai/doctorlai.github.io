@@ -9,6 +9,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - Live demo links to the online tutorials for [Simple Health Check Tool](https://doctorlai.github.io/health-checks/), [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/) and [LogoTurtle](https://doctorlai.github.io/LogoTurtle/) on the homepage, Projects page and Chinese profile.
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for those four projects, [Base64 Converter](https://doctorlai.github.io/base64-converter/sitemap.xml), [ROT47 Cipher Converter](https://doctorlai.github.io/rot47-converter/sitemap.xml) and [YAML ↔ JSON Converter](https://doctorlai.github.io/yaml-json-converter/sitemap.xml).
 
+### Changed
+
+- The [privacy policy](https://doctorlai.github.io/privacy) again explains advertising cookies and how to opt out of personalised ads. AdSense stays off.
+
 ## 2026-12-22
 
 ### Added

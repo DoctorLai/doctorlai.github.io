@@ -25,6 +25,8 @@ The site uses [Google Analytics](https://marketingplatform.google.com/about/anal
 
 This site no longer loads Google AdSense. If you visited while ads were enabled, you can clear any remaining advertising cookies in your browser settings.
 
+If ads are turned back on, third-party vendors, including Google and its partners, will use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/) or, in Europe, at [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
+
 ## Comments
 
 Individual posts, including programming lessons, load a script from [Giscus](https://giscus.app/). Your browser contacts `giscus.app` even if you never comment. As you scroll near the comments, the widget uses the post's URL path to find its public [GitHub discussion](https://github.com/doctorlai/doctorlai.github.io/discussions).
