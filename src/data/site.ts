@@ -5,10 +5,16 @@ export const siteOrigin = 'https://doctorlai.github.io';
 /** Other GitHub Pages repositories on this host. Add a sitemap file, not a homepage or sitemap index. */
 export const projectSitemaps = [
   '/awesome-steem/sitemap.xml',
+  '/base64-converter/sitemap.xml',
   '/cpp-coding-exercise/sitemap.xml',
   '/health-checks/sitemap.xml',
+  '/llm-telegram-bot/sitemap.xml',
+  '/LogoTurtle/sitemap.xml',
   '/prompts/sitemap.xml',
+  '/rot47-converter/sitemap.xml',
+  '/SimilarString/sitemap.xml',
   '/steem-posts/sitemap.xml',
+  '/yaml-json-converter/sitemap.xml',
 ].map((path) => {
   const url = new URL(path, siteOrigin);
   if (url.origin !== siteOrigin || url.pathname !== path || !/^\/[^/]+\/.+\.xml(?:\.gz)?$/.test(path)) {
