@@ -1,12 +1,12 @@
 # Privacy policy
 
-_Last updated: 19 December 2026_
+_Last updated: 22 December 2026_
 
 This policy explains what happens to your data when you visit [doctorlai.github.io](https://doctorlai.github.io), the personal website of Zhihua Lai.
 
 ## In short
 
-- The site has no accounts, forms or comments.
+- The site has no accounts of its own. You can use GitHub to comment on individual posts.
 - It uses Google Analytics to count visits, which stores cookies in your browser. You can opt out.
 - It is hosted on GitHub Pages, which receives your IP address when it serves a page.
 - The site does not run its own ads. Embedded YouTube videos may show ads.
@@ -24,6 +24,12 @@ The site uses [Google Analytics](https://marketingplatform.google.com/about/anal
 ## Advertising
 
 This site no longer loads Google AdSense. If you visited while ads were enabled, you can clear any remaining advertising cookies in your browser settings.
+
+## Comments
+
+Individual posts, including programming lessons, load a script from [Giscus](https://giscus.app/). Your browser contacts `giscus.app` even if you never comment. As you scroll near the comments, the widget uses the post's URL path to find its public [GitHub discussion](https://github.com/doctorlai/doctorlai.github.io/discussions).
+
+To comment or react through the widget, you sign in with GitHub and authorise Giscus. Comments and reactions are public and associated with your GitHub account. Giscus stores an encrypted token in your browser's local storage to keep you signed in. See the [Giscus privacy policy](https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md) and [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Teaching videos
 

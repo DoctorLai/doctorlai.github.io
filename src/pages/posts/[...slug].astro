@@ -2,6 +2,7 @@
 import { render, type CollectionEntry } from 'astro:content';
 import LessonLinks from '../../components/LessonLinks.astro';
 import Pager from '../../components/Pager.astro';
+import PostComments from '../../components/PostComments.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPosts } from '../../lib/content';
 import { formatDate, formatDuration, toIsoDate } from '../../lib/dates';
@@ -116,6 +117,7 @@ const minutes = readingTimeMinutes(post.body ?? '');
   </article>
 
   <Pager base="/posts" newer={newer} older={older} />
+  {!post.data.draft && <PostComments />}
 </BaseLayout>
 
 <style>

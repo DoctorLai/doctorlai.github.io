@@ -6,23 +6,24 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- The three images from [Weekend Coffee and Coding at Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa), the [LeetCode streak screenshot](https://doctorlai.github.io/images/leetcode-longest-daily-streaks) and the [AdSense chart](https://doctorlai.github.io/images/adsense-earnings-in-the-last-3-years) are now in [Images](https://doctorlai.github.io/images/).
-
-### Changed
-
-- Each image in a post now opens its gallery page, which links back to every post that uses it.
-- Added a LinkedIn link to [Weekend Coffee and Coding at Costa: A Hobby for Life](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa).
+- Comments and reactions on individual posts and programming lessons via [Giscus](https://giscus.app/) and [GitHub Discussions](https://github.com/doctorlai/doctorlai.github.io/discussions).
 
 ## 2026-12-21
 
 ### Added
 
+- The three images from [Weekend Coffee and Coding at Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa), the [LeetCode streak screenshot](https://doctorlai.github.io/images/leetcode-longest-daily-streaks) and the [AdSense chart](https://doctorlai.github.io/images/adsense-earnings-in-the-last-3-years) are now in [Images](https://doctorlai.github.io/images/).
 - [Weekend Coffee and Coding at Costa: A Hobby for Life](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa), on my Sunday walks and nearly eight years of daily coding practice.
 - [Steem Reblogger Service](https://github.com/DoctorLai/SteemRebloggerService) and its [live demo](https://doctorlai.github.io/SteemRebloggerService/) on the homepage and Projects page.
 - Language links between the [English](https://doctorlai.github.io/) and [Chinese](https://doctorlai.github.io/ch) profiles. The Chinese profile now uses a fallback font on devices without Chinese fonts.
 - Page keywords in the static HTML. [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lessons include their Chinese titles in both the description and keywords.
 - Additional live demos for [VBScript Obfuscator](https://isvbscriptdead.com/vbs-obfuscator/) and [PHP Logo Interpreter](https://steakovercooked.com/Software.Logo) on the homepage and Projects page.
 - [PHP Logo Interpreter](https://github.com/DoctorLai/PHPLogoInterpreter) and its [live demo](https://doctorlai.github.io/PHPLogoInterpreter/) on the homepage and Projects page.
+
+### Changed
+
+- Each image in a post now opens its gallery page, which links back to every post that uses it.
+- Added a LinkedIn link to [Weekend Coffee and Coding at Costa: A Hobby for Life](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa).
 
 ### Fixed
 
