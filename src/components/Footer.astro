@@ -1,6 +1,11 @@
 ---
 import { profile, siteRepository } from '../data/profile';
 
+interface Props {
+  chinese: boolean;
+}
+
+const { chinese } = Astro.props;
 const year = new Date().getFullYear();
 ---
 
@@ -11,22 +16,22 @@ const year = new Date().getFullYear();
     </p>
     <ul>
       <li>
-        <a href={siteRepository}>Source</a>
+        <a href={siteRepository}>{chinese ? '源代码' : 'Source'}</a>
       </li>
       <li>
-        <a href="/hello.pdf">CV (PDF)</a>
+        <a href="/hello.pdf">{chinese ? '简历 PDF' : 'CV (PDF)'}</a>
       </li>
       <li>
-        <a href="/hello">CV</a>
+        <a href="/hello">{chinese ? '英文简历' : 'CV'}</a>
       </li>
       <li>
         <a href="/rss.xml">RSS</a>
       </li>
       <li>
-        <a href="/changes">CHANGES</a>
+        <a href="/changes">{chinese ? '更新记录' : 'CHANGES'}</a>
       </li>
       <li>
-        <a href="/privacy">Privacy</a>
+        <a href="/privacy">{chinese ? '隐私政策' : 'Privacy'}</a>
       </li>
     </ul>
   </div>

@@ -108,6 +108,49 @@ describe('navigation', () => {
   });
 });
 
+describe('/ch', () => {
+  const $ = page('/ch');
+
+  it('introduces the author and links to the CV, career history and published lessons', () => {
+    expect($('main h1:not(.visually-hidden)').text()).toContain(profile.name);
+    expect($('.site-nav').text()).toMatch(/\p{Script=Han}/u);
+    for (const href of ['/hello', '/hello.pdf', '/experiences', '/education', '/publication', '/projects', '/cpd']) {
+      expect($(`main a[href="${href}"]`).length, href).toBeGreaterThan(0);
+    }
+    const lessons = page('/teaching-kids')('.lessons > li').length;
+    expect($('main a[href="/teaching-kids"] strong').text()).toBe(String(lessons));
+  });
+
+  it('includes the project catalog, demos and selected publications', () => {
+    for (const { url, demo, chromeWebStore } of projects) {
+      const entry = $(`main a[href="${url}"]`).closest('li');
+      for (const href of [url, demo ?? [], chromeWebStore ?? []].flat()) {
+        expect(entry.find(`a[href="${href}"]`), href).toHaveLength(1);
+      }
+    }
+    for (const { id } of publications.filter((publication) => publication.selected)) {
+      expect($(`main a[href="/publication#${id}"]`), id).toHaveLength(1);
+    }
+  });
+
+  it('keeps the original exam codes, names, credential links and dates, including shared credentials', () => {
+    const exams = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));
+    expect($('main a[href="#微软证书"] strong').text()).toBe(String(exams.length));
+    const rows = $('section[aria-labelledby="微软证书"] tbody tr');
+    expect(rows).toHaveLength(exams.length);
+    for (const [index, exam] of exams.entries()) {
+      const row = rows.eq(index);
+      expect(row.text()).toContain(exam.code);
+      expect(row.text()).toContain(exam.name);
+      expect(row.find(`a[href="${exam.credential.url}"]`).text()).toBe(exam.credential.label);
+      expect(row.find('time').attr('datetime')).toBe(exam.earned.toISOString().slice(0, 10));
+    }
+    for (const { name, url } of profile.otherCertifications) {
+      expect($(`main a[href="${url}"]`).text()).toContain(name);
+    }
+  });
+});
+
 describe('/education', () => {
   const degrees = readYaml<{ id: string; documents?: string[] }[]>('src/content/education.yaml');
 

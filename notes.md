@@ -37,7 +37,7 @@ Google Cloud Certified
 
 | Code   | Domain   | Name                                                     | Certification Number | Earned-on Date     |
 |--------|----------|----------------------------------------------------------|----------------------|--------------------|
-| PR000309 | AI      | Generative Al Leader                          | [03429e7450ad4c33926ed613d65793e8](https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0) | March 27, 2026 |
+| PR000309 | AI      | Generative AI Leader                          | [03429e7450ad4c33926ed613d65793e8](https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0) | March 27, 2026 |
 
 Job Experience
 --------------
