@@ -1,7 +1,7 @@
 import { runInNewContext } from 'node:vm';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
-import { adsense } from '../../src/data/site';
+import { adsense, comments } from '../../src/data/site';
 import { assertBuilt, builtFiles, isPublicFile, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
 
 beforeAll(assertBuilt);
@@ -111,6 +111,31 @@ describe.each(contentPages)('%s', (file) => {
     const scripts = page(file)('script[src="/ga.js"]');
     expect(scripts).toHaveLength(1);
     expect(scripts.is('head > script[async]')).toBe(true);
+  });
+
+  it('loads only the selected comment provider and only on individual posts', () => {
+    const $ = page(file);
+    const scripts = $('script[src="https://giscus.app/client.js"], script[src$=".disqus.com/embed.js"]');
+    const isPost = $('meta[property="article:published_time"]').length > 0;
+    if (!isPost || comments.provider === 'none') {
+      expect(scripts).toHaveLength(0);
+      expect($('section[aria-label="Comments"]')).toHaveLength(0);
+      return;
+    }
+
+    expect(scripts).toHaveLength(1);
+    expect(scripts.is('main section[aria-label="Comments"] script[async]')).toBe(true);
+    if (comments.provider === 'giscus') {
+      expect(scripts.attr()).toMatchObject({
+        src: 'https://giscus.app/client.js',
+        crossorigin: 'anonymous',
+        ...comments.giscus,
+      });
+      expect($('#disqus_thread')).toHaveLength(0);
+    } else {
+      expect(scripts.attr('src')).toBe(`https://${comments.disqusShortname}.disqus.com/embed.js`);
+      expect($('#disqus_thread')).toHaveLength(1);
+    }
   });
 });
 

@@ -1,0 +1,24 @@
+---
+import { comments } from '../data/site';
+---
+
+{comments.provider !== 'none' && (
+  <section class="section" aria-label="Comments">
+    {comments.provider === 'giscus' ? (
+      <script is:inline src="https://giscus.app/client.js" {...comments.giscus} crossorigin="anonymous" async></script>
+    ) : (
+      <>
+        <div id="disqus_thread"></div>
+        <script is:inline>
+          window.disqus_config = function () {
+            const url = new URL(document.querySelector('link[rel="canonical"]').href);
+            this.page.url = url.href;
+            this.page.identifier = url.pathname;
+          };
+        </script>
+        <script is:inline src={`https://${comments.disqusShortname}.disqus.com/embed.js`} async></script>
+      </>
+    )}
+    <noscript>Enable JavaScript to view comments.</noscript>
+  </section>
+)}

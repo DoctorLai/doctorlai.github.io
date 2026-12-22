@@ -7,6 +7,33 @@ export const itemsPerPage = {
   tags: 20, // /posts/tags/
 };
 
+export const comments: {
+  provider: 'giscus' | 'disqus' | 'none';
+  giscus: Record<`data-${string}`, string>;
+  disqusShortname: string;
+} = {
+  provider: 'giscus',
+  giscus: {
+    'data-repo': 'doctorlai/doctorlai.github.io',
+    'data-repo-id': 'R_kgDONuqpXg',
+    'data-category': 'General',
+    'data-category-id': 'DIC_kwDONuqpXs4DNK0x',
+    'data-mapping': 'pathname',
+    'data-strict': '0',
+    'data-reactions-enabled': '1',
+    'data-emit-metadata': '1',
+    'data-input-position': 'top',
+    'data-theme': 'preferred_color_scheme',
+    'data-lang': 'en',
+    'data-loading': 'lazy',
+  },
+  disqusShortname: '',
+};
+
+if (comments.provider === 'disqus' && !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(comments.disqusShortname)) {
+  throw new Error('src/data/site.ts: set comments.disqusShortname to your Disqus shortname, not a URL.');
+}
+
 export const adsense = {
   /** When enabled, loads the Google AdSense script on every page except the 404 page. */
   enabled: false,

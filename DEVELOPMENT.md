@@ -138,6 +138,13 @@ before Astro adds them to its collections.
   `chromeWebStore` to its listing URL to show a separate link on the home and projects pages.
 - **Profile** (headline, contact links, skills, awards, teaching and problem-solving links,
   navigation) – `src/data/profile.ts`.
+- **Post comments** – set `comments.provider` in [`src/data/site.ts`](src/data/site.ts) and rebuild.
+  Only individual published posts (including lessons) load the widget, after the newer/older links.
+  The default, `giscus`, uses `comments.giscus` to match the post's URL path to a GitHub
+  Discussion in General. Keep the post's `slug` stable to preserve its discussion.
+  Set the provider to `none` to omit the widget, or `disqus` and set `comments.disqusShortname`
+  to the registered shortname, not the full domain. Switching providers does not migrate comments.
+  Review [the privacy policy](PRIVACY.md) before changing providers.
 - **Ads** – `adsense.enabled` in `src/data/site.ts` is `false`. Before re-enabling Google AdSense,
   update [the privacy policy](PRIVACY.md). When enabled, the site loads the script on every page
   except the 404 page and the tests check that `public/ads.txt` lists the configured publisher ID.
