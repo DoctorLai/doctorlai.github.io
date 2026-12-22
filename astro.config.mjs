@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import { projectSitemaps, siteOrigin } from './src/data/site';
 import { cvPdf } from './src/integrations/cv-pdf';
 import { pipeRows } from './src/lib/pipe-rows';
 
@@ -13,7 +14,7 @@ const cvFile = fileURLToPath(new URL('./README.md', import.meta.url));
 
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
-  site: 'https://doctorlai.github.io',
+  site: siteOrigin,
   prerenderConflictBehavior: 'error',
   outDir: fileURLToPath(outDir),
   build: {
@@ -23,6 +24,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      customSitemaps: projectSitemaps,
       // Section indexes such as `posts/index.html` are served at `/posts/`; list them with the
       // trailing slash so crawlers do not go through GitHub Pages' redirect from `/posts`.
       serialize(item) {

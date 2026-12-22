@@ -6,6 +6,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemaps for [Awesome Steem](https://doctorlai.github.io/awesome-steem/sitemap.xml), [C++ Coding Exercises](https://doctorlai.github.io/cpp-coding-exercise/sitemap.xml), [Prompts](https://doctorlai.github.io/prompts/sitemap.xml) and [Steem Posts](https://doctorlai.github.io/steem-posts/sitemap.xml).
+
+## 2026-12-22
+
+### Added
+
 - Comments and reactions on individual posts and programming lessons via [Giscus](https://giscus.app/) and [GitHub Discussions](https://github.com/doctorlai/doctorlai.github.io/discussions).
 
 ## 2026-12-21

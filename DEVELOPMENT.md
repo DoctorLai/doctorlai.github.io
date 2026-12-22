@@ -28,7 +28,8 @@ the certificates shown in the gallery, retains its original rights.
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
 | `/google45f1879d899dba0e.html`                                  | `public/` (verifies the site in Google Search Console)   |
 | `/sitemap.xml`                                                  | `src/pages/sitemap.xml.ts` (published posts only)        |
-| `/rss.xml`, `/sitemap-index.xml`, `/robots.txt`, `/ads.txt`     | generated, or copied from `public/`                      |
+| `/robots.txt`                                                   | `src/pages/robots.txt.ts`                                |
+| `/rss.xml`, `/sitemap-index.xml`, `/ads.txt`                    | generated, or copied from `public/`                      |
 
 The old URLs keep working with and without `.html` (e.g. `/notes` and `/notes.html`), and
 `/experience` and `/publications` redirect to `/experiences` and `/publication`.
@@ -237,10 +238,19 @@ CI builds the site and runs the tests, so an invalid front matter field, a clash
 internal link shows up as a failed check. After a successful build on `main`, the workflow deploys
 the site to GitHub Pages. The post archive, tag listings, RSS feed and sitemaps update automatically.
 
-`/robots.txt` advertises the site-wide `/sitemap-index.xml` and the post-only `/sitemap.xml`.
-The latter lists each published post's canonical URL and a UTC `<lastmod>` timestamp from
+## Sitemaps
+
+`/robots.txt` advertises the site-wide `/sitemap-index.xml`, the post-only `/sitemap.xml`
+and the sitemaps of other GitHub Pages projects on this domain. The post sitemap lists
+each published post's canonical URL and a UTC `<lastmod>` timestamp from
 `updated`, falling back to `date`. Set `updated` in the front matter after a substantive edit.
 Rebuilding the site alone does not change these timestamps.
+
+To add another project's sitemap, check that its URL returns an XML `<urlset>`, not a
+homepage, a 404 or a nested `<sitemapindex>`. Add its case-sensitive path (for example,
+`'/awesome-steem/sitemap.xml',`) to `projectSitemaps` in [`src/data/site.ts`](src/data/site.ts).
+The build adds the URL to both `/sitemap-index.xml` and `/robots.txt` without fetching the
+other repository's files. Adding a project demo alone does not advertise a sitemap.
 
 ## Deployment
 
