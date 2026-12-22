@@ -6,6 +6,7 @@ export const siteOrigin = 'https://doctorlai.github.io';
 export const projectSitemaps = [
   '/awesome-steem/sitemap.xml',
   '/cpp-coding-exercise/sitemap.xml',
+  '/health-checks/sitemap.xml',
   '/prompts/sitemap.xml',
   '/steem-posts/sitemap.xml',
 ].map((path) => {
