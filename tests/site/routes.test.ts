@@ -21,6 +21,7 @@ describe('routes', () => {
     '/404.html',
     '/rss.xml',
     '/sitemap.xml',
+    '/sitemap-posts.xml',
     '/sitemap-index.xml',
     '/robots.txt',
     '/ads.txt',

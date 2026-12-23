@@ -9,6 +9,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - Live demo links for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/) and [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/) on the homepage, Projects page and Chinese profile.
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/sitemap.xml), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/sitemap.xml), [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/sitemap.xml), [Cut Picture](https://doctorlai.github.io/cut-picture/sitemap.xml), [PHP Logo Interpreter](https://doctorlai.github.io/PHPLogoInterpreter/sitemap.xml), [A Sokoban Game](https://doctorlai.github.io/sokoban-web/sitemap.xml), [Steem Reblogger Service](https://doctorlai.github.io/SteemRebloggerService/sitemap.xml) and [VBScript Obfuscator](https://doctorlai.github.io/VBScript_Obfuscator/sitemap.xml).
 
+### Changed
+
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) is now an index of this site's sitemaps and those of my other projects on this domain. The post sitemap moved to [/sitemap-posts.xml](https://doctorlai.github.io/sitemap-posts.xml).
+
 ### Fixed
 
 - The homepage and Publications page no longer scroll sideways on small phones.
@@ -54,7 +58,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Added
 
 - [VBScript Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) and its [Windows command-line walkthrough](https://doctorlai.github.io/VBScript_Obfuscator/) on the homepage and Projects page.
-- A [post sitemap](https://doctorlai.github.io/sitemap.xml) with each published post's canonical URL and last modification date.
+- A [post sitemap](https://doctorlai.github.io/sitemap-posts.xml) with each published post's canonical URL and last modification date.
 
 ### Changed
 

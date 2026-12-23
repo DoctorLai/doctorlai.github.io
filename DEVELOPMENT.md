@@ -28,7 +28,8 @@ the certificates shown in the gallery, retains its original rights.
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
 | `/google45f1879d899dba0e.html`                                  | `public/` (verifies the site in Google Search Console)   |
-| `/sitemap.xml`                                                  | `src/pages/sitemap.xml.ts` (published posts only)        |
+| `/sitemap.xml`                                                  | `src/pages/sitemap.xml.ts` (index of all sitemaps)       |
+| `/sitemap-posts.xml`                                            | `src/pages/sitemap-posts.xml.ts` (published posts only)  |
 | `/robots.txt`                                                   | `src/pages/robots.txt.ts`                                |
 | `/rss.xml`, `/sitemap-index.xml`, `/ads.txt`                    | generated, or copied from `public/`                      |
 
@@ -248,16 +249,19 @@ the site to GitHub Pages. The post archive, tag listings, RSS feed and sitemaps 
 
 ## Sitemaps
 
-`/robots.txt` advertises the site-wide `/sitemap-index.xml`, the post-only `/sitemap.xml`
-and the sitemaps of other GitHub Pages projects on this domain. The post sitemap lists
+`/sitemap.xml` is an index of this site's sitemaps and those of other GitHub Pages projects on
+this domain. `/sitemap-0.xml` lists every page. `/sitemap-posts.xml` lists
 each published post's canonical URL and a UTC `<lastmod>` timestamp from
 `updated`, falling back to `date`. Set `updated` in the front matter after a substantive edit.
 Rebuilding the site alone does not change these timestamps.
 
+`@astrojs/sitemap` also generates `/sitemap-index.xml`, which lists the same files except
+`/sitemap-posts.xml`. `/robots.txt` advertises both indexes and each project sitemap.
+
 To add another project's sitemap, check that its URL returns an XML `<urlset>`, not a
 homepage, a 404 or a nested `<sitemapindex>`. Add its case-sensitive path (for example,
 `'/awesome-steem/sitemap.xml',`) to `projectSitemaps` in [`src/data/site.ts`](src/data/site.ts).
-The build adds the URL to both `/sitemap-index.xml` and `/robots.txt` without fetching the
+The build adds the URL to both indexes and `/robots.txt` without fetching the
 other repository's files. Adding a project demo alone does not advertise a sitemap.
 
 ## Deployment
