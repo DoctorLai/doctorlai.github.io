@@ -1,4 +1,4 @@
-# Projects and links shown on the home page ("Projects & links") and on /projects.
+# Projects and links shown on the home page ("Projects & links"), /projects and /ch.
 #
 # Fields
 #   id           unique identifier
@@ -111,6 +111,7 @@
   demo:
     - 'https://api.steemyy.com'
     - 'https://steem.justyy.com'
+    - 'https://doctorlai.github.io/steem-load-balancer/'
 
 - id: awesome-steem
   name: Awesome Steem
@@ -138,12 +139,14 @@
   url: 'https://github.com/DoctorLai/pricefeed'
   description: Steem witness price feed publishing tool.
   category: steem
+  demo: 'https://doctorlai.github.io/pricefeed/'
 
 - id: steem-witness-auto-switch
   name: Steem Witness Auto Switch
   url: 'https://github.com/DoctorLai/SteemWitnessAutoSwitch'
   description: Automatically switch the Steem witness node.
   category: steem
+  demo: 'https://doctorlai.github.io/SteemWitnessAutoSwitch/'
 
 - id: steemvbs
   name: SteemVBS Library

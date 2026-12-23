@@ -158,7 +158,7 @@ describe('posts', () => {
   });
 
   it('lists every published post once in the post sitemap with its canonical URL and latest date', () => {
-    const xml = load(read('/sitemap.xml'), { xml: true });
+    const xml = load(read('/sitemap-posts.xml'), { xml: true });
     expect(xml('urlset').attr('xmlns')).toBe('http://www.sitemaps.org/schemas/sitemap/0.9');
     const urls = xml('urlset > url')
       .toArray()

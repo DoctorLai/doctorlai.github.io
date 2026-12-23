@@ -6,23 +6,30 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- Live demo links to the online tutorials for [Simple Health Check Tool](https://doctorlai.github.io/health-checks/), [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/) and [LogoTurtle](https://doctorlai.github.io/LogoTurtle/) on the homepage, Projects page and Chinese profile.
-- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/sitemap.xml), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/sitemap.xml), [LogoTurtle](https://doctorlai.github.io/LogoTurtle/sitemap.xml), [Base64 Converter](https://doctorlai.github.io/base64-converter/sitemap.xml), [ROT47 Cipher Converter](https://doctorlai.github.io/rot47-converter/sitemap.xml) and [YAML ↔ JSON Converter](https://doctorlai.github.io/yaml-json-converter/sitemap.xml).
+- Live demo links for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/) and [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/) on the homepage, Projects page and Chinese profile.
+- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/sitemap.xml), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/sitemap.xml), [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/sitemap.xml), [Cut Picture](https://doctorlai.github.io/cut-picture/sitemap.xml), [PHP Logo Interpreter](https://doctorlai.github.io/PHPLogoInterpreter/sitemap.xml), [A Sokoban Game](https://doctorlai.github.io/sokoban-web/sitemap.xml), [Steem Reblogger Service](https://doctorlai.github.io/SteemRebloggerService/sitemap.xml) and [VBScript Obfuscator](https://doctorlai.github.io/VBScript_Obfuscator/sitemap.xml).
 
 ### Changed
 
-- The [privacy policy](https://doctorlai.github.io/privacy) again explains advertising cookies and how to opt out of personalised ads. AdSense stays off.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) is now an index of this site's sitemaps and those of my other projects on this domain. The post sitemap moved to [/sitemap-posts.xml](https://doctorlai.github.io/sitemap-posts.xml).
+
+### Fixed
+
+- The homepage and Publications page no longer scroll sideways on small phones.
 
 ## 2026-12-22
 
 ### Added
 
+- Live demo links to the online tutorials for [Simple Health Check Tool](https://doctorlai.github.io/health-checks/), [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/) and [LogoTurtle](https://doctorlai.github.io/LogoTurtle/) on the homepage, Projects page and Chinese profile.
+- The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Similar Score of Sentence String](https://doctorlai.github.io/SimilarString/sitemap.xml), [LLM Telegram Bot](https://doctorlai.github.io/llm-telegram-bot/sitemap.xml), [LogoTurtle](https://doctorlai.github.io/LogoTurtle/sitemap.xml), [Base64 Converter](https://doctorlai.github.io/base64-converter/sitemap.xml), [ROT47 Cipher Converter](https://doctorlai.github.io/rot47-converter/sitemap.xml) and [YAML ↔ JSON Converter](https://doctorlai.github.io/yaml-json-converter/sitemap.xml).
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemap of the [health-checks](https://github.com/DoctorLai/health-checks) tutorial.
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now list the sitemaps for [Awesome Steem](https://doctorlai.github.io/awesome-steem/sitemap.xml), [C++ Coding Exercises](https://doctorlai.github.io/cpp-coding-exercise/sitemap.xml), [Prompts](https://doctorlai.github.io/prompts/sitemap.xml) and [Steem Posts](https://doctorlai.github.io/steem-posts/sitemap.xml).
 - Comments and reactions on individual posts and programming lessons via [Giscus](https://giscus.app/) and [GitHub Discussions](https://github.com/doctorlai/doctorlai.github.io/discussions).
 
 ### Changed
 
+- The [privacy policy](https://doctorlai.github.io/privacy) again explains advertising cookies and how to opt out of personalised ads. AdSense stays off.
 - Refreshed the [Chinese profile](https://doctorlai.github.io/ch) with work history, teaching and research highlights, Chinese navigation and project descriptions. The project links, publication list, certifications and lesson count now come from the same records as the English site.
 
 ## 2026-12-21
@@ -51,7 +58,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Added
 
 - [VBScript Obfuscator](https://github.com/DoctorLai/VBScript_Obfuscator) and its [Windows command-line walkthrough](https://doctorlai.github.io/VBScript_Obfuscator/) on the homepage and Projects page.
-- A [post sitemap](https://doctorlai.github.io/sitemap.xml) with each published post's canonical URL and last modification date.
+- A [post sitemap](https://doctorlai.github.io/sitemap-posts.xml) with each published post's canonical URL and last modification date.
 
 ### Changed
 

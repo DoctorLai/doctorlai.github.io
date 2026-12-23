@@ -317,6 +317,12 @@ h3 {
   white-space: nowrap;
 }
 
+@media (max-width: 22rem) {
+  .section-header {
+    flex-wrap: wrap;
+  }
+}
+
 .subsection-title {
   margin: 2rem 0 0.75rem;
   font-size: 1.05rem;
@@ -700,6 +706,7 @@ a.chip:hover {
 
 .timeline p {
   margin: 0.2rem 0 0;
+  white-space: normal; /* Let the dates and location in .when wrap on small phones. */
 }
 
 .role {
@@ -781,6 +788,7 @@ a.chip:hover {
   margin-top: 0.15rem;
   color: var(--fg-muted);
   font-size: 0.95rem;
+  overflow-wrap: anywhere;
 }
 
 .pub-authors strong {

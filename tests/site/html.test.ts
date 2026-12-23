@@ -200,7 +200,7 @@ describe('sitemap', () => {
   const sitemap = read('/sitemap-0.xml');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 
-  it('advertises the site index, post sitemap and project sitemaps to crawlers', () => {
+  it('advertises both sitemap indexes and the project sitemaps to crawlers', () => {
     const lines = read('/robots.txt').split(/\r?\n/);
     expect(lines).toContain('User-agent: *');
     expect(lines).toContain('Allow: /');
@@ -210,13 +210,16 @@ describe('sitemap', () => {
     );
   });
 
-  it('indexes the local and same-origin project sitemaps exactly once', () => {
-    const xml = load(read('/sitemap-index.xml'), { xml: true });
+  it.each([
+    ['/sitemap.xml', ['/sitemap-0.xml', '/sitemap-posts.xml']],
+    ['/sitemap-index.xml', ['/sitemap-0.xml']],
+  ])('lists the local and same-origin project sitemaps exactly once in %s', (file, local) => {
+    const xml = load(read(file), { xml: true });
     expect(xml('sitemapindex').attr('xmlns')).toBe('http://www.sitemaps.org/schemas/sitemap/0.9');
     const locations = xml('sitemapindex > sitemap > loc')
       .map((_, loc) => xml(loc).text())
       .get();
-    expect(locations.sort()).toEqual([`${SITE}/sitemap-0.xml`, ...projectSitemaps].sort());
+    expect(locations.sort()).toEqual([...local.map((path) => `${SITE}${path}`), ...projectSitemaps].sort());
     expect(new Set(locations).size).toBe(locations.length);
     for (const url of locations) expect(new URL(url).origin, url).toBe(SITE);
   });
