@@ -12,6 +12,10 @@ interface Props {
 }
 
 const { base, newer, older } = Astro.props;
+
+/** Images carry their own label, because some are dated only by month. */
+const dated = ({ data }: Entry) =>
+  'dateLabel' in data ? data : { datetime: toIsoDate(data.date), dateLabel: formatDate(data.date) };
 ---
 
 {(newer || older) && (
@@ -21,7 +25,7 @@ const { base, newer, older } = Astro.props;
         <small>← Newer</small>
         {newer.data.title}
         <small>
-          <time datetime={toIsoDate(newer.data.date)}>{formatDate(newer.data.date)}</time>
+          <time datetime={dated(newer).datetime}>{dated(newer).dateLabel}</time>
         </small>
       </a>
     )}
@@ -30,7 +34,7 @@ const { base, newer, older } = Astro.props;
         <small>Older →</small>
         {older.data.title}
         <small>
-          <time datetime={toIsoDate(older.data.date)}>{formatDate(older.data.date)}</time>
+          <time datetime={dated(older).datetime}>{dated(older).dateLabel}</time>
         </small>
       </a>
     )}

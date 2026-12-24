@@ -10,6 +10,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - A live demo link to the [What Is My IP](https://doctorlai.github.io/what-is-my-ip/) tutorial on the homepage, Projects page and Chinese profile.
 - [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [What Is My IP](https://doctorlai.github.io/what-is-my-ip/sitemap.xml) and [Prime Factorization](https://doctorlai.github.io/prime-factorization/sitemap.xml).
 
+### Fixed
+
+- The newer and older links under each [image](https://doctorlai.github.io/images/) no longer add a day to images dated only by month. December 2019 was shown as 1 December 2019.
+
 ## 2026-12-23
 
 ### Added
