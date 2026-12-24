@@ -287,6 +287,17 @@ describe('images', () => {
     }
   });
 
+  it('dates neighbouring images in the pager as on their own pages', () => {
+    for (const { href } of listingLinks('/images/', '.gallery a', '.caption strong')) {
+      const $ = page(href);
+      for (const link of $('.pager a')) {
+        const shown = $(link).find('time');
+        const own = page($(link).attr('href')!)('.article-header time');
+        expect([shown.attr('datetime'), shown.text()], href).toEqual([own.attr('datetime'), own.text()]);
+      }
+    }
+  });
+
   it.each(published)('publishes "$title" with an optimised, described image', ({ title, alt, date }) => {
     const $ = linkedPage('/images/', '.gallery a', title, '.caption strong');
     const image = $('figure img');
