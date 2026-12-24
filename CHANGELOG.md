@@ -6,6 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- A live demo link to the [What Is My IP](https://doctorlai.github.io/what-is-my-ip/) tutorial on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [What Is My IP](https://doctorlai.github.io/what-is-my-ip/sitemap.xml) and [Prime Factorization](https://doctorlai.github.io/prime-factorization/sitemap.xml).
+
+## 2026-12-23
+
+### Added
+
 - Live demo links for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/) and [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/) on the homepage, Projects page and Chinese profile.
 - The [sitemap index](https://doctorlai.github.io/sitemap-index.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Load Balancer](https://doctorlai.github.io/steem-load-balancer/sitemap.xml), [Steem Witness Price Feed Publishing Tool](https://doctorlai.github.io/pricefeed/sitemap.xml), [Steem Witness Auto Switch](https://doctorlai.github.io/SteemWitnessAutoSwitch/sitemap.xml), [Cut Picture](https://doctorlai.github.io/cut-picture/sitemap.xml), [PHP Logo Interpreter](https://doctorlai.github.io/PHPLogoInterpreter/sitemap.xml), [A Sokoban Game](https://doctorlai.github.io/sokoban-web/sitemap.xml), [Steem Reblogger Service](https://doctorlai.github.io/SteemRebloggerService/sitemap.xml) and [VBScript Obfuscator](https://doctorlai.github.io/VBScript_Obfuscator/sitemap.xml).
 

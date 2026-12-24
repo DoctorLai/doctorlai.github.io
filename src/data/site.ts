@@ -13,6 +13,7 @@ export const projectSitemaps = [
   '/LogoTurtle/sitemap.xml',
   '/PHPLogoInterpreter/sitemap.xml',
   '/pricefeed/sitemap.xml',
+  '/prime-factorization/sitemap.xml',
   '/prompts/sitemap.xml',
   '/rot47-converter/sitemap.xml',
   '/SimilarString/sitemap.xml',
@@ -22,6 +23,7 @@ export const projectSitemaps = [
   '/SteemRebloggerService/sitemap.xml',
   '/SteemWitnessAutoSwitch/sitemap.xml',
   '/VBScript_Obfuscator/sitemap.xml',
+  '/what-is-my-ip/sitemap.xml',
   '/yaml-json-converter/sitemap.xml',
 ].map((path) => {
   const url = new URL(path, siteOrigin);

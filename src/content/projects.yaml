@@ -182,7 +182,9 @@
   url: 'https://github.com/DoctorLai/what-is-my-ip'
   description: Chrome extension that shows both local and public IP addresses.
   category: extensions
-  demo: 'https://helloacm.com/what-is-my-ip/'
+  demo:
+    - 'https://helloacm.com/what-is-my-ip/'
+    - 'https://doctorlai.github.io/what-is-my-ip/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/show-my-ip-addresses-exte/opljiobgnagdjikipnagigiacllolpaj'
 
 - id: logo-turtle
