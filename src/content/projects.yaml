@@ -51,7 +51,9 @@
   url: 'https://github.com/DoctorLai/steem-proxy-cloudflare'
   description: Steem proxy node via a Cloudflare Snippet.
   category: steem
-  demo: 'https://api2.steemyy.com'
+  demo:
+    - 'https://api2.steemyy.com'
+    - 'https://doctorlai.github.io/steem-proxy-cloudflare/'
 
 - id: hex-viewer
   name: Simple Hex Viewer
@@ -217,6 +219,7 @@
   url: 'https://github.com/DoctorLai/simple-qr-code'
   description: Offline Chrome extension that turns the current page URL or selected text into a QR code.
   category: extensions
+  demo: 'https://doctorlai.github.io/simple-qr-code/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/offline-qr-code-generator/kfhbhjigpkcbpmknfomdobahejfajado'
 
 - id: prime-factorization
