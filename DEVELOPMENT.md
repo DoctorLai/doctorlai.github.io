@@ -48,7 +48,7 @@ the full tag index. Page one keeps its URL; later pages add `page/2`, `page/3` a
 
 ## Commands
 
-Use Node.js 22.19 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
+Use Node.js 22.23.4 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
 The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.json`.
 
 The build prints the CV with Playwright's headless Chromium. Install it once, and again after
@@ -281,15 +281,12 @@ must be set to **GitHub Actions** (Settings → Pages).
 
 ## Notes
 
-- `astro` is pinned to `7.3.8`, the newest release that runs on Node.js 22.20; Astro 7.4+ needs
-  Node.js 22.23.4 or newer. `@astrojs/markdown-satteri` (used to configure Markdown in
-  `astro.config.mjs`) is pinned to `0.4.3`, the version that Astro release depends on. The
-  Markdown loader uses Astro's exact `@astrojs/internal-helpers` version so both read the same
-  front matter when deciding whether a file is a draft. Upgrade Node.js first, then upgrade
-  Astro and the `@astrojs/*` packages together, e.g. with
-  `npx @astrojs/upgrade`. For the same reason `eslint-plugin-astro` stays on 1.x (2.0+ needs
-  Node.js 22.22.3). `@astrojs/sitemap` stays at `3.7.4`: version `3.7.5` switched to `sitemap` 10,
-  which requires Node.js 22.22.1. Dependabot holds back these updates.
+- Upgrade `astro` and the `@astrojs/*` packages together, e.g. with `npx @astrojs/upgrade`;
+  Dependabot groups them. Two are pinned to the versions that Astro itself uses:
+  `@astrojs/markdown-satteri`, which configures Markdown in `astro.config.mjs`, and
+  `@astrojs/internal-helpers`, so that the Markdown loader reads front matter the way Astro does
+  when deciding whether a file is a draft. If Astro needs a newer Node.js, raise `engines` in
+  `package.json` and the version in this guide and [CONTRIBUTING.md](CONTRIBUTING.md) too.
 - Astro 7 renders Markdown with Sätteri, so Markdown plugins go in
   `satteri({ hastPlugins, mdastPlugins })` in `astro.config.mjs`. The older
   `markdown.remarkPlugins`/`rehypePlugins` options only work with the `unified()` processor from
