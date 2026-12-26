@@ -18,7 +18,7 @@ lesson:
 
 The bit count for a number can reuse the result for a smaller one.
 
-Dropping the last binary digit of 13 gives 6. The discarded bit is 1, so the answer for 13 is the answer for 6 plus one.
+Dropping the [last binary digit](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) of 13 gives 6. The discarded bit is 1, so the answer for 13 is the answer for 6 plus one.
 
 Start with `count[0] = 0` and fill the table upwards using `count[i // 2] + i % 2`. Even numbers inherit their parent's count unchanged.
 

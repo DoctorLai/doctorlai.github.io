@@ -20,7 +20,7 @@ One broken key is enough to make a whole word impossible to type.
 
 If the letter r is unavailable, `blue sky red kite` still contains three usable words. Keep the broken keys in a set and stop checking a word at its first forbidden letter.
 
-An alternative is to intersect each word's character set with the broken set. What does an empty intersection tell us?
+An alternative is to intersect each word's character set with the broken set. What does an [empty intersection](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) tell us?
 
 The set method reads almost like the question. A word is usable when its letters and the broken keys have nothing in common.
 

@@ -41,4 +41,4 @@ def triplet(nums):
 print(triplet([2, 5, 1, 6]), triplet([1, 1, 2]))  # True False
 ```
 
-The triple need not occupy three adjacent positions. In `[3, 1, 4, 2, 5]` no three neighbours increase together, but the entries at indices 0, 2 and 4 give `3, 4, 5`.
+The triple [need not occupy three adjacent positions](/posts/teaching-kids-day-105-is-subsequence-algorithm-via-two-pointer). In `[3, 1, 4, 2, 5]` no three neighbours increase together, but the entries at indices 0, 2 and 4 give `3, 4, 5`.

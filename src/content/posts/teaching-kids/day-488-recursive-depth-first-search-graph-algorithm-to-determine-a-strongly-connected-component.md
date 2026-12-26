@@ -19,7 +19,7 @@ lesson:
 
 If one city can reach every other city, can everybody get back?
 
-For the directed edges `A → B → C`, starting at A visits everything but C cannot return. Reverse every road and search again from A. This time only A is reachable.
+For the [directed edges](/posts/teaching-kids-day-44-introduction-to-graph-data-structure) `A → B → C`, starting at A visits everything but C cannot return. [Reverse every road](/posts/teaching-kids-day-148-reverse-a-graph-adjacency-list) and search again from A. This time only A is reachable.
 
 If both searches cover all cities, every city can reach A and A can reach every city. Joining those routes proves strong connectivity.
 

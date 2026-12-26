@@ -22,6 +22,6 @@ Take two rows `[1, 4, 6]` and `[8, 9, 11]`. The order continues across the row b
 
 Use that conversion for each midpoint. What goes wrong if the second row starts at 5 instead?
 
-A row starting at 5 would come immediately after a 6, so the flattened order would drop at that boundary. Each row being sorted separately is a weaker promise than binary search needs.
+A row starting at 5 would come immediately after a 6, so the [flattened order](/posts/teaching-kids-day-232-introducing-the-chain-function-in-python) would drop at that boundary. Each row being sorted separately is a weaker promise than binary search needs.
 
 Test the first item of the second row. Its flat index is exactly the row width, so the quotient must be 1 and the remainder 0. This catches a mix-up between row count and column count.

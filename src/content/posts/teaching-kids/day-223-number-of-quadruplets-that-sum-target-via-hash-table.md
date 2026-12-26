@@ -20,8 +20,8 @@ We can count four-list combinations by joining two tables of pair sums.
 
 Suppose two different pairs from the first lists sum to 5. A pair from the remaining lists summing to 3 completes both choices for target 8.
 
-Store a frequency for each first-pair sum. Looking up the complement for each second pair counts all index choices, including repeated values that a set would lose.
+Store a [frequency](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) for each first-pair sum. Looking up the complement for each second pair counts all index choices, including repeated values that a set would lose.
 
-If the other side also has three pairs making 3, those two pairs making 5 can be combined in six ways. Multiplying counts is what lets us work with sums without listing each quadruple.
+If the other side also has three pairs making 3, those two pairs making 5 can be combined in six ways. [Multiplying counts](/posts/teaching-kids-day-499-introduction-to-cartesian-product-math) is what lets us work with sums without listing each quadruple.
 
 For a zero target, store just the first table. Whenever a pair from the other two lists sums to `s`, add the frequency of `-s` to the answer. A pair worth 7 needs partners worth `-7`.

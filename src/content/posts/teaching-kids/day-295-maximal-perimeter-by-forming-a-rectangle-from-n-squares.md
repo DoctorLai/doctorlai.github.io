@@ -20,8 +20,8 @@ Which arrangement of six identical squares gives the longer outside boundary?
 
 With side length 3, one row of six makes a 3 by 18 rectangle with perimeter 42. Two rows of three make a 6 by 9 rectangle with perimeter 30.
 
-Both areas are 54. For a fixed number of tiles, compare factor pairs to see why the longest, narrowest arrangement wins.
+Both areas are 54. For a fixed number of tiles, compare [factor pairs](/posts/teaching-kids-day-482-backtracking-algorithm-to-find-factor-combinations-math-recursive-depth-first-search) to see why the longest, narrowest arrangement wins.
 
 For twelve unit squares the possible dimensions are 1 by 12, 2 by 6 and 3 by 4, ignoring rotations. Their perimeters are 26, 16 and 14. The pair nearest a square minimises the perimeter instead.
 
-The rectangle exercise asks for sides as close together as possible. For area 20, start at 4, the integer square root. It divides 20 exactly, producing a 4 by 5 rectangle on the first attempt.
+The rectangle exercise asks for sides as close together as possible. For area 20, start at 4, the [integer square root](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root). It divides 20 exactly, producing a 4 by 5 rectangle on the first attempt.

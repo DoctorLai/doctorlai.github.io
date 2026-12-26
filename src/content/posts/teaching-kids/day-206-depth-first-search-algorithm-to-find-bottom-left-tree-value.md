@@ -24,4 +24,4 @@ The comparison must be strict. Replacing a saved node on an equal depth would le
 
 A depth record should change only when the traversal descends to a new level. If the root is at depth zero, start the record below zero so even a one-node tree produces an answer.
 
-Reversing the order of the two recursive calls produces the bottom-right value with the same depth test. On a tree with two deepest leaves, try both orders to see which tie gets kept.
+Reversing the order of the two [recursive calls](/posts/teaching-kids-day-1-recursion-in-five-minutes) produces the bottom-right value with the same depth test. On a tree with two deepest leaves, try both orders to see which tie gets kept.

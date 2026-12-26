@@ -20,9 +20,9 @@ An Armstrong number can be reconstructed from powers of its own digits.
 
 For 153 there are three digits, so compute `1³ + 5³ + 3³ = 1 + 125 + 27 = 153`. A four-digit input needs fourth powers instead.
 
-Keep the original value before repeatedly dividing to extract digits. Otherwise the final comparison may accidentally be against zero.
+Keep the original value before [repeatedly dividing to extract digits](/posts/teaching-kids-day-564-algorithms-to-separate-the-digits-of-a-number-array). Otherwise the final comparison may accidentally be against zero.
 
-The exponent can be read directly from the number of decimal characters. Compare 153 with the adjacent number 154 to check that the equality is doing real work.
+The exponent can be read directly from the [number of decimal characters](/posts/teaching-kids-day-344-algorithms-to-count-numbers-with-odd-number-of-digits). Compare 153 with the adjacent number 154 to check that the equality is doing real work.
 
 ```python
 def armstrong(n):

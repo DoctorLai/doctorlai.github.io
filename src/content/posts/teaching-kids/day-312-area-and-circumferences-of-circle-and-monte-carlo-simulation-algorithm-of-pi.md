@@ -19,7 +19,7 @@ lesson:
 
 A square and a circle give us a way to estimate pi by counting dots.
 
-Sample points uniformly in a unit square. The points with `x² + y² ≤ 1` lie inside a quarter circle whose area is `π/4`. If 785 of 1,000 points land inside, the estimate is 3.14.
+Sample points uniformly in a unit square. The points with [`x² + y² ≤ 1`](/posts/teaching-kids-day-50-pythagorean-theorem-and-algorithm-to-find-pythagorean-numbers) lie inside a quarter circle whose area is `π/4`. If 785 of 1,000 points land inside, the estimate is 3.14.
 
 Repeat with a fresh sample. Why should two estimates from the same number of points differ?
 

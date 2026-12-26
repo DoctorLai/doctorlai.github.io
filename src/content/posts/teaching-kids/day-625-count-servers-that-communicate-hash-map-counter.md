@@ -21,7 +21,7 @@ A server communicates if another server shares its row or column.
 
 In the grid with rows `110`, `000` and `001`, the top pair can communicate, but the bottom server is alone. Count the occupied cells per row and per column first.
 
-On a second pass, count a server when either total is greater than one. If both are greater, it still contributes just once.
+On a second pass, count a server when either total is greater than one. If both are greater, it still [contributes just once](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm).
 
 A server that is alone in its row may still have a partner in its column. Try appending `001` as a fourth row in the example. The two servers in the last column now join the communicating count, bringing it to four.
 

@@ -19,7 +19,7 @@ lesson:
 
 A run length can contain more than one digit.
 
-In the notation `12a3b`, the first two characters describe a single count of twelve. Accumulate the count with `count = 10 * count + digit` until the letter arrives. Emit that many copies and reset the count.
+In the notation `12a3b`, the first two characters describe a single count of twelve. [Accumulate the count](/posts/teaching-kids-day-192-check-if-word-equals-summation-of-two-words) with `count = 10 * count + digit` until the letter arrives. Emit that many copies and reset the count.
 
 Check the decoded length before inspecting the letters. This example should produce fifteen characters, not six.
 

@@ -19,7 +19,7 @@ lesson:
 
 A next-right link connects neighbours at the same depth, even across different parents.
 
-Save the queue size before starting a level. As each node comes out, point the preceding node at it. After the last node, end the chain with an empty link.
+Save the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) size before starting a level. As each node comes out, point the preceding node at it. After the last node, end the [chain with an empty link](/posts/teaching-kids-day-39-the-linked-list-data-structure).
 
 Reset the predecessor for the next batch. Otherwise the last node of one level could incorrectly point down to the first node of the next.
 

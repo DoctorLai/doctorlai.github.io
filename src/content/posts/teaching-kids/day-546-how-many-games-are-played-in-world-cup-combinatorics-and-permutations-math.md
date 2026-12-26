@@ -32,4 +32,4 @@ knockout_games = 16 - 1
 print(group_games + knockout_games + 1)  # 64
 ```
 
-A team that gets a bye advances without eliminating anybody. Even with an odd starting count, each game removes one team. A seven-team knockout therefore needs exactly six games.
+A team that gets a bye advances without eliminating anybody. Even with an odd starting count, [each game removes one team](/posts/teaching-kids-day-648-algorithms-to-find-the-vertex-of-zero-indegree-in-a-directed-acyclic-graph). A seven-team knockout therefore needs exactly six games.

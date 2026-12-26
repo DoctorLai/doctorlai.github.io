@@ -21,7 +21,7 @@ Can a whole word be typed without leaving one keyboard row?
 
 Store the letters of each row in a set. The lowercase letters of `Tree` all belong to the top row, whereas `Train` also needs letters from other rows.
 
-Test whether the word's letter set is a subset of any row. A repeated letter should make no difference to that decision.
+Test whether the word's [letter set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) is a subset of any row. A repeated letter should make no difference to that decision.
 
 A word that uses one row should pass at least one subset test. This also accepts repeated letters and words beginning with a capital.
 

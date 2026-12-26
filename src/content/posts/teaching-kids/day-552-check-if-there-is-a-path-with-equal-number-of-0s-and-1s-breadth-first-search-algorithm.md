@@ -19,9 +19,9 @@ lesson:
 
 Why is a visited flag per grid cell insufficient for a balanced path?
 
-Two routes into the same square can have different numbers of ones. A suffix that balances one prefix might not balance the other. Queue the position together with the balance between ones and zeroes.
+Two routes into the same square can have different numbers of ones. A suffix that balances one prefix might not balance the other. Queue [the position together with the balance](/posts/teaching-kids-day-527-finding-path-sum-in-binary-tree-via-breadth-first-search-algorithm-and-iterative-dfs) between ones and zeroes.
 
-Merge only states with all three fields equal. A balance larger in magnitude than the number of remaining moves can never return to zero.
+Merge only states with all three fields equal. A balance larger in magnitude than the number of remaining moves [can never return to zero](/posts/teaching-kids-day-638-number-of-ways-to-stay-in-the-same-place-after-some-steps-top-down-dynamic-programming-algorithm-recursion-with-memoization).
 
 At a square with balance 2 and two moves left, both future cells must be zeroes. A single one would make it impossible to recover. Try labelling a small grid with the set of balances that can reach each square.
 

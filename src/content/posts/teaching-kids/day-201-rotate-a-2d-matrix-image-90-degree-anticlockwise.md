@@ -18,7 +18,7 @@ lesson:
 
 Which reversal changes a clockwise matrix rotation into an anticlockwise one?
 
-Transpose the matrix, then reverse the order of its rows instead of reversing the contents of each row. The old position `(r, c)` lands at `(n - 1 - c, r)` for a square of side `n`.
+Transpose the matrix, then [reverse the order of its rows](/posts/teaching-kids-day-4-reversing-a-list-using-stack) instead of reversing the contents of each row. The old position `(r, c)` lands at `(n - 1 - c, r)` for a square of side `n`.
 
 The old top-left corner should now be at the bottom left. Use a clockwise turn as an inverse test.
 

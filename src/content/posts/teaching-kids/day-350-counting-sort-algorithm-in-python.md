@@ -19,7 +19,7 @@ lesson:
 
 When the range is small, counting can replace comparisons.
 
-For `[3, 1, 3, 2, 1]`, record two ones, one two and two threes. Reading the buckets in order reconstructs the sorted list. Negative values can be shifted by the minimum before indexing.
+For `[3, 1, 3, 2, 1]`, [record two ones, one two and two threes](/posts/teaching-kids-day-251-implement-the-counter-method-in-python). Reading the buckets in order reconstructs the sorted list. Negative values can be shifted by the minimum before indexing.
 
 Would a bucket for every possible value still make sense for just two numbers a billion apart?
 

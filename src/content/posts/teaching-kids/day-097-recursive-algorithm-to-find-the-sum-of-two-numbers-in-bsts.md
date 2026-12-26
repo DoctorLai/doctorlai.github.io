@@ -18,10 +18,10 @@ lesson:
 
 Two search trees give us two separate places to look for a pair.
 
-For a target of 13, visiting a 5 in the first tree turns the problem into a search for 8 in the second. Follow the smaller or larger branch there as usual.
+For a target of 13, visiting a 5 in the first tree turns the problem into a search for 8 in the second. Follow the [smaller or larger branch](/posts/teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree) there as usual.
 
 Two fives from the first tree cannot answer a target of 10 by themselves. The second value must belong to the other tree.
 
 If the trees have very different sizes, try walking the smaller one and searching the larger one. The cost of each lookup depends on the larger tree's height, so a badly skewed tree changes that calculation.
 
-Another approach is to read one tree in increasing order and the other in decreasing order. If the sum is too small, move only the increasing side. Moving the other would make the shortfall worse.
+Another approach is to [read one tree in increasing order](/posts/teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-iteration) and the other in decreasing order. If the sum is too small, move only the increasing side. Moving the other would make the shortfall worse.

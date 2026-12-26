@@ -25,4 +25,4 @@ The state also needs the player to move. If no winning line exists and there are
 
 A board has three rows, three columns and two diagonals to check. Testing all eight lines catches a completed diagonal even when no row or column has three matching marks.
 
-After a move in the top middle square, only its row and column can contain a new winning line. A move in the centre can affect four lines because it belongs to both diagonals as well.
+After a move in the top middle square, only its row and column can contain a new winning line. A move in the centre can affect four lines because it belongs to [both diagonals](/posts/teaching-kids-day-246-square-matrix-diagonal-sum) as well.

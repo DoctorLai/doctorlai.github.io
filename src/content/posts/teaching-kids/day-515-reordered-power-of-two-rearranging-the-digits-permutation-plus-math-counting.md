@@ -19,7 +19,7 @@ lesson:
 
 Can the digits of 821 be rearranged into a power of two?
 
-The number 128 uses the same digits, so the answer is yes. Instead of generating every permutation of the input, compare its ten digit counts with those of candidate powers of two of the same length.
+The number 128 uses the same digits, so the answer is yes. Instead of generating [every permutation](/posts/teaching-kids-day-111-recursive-permutation-algorithm) of the input, compare its ten [digit counts](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) with those of candidate powers of two of the same length.
 
 Starting with genuine powers also avoids treating a spelling with leading zeroes as a valid rearrangement.
 

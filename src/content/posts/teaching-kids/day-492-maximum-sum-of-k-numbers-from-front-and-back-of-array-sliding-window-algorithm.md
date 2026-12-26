@@ -23,7 +23,7 @@ For `[1, 2, 3, 4, 5, 6, 1]` and three picks, the four cards left in the middle s
 
 Subtract its sum of 10 from the total 22 to get 12. If every card is taken, the leftover block has length zero.
 
-The middle window loses its first card and gains a new last card at each step. Updating just those two contributions avoids a fresh sum for every possible block.
+The middle window loses its first card and gains a new last card at each step. [Updating just those two contributions](/posts/teaching-kids-day-591-maximum-number-of-vowels-in-a-substring-of-given-length-sliding-window-algorithm) avoids a fresh sum for every possible block.
 
 ```python
 a = [1, 2, 3, 4, 5, 6, 1]

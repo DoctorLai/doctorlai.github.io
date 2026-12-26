@@ -19,7 +19,7 @@ lesson:
 
 A sorted pair below the threshold tells us about many smaller pairs too.
 
-Sort `[-1, 1, 2, 3]` and use target 3. The two ends total 2, so -1 works with every other entry. Count three pairs at once and advance the left pointer.
+Sort `[-1, 1, 2, 3]` and use target 3. The two ends total 2, so -1 works with every other entry. Count three pairs at once and [advance the left pointer](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted).
 
 The remaining smallest pair totals exactly 3. The condition is strict, so those remaining pairs contribute nothing.
 
@@ -37,4 +37,4 @@ while i < j:
 print(total)  # 3
 ```
 
-Equal values still occupy different positions. For `[1, 1, 1]` with target 3, the first 1 contributes two pairs and the second contributes one. Converting the list to a set would lose all three.
+Equal values still occupy different positions. For `[1, 1, 1]` with target 3, the first 1 contributes two pairs and the second contributes one. [Converting the list to a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) would lose all three.

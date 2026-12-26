@@ -21,9 +21,9 @@ Which vertices in a directed acyclic graph must be starting points?
 
 With arrows `A → C`, `B → C` and `C → D`, neither A nor B has an incoming edge. No other starting point can reach them, so both are required.
 
-Every other vertex can be traced backwards to such a source because the graph has no cycles. Count incoming edges to find the complete answer.
+Every other vertex can be traced backwards to such a source because [the graph has no cycles](/posts/teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs). Count incoming edges to find the complete answer.
 
-A destination set is enough when we only care whether the incoming count is zero. Include all the vertices in the starting set, even those that occur in no edge.
+A [destination set](/posts/teaching-kids-day-153-find-root-of-n-ary-tree-using-hash-set) is enough when we only care whether the incoming count is zero. Include all the vertices in the starting set, even those that occur in no edge.
 
 ```python
 edges = [("A", "C"), ("B", "C"), ("C", "D")]

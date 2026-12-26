@@ -23,7 +23,7 @@ Begin with `0, 1`. Prefix the original order with 0 and the reversed order with 
 
 At the join, the old suffix is identical on both sides, so only the added bit changes. Check that the final word also differs from the first in one position.
 
-To test a circular Gray code, include the step from the last word back to the first. Each XOR should have exactly one set bit.
+To test a circular Gray code, include the step from the last word back to the first. Each [XOR](/posts/teaching-kids-day-83-find-the-single-number-in-array) should have [exactly one set bit](/posts/teaching-kids-day-75-algorithms-of-power-of-two).
 
 ```python
 codes = [0b00, 0b01, 0b11, 0b10]

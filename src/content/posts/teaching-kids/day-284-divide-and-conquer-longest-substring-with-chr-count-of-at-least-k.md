@@ -24,4 +24,4 @@ Recount letters inside each smaller piece. A letter common enough in the origina
 
 With a minimum frequency of three, consider `aabbbccaaa`. Splitting on c leaves two pieces that must be examined separately. The first piece now has too few a's, even though there were five in the original string.
 
-If the current piece is shorter than the required count, even a piece made of one repeated letter would fail. We can return zero immediately without building another frequency table.
+If the current piece is shorter than the required count, even a piece made of one repeated letter would fail. We can return zero immediately without building another [frequency table](/posts/teaching-kids-day-251-implement-the-counter-method-in-python).

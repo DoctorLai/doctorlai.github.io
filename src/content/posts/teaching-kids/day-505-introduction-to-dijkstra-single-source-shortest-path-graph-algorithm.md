@@ -21,7 +21,7 @@ Why can Dijkstra's algorithm finalise the nearest unsettled vertex?
 
 Suppose A reaches B for 6 and C for 2, and C reaches B for 1. Settling C first improves B's tentative cost to 3. A later heap entry for 6 is now obsolete.
 
-With nonnegative edges, extending a more expensive unfinished route cannot improve a settled distance. That is the assumption behind the priority queue.
+With nonnegative edges, extending a more expensive unfinished route cannot improve a settled distance. That is the assumption behind the [priority queue](/posts/teaching-kids-day-42-introduction-to-heap-and-priority-queue).
 
 Once a distance improves, remember the predecessor that supplied the new cost. In this example, following the recorded links backwards from B gives C and then A. Reversing them recovers the route as well as its price.
 

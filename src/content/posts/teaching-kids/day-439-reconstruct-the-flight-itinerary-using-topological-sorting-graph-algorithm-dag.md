@@ -23,6 +23,6 @@ Given `B → C`, `A → B` and `C → D`, only A has no arriving flight. Follow 
 
 The no-repeat assumption makes this a chain. If airports can be revisited, an ordering of vertices alone may not account for every ticket.
 
-In a valid chain the departure airport that never occurs as a destination is unique. If that set is empty, the flights could form a cycle. Following the next flight without checking for repeated airports could then go on forever.
+In a valid chain the departure airport that [never occurs as a destination](/posts/teaching-kids-day-649-algorithms-to-find-the-unique-vertex-of-zero-indegree-in-a-directed-acyclic-graph) is unique. If that set is empty, the flights could form a cycle. Following the next flight without checking for repeated airports could then go on forever.
 
-Compare `A → B`, `B → A` and `A → C`. The route A, B, A, C uses every ticket once, even though A appears twice. The linked problem needs us to track tickets individually.
+Compare `A → B`, `B → A` and `A → C`. The route A, B, A, C [uses every ticket once](/posts/teaching-kids-day-617-conditions-that-a-connected-graph-can-be-drawn-with-one-stroke-euler-path-euler-cycle-circuit), even though A appears twice. The linked problem needs us to track tickets individually.

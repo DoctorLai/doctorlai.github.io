@@ -23,6 +23,6 @@ In `babad`, both `bab` and `aba` are palindromes of length three. An interval is
 
 Fill the table from short intervals to long ones. Save the start and length of a best interval instead of copying the substring every time.
 
-A tie such as `bab` versus `aba` is a good reason to test more than one property. Check that the answer occurs in the input, reads the same backwards and has length three. Requiring a particular spelling might reject another correct solution.
+A tie such as `bab` versus `aba` is a good reason to test more than one property. Check that the answer occurs in the input, [reads the same backwards](/posts/teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome) and has length three. Requiring a particular spelling might reject another correct solution.
 
-In `abca` the two a's match but the inside `bc` does not. We can skip a letter to get `aba` as a subsequence. For a substring the gap is forbidden, so the longest answer has length one.
+In `abca` the two a's match but the inside `bc` does not. We can skip a letter to get `aba` as a [subsequence](/posts/teaching-kids-day-105-is-subsequence-algorithm-via-two-pointer). For a substring the gap is forbidden, so the longest answer has length one.

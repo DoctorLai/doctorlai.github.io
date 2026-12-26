@@ -18,7 +18,7 @@ lesson:
 
 Can a long even palindrome exist without an equal adjacent pair?
 
-Its two middle characters must mirror each other. Conversely, two equal neighbours already form a palindrome of length two. So checking whether all palindromic substrings have odd length takes only one pass over adjacent pairs.
+Its two middle characters must [mirror each other](/posts/teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome). Conversely, two equal neighbours already form a palindrome of length two. So checking whether all palindromic substrings have odd length takes only one pass over [adjacent pairs](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield).
 
 Compare `ababa` with `abba`. There is no need to enumerate every odd palindrome.
 

@@ -21,8 +21,8 @@ Dividing a problem in half still leaves the question of how to combine the answe
 
 Split `[8, 2, 5, 9]` into pairs. Their maxima are 8 and 9, and one final comparison returns 9. The three comparisons are no fewer than a scan needs.
 
-For a ruler, draw the middle mark and recurse on both halves with shorter marks. The same subdivision produces a very different result.
+For a ruler, draw the middle mark and [recurse on both halves](/posts/teaching-kids-day-1-recursion-in-five-minutes) with shorter marks. The same subdivision produces a very different result.
 
 Eight values give four pairwise winners, then two, then one. Adding the comparisons gives seven. The difference from a scan is that the four comparisons in the first round can be done independently.
 
-For a maximum **subarray** the best answer can cross the split. In `[2, 3 | 4, -8]` the two best halves give 5 and 4, while a suffix joined to a prefix gives 9.
+For a [maximum **subarray**](/posts/teaching-kids-day-305-kadanes-algorithm-to-compute-maximum-subarray-sum-math) the best answer can cross the split. In `[2, 3 | 4, -8]` the two best halves give 5 and 4, while a suffix joined to a prefix gives 9.

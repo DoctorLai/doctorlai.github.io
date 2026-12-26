@@ -19,7 +19,7 @@ lesson:
 
 A chessboard pattern needs no separate colour variable for every square.
 
-Number the rows and columns from zero. The parity of `row + column` changes whenever we move horizontally or vertically by one square. Squares on the same diagonal retain their colour.
+Number the rows and columns from zero. The parity of `row + column` changes whenever we move horizontally or vertically by one square. Squares on the [same diagonal](/posts/teaching-kids-day-31-backtracking-algorithm-to-solve-n-queen-problem) retain their colour.
 
 Use nested loops to position the turtle at each corner before filling the square. Check that the first square changes colour on the next row.
 

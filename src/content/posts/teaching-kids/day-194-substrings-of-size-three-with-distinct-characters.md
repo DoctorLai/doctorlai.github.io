@@ -18,7 +18,7 @@ lesson:
 
 How many three-letter windows contain three different characters?
 
-Slide across `abcaab`. The windows `abc` and `bca` qualify; `caa` and `aab` do not. The two successes overlap, so jumping ahead three places would miss one.
+Slide across `abcaab`. The windows `abc` and `bca` qualify; `caa` and `aab` do not. The two successes overlap, so [jumping ahead three places](/posts/teaching-kids-day-341-repeated-k-length-substrings-sliding-window) would miss one.
 
 For a fixed width of three, testing the three pairs is enough. What information would you keep for a much wider window?
 
@@ -29,4 +29,4 @@ s = "abcaab"
 print([i for i in range(len(s) - 2) if len(set(s[i:i + 3])) == 3])  # [0, 1]
 ```
 
-For a wider window, store a count for each letter. When the first a leaves `aabc`, the remaining `abc` still contains an a. Only a count that falls to zero should remove a letter from the table.
+For a wider window, store a [count for each letter](/posts/teaching-kids-day-251-implement-the-counter-method-in-python). When the first a leaves `aabc`, the remaining `abc` still contains an a. Only a count that falls to zero should remove a letter from the table.

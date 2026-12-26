@@ -19,10 +19,10 @@ lesson:
 
 A shared digit beats every possible two-digit answer.
 
-If one list contains 2, 4 and 7 and another contains 4 and 8, their smallest common digit is 4. With no intersection, take the minimum from each list and put the smaller digit first.
+If one list contains 2, 4 and 7 and another contains 4 and 8, their [smallest common digit](/posts/teaching-kids-day-559-algorithms-to-find-minimum-common-value-of-two-sorted-arrays-binary-search-two-pointer-brute-force-hash-set-intersection) is 4. With no intersection, take the minimum from each list and put the smaller digit first.
 
 For `[5, 7]` and `[2, 9]`, that makes 25 rather than 52. The exercise uses digits from 1 to 9.
 
-A shared digit need not be the smallest digit of either input. For `[1, 7]` and `[2, 7]`, the number 7 still wins over 12. Checking the intersection first prevents that mistake.
+A shared digit need not be the smallest digit of either input. For `[1, 7]` and `[2, 7]`, the number 7 still wins over 12. [Checking the intersection first](/posts/teaching-kids-day-115-two-array-intersection-algorithms) prevents that mistake.
 
 In the no-overlap case, neither list alone can supply both digits. Pick one from each. With positive digits, reducing the tens digit by one saves ten, more than any change to the units digit can cost.

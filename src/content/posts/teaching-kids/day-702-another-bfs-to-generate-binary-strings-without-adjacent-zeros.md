@@ -19,7 +19,7 @@ lesson:
 
 Do we need to carry a full string in every queue entry?
 
-A binary prefix can be stored as an integer together with its length. Append a bit by doubling the value and adding that bit. After a nonempty prefix ending in zero, permit only a one.
+A binary prefix can be stored as an integer together with its length. [Append a bit](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) by doubling the value and adding that bit. After a nonempty prefix ending in zero, permit only a one.
 
 The length is essential: `01` and `1` have the same numeric value. Restore the leading zeroes when printing the completed strings.
 
@@ -31,4 +31,4 @@ values = [2, 3, 5, 6, 7]
 print([format(n, f"0{width}b") for n in values])  # ['010', '011', '101', '110', '111']
 ```
 
-A nonempty prefix with an odd numeric value ends in 1, so either bit may follow. For value zero we need to check the length: the empty prefix may accept a zero, but the one-bit prefix `0` may not.
+A nonempty prefix with an [odd numeric value](/posts/teaching-kids-day-635-maximum-odd-binary-number) ends in 1, so either bit may follow. For value zero we need to check the length: the empty prefix may accept a zero, but the one-bit prefix `0` may not.

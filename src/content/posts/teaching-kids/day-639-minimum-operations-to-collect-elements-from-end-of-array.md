@@ -35,4 +35,4 @@ for moves, x in enumerate(reversed(a), 1):
 print(moves)  # 4
 ```
 
-Only the last occurrence of each required number matters. If those positions are 2, 5 and 7 in an eight-item array, we must reach index 2 from the right, taking six items.
+Only the [last occurrence of each required number](/posts/teaching-kids-day-335-remove-last-duplicate-entries-hash-table) matters. If those positions are 2, 5 and 7 in an eight-item array, we must reach index 2 from the right, taking six items.

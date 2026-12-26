@@ -20,7 +20,7 @@ To choose a close group of scores, sort before looking at differences.
 
 For scores `[9, 4, 1, 7]` and a group of two, the sorted gaps are 3, 3 and 2. The closest pair is 7 and 9.
 
-For a group of size `k`, inspect consecutive windows of that size. Skipping a score inside the chosen range cannot improve the gap between its endpoints.
+For a group of size `k`, inspect [consecutive windows of that size](/posts/teaching-kids-day-591-maximum-number-of-vowels-in-a-substring-of-given-length-sliding-window-algorithm). Skipping a score inside the chosen range cannot improve the gap between its endpoints.
 
 For a single score the spread is always zero. Using `k - 1` as the offset from the start gives the right answer even for that smallest window.
 

@@ -19,7 +19,7 @@ lesson:
 
 Why must an undirected graph contain an even number of odd-degree vertices?
 
-Count all the edge ends. Each ordinary edge adds one at each endpoint, so the sum of all degrees is twice the edge count. Removing the even terms leaves an even sum of odd numbers.
+Count all the edge ends. Each [ordinary edge](/posts/teaching-kids-day-44-introduction-to-graph-data-structure) adds one at each endpoint, so the sum of all degrees is twice the edge count. Removing the even terms leaves an even sum of odd numbers.
 
 An odd number of odd terms could never produce that sum. Check a star with three leaves: the centre is odd too.
 

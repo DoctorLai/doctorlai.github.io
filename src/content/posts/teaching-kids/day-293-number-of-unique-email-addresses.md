@@ -18,7 +18,7 @@ lesson:
 
 Two differently written email addresses can belong to the same mailbox under the puzzle's rules.
 
-For `a.b+shop@example.com`, split at the at-sign. Discard the local suffix beginning with plus and remove dots from what remains. The result is `ab@example.com`.
+For `a.b+shop@example.com`, [split at the at-sign](/posts/teaching-kids-day-351-algorithm-to-truncate-sentence-via-split-function). Discard the local suffix beginning with plus and [remove dots](/posts/teaching-kids-day-157-remove-vowels-from-a-string) from what remains. The result is `ab@example.com`.
 
 Do not strip dots from the domain. Put normalised addresses in a set, and remember these are exercise rules rather than universal email behaviour.
 

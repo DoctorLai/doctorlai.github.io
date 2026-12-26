@@ -22,7 +22,7 @@ Look for 9 in `[1, 2, 4, 7, 11]`. The outer pair makes 12. Even the smallest val
 
 The remaining ends give 2 and 7. Convert the positions to one-based indices if the exercise requires them.
 
-We can stop when the pointers meet because one entry cannot be its own partner. Only the returned positions need the extra one.
+We can stop when the pointers meet because one entry cannot be [its own partner](/posts/teaching-kids-day-9-3-different-approaches-to-solve-two-sum-problem). Only the returned positions need the extra one.
 
 ```python
 a = [1, 2, 4, 7, 11]

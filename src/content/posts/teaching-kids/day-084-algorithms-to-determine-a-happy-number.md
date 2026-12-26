@@ -20,7 +20,7 @@ Repeated digit-square sums can end at 1 or get trapped in a loop.
 
 For 19 the sequence is `19 → 82 → 68 → 100 → 1`. For 2 it eventually returns to 4. Once we revisit a value, the next step is forced to repeat too.
 
-Keep a set of seen values. Test for 1 before reporting a cycle, since 1 also maps to itself.
+Keep a [set of seen values](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). Test for 1 before reporting a cycle, since 1 also maps to itself.
 
 A loop detector need not know the repeating sequence in advance. It can record the first return to a value and leave the set available for inspection.
 

@@ -22,7 +22,7 @@ The words `tea`, `ate` and `eat` all sort to `aet`. The word `teat` has a differ
 
 For a small fixed alphabet, try a tuple of letter counts instead of sorting every word.
 
-The sorted letters can be stored as a tuple so that the key can be used in a dictionary. The largest frequency is enough if we do not need the words themselves.
+The sorted letters can be stored as a tuple so that the key can be used in a [dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function). The [largest frequency](/posts/teaching-kids-day-340-python-function-to-find-the-mode-in-an-array-most-frequent-number) is enough if we do not need the words themselves.
 
 ```python
 from collections import Counter

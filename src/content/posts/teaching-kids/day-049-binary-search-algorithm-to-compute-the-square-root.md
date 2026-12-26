@@ -20,7 +20,7 @@ An integer square root need not have a square equal to the input.
 
 Look for the largest integer whose square is at most 26. Five works and six fails, which pins the answer down even though no integer squares to 26.
 
-The test changes only once as the candidate increases. Keep the last successful midpoint and test 0, 1 and the neighbours of a perfect square.
+The test [changes only once](/posts/teaching-kids-day-56-binary-search-algorithm-to-find-first-bad-version) as the candidate increases. Keep the last successful midpoint and test 0, 1 and the neighbours of a perfect square.
 
 The square root rounded down should satisfy two inequalities at once. The second one catches answers that are too small even if the first comparison succeeds.
 

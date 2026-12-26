@@ -21,7 +21,7 @@ A knight's tour must visit each square exactly once.
 
 Record the move number on the current square. Try each legal L-shaped move to an unvisited square, mark the destination and continue. If a route gets stuck early, erase its last mark before trying the next move.
 
-Count the onward options of each candidate. Trying a constrained square first can reduce backtracking without changing which moves are legal.
+Count the onward options of each candidate. Trying a constrained square first can reduce [backtracking](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations) without changing which moves are legal.
 
 A finished tour needs two checks. Every square must occur exactly once, and the sorted absolute changes in coordinates between successive visits must always be `[1, 2]`. A list of different squares alone is not enough.
 

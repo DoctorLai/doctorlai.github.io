@@ -18,11 +18,11 @@ lesson:
 
 Does `1 + 2` count separately from `2 + 1`?
 
-For choices 1 and 2 and target 3, the ordered sums are `1+1+1`, `1+2` and `2+1`. Group them by the last number chosen. Removing that last number leaves a smaller target.
+For choices 1 and 2 and target 3, the [ordered sums](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination) are `1+1+1`, `1+2` and `2+1`. Group them by the last number chosen. Removing that last number leaves a smaller target.
 
 Set the count for zero to one, then visit totals in increasing order. Putting the choice loop outside changes what gets counted.
 
-The inner sum looks at all possible last moves. Each reference goes to an earlier table entry because the available numbers are positive.
+The inner sum looks at [all possible last moves](/posts/teaching-kids-day-100-climbing-the-stairs-using-dynamic-programming-algorithm). Each reference goes to an earlier table entry because the available numbers are positive.
 
 ```python
 ways = [1]

@@ -23,6 +23,6 @@ A top-down solution compares the heights at each node and then checks the childr
 
 Try a three-node chain. Its root sees heights two and zero, so the failure must propagate even if a larger enclosing tree looks balanced at the top.
 
-A sentinel such as -1 works because a real height is never negative. Test for that sentinel before adding one. Otherwise an unbalanced child could appear to be an ordinary empty branch at its parent.
+A [sentinel such as -1](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) works because a real height is never negative. Test for that sentinel before adding one. Otherwise an unbalanced child could appear to be an ordinary empty branch at its parent.
 
 Give the root two branches of equal height but make one branch a chain of four nodes. The root's height difference is zero, yet the chain fails the balance test. Every subtree must pass.

@@ -23,11 +23,11 @@ Take `[1, 1, 2]`, `[2, 3]` and `[3, 4]`. The repeated 1 belongs to just one inpu
 
 Convert each array to a set before counting memberships. Another approach takes the union of the three pairwise intersections.
 
-The three pairwise intersections can share an element. Combining them with set union keeps that element only once, even if it belongs to all three inputs.
+The three pairwise intersections can share an element. Combining them with [set union](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) keeps that element only once, even if it belongs to all three inputs.
 
 ```python
 a, b, c = {1, 2, 4}, {2, 3, 4}, {3, 4}
 print(sorted((a & b) | (b & c) | (c & a)))  # [2, 3, 4]
 ```
 
-For a value present in all three arrays, the answer is still one copy. If the requirement changes to **exactly** two arrays, subtract the three-way intersection from the result.
+For a value present in all three arrays, the answer is still one copy. If the requirement changes to **exactly** two arrays, subtract the [three-way intersection](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm) from the result.

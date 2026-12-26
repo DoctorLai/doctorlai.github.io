@@ -22,7 +22,7 @@ To choose two numbers from 1 through 4, choose 2 first and restrict the next cho
 
 Passing the next allowed start index keeps every path increasing. Stop a branch if it has fewer candidates left than places to fill.
 
-Choosing nothing is a valid combination when the requested size is zero. That gives recursion a successful base case even when there are no items left to consider.
+Choosing nothing is a valid combination when the requested size is zero. That gives recursion a successful [base case](/posts/teaching-kids-day-1-recursion-in-five-minutes) even when there are no items left to consider.
 
 ```python
 from itertools import combinations

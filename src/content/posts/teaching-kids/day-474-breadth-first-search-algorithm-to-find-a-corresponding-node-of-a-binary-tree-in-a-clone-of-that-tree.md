@@ -25,4 +25,4 @@ Compare memory use with a stack on a tree whose last level is very wide.
 
 Imagine the target is the root's right child and the left branch is a hundred levels deep. A breadth-first walk reaches the target in the first three visits. A left-first depth-first walk may inspect the entire left branch first.
 
-The price of visiting a whole level first is queue space. A perfect tree with four levels has eight candidates on its last level. A depth-first search can reach a leaf while most of those candidates are still unexplored.
+The price of visiting a whole level first is queue space. A [perfect tree](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) with four levels has eight candidates on its last level. A [depth-first search](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) can reach a leaf while most of those candidates are still unexplored.

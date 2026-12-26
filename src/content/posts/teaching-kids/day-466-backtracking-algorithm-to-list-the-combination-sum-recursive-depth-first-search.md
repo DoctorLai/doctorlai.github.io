@@ -21,7 +21,7 @@ Which three different digits from 1 through 9 add to 7?
 
 Choosing 1 leaves two digits totalling 6. The pair 2 and 4 works; 3 and 3 violates the distinctness rule. With no 1, the smallest possible total is `2 + 3 + 4 = 9`.
 
-Pass a strictly increasing lower bound to each recursive call. That avoids repeated digits and rearrangements of the same solution.
+Pass a strictly increasing lower bound to each [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes). That avoids repeated digits and [rearrangements of the same solution](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations).
 
 Python's combination iterator supplies a compact check on the search. Since the candidates are already distinct and ordered, there is no need to remove duplicate permutations afterwards.
 

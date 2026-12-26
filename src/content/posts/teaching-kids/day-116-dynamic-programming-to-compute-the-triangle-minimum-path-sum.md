@@ -32,4 +32,4 @@ for row in reversed(triangle[:-1]):
 print(cost[0])  # 7
 ```
 
-The bottom-up rule can also recover a route. Mark which of the two children offered the smaller total at each step. Starting at the top, follow those marks to read the choices in order.
+The [bottom-up rule](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm) can also recover a route. Mark which of the two children offered the smaller total at each step. Starting at the top, follow those marks to read the choices in order.

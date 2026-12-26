@@ -16,13 +16,13 @@ lesson:
   related: [127, 454, 647]
 ---
 
-Can we decide whether some rearrangement is a palindrome without trying the permutations?
+Can we decide whether some rearrangement is a palindrome without [trying the permutations](/posts/teaching-kids-day-111-recursive-permutation-algorithm)?
 
 In `carrace`, the letters c, a and r occur in pairs. The single e can go in the middle, giving `racecar`. Each odd count needs the centre, and there is room for at most one.
 
 Toggle each letter in a set as you scan. What does the set contain after the final character?
 
-At the end the set contains exactly the letters with odd counts. The symmetric difference operation toggles a letter in or out.
+At the end the set contains exactly the letters with odd counts. The [symmetric difference](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) operation toggles a letter in or out.
 
 ```python
 odd = set()

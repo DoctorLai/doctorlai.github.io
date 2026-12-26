@@ -18,9 +18,9 @@ lesson:
 
 Noise can change the apparent shape of a palindrome.
 
-Suppose only lowercase letters count. The string `a3Bba` reduces to `aba`: the digit and the uppercase B are ignored. Converting everything to lowercase instead would follow a different rule.
+Suppose only lowercase letters count. The string `a3Bba` reduces to `aba`: the digit and the uppercase B are ignored. [Converting everything to lowercase](/posts/teaching-kids-day-72-introduction-to-ascii) instead would follow a different rule.
 
-Move pointers inward, skipping irrelevant characters on each side before comparing. Include a test where the entire input is noise.
+[Move pointers inward](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted), skipping irrelevant characters on each side before comparing. Include a test where the entire input is noise.
 
 Compare the pointer solution with this short reference version. The explicit range keeps only lowercase English letters rather than accepting every Unicode letter.
 

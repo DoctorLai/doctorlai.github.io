@@ -22,7 +22,7 @@ For 13, taking one 7 leaves 6, divisible by 3. For 11, neither zero nor one 7 le
 
 Three sevens can be replaced by seven threes with no change in total. Testing zero, one and two sevens is enough, provided the remainder is nonnegative.
 
-The replacement argument puts a constant upper bound on the number of trials, even for a very large total. Only the nonnegative remainders are eligible.
+The replacement argument puts a [constant upper bound](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) on the number of trials, even for a very large total. Only the nonnegative remainders are eligible.
 
 ```python
 def possible(n):

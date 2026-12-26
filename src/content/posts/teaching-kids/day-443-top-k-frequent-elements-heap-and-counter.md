@@ -19,7 +19,7 @@ lesson:
 
 A frequent item and a large item need not be the same thing.
 
-In `[9, 1, 1, 2, 2, 2]`, a frequency table puts 2 first and 1 second. To keep only two winners, store frequency-value pairs in a min-heap and discard the smallest frequency whenever its size exceeds two.
+In `[9, 1, 1, 2, 2, 2]`, a [frequency table](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) puts 2 first and 1 second. To keep only two winners, store frequency-value pairs in a min-heap and discard the smallest frequency whenever its size exceeds two.
 
 For many distinct values and small `k`, this avoids sorting all the counts.
 

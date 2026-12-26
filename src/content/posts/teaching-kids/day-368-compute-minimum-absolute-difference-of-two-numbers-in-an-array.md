@@ -23,7 +23,7 @@ If a third value lies strictly between two numbers, one of the smaller gaps beat
 
 Record a new list of pairs when the minimum shrinks and append on a tie. Try `[1, 3, 5]` to check both winners survive.
 
-Once the numbers are sorted, `pairwise` supplies exactly the neighbouring pairs of interest. A second pass keeps all the ties without having to reset a list halfway through.
+Once the numbers are sorted, [`pairwise`](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield) supplies exactly the neighbouring pairs of interest. A second pass keeps all the ties without having to reset a list halfway through.
 
 ```python
 from itertools import pairwise

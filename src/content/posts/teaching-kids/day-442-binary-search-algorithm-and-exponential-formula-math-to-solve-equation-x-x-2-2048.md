@@ -29,4 +29,4 @@ Once we suspect the answer is 256, Python can check the original equality withou
 print(256**256 == 2**2048)  # True
 ```
 
-Bracket the answer before searching. At 128 the product `x log₂(x)` is 896, and at 512 it is 4608. The target lies between them, so no guess outside that interval is needed.
+[Bracket the answer](/posts/teaching-kids-day-694-find-cubic-root-of-an-integer-brute-force-binary-search-algorithm-a-3-54872) before searching. At 128 the product `x log₂(x)` is 896, and at 512 it is 4608. The target lies between them, so no guess outside that interval is needed.

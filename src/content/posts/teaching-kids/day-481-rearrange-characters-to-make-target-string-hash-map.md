@@ -23,7 +23,7 @@ To make `book`, each copy needs two o's, a b and a k. With three b's, five o's a
 
 Take the minimum of those whole-number quotients. Counting only the distinct letters in the target would overestimate the supply of o's.
 
-A missing letter limits the answer to zero. `Counter` already returns zero for an absent key, so this case needs no special branch.
+A missing letter limits the answer to zero. [`Counter`](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) already returns zero for an absent key, so this case needs no special branch.
 
 ```python
 from collections import Counter

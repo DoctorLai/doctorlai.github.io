@@ -29,4 +29,4 @@ a = [5, 8, 3, 0, 2]
 print(sorted(a, key=lambda x: (x.bit_count(), x)))  # [0, 2, 8, 3, 5]
 ```
 
-Two powers of two always tie on bit count. In `[16, 3, 2, 0]`, the zero goes first, then 2 and 16 in numeric order, and finally 3 with its two set bits.
+Two [powers of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two) always tie on bit count. In `[16, 3, 2, 0]`, the zero goes first, then 2 and 16 in numeric order, and finally 3 with its two set bits.

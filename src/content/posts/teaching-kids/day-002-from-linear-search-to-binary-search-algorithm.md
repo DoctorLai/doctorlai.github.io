@@ -25,4 +25,4 @@ Swap 5 and 17. Follow the same decisions and notice exactly where the argument f
 
 After the swap, 17 is to the left of 12. The first comparison sends us right and discards the answer, even though every subsequent comparison is performed correctly.
 
-Search for 16 in the original list. When the two bounds cross, the gap between 12 and 17 tells us where 16 belongs. Even an unsuccessful search has found something useful.
+Search for 16 in the original list. When the two bounds cross, the gap between 12 and 17 tells us [where 16 belongs](/posts/teaching-kids-day-196-insertion-index-in-sorted-list-bisect-right). Even an unsuccessful search has found something useful.

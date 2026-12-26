@@ -29,4 +29,4 @@ totals = [2, 9, -1]
 print(totals.index(max(totals)) + 1)  # 2
 ```
 
-On a tie, scan the finished totals from the root down and keep the first maximum. Updating a winner while the traversal is still adding negative values can give a different answer.
+On a tie, scan the finished totals from the root down and keep the first maximum. Updating a winner while the [traversal](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms) is still adding negative values can give a different answer.

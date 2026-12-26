@@ -21,8 +21,8 @@ An iterative path search needs to carry the sum along with each pending node.
 
 Start a queue with `(root, root.value)`. A parent path worth 6 gives its children worth 2 and 5 new totals of 8 and 11. Check the target only at leaves.
 
-Replacing the queue with a stack changes the order in which branches are explored. It should not change whether a matching path exists.
+[Replacing the queue with a stack](/posts/teaching-kids-day-575-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree) changes the order in which branches are explored. It should not change whether a matching path exists.
 
 A node with one child is an easy place to make a mistake. The empty position on the other side does not create a shorter path to a leaf. Keep exploring until both child links are empty.
 
-Two nodes can have the same value but different running totals. For two leaves labelled 5 reached through prefixes of 3 and 7, the queue must distinguish paths worth 8 and 12.
+Two nodes can have the same value but different [running totals](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python). For two leaves labelled 5 reached through prefixes of 3 and 7, the queue must distinguish paths worth 8 and 12.

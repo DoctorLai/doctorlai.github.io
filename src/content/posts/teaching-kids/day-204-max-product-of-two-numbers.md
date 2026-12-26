@@ -22,6 +22,6 @@ In `[-8, -7, 2, 5]`, the positive pair gives 10 while the negative pair gives 56
 
 Can you track the two largest and two smallest entries in one pass? Remember that two positions may carry the same value.
 
-Test with the entries `[-6, -6, 3]`. The answer 36 needs both copies of -6, so converting to a set before looking for the extremes would remove a valid choice.
+Test with the entries `[-6, -6, 3]`. The answer 36 needs both copies of -6, so [converting to a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) before looking for the extremes would remove a valid choice.
 
 The three-number exercise adds a choice. In `[-8, -7, 2, 5]`, pair the two negative values with the largest positive one. The product is `56 × 5 = 280`.

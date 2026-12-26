@@ -23,7 +23,7 @@ For `abciiidef` with width three, the opening `abc` contains one vowel. Remove t
 
 At that point the search can stop. No window can have more vowels than positions.
 
-The comparison with the vowel set produces a boolean, so the outgoing and incoming contributions are each either zero or one. Include the initial window in the best count before sliding.
+The comparison with the [vowel set](/posts/teaching-kids-day-157-remove-vowels-from-a-string) produces a boolean, so the outgoing and incoming contributions are each either zero or one. Include the initial window in the best count before sliding.
 
 ```python
 s, k = "abciiidef", 3

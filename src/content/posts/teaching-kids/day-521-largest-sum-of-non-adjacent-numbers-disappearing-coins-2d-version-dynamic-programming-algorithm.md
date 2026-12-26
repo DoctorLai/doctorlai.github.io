@@ -21,7 +21,7 @@ What if picking one coin makes both neighbouring rows disappear?
 
 First solve the non-adjacent selection problem inside each row. For `[4, 1, 5]` the best row total is 9. Now each row has a single score, and choosing it rules out the rows immediately above and below.
 
-Apply the same take-or-skip recurrence to the row scores. For `[9, 12, 7]`, taking the outer rows wins with 16.
+Apply the same [take-or-skip recurrence](/posts/teaching-kids-day-213-sum-of-distinct-positive-factorial-numbers-via-dfs-algorithm) to the row scores. For `[9, 12, 7]`, taking the outer rows wins with 16.
 
 Choosing two coins in the same row does not make the next row disappear twice. Once we use a row at all, its neighbours are unavailable. That is why it is safe to keep only the best legal score within each row.
 

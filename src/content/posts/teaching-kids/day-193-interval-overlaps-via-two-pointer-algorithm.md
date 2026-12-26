@@ -22,6 +22,6 @@ Compare `[1, 4]` and `[3, 7]` to get `[3, 4]`. The first interval ends earlier, 
 
 Advancing both pointers after the first match would lose that second piece.
 
-If the two intervals finish at the same point, advance both pointers. Neither interval can reach the next one in the opposite list because the intervals in each list are already disjoint.
+If the two intervals finish at the same point, advance both pointers. Neither interval can reach the next one in the opposite list because the intervals in each list are [already disjoint](/posts/teaching-kids-day-469-algorithms-to-check-any-intervals-overlapping-meeting-rooms).
 
 Only the earlier end matters when deciding which interval to retire. The interval that starts first may stretch well past the other one, so advancing by start time can skip a later overlap.

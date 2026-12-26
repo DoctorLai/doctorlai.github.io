@@ -21,7 +21,7 @@ How often do the numbers change between range-sum queries?
 
 For `[2, 1, 4, 3]`, a prefix table answers a sum with one subtraction, but changing the first entry affects every later prefix. A direct scan makes the opposite tradeoff.
 
-Block sums update one block and scan the query boundaries. A segment tree updates one path and answers a query with a small collection of complete segments. Try counting additions for the same workload.
+Block sums update one block and scan the query boundaries. A segment tree updates one path and answers a query with a small collection of complete segments. Try [counting additions](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) for the same workload.
 
 For a concrete update, replace the 1 at index 1 by 6. The sum from index 1 through 3 grows from 8 to 13, but a query starting at index 2 is unaffected. Use both queries to check that an update reaches exactly the intended ranges.
 

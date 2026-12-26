@@ -19,7 +19,7 @@ lesson:
 
 A tree's longest path might lie entirely inside one of its branches.
 
-Return the height in nodes of each subtree. If a node's left and right heights are 3 and 2, the route through it has five edges. Compare that candidate against a running maximum at every node.
+Return the [height in nodes](/posts/teaching-kids-day-86-recursive-algorithm-to-compute-the-maximum-depth-of-binary-tree) of each subtree. If a node's left and right heights are 3 and 2, the route through it has five edges. Compare that candidate against a [running maximum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) at every node.
 
 Return just one plus the larger height to the parent. Returning the sum would let a path fork.
 

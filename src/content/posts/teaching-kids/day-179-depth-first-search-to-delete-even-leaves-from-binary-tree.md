@@ -20,7 +20,7 @@ Removing one leaf can turn its parent into another removable leaf.
 
 Consider a chain with values 3, 4 and 6 from top to bottom. Removing the even leaf 6 exposes 4, which must also go. The odd root remains.
 
-Process both children before testing the parent. This postorder walk accounts for all the newly exposed leaves in one traversal.
+Process both children before testing the parent. This [postorder walk](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms) accounts for all the newly exposed leaves in one traversal.
 
 Change the lowest leaf from 6 to 5. It now survives, which keeps the 4 from becoming a leaf. A change to one descendant can therefore affect every deletion on the path back to the root.
 

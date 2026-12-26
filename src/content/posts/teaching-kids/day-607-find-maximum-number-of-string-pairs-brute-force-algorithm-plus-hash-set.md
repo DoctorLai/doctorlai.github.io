@@ -19,7 +19,7 @@ lesson:
 
 A reversed word tells us exactly which earlier partner to seek.
 
-Read the distinct two-letter words `ab`, `cd`, `ba` and `ef`. On seeing `ba`, its reverse `ab` is already in the set. That completes one pair.
+Read the distinct two-letter words `ab`, `cd`, `ba` and `ef`. On seeing `ba`, its reverse `ab` is [already in the set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). That completes one pair.
 
 Check before inserting the new word. Otherwise a word such as `aa` could accidentally be counted as its own partner.
 
@@ -34,4 +34,4 @@ for word in ["ab", "cd", "ba", "ef"]:
 print(pairs)  # 1
 ```
 
-A two-letter word made from identical letters is its own reverse. Looking up the reverse before adding the current word stops a lone `aa` from matching itself.
+A two-letter word made from identical letters is [its own reverse](/posts/teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome). Looking up the reverse before adding the current word stops a lone `aa` from matching itself.

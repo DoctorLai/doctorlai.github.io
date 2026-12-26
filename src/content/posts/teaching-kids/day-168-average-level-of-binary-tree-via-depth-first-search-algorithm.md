@@ -18,10 +18,10 @@ lesson:
 
 How can we average a level when a traversal visits its nodes far apart?
 
-Keep a sum and a count at every depth. Seeing 4 at depth two changes that pair to `(4, 1)`. Later a 10 at the same depth changes it to `(14, 2)`.
+Keep [a sum and a count](/posts/teaching-kids-day-14-compute-the-average-and-median) at every depth. Seeing 4 at depth two changes that pair to `(4, 1)`. Later a 10 at the same depth changes it to `(14, 2)`.
 
 Compute the averages after traversal. Averaging two subtree averages directly would give the wrong weight to a subtree containing more nodes.
 
 Imagine one branch contributes just 10 and another contributes three zeroes at the same depth. Averaging 10 and 0 gives 5, but the four nodes actually average 2.5. Keeping the count alongside each partial sum preserves that weight.
 
-In a depth-first walk the first visit to a depth creates a new pair of counters. Subsequent visits update that pair. We need one pair per level even if a level contains thousands of nodes.
+In a [depth-first walk](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) the first visit to a depth creates a new pair of counters. Subsequent visits update that pair. We need one pair per level even if a level contains thousands of nodes.

@@ -21,7 +21,7 @@ A run of three zeroes contains more than three zero-filled subarrays.
 
 There are three singletons, two pairs and one triple, making six. For `[0, 0, 0, 7, 0]` the final isolated zero adds one more.
 
-A run of length `k` contributes `k(k+1)/2`. Alternatively, add the current zero streak to the answer at each index and reset on any nonzero item.
+A run of length `k` contributes [`k(k+1)/2`](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares). Alternatively, add the [current zero streak](/posts/teaching-kids-day-170-three-consecutive-odds) to the answer at each index and reset on any nonzero item.
 
 Every new zero extends all the preceding zero-only suffixes and starts one of its own. A nonzero value resets that count without changing the accumulated total.
 

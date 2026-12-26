@@ -21,7 +21,7 @@ What if a birthday cake has one candle for each digit of the age?
 
 Ages 1 through 9 use nine candles altogether. Ages 10, 11 and 12 add two each, bringing the total to 15. A total of 14 cannot occur at the end of a birthday.
 
-Group ages by digit length to compute the total for any proposed age. The totals increase, making binary search possible.
+Group ages by [digit length](/posts/teaching-kids-day-344-algorithms-to-count-numbers-with-odd-number-of-digits) to compute the total for any proposed age. The totals increase, making binary search possible.
 
 The change from age 99 to 100 adds three candles instead of two. Counting the printed digits directly gives us a reference total at each boundary.
 

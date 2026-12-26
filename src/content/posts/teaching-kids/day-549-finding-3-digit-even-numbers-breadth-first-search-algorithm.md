@@ -23,6 +23,6 @@ Start with nonzero hundreds digits. Extend each with an available tens digit, th
 
 For `[0, 0, 4]` the only answer is 400. Two zero tiles are necessary, but swapping their identities must not create another answer.
 
-A useful queue entry contains a prefix and the counts of its unused digits. Two prefixes can have the same length but different legal endings, so the length alone is not enough to describe the remaining choices.
+A useful [queue entry](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) contains a prefix and the [counts of its unused digits](/posts/teaching-kids-day-251-implement-the-counter-method-in-python). Two prefixes can have the same length but different legal endings, so the length alone is not enough to describe the remaining choices.
 
 There are only three layers to build. After the first, a prefix such as 7 represents a hundreds digit. Extending it with 0 gives 70, which can still become the valid answer 702.

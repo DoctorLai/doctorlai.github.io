@@ -21,7 +21,7 @@ A price table can be extended one unit of rod at a time.
 
 With length-one pieces worth 2 and length-two pieces worth 5, start the revenue table at zero for no rod. The next four entries are 2, 5, 7 and 10.
 
-For each new length, combine a sale price with an already computed remainder. Save the winning first cut as well if we want to reconstruct the pieces.
+For each new length, combine a sale price with an [already computed remainder](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm). Save the winning first cut as well if we want to reconstruct the pieces.
 
 Here the table index is the length of rod to sell. The second candidate becomes available only once two units of rod will fit.
 

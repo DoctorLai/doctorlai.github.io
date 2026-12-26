@@ -19,11 +19,11 @@ lesson:
 
 An even bit position is different from an even bit value.
 
-Number the positions of `10110` from the right, starting at zero. The set bits are at positions 1, 2 and 4, so two sit at even indices and one at an odd index.
+Number the positions of `10110` from the right, starting at zero. The set bits are at positions 1, 2 and 4, so two sit at [even indices](/posts/teaching-kids-day-401-sort-even-and-odd-indices-independently-merge-and-sort-algorithm) and one at an odd index.
 
 Inspect the low bit and alternate counters as the number shifts right. Reversing the indexing convention changes the answer for even-length strings.
 
-Python writes binary strings with the highest bit first. Reversing that order before slicing makes the first item correspond to bit zero.
+Python writes [binary strings](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) with the highest bit first. Reversing that order before slicing makes the first item correspond to bit zero.
 
 ```python
 bits = format(22, "b")[::-1]

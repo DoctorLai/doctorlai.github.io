@@ -22,7 +22,7 @@ For `[0, 4, 3, 0, 4]`, exactly three values are at least 3. Raising the threshol
 
 Try `[1, 1]`: the count jumps past equality. A search still needs to check its final candidate.
 
-Try each possible count first, before optimising the search. This small reference version shows the point where the two columns agree.
+Try each possible count first, before [optimising the search](/posts/teaching-kids-day-2-from-linear-search-to-binary-search-algorithm). This small reference version shows the point where the two columns agree.
 
 ```python
 a = [0, 4, 3, 0, 4]

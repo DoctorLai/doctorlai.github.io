@@ -30,4 +30,4 @@ pieces = [word[i:j] for i in range(3) for j in range(i + 1, 4)]
 print(sum(s == s[::-1] for s in pieces))  # 6
 ```
 
-Expanding outwards gives a second way to count. In `abba` there are four single letters, the pair `bb` and the whole word. A search centred only on letters would miss both longer answers.
+[Expanding outwards](/posts/teaching-kids-day-456-longest-palindromic-substring-expand-around-center) gives a second way to count. In `abba` there are four single letters, the pair `bb` and the whole word. A search centred only on letters would miss both longer answers.

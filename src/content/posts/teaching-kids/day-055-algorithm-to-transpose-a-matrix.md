@@ -22,7 +22,7 @@ The rows `[1, 2, 3]` and `[4, 5, 6]` become three rows: `[1, 4]`, `[2, 5]`, `[3,
 
 Allocate the new dimensions in reversed order. Applying the operation twice should restore every entry.
 
-Unpacking the rows into `zip` takes one item from each row at a time. The inner conversion gives ordinary lists instead of tuples.
+Unpacking the rows into [`zip`](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python) takes one item from each row at a time. The inner conversion gives ordinary lists instead of tuples.
 
 ```python
 matrix = [[1, 2, 3], [4, 5, 6]]

@@ -21,7 +21,7 @@ How far apart can two copies of the same character be?
 
 For `abcaad`, the first a is at index 0 and the last at 4. There are three characters strictly between them. Saving the earlier index rather than the most recent one gives the widest gap.
 
-Start the best length at -1. Two adjacent equal letters give a legitimate answer of zero, distinct from finding no pair.
+Start the best length at -1. Two adjacent equal letters give a legitimate answer of zero, distinct from [finding no pair](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index).
 
 In one pass we can record the earliest index with `setdefault`. A character's first encounter produces a provisional gap of -1, which is also our no-pair result.
 

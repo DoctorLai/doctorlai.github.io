@@ -23,7 +23,7 @@ For walls of heights 2 and 7 separated by five units, the area is 10. Keeping th
 
 Move the shorter wall instead. Starting at the outermost positions makes this argument eliminate a whole group of pairs at each step.
 
-Use a short input to check the two-pointer result against all pairs. The width is the difference of indices, so neighbouring walls are one unit apart.
+Use a short input to check the [two-pointer result](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted) against all pairs. The width is the difference of indices, so neighbouring walls are one unit apart.
 
 ```python
 from itertools import combinations

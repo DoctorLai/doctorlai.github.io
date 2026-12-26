@@ -20,7 +20,7 @@ How can a word represent a decimal number?
 
 Assign a through j the digits 0 through 9. Reading `acb` gives 021, or 21. The word `c` represents 2, and `cd` represents 23. The first two values therefore add to the third.
 
-Build each number by multiplying the accumulated prefix by ten before adding the next digit. Try a word made entirely of a's.
+Build each number by [multiplying the accumulated prefix by ten](/posts/teaching-kids-day-120-bfs-algorithm-to-sum-root-to-leaf-numbers-in-binary-tree) before adding the next digit. Try a word made entirely of a's.
 
 Converting each letter to a digit first lets us inspect mistakes in the mapping. A leading a contributes zero, but a later a still shifts the preceding digits one place.
 
@@ -35,4 +35,4 @@ def value(word):
 print(value("acb") + value("c") == value("cd"))  # True
 ```
 
-With the given mapping, `ba` represents 10 and `ab` represents 1. Adding the two digit values would give the same result for both words, losing the information carried by their positions.
+With the given mapping, `ba` represents 10 and `ab` represents 1. [Adding the two digit values](/posts/teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods) would give the same result for both words, losing the information carried by their positions.

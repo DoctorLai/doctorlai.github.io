@@ -18,7 +18,7 @@ lesson:
 
 Breadth-first search can test leaf depths without storing a depth on each node.
 
-Process the queue one whole level at a time. If a level contains a leaf and a node with children, a deeper leaf must exist, so the answer is already no.
+Process the queue [one whole level at a time](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs). If a level contains a leaf and a node with children, a deeper leaf must exist, so the answer is already no.
 
 Try a level containing two leaves and nothing else. The queue empties after that level, which is exactly the successful case.
 

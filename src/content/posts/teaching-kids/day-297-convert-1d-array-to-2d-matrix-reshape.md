@@ -20,7 +20,7 @@ Can a single row of numbers fill a requested rectangle exactly?
 
 Six numbers can fill two rows of three, but not four rows of two. Check `m × n` against the input length before building anything.
 
-For a valid shape take consecutive slices of length `n`. With three columns, the item at flat index 4 belongs to row 1, column 1.
+For a valid shape take [consecutive slices](/posts/teaching-kids-day-22-list-in-python) of length `n`. With three columns, the item at flat index 4 belongs to row 1, column 1.
 
 Slicing at multiples of the width makes every row start in the right place. Check the total length first so that the final slice cannot silently produce a short row.
 

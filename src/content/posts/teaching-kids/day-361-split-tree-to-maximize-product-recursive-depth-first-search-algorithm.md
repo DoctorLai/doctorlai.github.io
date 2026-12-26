@@ -19,7 +19,7 @@ lesson:
 
 One cut turns a tree into two pieces whose sums always add to the same total.
 
-For total 18, cutting off a subtree worth 5 gives `5 × 13 = 65`. A subtree worth 8 gives `8 × 10 = 80`. Compute the total once and collect subtree sums in postorder.
+For total 18, cutting off a subtree worth 5 gives `5 × 13 = 65`. A subtree worth 8 gives `8 × 10 = 80`. Compute the total once and collect subtree sums in [postorder](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms).
 
 Compare the full products before taking any required remainder. Reducing them first could change which cut wins.
 

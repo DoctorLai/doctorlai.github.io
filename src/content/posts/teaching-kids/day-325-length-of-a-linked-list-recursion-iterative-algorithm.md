@@ -21,8 +21,8 @@ A linked list does not provide a final index from which to read its length.
 
 Move a pointer along `A → B → C`, adding one at each nonempty node. The count reaches three just before the pointer becomes empty.
 
-The recursive rule is one plus the length of the remaining list, with zero for an empty list. Which version keeps a separate call frame for every node?
+The recursive rule is one plus the length of the remaining list, with zero for an empty list. Which version keeps a [separate call frame](/posts/teaching-kids-day-1-recursion-in-five-minutes) for every node?
 
 A useful check is to start the count from the second node. In a nonempty acyclic list the new length should be exactly one smaller, even when the original head was also the tail.
 
-After measuring a list of length `n`, starting at the head and moving `n // 2` links finds the second middle for an even length. With six nodes that means three moves to node four.
+After measuring a list of length `n`, starting at the head and moving `n // 2` links finds the [second middle](/posts/teaching-kids-day-40-fast-and-slow-pointer-to-obtain-the-middle-of-the-linked-list) for an even length. With six nodes that means three moves to node four.

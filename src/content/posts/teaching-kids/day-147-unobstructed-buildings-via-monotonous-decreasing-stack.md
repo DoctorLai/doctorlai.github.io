@@ -34,4 +34,4 @@ for i, h in enumerate(heights):
 print(visible)  # [0, 3, 4]
 ```
 
-Each building enters the stack once. Even if a single tall building removes ten others, none of those ten can be removed again. Across the whole street there are at most as many pops as pushes.
+Each building [enters the stack once](/posts/teaching-kids-day-4-reversing-a-list-using-stack). Even if a single tall building removes ten others, none of those ten can be removed again. Across the whole street there are at most as many pops as pushes.

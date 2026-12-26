@@ -20,9 +20,9 @@ The two diagonals of a square sometimes visit the same cell.
 
 For row `r` in an `n` by `n` matrix, the columns are `r` and `n - 1 - r`. In a three-by-three grid filled with 1 through 9, the diagonal sums are both 15.
 
-The middle 5 belongs to both, so subtract it once to get 25. Even-sized squares have no shared centre.
+The middle 5 belongs to both, so [subtract it once](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm) to get 25. Even-sized squares have no shared centre.
 
-A set of coordinates automatically merges the two visits to the centre. A small square makes it easy to compare the result with a drawing.
+A [set of coordinates](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) automatically merges the two visits to the centre. A small square makes it easy to compare the result with a drawing.
 
 ```python
 grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]

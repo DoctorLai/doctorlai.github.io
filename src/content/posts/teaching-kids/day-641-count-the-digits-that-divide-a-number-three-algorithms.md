@@ -19,11 +19,11 @@ lesson:
 
 When a digit occurs twice, should it contribute twice to the divisor count?
 
-For 121, both copies of 1 divide the original number, while 2 does not. Count two successful positions. A set of digits would accidentally combine them.
+For 121, both copies of 1 divide the original number, while 2 does not. Count two successful positions. A [set of digits](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) would accidentally combine them.
 
 Preserve the original dividend while taking digits from a working copy. If extending the exercise to inputs containing zero, skip zero before computing a remainder.
 
-The condition below short-circuits before taking a remainder with a zero divisor. The generator visits repeated digits separately, as the question requires.
+The condition below short-circuits before taking a remainder with a zero divisor. The [generator](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator) visits repeated digits separately, as the question requires.
 
 ```python
 n = 121

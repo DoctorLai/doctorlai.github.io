@@ -23,6 +23,6 @@ Choose 2 first and leave 6. We can stop with `[2, 6]` or split 6 into `[2, 3]` t
 
 Require each new factor to be at least the previous one. The factor 1 must stay out or the recursion would never shrink.
 
-A prime such as 13 has no answer if a combination must contain at least two factors. For a square like 16, include the pair `(4, 4)`: the factors need not be distinct.
+A [prime](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) such as 13 has no answer if a combination must contain at least two factors. For a square like 16, include the pair `(4, 4)`: the factors need not be distinct.
 
-We only need to try the smaller member of each factor pair up to the square root. If both factors were larger than that, their product would already exceed the number we are splitting.
+We only need to try the smaller member of each [factor pair](/posts/teaching-kids-day-96-perfect-number-validation-algorithm) up to the square root. If both factors were larger than that, their product would already exceed the number we are splitting.

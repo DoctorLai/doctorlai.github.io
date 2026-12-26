@@ -23,7 +23,7 @@ If the requested word is empty, every letter has matched. If the longer word run
 
 On equality, advance both indices immediately. Taking the earliest available match leaves at least as many choices as delaying it.
 
-Index arguments let the recursive calls share the original strings. Check whether the pattern is finished first, because both strings can run out on the same matching letter.
+Index arguments let the [recursive calls](/posts/teaching-kids-day-1-recursion-in-five-minutes) share the original strings. Check whether the pattern is finished first, because both strings can run out on the same matching letter.
 
 ```python
 def follows(a, b, i=0, j=0):

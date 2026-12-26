@@ -35,4 +35,4 @@ def column(title):
 print(column("Z"), column("AA"), column("AZ"), column("BA"))  # 26 27 52 53
 ```
 
-Going backwards explains the unusual boundary. Subtract one before taking a remainder modulo 26. For column 26 the remainder is 25, which selects Z, while column 27 starts a new pair of letters, AA.
+Going backwards explains the unusual boundary. Subtract one before [taking a remainder modulo 26](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms). For column 26 the remainder is 25, which selects Z, while column 27 starts a new pair of letters, AA.

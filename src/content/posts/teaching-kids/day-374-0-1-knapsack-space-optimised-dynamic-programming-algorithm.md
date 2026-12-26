@@ -19,7 +19,7 @@ lesson:
 
 One array is enough for 0/1 knapsack if we visit capacities backwards.
 
-Give a bag capacity 4 and just one item weighing 2 and worth 3. Updating capacity 2 before capacity 4 would let the value 3 feed the same item a second time, producing an impossible 6.
+Give a bag capacity 4 and just one item weighing 2 and worth 3. Updating capacity 2 before capacity 4 would let the value 3 feed [the same item a second time](/posts/teaching-kids-day-360-find-partition-equal-subset-sum-bottom-up-dynamic-programming-algorithm), producing an impossible 6.
 
 Visit 4 first instead. Every smaller entry used in the update still belongs to the previous round.
 

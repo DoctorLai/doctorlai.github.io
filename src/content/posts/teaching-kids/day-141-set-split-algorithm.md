@@ -22,6 +22,6 @@ If every number in the first group must be smaller than every number in the seco
 
 Check that the two values across the cut differ. The equal-sum cut of `[2, 2]` fails that extra condition.
 
-Positivity means the prefix sum grows at every step. Once it exceeds half the total there is no reason to try a later cut, even if the next two values would satisfy the ordering rule.
+Positivity means the [prefix sum](/posts/teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums) grows at every step. Once it exceeds half the total there is no reason to try a later cut, even if the next two values would satisfy the ordering rule.
 
-The related exercise drops the ordering rule. In `[1, 2, 3, 4]`, no cut of the sorted list gives two fives, but `{1, 4}` and `{2, 3}` do. That extra freedom changes the algorithm.
+The [related exercise](/posts/teaching-kids-day-360-find-partition-equal-subset-sum-bottom-up-dynamic-programming-algorithm) drops the ordering rule. In `[1, 2, 3, 4]`, no cut of the sorted list gives two fives, but `{1, 4}` and `{2, 3}` do. That extra freedom changes the algorithm.

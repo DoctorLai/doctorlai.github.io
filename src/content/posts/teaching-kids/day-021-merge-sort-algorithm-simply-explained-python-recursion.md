@@ -24,4 +24,4 @@ At every level the merges handle four values in total. How many levels would the
 
 Eight values need three merge rounds: pairs, groups of four and finally one group of eight. Label equal values with their starting positions and check that the left half wins a tie at every round.
 
-Try five cards instead of a power of two. Splitting into two and three still works: during the final merge each comparison needs only the front card of each sorted pile.
+Try five cards instead of a [power of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two). Splitting into two and three still works: during the final merge each comparison needs only the front card of each sorted pile.

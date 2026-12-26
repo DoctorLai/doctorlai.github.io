@@ -20,7 +20,7 @@ Adding long decimal strings is the same column-by-column calculation we use on p
 
 For `995 + 27`, the units give 12, the tens give 12 including the carry, and the hundreds give 10. Reading the recorded digits in reverse gives `1022`.
 
-Move both indices left independently and supply zero when one string runs out. Keep looping while a carry remains.
+Move both indices left independently and supply zero [when one string runs out](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python). Keep looping while a carry remains.
 
 The carry can survive after the last input column. A final conditional append handles it without converting either whole number to an integer.
 

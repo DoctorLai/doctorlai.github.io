@@ -18,7 +18,7 @@ lesson:
 
 The denominator of a level average must be fixed before processing the level.
 
-Suppose a queue contains nodes worth 3 and 9. Their average is 6, regardless of how many children they add to the queue while we visit them.
+Suppose a [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) contains nodes worth 3 and 9. Their [average](/posts/teaching-kids-day-14-compute-the-average-and-median) is 6, regardless of how many children they add to the queue while we visit them.
 
 Save the initial queue length, pop exactly that many entries and divide their sum by the saved length. The new length belongs to the next calculation.
 

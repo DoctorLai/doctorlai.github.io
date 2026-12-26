@@ -21,7 +21,7 @@ How far apart can all copies of a value be if it fills half the array?
 
 With three copies in six positions, gaps of at least three would require positions 0, 3 and 6. The last one is outside the array. Some pair must be closer.
 
-For `n > 2`, check neighbours one and two places apart. A four-element array can have its only matching pair at opposite ends, so check distance three too.
+For `n > 2`, check neighbours [one and two places apart](/posts/teaching-kids-day-388-duplicate-numbers-of-max-distance-in-array-sliding-window-two-pointer-algorithms). A four-element array can have its only matching pair at opposite ends, so check distance three too.
 
 A search by gap lets us test the exceptional four-element case alongside the usual one. Slicing the second sequence moves it ahead by exactly the chosen distance.
 

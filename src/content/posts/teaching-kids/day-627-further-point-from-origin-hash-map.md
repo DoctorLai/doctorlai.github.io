@@ -19,7 +19,7 @@ lesson:
 
 Which way should a freely chosen step point if the goal is maximum distance from zero?
 
-In `L_R_`, the fixed moves cancel and the two blanks can both point right or both left for distance two. If the fixed moves already lean left, every blank should reinforce that direction.
+In `L_R_`, [the fixed moves cancel](/posts/teaching-kids-day-290-final-value-of-variable-after-performing-operations-reduce) and the two blanks can both point right or both left for distance two. If the fixed moves already lean left, every blank should reinforce that direction.
 
 The answer is the absolute difference between the fixed counts plus the number of blanks.
 

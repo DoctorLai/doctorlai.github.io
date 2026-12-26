@@ -20,7 +20,7 @@ A slower direct connection can lose to two faster hops.
 
 Suppose A reaches C in 10, A reaches B in 2 and B reaches C in 3. Allowing B as an intermediate improves the A-to-C distance to 5.
 
-Floyd–Warshall tries each intermediate in turn for every pair. For one sender, take the largest finite shortest arrival time only if every destination is reachable.
+Floyd–Warshall tries each intermediate in turn for every pair. For one sender, take the largest finite shortest arrival time only if [every destination is reachable](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm).
 
 Keep the intermediate vertex in the outermost loop. After each round every distance may use that vertex as well as the ones from earlier rounds, which is how two short routes can eventually combine into a longer route with a lower total cost.
 

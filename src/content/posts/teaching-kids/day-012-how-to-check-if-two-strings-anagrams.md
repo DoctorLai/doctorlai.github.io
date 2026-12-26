@@ -18,11 +18,11 @@ lesson:
 
 Two words can use the same letters without being anagrams.
 
-The sets of letters in `abb` and `aab` agree, but their counts do not. Add one for each character in the first word and subtract one for each character in the second. Every balance must finish at zero.
+The [sets of letters](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) in `abb` and `aab` agree, but their counts do not. Add one for each character in the first word and subtract one for each character in the second. Every balance must finish at zero.
 
 Compare this with sorting the words. What extra work does sorting do when the alphabet contains only a few letters?
 
-Python's `Counter` lets us compare the two frequency tables directly. Sorting would also decide the question, but it would arrange all the letters into an order we never use.
+Python's `Counter` lets us compare the two [frequency tables](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) directly. Sorting would also decide the question, but it would arrange all the letters into an order we never use.
 
 ```python
 from collections import Counter

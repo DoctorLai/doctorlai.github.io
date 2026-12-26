@@ -21,7 +21,7 @@ Where can we place three dots to turn a digit string into an IPv4 address?
 
 For `1111` each of the four fields must take one digit. A longer string offers choices of one, two or three digits per field. Reject numbers above 255 and multi-digit fields starting with zero.
 
-If two fields remain but seven digits are unused, no arrangement can work. Prune that branch before trying another cut.
+If two fields remain but seven digits are unused, no arrangement can work. [Prune that branch](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations) before trying another cut.
 
 With input `0000`, all four fields must be the single digit 0. With `00000`, every split would give at least one field a leading zero. Converting fields to integers before checking their spelling would hide this difference.
 

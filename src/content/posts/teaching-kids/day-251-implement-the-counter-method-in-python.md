@@ -22,7 +22,7 @@ Reading `cocoa` gives c twice, o twice and a once. The first occurrence needs an
 
 Compare the result with Python's `Counter`. How should a lookup for a letter that never appeared behave?
 
-A plain dictionary raises `KeyError` if we ask for a missing key with square brackets. A counter treats that missing count as zero without needing to insert the key.
+A [plain dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function) raises `KeyError` if we ask for a missing key with square brackets. A counter treats that missing count as zero without needing to insert the key.
 
 ```python
 from collections import Counter

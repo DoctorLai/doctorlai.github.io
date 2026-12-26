@@ -19,7 +19,7 @@ lesson:
 
 Pencil-and-paper multiplication works even when neither input fits in a machine integer.
 
-For `23 × 14`, collect products by place value: 12 units, 11 tens and 2 hundreds. Carry one from the units and another from the tens to get 322.
+For `23 × 14`, collect products by place value: 12 units, 11 tens and 2 hundreds. [Carry one from the units](/posts/teaching-kids-day-73-add-one-to-list) and another from the tens to get 322.
 
 Reserve at most the sum of the input lengths in digits. After carrying, remove leading zeroes but leave one digit when the product is zero.
 

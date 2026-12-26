@@ -19,9 +19,9 @@ lesson:
 
 A set can remove repeated list values even when matching nodes are not neighbours.
 
-Scan `1 → 2 → 1 → 4`. Remember 1 and 2. At the second 1, point the last retained node directly to 4. Only advance that retained pointer when keeping a new value.
+Scan `1 → 2 → 1 → 4`. Remember 1 and 2. At the second 1, point the [last retained node](/posts/teaching-kids-day-48-algorithms-to-remove-nodes-from-a-linked-list) directly to 4. Only advance that retained pointer when keeping a new value.
 
-The exercise's sorted input makes the extra set optional. Compare its memory cost with looking at adjacent values alone.
+The exercise's sorted input makes the [extra set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) optional. Compare its memory cost with looking at adjacent values alone.
 
 For a list containing a million copies of one number, the set holds just one key. For a million distinct values it holds a million. The neighbour comparison on a sorted input uses the same amount of extra space in both cases.
 

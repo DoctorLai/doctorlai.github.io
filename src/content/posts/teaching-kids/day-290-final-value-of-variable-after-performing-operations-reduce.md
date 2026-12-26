@@ -22,7 +22,7 @@ In `['++X', 'X--', 'X++']`, the middle symbols are plus, minus and plus. Startin
 
 Prefix and postfix forms affect the value returned by an expression in some languages, but here only the final value matters.
 
-Each operation is worth one step in one of two directions. A generator expression lets `sum` do the accumulation without keeping a second list.
+Each operation is worth one step in one of two directions. A [generator expression](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator) lets `sum` do the accumulation without keeping a second list.
 
 ```python
 ops = ["++X", "X--", "X++"]

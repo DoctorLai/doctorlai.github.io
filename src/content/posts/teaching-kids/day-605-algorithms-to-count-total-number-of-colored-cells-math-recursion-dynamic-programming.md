@@ -25,4 +25,4 @@ At minute `n`, the new ring contributes `4(n - 1)` cells. Summing the rings give
 
 Another way to count is to read the rows of the diamond. At minute three the row lengths are 1, 3, 5, 3 and 1. Their sum is 13, matching the ring calculation.
 
-Rotate a copy of the diamond in your mind and colour alternate squares like a chessboard. At minute three the two colours give nine cells and four cells. That is another way to see `3² + 2² = 13`.
+Rotate a copy of the diamond in your mind and colour [alternate squares like a chessboard](/posts/teaching-kids-day-416-how-to-draw-a-chess-board-using-python-and-turtle-graphics). At minute three the two colours give nine cells and four cells. That is another way to see `3² + 2² = 13`.

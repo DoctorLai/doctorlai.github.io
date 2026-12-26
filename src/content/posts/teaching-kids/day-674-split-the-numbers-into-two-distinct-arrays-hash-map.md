@@ -23,7 +23,7 @@ A third copy of any value makes the task impossible: two halves can hold at most
 
 After separating every pair, the remaining singletons fill equal numbers of vacant places.
 
-The even length takes care of the final split of the singletons. A frequency check can reject an impossible input before we decide which singleton should go where.
+The even length takes care of the final split of the singletons. A [frequency check](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) can reject an impossible input before we decide which singleton should go where.
 
 ```python
 from collections import Counter
@@ -36,4 +36,4 @@ def can_split(nums):
 print(can_split([1, 1, 2, 3]), can_split([1, 1, 1, 2]))  # True False
 ```
 
-Sorting gives another construction. Put entries at even indices into one half and entries at odd indices into the other. Two copies of a value are now neighbours, so one goes to each side.
+Sorting gives another construction. Put [entries at even indices](/posts/teaching-kids-day-401-sort-even-and-odd-indices-independently-merge-and-sort-algorithm) into one half and entries at odd indices into the other. Two copies of a value are now neighbours, so one goes to each side.

@@ -18,9 +18,9 @@ lesson:
 
 What changes when we can reverse any contiguous part of a list as often as we like?
 
-Reversing a pair of adjacent items swaps them. Repeated adjacent swaps can move each desired value into place, one position at a time.
+Reversing a pair of adjacent items swaps them. Repeated [adjacent swaps](/posts/teaching-kids-day-346-bubble-sort-implementation-in-python-simple-sorting-algorithm) can move each desired value into place, one position at a time.
 
-A reversal cannot change how many copies of a value exist. Equal frequency tables are therefore both necessary and sufficient, even for lists with duplicates.
+A reversal cannot change how many copies of a value exist. Equal [frequency tables](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) are therefore both necessary and sufficient, even for lists with duplicates.
 
 A mismatch in the counts gives a quick negative answer. Both inputs below use the same two distinct numbers, yet no sequence of reversals can exchange their multiplicities.
 

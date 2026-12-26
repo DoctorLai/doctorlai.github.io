@@ -23,6 +23,6 @@ Sort `[2, 3, 4, 9]`. Even the two biggest remaining values cannot reach 9, so no
 
 Scan triples from the largest end. Equality is insufficient because a flattened triangle has no area.
 
-For a fixed largest side, its two immediate predecessors give the greatest possible sum of the other sides. If that pair fails, every smaller pair fails too. This is what lets the scan move past the largest side permanently.
+For a fixed largest side, its two immediate predecessors give the greatest possible sum of the other sides. If that pair fails, [every smaller pair](/posts/teaching-kids-day-623-count-pairs-whose-sum-is-less-than-target-two-pointer-algorithm) fails too. This is what lets the scan move past the largest side permanently.
 
 For lengths 2, 3 and 5, the two short sides add up to the longest exactly. The three pieces can lie along one line but cannot enclose any area, so equality must fail the triangle test.

@@ -18,7 +18,7 @@ lesson:
 
 Deleting letters is easier if we collect the characters we want to keep.
 
-For `sequoia`, test each character against a set of vowels. Only s and q survive, in that order. Joining the survivors avoids rebuilding the string after every deletion.
+For `sequoia`, test each character against a [set of vowels](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). Only s and q survive, in that order. Joining the survivors avoids rebuilding the string after every deletion.
 
 Try `Apple` next. Should a capital A be treated like a lowercase a? Make that decision explicit in the membership test.
 
@@ -29,4 +29,4 @@ text = "Apple Pie"
 print("".join(c for c in text if c.lower() not in "aeiou"))  # ppl P
 ```
 
-Try deleting the vowels twice. The second pass must leave the first result unchanged. If it removes another letter, the first pass probably skipped a neighbour after a deletion.
+Try deleting the vowels twice. The second pass must leave the first result unchanged. If it removes another letter, the first pass probably [skipped a neighbour after a deletion](/posts/teaching-kids-day-254-inplace-algorithms-to-remove-elements).

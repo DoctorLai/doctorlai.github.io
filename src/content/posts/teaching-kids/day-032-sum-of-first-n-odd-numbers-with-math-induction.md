@@ -29,4 +29,4 @@ from itertools import accumulate
 print(list(accumulate(range(1, 10, 2))))  # [1, 4, 9, 16, 25]
 ```
 
-Between `7²` and `8²` the difference is `64 - 49 = 15`. In the picture the new border is two strips of length 8 sharing one corner, so we count that corner only once.
+Between `7²` and `8²` the difference is `64 - 49 = 15`. In the picture the new border is two strips of length 8 sharing one corner, so we [count that corner only once](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm).

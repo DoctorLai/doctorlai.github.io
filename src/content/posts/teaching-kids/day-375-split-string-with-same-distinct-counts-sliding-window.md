@@ -23,7 +23,7 @@ For `aacaba`, the cut `aac` and `aba` gives two distinct letters on each side. M
 
 Start with every count on the right. Transfer one character per step and remove a key when its last copy crosses the boundary.
 
-On a short word, constructing two new sets at every cut gives a readable reference calculation. Compare its positions with those found by the moving boundary.
+On a short word, constructing [two new sets](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) at every cut gives a readable reference calculation. Compare its positions with those found by the moving boundary.
 
 ```python
 s = "aacaba"

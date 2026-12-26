@@ -25,4 +25,4 @@ Stop below a chosen length. Each call should finish at the same position and ang
 
 Imagine turning the pen off just for the return journey. The final picture should still have the same branches, but we no longer draw over every line twice. Restoring the heading remains necessary even with the pen lifted.
 
-Count the strokes with the pen down. A trunk, two branches and four twigs give seven forward strokes. Adding one more depth adds eight new strokes, which explains how quickly the drawing grows.
+Count the strokes with the pen down. A trunk, [two branches and four twigs](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) give seven forward strokes. Adding one more depth adds eight new strokes, which explains how quickly the drawing grows.

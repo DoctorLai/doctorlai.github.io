@@ -23,7 +23,7 @@ Label the bits from right to left with a, b and c. Mask `101` selects a and c; `
 
 For `n` items there are `2ⁿ` masks. Reading all `n` bits per mask explains the work involved in constructing the actual lists.
 
-The test `mask & (1 << i)` asks whether position i is selected. Try two different masks with the same number of set bits and compare which letters they choose.
+The test `mask & (1 << i)` asks whether position i is selected. Try two different masks with the same number of [set bits](/posts/teaching-kids-day-79-compute-the-number-of-set-bits-in-an-integer) and compare which letters they choose.
 
 ```python
 letters = "abc"

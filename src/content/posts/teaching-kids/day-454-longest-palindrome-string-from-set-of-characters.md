@@ -19,7 +19,7 @@ lesson:
 
 A palindrome can use every available pair of identical letters.
 
-For `aaabbc`, the pairs aa and bb fill two mirrored positions apiece. Either the spare a or the c can occupy the centre, making the maximum length five.
+For `aaabbc`, the pairs aa and bb fill two [mirrored positions](/posts/teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome) apiece. Either the spare a or the c can occupy the centre, making the maximum length five.
 
 Add the largest even contribution from each count, then add just one if any count is odd. More than one spare letter cannot fit in the middle.
 
@@ -33,4 +33,4 @@ centre = any(n % 2 for n in counts)
 print(2 * pairs + int(centre))  # 5
 ```
 
-The length does not depend on how we arrange the pairs. Count every even portion of a frequency, then add one if any letter remains. With only distinct letters the longest answer has length one.
+The length does not depend on how we arrange the pairs. Count every even portion of a [frequency](/posts/teaching-kids-day-251-implement-the-counter-method-in-python), then add one if any letter remains. With only distinct letters the longest answer has length one.

@@ -21,7 +21,7 @@ Buying the two cheapest chocolates requires two positions, not two distinct pric
 
 For prices `[4, 2, 2, 7]` and a budget of 6, buy both chocolates costing 2 and keep 2. Track the smallest and second smallest prices during a scan.
 
-Sorting and a min-heap also expose the pair. If even this pair costs too much, return the original budget without buying either item.
+Sorting and a [min-heap](/posts/teaching-kids-day-42-introduction-to-heap-and-priority-queue) also expose the pair. If even this pair costs too much, return the original budget without buying either item.
 
 Keep the old minimum when a smaller price arrives: it becomes the second-cheapest candidate. The second comparison must also allow a price equal to the minimum.
 

@@ -20,7 +20,7 @@ The largest side of a right triangle gives us a target sum of squares.
 
 Square and sort `[5, 3, 4, 7]` to get `[9, 16, 25, 49]`. No pair reaches 49. For target 25 the two remaining ends give `9 + 16`.
 
-When the sum is too small advance the smaller end; when too large reduce the larger one. How would a set of squares replace one pointer?
+When the sum is too small advance the smaller end; when too large reduce the larger one. How would a [set of squares](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) replace one pointer?
 
 With positive sides, the hypotenuse must be larger than either leg. After choosing two different positions we can test their squared sum against the set without mistaking either chosen leg for the hypotenuse.
 

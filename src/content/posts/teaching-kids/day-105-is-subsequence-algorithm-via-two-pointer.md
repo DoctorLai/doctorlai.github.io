@@ -22,7 +22,7 @@ To find `ace` in `abcde`, move through the longer word once. Advance the shorter
 
 Try `aec` in the same word. All three letters occur, but their order prevents a match.
 
-Python iterators remember where a successful membership test finished. Reusing the same iterator makes the next search start after the previous match.
+[Python iterators](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield) remember where a successful membership test finished. Reusing the same iterator makes the next search start after the previous match.
 
 ```python
 def follows(pattern, text):

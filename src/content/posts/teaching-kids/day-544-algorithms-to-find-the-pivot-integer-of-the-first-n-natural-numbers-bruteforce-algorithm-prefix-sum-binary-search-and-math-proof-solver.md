@@ -21,7 +21,7 @@ A pivot integer turns two triangular sums into one square.
 
 For `n = 8`, the numbers 1 through 6 sum to 21, and so do 6 through 8. Adding the two equal sides counts 6 twice. Rearranging the sum formula gives `pivot² = n(n + 1)/2`.
 
-Here the right side is 36. Check that the integer square root squares back to the exact total before accepting it.
+Here the right side is 36. Check that the [integer square root](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root) squares back to the exact total before accepting it.
 
 Integer square roots allow an exact final check. On an input with no pivot, rounding down alone could otherwise return a plausible but incorrect number.
 
@@ -38,4 +38,4 @@ def pivot(n):
 print(pivot(8), pivot(9))  # 6 -1
 ```
 
-The linked pivot includes the middle value on both sides. An ordinary array pivot excludes it from both. Subtracting the same value from each side preserves equality, so the two balance tests agree on `[1, 2, ..., n]`.
+The linked pivot includes the middle value on both sides. An [ordinary array pivot](/posts/teaching-kids-day-396-index-with-equal-left-and-right-sums-prefix-and-suffix-sum-algorithm) excludes it from both. Subtracting the same value from each side preserves equality, so the two balance tests agree on `[1, 2, ..., n]`.

@@ -34,4 +34,4 @@ def numbered(items, start=0):
 print(list(numbered(iter("ab"), 5)))  # [(5, 'a'), (6, 'b')]
 ```
 
-To report all the positions of a target after sorting, enumerate the sorted values. In `[2, 2, 5]` both pairs `(0, 2)` and `(1, 2)` qualify. A single call to `index` would find only the first.
+To report all the [positions of a target after sorting](/posts/teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-or-bisect-right), enumerate the sorted values. In `[2, 2, 5]` both pairs `(0, 2)` and `(1, 2)` qualify. A [single call to `index`](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) would find only the first.

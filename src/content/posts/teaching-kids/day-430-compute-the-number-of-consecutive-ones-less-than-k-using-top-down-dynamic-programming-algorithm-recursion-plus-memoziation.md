@@ -19,7 +19,7 @@ lesson:
 
 Counting possible win records requires remembering only the current streak.
 
-For three games with at most one consecutive win, the valid records are `LLL`, `LLW`, `LWL`, `WLL` and `WLW`. A loss resets the streak; a win extends it only if the limit allows.
+For three games with at most one consecutive win, the valid records are `LLL`, `LLW`, `LWL`, `WLL` and `WLW`. A loss [resets the streak](/posts/teaching-kids-day-170-three-consecutive-odds); a win extends it only if the limit allows.
 
 Cache by games remaining and streak length. With no games left, a legal prefix has exactly one completion.
 
@@ -41,4 +41,4 @@ def ways(left, streak, limit):
 print([ways(3, 0, k) for k in range(4)])  # [1, 5, 7, 8]
 ```
 
-With no adjacent wins allowed, a record can start with a loss or with a win followed by a loss. For four games those choices leave three or two games, giving `5 + 3 = 8` records.
+With [no adjacent wins](/posts/teaching-kids-day-704-generate-binary-strings-without-adjacent-zeros-fibonacci-number-derived-formula-math-and-recursion) allowed, a record can start with a loss or with a win followed by a loss. For four games those choices leave three or two games, giving `5 + 3 = 8` records.

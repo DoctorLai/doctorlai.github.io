@@ -37,4 +37,4 @@ def ugly(n):
 print(ugly(60), ugly(42))  # True False
 ```
 
-A leftover value need not be prime to disqualify the input. Starting with 98 leaves 49 after dividing out 2. No allowed factor divides 49, so we can stop without finding its factors.
+A leftover value need not be [prime](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) to disqualify the input. Starting with 98 leaves 49 after dividing out 2. No allowed factor divides 49, so we can stop without finding its factors.

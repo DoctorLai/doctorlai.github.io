@@ -21,9 +21,9 @@ A row of probabilities can describe every possible head count after a coin toss.
 
 Start with probability one at zero heads. A fair toss splits that into `[0.5, 0.5]`. A second fair toss gives `[0.25, 0.5, 0.25]`: one head can arrive by two routes.
 
-For an in-place update, work from higher counts down so the current coin is not counted twice.
+For an in-place update, [work from higher counts down](/posts/teaching-kids-day-374-0-1-knapsack-space-optimised-dynamic-programming-algorithm) so the current coin is not counted twice.
 
-Here is the update with three fair tosses. A good check is that the final probabilities still sum to one.
+Here is the update with three fair tosses. A good check is that the final [probabilities still sum to one](/posts/teaching-kids-day-595-compute-the-probability-matrix-math-of-walking-in-a-grid-unique-paths).
 
 ```python
 probs = [1.0, 0.0, 0.0, 0.0]

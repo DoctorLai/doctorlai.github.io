@@ -38,4 +38,4 @@ for right, c in enumerate(s):
 print(best)  # 3
 ```
 
-The left edge can move several places in one step, yet over the entire scan it can pass each character only once. With the right edge also moving forwards, there are at most two full walks along the string.
+The left edge can move several places in one step, yet over the entire scan it can pass each character only once. With the right edge also moving forwards, there are at most [two full walks along the string](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity).

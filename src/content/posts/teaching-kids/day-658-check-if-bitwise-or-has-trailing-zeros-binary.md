@@ -19,11 +19,11 @@ lesson:
 
 When does combining several integers with bitwise OR leave a zero at the end?
 
-The final bit stays zero only if every chosen number is even. For `[3, 4, 6]`, the pair 4 and 6 works: `100 OR 110` gives `110`.
+The [final bit stays zero](/posts/teaching-kids-day-635-maximum-odd-binary-number) only if every chosen number is even. For `[3, 4, 6]`, the pair 4 and 6 works: `100 OR 110` gives `110`.
 
 Since at least two items are required, stop after finding two even entries. A single even value surrounded by odd ones cannot work.
 
-Try two copies of the same even number. They occupy different positions and may both be chosen. Counting distinct even values in a set would incorrectly reject that input.
+Try two copies of the same even number. They occupy different positions and may both be chosen. Counting [distinct even values in a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) would incorrectly reject that input.
 
 ```python
 nums = [3, 4, 4]

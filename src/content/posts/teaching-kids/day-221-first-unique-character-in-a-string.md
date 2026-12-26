@@ -20,9 +20,9 @@ The first unique character is a question about both frequency and order.
 
 For `swiss`, counting shows that s occurs three times and w and i occur once. A second scan of the word reaches w before i, so the answer is index 1.
 
-A set of distinct characters alone cannot tell which ones occurred exactly once. What should an all-repeated input return?
+A [set of distinct characters](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) alone cannot tell which ones occurred exactly once. What should an all-repeated input return?
 
-Iterating over the original string makes the ordering explicit. The default value covers words such as `noon`, where there is no singleton.
+Iterating over the original string makes the ordering explicit. The [default value](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) covers words such as `noon`, where there is no singleton.
 
 ```python
 from collections import Counter

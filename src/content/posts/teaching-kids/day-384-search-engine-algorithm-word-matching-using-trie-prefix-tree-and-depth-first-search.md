@@ -21,8 +21,8 @@ A dot in a search pattern gives a trie several possible next steps.
 
 Insert `cat`, `cot` and `cut`. For `c.t`, follow the c edge, try each child for the dot, then look for t. An ordinary character gives at most one branch to explore.
 
-At the end of the pattern check the word-ending marker. A matching prefix such as `c.` is not automatically a complete word.
+At the end of the pattern check the word-ending marker. A [matching prefix](/posts/teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm) such as `c.` is not automatically a complete word.
 
 A dot stands for exactly one character. The pattern `c..` can match `cat`, but `c...` cannot match that same three-letter word. Check the pattern length when testing the wildcard branch.
 
-A failed branch at a dot need not end the search. With `car` and `cut` stored, `c.t` fails down the a branch and succeeds down the u branch. Only one branch has to finish at a word.
+A [failed branch](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) at a dot need not end the search. With `car` and `cut` stored, `c.t` fails down the a branch and succeeds down the u branch. Only one branch has to finish at a word.

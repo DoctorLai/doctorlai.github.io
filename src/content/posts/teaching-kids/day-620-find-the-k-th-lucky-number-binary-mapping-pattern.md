@@ -19,7 +19,7 @@ lesson:
 
 How do the digits 7 and 8 encode a position in the list of lucky numbers?
 
-The list begins `7, 8, 77, 78, 87, 88`. For one-based rank 5, write `5 + 1` in binary as `110`. Drop the leading one and replace 1 by 8 and 0 by 7 to obtain 87.
+The list begins `7, 8, 77, 78, 87, 88`. For one-based rank 5, write `5 + 1` [in binary](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) as `110`. Drop the leading one and replace 1 by 8 and 0 by 7 to obtain 87.
 
 The leading bit marks the length group. Check the change from rank 6 to rank 7.
 
@@ -33,4 +33,4 @@ def lucky(k):
 print([lucky(k) for k in range(1, 8)])  # ['7', '8', '77', '78', '87', '88', '777']
 ```
 
-At rank 6, `k + 1` is `111` in binary and the answer is 88. Rank 7 takes us to `1000`, which gives 777. Crossing a power of two adds exactly one digit to the answer.
+At rank 6, `k + 1` is `111` in binary and the answer is 88. Rank 7 takes us to `1000`, which gives 777. Crossing a [power of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two) adds exactly one digit to the answer.

@@ -23,6 +23,6 @@ Start at 0 with neighbours 1, 2 and 3. If 2 is restricted, only 1 and 3 should e
 
 Count the starting vertex as well. Try restricting every neighbour of 0: the answer should still be one.
 
-Put the blocked vertices into the exclusion set before exploring. If that set also records visits, do not return its size directly: it includes blocked vertices that the queue never reached.
+Put the blocked vertices into the [exclusion set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) before exploring. If that set also records visits, do not return its size directly: it includes blocked vertices that the queue never reached.
 
-The first queue entry counts too. If every neighbour of 0 is blocked, the search removes just that one entry and finishes. The reachable count is one even though no edge was crossed.
+The first [queue entry](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) counts too. If every neighbour of 0 is blocked, the search removes just that one entry and finishes. The reachable count is one even though no edge was crossed.

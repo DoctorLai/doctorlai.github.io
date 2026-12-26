@@ -23,7 +23,7 @@ In `[1, 2, 3, 1]`, the two ones are three indices apart. A limit of two rejects 
 
 Keep the last index for each number and compare before overwriting it. Alternatively keep a set containing just the previous `k` positions.
 
-The dictionary holds the most recent index, so a successful lookup automatically gives the nearest earlier copy. A limit of zero cannot match two distinct positions.
+The [dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function) holds the most recent index, so a successful lookup automatically gives the nearest earlier copy. A limit of zero cannot match two distinct positions.
 
 ```python
 def nearby(a, k):

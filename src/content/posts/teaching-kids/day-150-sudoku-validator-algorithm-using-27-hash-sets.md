@@ -18,10 +18,10 @@ lesson:
 
 A Sudoku placement must satisfy three independent uniqueness tests.
 
-For a digit at zero-based row 5 and column 7, inspect the sets for row 5, column 7 and box `3 × (5 // 3) + 7 // 3 = 5`. A duplicate in any one of them is enough to reject it.
+For a digit at zero-based row 5 and column 7, inspect the [sets](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) for row 5, column 7 and box `3 × (5 // 3) + 7 // 3 = 5`. A duplicate in any one of them is enough to reject it.
 
 Nine rows, nine columns and nine boxes give 27 sets. Skip empty cells rather than treating blanks as repeated digits.
 
 Occupied cells in the same box can be several rows apart. With zero-based coordinates, `(3, 6)` and `(5, 8)` both map to box 5. Put the same digit in those positions to test the box check independently of the row and column checks.
 
-A valid partial board can still leave a square with no legal digit. The validator only checks entries already on the board. Finding a completion requires trying choices for the empty squares as well.
+A valid partial board can still leave a square with no legal digit. The validator only checks entries already on the board. Finding a completion requires [trying choices for the empty squares](/posts/teaching-kids-day-31-backtracking-algorithm-to-solve-n-queen-problem) as well.

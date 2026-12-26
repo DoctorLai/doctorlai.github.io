@@ -23,7 +23,7 @@ In `[3, 4, 1, 2]`, the only downward step around the circle is from 4 to 1. Movi
 
 Count the drop from the final value back to the first as well. Two drops cannot be repaired by choosing a different starting point.
 
-For an already sorted array the only circular drop is the return to the first value. Reducing the shift count modulo the length turns a complete turn back into zero moves.
+For an already sorted array the only circular drop is the [return to the first value](/posts/teaching-kids-day-545-algorithms-to-check-a-circular-sentence). Reducing the shift count [modulo the length](/posts/teaching-kids-day-249-rot13-string-cipher-algorithm-in-python) turns a complete turn back into zero moves.
 
 ```python
 a = [3, 4, 1, 2]

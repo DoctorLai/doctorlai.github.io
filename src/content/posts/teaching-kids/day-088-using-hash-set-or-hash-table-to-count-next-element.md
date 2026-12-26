@@ -22,7 +22,7 @@ In `[1, 1, 2, 4]`, each 1 has a successor, 2. Neither 2 nor 4 has one. The resul
 
 Build a set for testing `x + 1`, but iterate over the original list when counting successes. What would change if you iterated over the set instead?
 
-Iterating over the set loses one of the matching ones. The same membership test gives two different totals depending on which collection supplies the candidates.
+[Iterating over the set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) loses one of the matching ones. The same membership test gives two different totals depending on which collection supplies the candidates.
 
 ```python
 nums = [1, 1, 2, 4]
@@ -30,4 +30,4 @@ seen = set(nums)
 print(sum(x + 1 in seen for x in nums), sum(x + 1 in seen for x in seen))  # 2 1
 ```
 
-If three copies of 4 share a single 5, all three qualify. Finding a successor does not use it up. In a frequency table we therefore add the count of 4, not the smaller of the two counts.
+If three copies of 4 share a single 5, all three qualify. Finding a successor does not use it up. In a [frequency table](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) we therefore add the count of 4, not the smaller of the two counts.

@@ -19,7 +19,7 @@ lesson:
 
 Does a meeting ending at exactly the next meeting's start count as a conflict?
 
-Here endpoints are inclusive, so `10:00–11:00` and `11:00–12:00` overlap. Compare the later start with the earlier end. A conflict exists when the former is no later than the latter.
+Here [endpoints are inclusive](/posts/teaching-kids-day-524-count-days-spent-together-intersection-of-two-intervals-plus-line-sweep-algorithm), so `10:00–11:00` and `11:00–12:00` overlap. Compare the later start with the earlier end. A conflict exists when the former is no later than the latter.
 
 Zero-padded times in the same day can be compared as strings. Try the test again with the second meeting starting at 11:01.
 

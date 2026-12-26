@@ -20,7 +20,7 @@ The sum returned to a parent is different from the best subtree sum seen so far.
 
 For root -8 with children 5 and 2, the whole subtree totals -1. The subtree rooted at 5 is better, but the parent calculation still needs both child sums.
 
-Visit children first, compute the complete sum and update a separate maximum. Initialise it so an all-negative tree cannot accidentally choose an empty subtree.
+[Visit children first](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms), compute the complete sum and update a separate maximum. Initialise it so an all-negative tree cannot accidentally choose an empty subtree.
 
 A subtree must include every descendant of its root. If a child contributes a negative sum, we cannot simply drop that child to improve the parent's score. That would solve a different problem.
 

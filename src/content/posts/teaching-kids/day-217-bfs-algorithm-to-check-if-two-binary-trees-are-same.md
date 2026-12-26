@@ -22,6 +22,6 @@ Begin with the two roots. When a pair agrees, enqueue their left children as one
 
 Never discard empty positions independently from the two queues. That could align nodes that belong on opposite sides.
 
-A useful early exit occurs when one root is missing and the other is present. For two missing roots, the queue has no more pairs to inspect and the result should be true.
+A useful early exit occurs when one root is missing and the other is present. For two missing roots, the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) has no more pairs to inspect and the result should be true.
 
 Enqueue left with left and right with right, including missing partners. Filtering out empty children separately can turn a lone left child in one tree and a lone right child in the other into a false match.

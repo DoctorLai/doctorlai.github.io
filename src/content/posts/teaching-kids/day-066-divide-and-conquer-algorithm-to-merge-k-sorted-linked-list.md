@@ -20,7 +20,7 @@ Why merge sorted lists in pairs instead of adding them to one growing list?
 
 For four equally long lists, merge A with B and C with D. Each item participates in one merge that round and one more in the final round.
 
-Doubling the list count adds just one round. If a round has an odd number of lists, carry the unpaired one forward unchanged.
+[Doubling the list count](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) adds just one round. If a round has an odd number of lists, carry the unpaired one forward unchanged.
 
 The merge steps only need the next item from each input. Python also offers a lazy multiway merge, so we can request just the first few winners.
 

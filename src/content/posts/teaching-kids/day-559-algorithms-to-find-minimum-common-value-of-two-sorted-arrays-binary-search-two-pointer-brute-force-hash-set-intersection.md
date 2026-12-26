@@ -21,9 +21,9 @@ Two sorted arrays let us stop at the first match.
 
 Compare `[1, 4, 6]` with `[2, 4, 5]`. The 1 cannot match a later value on the right, so skip it. Then skip 2. Both pointers now point to 4, the smallest common value.
 
-If one array is tiny, try binary searching its elements in the longer one. Compare the number of comparisons with a full merge walk.
+If one array is tiny, try [binary searching](/posts/teaching-kids-day-2-from-linear-search-to-binary-search-algorithm) its elements in the longer one. Compare the number of comparisons with a full merge walk.
 
-A set intersection makes a simple answer to check against the ordered scans. Use a default for the empty intersection rather than calling `min` on an empty collection.
+A [set intersection](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) makes a simple answer to check against the ordered scans. Use a default for the empty intersection rather than calling `min` on an empty collection.
 
 ```python
 a, b = [1, 4, 6], [2, 4, 5]

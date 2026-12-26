@@ -24,4 +24,4 @@ Draw both counts for sizes 8, 16, 32 and 64. What assumption about the input pay
 
 In the worst case the scan counts are 8, 16, 32 and 64. The corresponding binary searches take at most 4, 5, 6 and 7 probes, provided the input is already sorted and we can jump straight to its middle.
 
-Inserting a value is a separate cost. Binary search can find the first slot of a sorted array quickly, but making room there might still mean moving every existing entry one place to the right.
+Inserting a value is a separate cost. Binary search can find the first slot of a sorted array quickly, but making room there might still mean [moving every existing entry](/posts/teaching-kids-day-348-insertion-sort-in-python-simple-sorting-algorithm) one place to the right.

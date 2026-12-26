@@ -19,10 +19,10 @@ lesson:
 
 A balanced binary substring here must have all its zeroes before all its ones.
 
-For `00011`, the two runs have lengths three and two. Use two characters from each side of the boundary to obtain `0011`, length four.
+For `00011`, the [two runs](/posts/teaching-kids-day-154-using-groupby-algorithm-to-compress-string) have lengths three and two. Use two characters from each side of the boundary to obtain `0011`, length four.
 
 Each zero-to-one boundary is a candidate. Twice the shorter neighbouring run gives the best length at that boundary, even if the entire string has equal counts in a different order.
 
-A long run of ones before a run of zeroes does not help. The order is part of the condition. Compare `111000` with `000111`: the counts match in both, but only the second forms a balanced block of length six.
+A long run of ones before a run of zeroes does not help. The [order is part of the condition](/posts/teaching-kids-day-376-check-if-all-as-appears-before-all-bs-itertools-groupby). Compare `111000` with `000111`: the counts match in both, but only the second forms a balanced block of length six.
 
 In `001110001`, the first run of zeroes can pair with two of the next three ones to form `0011`. The second run has only a single `1` after it, so the best we can form there is `01`.

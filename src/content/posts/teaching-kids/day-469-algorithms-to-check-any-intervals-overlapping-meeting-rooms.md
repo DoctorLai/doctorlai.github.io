@@ -21,9 +21,9 @@ Can one person attend every meeting in a schedule?
 
 Sort by start time. For meetings `[1, 4)` and `[4, 6)`, the first ends exactly when the second starts, so there is no overlap. Adding `[3, 5)` makes the schedule impossible.
 
-Check whether the next start is strictly earlier than the preceding finish. A closed-interval interpretation would change the equality case.
+Check whether the next start is strictly earlier than the preceding finish. A [closed-interval interpretation](/posts/teaching-kids-day-553-minimum-number-of-arrows-to-burst-balloons-greedy-algorithm) would change the equality case.
 
-Test the same schedule before and after moving one meeting a minute earlier. Sorting is the only part here that needs more than linear time.
+Test the same schedule before and after moving one meeting a minute earlier. Sorting is the only part here that needs more than [linear time](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity).
 
 ```python
 from itertools import pairwise

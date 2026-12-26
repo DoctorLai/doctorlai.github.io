@@ -18,7 +18,7 @@ lesson:
 
 The busiest level of a tree need not have the greatest sum.
 
-A root worth 8 beats a level containing 6, 5 and -4 because those three nodes total only 7. Finish a whole queue batch before comparing its sum with the best so far.
+A root worth 8 beats a level containing 6, 5 and -4 because those three nodes total only 7. Finish a whole [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) batch before comparing its sum with the best so far.
 
 Initialise from a real level so all-negative trees work. Update only for a strictly larger sum to keep the earliest level on a tie.
 

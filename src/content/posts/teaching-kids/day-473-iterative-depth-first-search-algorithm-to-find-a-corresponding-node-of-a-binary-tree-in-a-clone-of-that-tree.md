@@ -19,10 +19,10 @@ lesson:
 
 An explicit stack can carry matching positions in two trees.
 
-Start with a pair of roots. On each pop, compare the original node with the target. Push pairs of corresponding right children and then left children to follow preorder.
+Start with a pair of roots. On each pop, compare the original node with the target. Push pairs of corresponding right children and then left children to follow [preorder](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms).
 
 The two components of a pair must always describe the same path. Returning the original component would give the right value but the wrong object.
 
 Try pushing the left pair before the right pair. The visit order changes, but the answer should still be the same object in the clone. This checks that the algorithm depends on identity, not visit order.
 
-A stack of pairs makes it impossible to pop the original node without its copy. On a tree with a missing left child, check that the two right children still enter as a single pair.
+A [stack of pairs](/posts/teaching-kids-day-4-reversing-a-list-using-stack) makes it impossible to pop the original node without its copy. On a tree with a missing left child, check that the two right children still enter as a single pair.

@@ -23,6 +23,6 @@ Start with the left and right children of the root. For matching nodes, enqueue 
 
 Try a tree with equal values everywhere but one missing branch. The paired positions, rather than the values, reveal the asymmetry.
 
-When the queue contains two empty positions, skip that pair and continue. Returning success immediately would overlook other pairs still waiting, including a possible mismatch on the far side of the level.
+When the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) contains two empty positions, skip that pair and continue. Returning success immediately would overlook other pairs still waiting, including a possible mismatch on the far side of the level.
 
 Start by pairing the root's left child with its right child. When a pair matches, enqueue the two outside grandchildren together and the two inside grandchildren together. Their parents need no further work.

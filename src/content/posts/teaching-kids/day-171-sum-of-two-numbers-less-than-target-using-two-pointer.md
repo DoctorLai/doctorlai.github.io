@@ -24,4 +24,4 @@ Keep the best valid sum seen, not just the final pair inspected.
 
 A pair totalling the limit is not a candidate. With a limit of 10 instead of 11, the pair 4 and 6 stops qualifying, and 1 and 8 take its place.
 
-Once a pair is below the limit, moving the right pointer left can only make that particular sum smaller. Save the pair and advance the left pointer to see whether we can get closer.
+Once a pair is below the limit, moving the right pointer left can only make that particular sum smaller. Save the pair and [advance the left pointer](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted) to see whether we can get closer.

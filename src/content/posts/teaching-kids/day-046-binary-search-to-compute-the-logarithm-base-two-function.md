@@ -22,7 +22,7 @@ For 19 the boundary is `2⁴ ≤ 19 < 2⁵`, so the answer is 4. Search the poss
 
 Try 16 and 15. The comparison at equality decides whether an exact power gets the right exponent.
 
-For a positive Python integer, the position of the highest one-bit gives an independent check. Its index is one less than the number of bits.
+For a positive Python integer, the position of the highest one-bit gives an independent check. Its index is one less than the [number of bits](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms).
 
 ```python
 numbers = [15, 16, 19]

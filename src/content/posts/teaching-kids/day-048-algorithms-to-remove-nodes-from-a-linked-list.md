@@ -22,6 +22,6 @@ Put a dummy node before `2 → 2 → 5` and remove every 2. When the next node m
 
 After both removals the dummy points to 5. Run the same steps on a list made entirely of twos and check what the dummy points to.
 
-Run through `2 → 2` with the dummy node still in place. The predecessor doesn't move on either deletion, and its final empty link is exactly the new head the function should return.
+Run through `2 → 2` with the dummy node still in place. The predecessor doesn't move on either deletion, and its final empty link is exactly the [new head](/posts/teaching-kids-day-39-the-linked-list-data-structure) the function should return.
 
 Once we have kept a node we never need to look behind it again. Try removing 2 from `1 → 2 → 3 → 2`: the final deletion must set the link after 3 to `None`.

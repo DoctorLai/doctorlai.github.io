@@ -18,7 +18,7 @@ lesson:
 
 The Fibonacci recurrence is short, but how much work does it do?
 
-Draw the calls for `F(5)`. Both `F(4)` and `F(3)` ask for `F(2)`. Plain recursion repeats that work; a cache answers the second request immediately.
+Draw the calls for `F(5)`. Both `F(4)` and `F(3)` ask for `F(2)`. [Plain recursion](/posts/teaching-kids-day-1-recursion-in-five-minutes) repeats that work; [a cache](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) answers the second request immediately.
 
 For a third version start with `a, b = 0, 1` and repeat `a, b = b, a + b`. After five steps `a` is 5. Where did all the earlier results go?
 

@@ -36,4 +36,4 @@ def expand(s, left, right):
 print(expand("noon", 1, 2), expand("racecar", 3, 3))  # noon racecar
 ```
 
-On a word of identical letters, nearly every expansion succeeds until it reaches an edge. That is why trying only a linear number of centres can still require a quadratic number of comparisons.
+On a word of identical letters, nearly every expansion succeeds until it reaches an edge. That is why trying only a linear number of centres can still require a [quadratic number of comparisons](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity).

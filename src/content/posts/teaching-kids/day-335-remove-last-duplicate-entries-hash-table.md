@@ -23,7 +23,7 @@ For `[3, 2, 3, 5, 3, 2]`, delete the final 3 and the final 2. The output is `[3,
 
 Count occurrences and record last positions in one scan. In the next scan skip an item only if both the repeated-value and last-position tests hold.
 
-Another approach is to label the exact indices to remove. The frequency check protects singletons, even though their only occurrence is technically also their last one.
+Another approach is to label the exact indices to remove. The [frequency check](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) protects singletons, even though their only occurrence is technically also their last one.
 
 ```python
 from collections import Counter
@@ -33,4 +33,4 @@ last = {x: i for i, x in enumerate(a)}
 print([x for i, x in enumerate(a) if freq[x] == 1 or last[x] != i])  # [3, 2, 3, 5]
 ```
 
-Scan `[8, 8, 8]` from the right. Only the first 8 encountered in that direction should disappear. A rule that keeps just one copy of every value would remove two instead.
+Scan `[8, 8, 8]` from the right. Only the first 8 encountered in that direction should disappear. A rule that keeps [just one copy of every value](/posts/teaching-kids-day-326-remove-duplicates-from-sorted-array-via-two-pointer-algorithm) would remove two instead.

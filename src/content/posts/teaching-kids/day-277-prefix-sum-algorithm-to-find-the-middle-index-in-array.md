@@ -38,4 +38,4 @@ def pivot(a):
 print(pivot([2, 3, -1, 8, 4]), pivot([99]))  # 3 0
 ```
 
-More than one position may balance the sums. In `[0, 0, 0]` every position works. Searching from left to right and stopping at the first success returns the required leftmost one.
+More than one position may balance the sums. In `[0, 0, 0]` every position works. Searching from left to right and [stopping at the first success](/posts/teaching-kids-day-301-first-number-equal-or-larger-than-target-using-next-function) returns the required leftmost one.

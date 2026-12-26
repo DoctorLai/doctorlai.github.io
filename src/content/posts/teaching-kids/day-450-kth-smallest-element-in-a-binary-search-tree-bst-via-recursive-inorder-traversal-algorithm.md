@@ -21,8 +21,8 @@ A recursive inorder walk can stop as soon as it visits the kth value.
 
 For a root of 6 with left subtree containing 2 and 4, the first two visits are 2 and 4. If `k = 2`, there is no reason to inspect 6 or its right branch.
 
-Propagate a found result through the waiting calls. Returning only from the innermost call would let the traversal continue.
+Propagate a found result through the [waiting calls](/posts/teaching-kids-day-1-recursion-in-five-minutes). Returning only from the innermost call would let the traversal continue.
 
-A separate check for a small tree is to collect its full inorder sequence once. Compare the recursive result for each `k` with the element at index `k - 1`. Include both the smallest and largest legal ranks.
+A separate check for a small tree is to collect its full [inorder sequence](/posts/teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-iteration) once. Compare the recursive result for each `k` with the element at index `k - 1`. Include both the smallest and largest legal ranks.
 
 If the left subtree has already supplied the answer, return it immediately. Continuing into the right subtree would visit larger keys without changing the rank we were asked for.

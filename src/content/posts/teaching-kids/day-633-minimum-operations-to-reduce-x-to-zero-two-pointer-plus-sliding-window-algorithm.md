@@ -21,7 +21,7 @@ Can we replace a choice between two ends with one sliding window?
 
 For `[3, 2, 1, 1, 1]` and target 5, the total is 8. Keep a middle block worth 3. The final three ones are longer than the single 3, so removing the first two values is best.
 
-Positive entries let us shrink whenever the window exceeds the desired sum. A target equal to the total leaves an empty middle.
+Positive entries let us shrink whenever [the window](/posts/teaching-kids-day-281-longest-substring-with-2-distinct-characters-by-sliding-window) exceeds the desired sum. A target equal to the total leaves an empty middle.
 
 If the amount to remove exceeds the entire positive array sum, no window can work. When the desired middle sum is zero, however, keeping an empty window is a real solution. Distinguish that length of zero from “not found”.
 

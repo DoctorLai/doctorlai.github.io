@@ -20,7 +20,7 @@ One deletion can put two strings back in step.
 
 Compare `plane` with `pane`. After the matching p, the l disagrees with a. Skip just the l in the longer word and require all remaining letters to match.
 
-First check that the lengths differ by exactly one. If all compared letters match, the extra character may simply be at the end.
+First check that the lengths differ by exactly one. If all compared letters match, the [extra character](/posts/teaching-kids-day-243-find-the-difference-of-two-almost-same-strings) may simply be at the end.
 
 A spare letter at the end is easy to overlook. If `s` has exactly one more character than `t`, checking that `t` is a subsequence of `s` already accounts for that case.
 

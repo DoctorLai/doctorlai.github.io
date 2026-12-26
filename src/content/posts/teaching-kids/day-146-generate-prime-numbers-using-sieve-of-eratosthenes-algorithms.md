@@ -21,7 +21,7 @@ Why does the sieve start crossing off multiples of a prime at its square?
 
 By the time we reach 5, the smaller multiples 10, 15 and 20 have already been removed by 2 or 3. The first new mark is 25.
 
-On a chart through 30, cross out multiples of 2, 3 and 5. Every composite left to consider would need a factor no larger than the square root of 30.
+On a chart through 30, cross out multiples of 2, 3 and 5. Every composite left to consider would need a factor no larger than the [square root of 30](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root).
 
 Start with the numbers 2 through 30 marked as candidates. The upper endpoint in `range` needs an extra one if the chart includes 30.
 

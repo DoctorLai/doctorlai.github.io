@@ -19,11 +19,11 @@ lesson:
 
 Which largest magnitude occurs with both signs?
 
-For `[-4, 2, -2, 4, 7]`, a lookup for -7 fails, but both 4 and -4 are present. A set gives a direct test for the opposite of each candidate.
+For `[-4, 2, -2, 4, 7]`, a lookup for -7 fails, but both 4 and -4 are present. A [set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) gives a direct test for the opposite of each candidate.
 
 If zero is allowed, decide whether it can pair with itself. The answer depends on whether the question asks for a positive value.
 
-For the strictly positive version we can reject zero before checking the opposite sign. A default of -1 distinguishes a failed search from a valid magnitude.
+For the strictly positive version we can reject zero before checking the opposite sign. A default of -1 distinguishes a [failed search](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) from a valid magnitude.
 
 ```python
 values = {-4, 2, -2, 4, 7, 0}

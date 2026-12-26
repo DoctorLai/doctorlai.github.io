@@ -24,7 +24,7 @@ Read `5, 2, 1, 3, 6, 4`. When 3 arrives, pop 1 and 2. The walk has entered a rig
 
 The final 4 violates the new bound. Keep the last popped ancestor as the lower bound and reject any smaller value, assuming distinct keys.
 
-The bound survives even after its owner has left the stack. Compare the sequence just before and just after the offending 4 arrives.
+The bound survives even after its owner has [left the stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack). Compare the sequence just before and just after the offending 4 arrives.
 
 ```python
 def valid(order):
@@ -42,4 +42,4 @@ def valid(order):
 print(valid([5, 2, 1, 3, 6]), valid([5, 2, 1, 3, 6, 4]))  # True False
 ```
 
-Move the 4 just before the 6 to get `5, 2, 1, 3, 4, 6`. Now 4 is still allowed in the left subtree of 5. The values are unchanged, but the moment we enter the right subtree has moved.
+Move the 4 just before the 6 to get `5, 2, 1, 3, 4, 6`. Now 4 is still [allowed in the left subtree](/posts/teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree) of 5. The values are unchanged, but the moment we enter the right subtree has moved.

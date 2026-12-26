@@ -19,7 +19,7 @@ lesson:
 
 The mode is a value with the largest count, not the largest value.
 
-In `[7, 3, 7, 2, 3, 7]`, the count of 7 reaches three. A table of frequencies makes that comparison independent of the order in which the numbers arrive.
+In `[7, 3, 7, 2, 3, 7]`, the count of 7 reaches three. A [table of frequencies](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) makes that comparison independent of the order in which the numbers arrive.
 
 Remove one 7 and there is a tie. Decide whether to return the first mode, the smallest mode or every mode before implementing the selection.
 

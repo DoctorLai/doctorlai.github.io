@@ -22,6 +22,6 @@ For two pairs start with `(`. We may open another pair or close the first. Closi
 
 The two complete paths spell `(())` and `()()`. A prefix such as `())` never enters the search.
 
-With three pairs the first two positions can be `((` or `()`. Complete the first prefix in three ways and the second in two. Those five completions make a useful test for missing branches.
+With three pairs the first two positions can be `((` or `()`. Complete the first prefix in three ways and the second in two. Those [five completions](/posts/teaching-kids-day-708-introduction-to-combinatorial-mathematics-2-catalan-number) make a useful test for missing branches.
 
-For a partially built string, the number of unmatched opens is the number of closes still owed. A negative value cannot be repaired by appending more characters because the bad prefix will always come first.
+For a partially built string, the number of [unmatched opens](/posts/teaching-kids-day-24-min-number-of-brackets-needed-to-make-a-valid-parenthese-string) is the number of closes still owed. A negative value cannot be repaired by appending more characters because the bad prefix will always come first.

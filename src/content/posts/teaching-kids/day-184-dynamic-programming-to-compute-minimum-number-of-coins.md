@@ -34,4 +34,4 @@ for total in range(1, 7):
 print(best)  # [0, 1, 2, 1, 1, 2, 2]
 ```
 
-With only 4-cent and 6-cent coins, every reachable total is even. Asking for 7 tests the impossible case. The program should report failure instead of treating the marker in the final cell as a real count.
+With only 4-cent and 6-cent coins, every [reachable total](/posts/teaching-kids-day-360-find-partition-equal-subset-sum-bottom-up-dynamic-programming-algorithm) is even. Asking for 7 tests the impossible case. The program should report failure instead of treating the marker in the final cell as a real count.

@@ -21,7 +21,7 @@ How can the same eight bits mean either 251 or -5?
 
 Write positive 5 as `00000101`, invert all eight bits and add one. The result `11111011` represents -5 in eight-bit two's complement. Read without a sign, the same pattern is 251.
 
-Adding the patterns for 5 and -5 produces a carry beyond eight bits and eight zeroes. The fixed width is essential.
+Adding the patterns for 5 and -5 produces a [carry beyond eight bits](/posts/teaching-kids-day-257-add-two-big-integers-in-strings) and eight zeroes. The [fixed width](/posts/teaching-kids-day-134-reverse-bits-of-a-32-bit-integer) is essential.
 
 Masking with 255 keeps exactly the lowest eight bits. It gives us the unsigned reading of the same pattern without relying on how a negative integer is printed.
 

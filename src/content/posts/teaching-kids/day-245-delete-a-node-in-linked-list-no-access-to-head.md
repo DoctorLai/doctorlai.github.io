@@ -22,6 +22,6 @@ Given the middle node B in `A → B → C → D`, copy C's value into B and make
 
 The physical node that disappeared was C. This trick changes values and requires a successor, so it cannot handle the tail.
 
-Suppose another part of the program holds a reference to B. After the operation that reference still works, but it now reads the value C. This is why the exercise specifies the visible sequence rather than the identities of the surviving nodes.
+Suppose another part of the program holds a [reference](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python) to B. After the operation that reference still works, but it now reads the value C. This is why the exercise specifies the visible sequence rather than the [identities of the surviving nodes](/posts/teaching-kids-day-67-algorithms-to-compute-the-intersection-of-two-linked-lists).
 
 A tail node has no successor to copy. Even if we erase the value stored there, its predecessor still points to it. That is why the exercise excludes deletion of the tail.

@@ -19,7 +19,7 @@ lesson:
 
 A score of five for one player is a score of minus five for the other.
 
-In a zero-sum game each recursive call can score a position from the viewpoint of the player about to move. If our two children return 3 and -2 for the opponent, our choices are -3 and 2.
+In a [zero-sum game](/posts/teaching-kids-day-389-introduction-to-two-players-zero-sum-game-number-halving) each [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) can score a position from the viewpoint of the player about to move. If our two children return 3 and -2 for the opponent, our choices are -3 and 2.
 
 Negate each returned score before taking the maximum. This gives one rule for both turns.
 

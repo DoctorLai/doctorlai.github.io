@@ -21,8 +21,8 @@ An equal partition asks whether some subset reaches half the total.
 
 For `[1, 5, 11, 5]` the target is 11. Either the single 11 or the other three items make it. At each index, recurse with the item skipped or with its value subtracted from the target.
 
-Cache the index and remaining sum together. The same remaining sum with fewer choices is a different question.
+[Cache the index and remaining sum](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) together. The same remaining sum with fewer choices is a different question.
 
 Before trying any branch, check whether the total is odd. No two equal integer sums can add to an odd number. This saves a complete search on examples such as `[1, 2, 4]`.
 
-An even total is necessary but not enough. In `[2, 2, 2, 4]` the target is 5, yet every subset has an even sum. There is no way to fill the missing odd unit.
+An even total is necessary but not enough. In `[2, 2, 2, 4]` the target is 5, yet [every subset](/posts/teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search) has an even sum. There is no way to fill the missing odd unit.

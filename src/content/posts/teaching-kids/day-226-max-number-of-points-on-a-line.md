@@ -18,7 +18,7 @@ lesson:
 
 Which other points lie on the same line through a chosen anchor?
 
-From `(1, 1)` the displacements to `(3, 2)` and `(5, 3)` are `(2, 1)` and `(4, 2)`. Divide both coordinates by their common divisor to obtain the same direction key.
+From `(1, 1)` the displacements to `(3, 2)` and `(5, 3)` are `(2, 1)` and `(4, 2)`. Divide both coordinates by their [common divisor](/posts/teaching-kids-day-529-number-of-common-factors-bruteforce-algorithm-plus-greatest-common-divisor) to obtain the same direction key.
 
 Normalise the sign so opposite directions share a line. Integer pairs also represent vertical lines without dividing by zero.
 

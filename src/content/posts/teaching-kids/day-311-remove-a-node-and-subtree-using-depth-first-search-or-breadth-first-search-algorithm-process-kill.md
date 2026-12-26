@@ -21,8 +21,8 @@ How do we find everything below a process in a parent-child hierarchy?
 
 Imagine folders with parent links `A → B`, `A → C` and `B → D`. To list the branch rooted at B, build a parent-to-children map and start the traversal at B. Only B and D belong to the result.
 
-A stack and a queue can visit those descendants in different orders while returning the same set.
+[A stack and a queue](/posts/teaching-kids-day-575-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree) can visit those descendants in different orders while returning the same set.
 
 An empty child list should not cause the starting item to disappear from the answer. For the branch rooted at D, there is one item to report even though there are no further edges to follow.
 
-Indexing children by parent changes the amount of work. In a chain of ten processes, repeatedly scanning all ten rows to find the next child takes far more lookups than following nine stored links.
+Indexing children by parent changes the [amount of work](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity). In a chain of ten processes, repeatedly scanning all ten rows to find the next child takes far more lookups than following nine stored links.

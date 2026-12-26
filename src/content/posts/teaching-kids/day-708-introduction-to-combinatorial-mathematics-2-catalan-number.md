@@ -21,9 +21,9 @@ lesson:
 
 What do balanced brackets and binary search trees have in common?
 
-For three bracket pairs, match the first opening bracket with its closing partner. There can be zero, one or two complete pairs inside it. The remaining pairs go after it. Those cases contribute `1 × 2`, `1 × 1` and `2 × 1`, or five strings.
+For three bracket pairs, match the first opening bracket with its [closing partner](/posts/teaching-kids-day-23-check-a-valid-parenthese-string). There can be zero, one or two complete pairs inside it. The remaining pairs go after it. Those cases contribute `1 × 2`, `1 × 1` and `2 × 1`, or five strings.
 
-In a search tree the root makes the same split into left and right keys. Both counts follow the Catalan recurrence when the empty object counts once.
+In a [search tree](/posts/teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree) the root makes the same split into left and right keys. Both counts follow the Catalan recurrence when the empty object counts once.
 
 We can check the first few Catalan counts without generating any trees. In the sum, `left` counts the keys before the root and the rest belong to the right subtree.
 

@@ -20,7 +20,7 @@ Which split of a positive integer gives the largest product?
 
 For 10, two fives give 25 while `3 × 3 × 4` gives 36. A table can try each first part and compare leaving the remainder whole with splitting it again.
 
-For a greedy shortcut, a part of at least 5 improves when split into 3 and the rest. Avoid a final 1 by turning `3 + 1` into `2 + 2`.
+For a [greedy shortcut](/posts/teaching-kids-day-30-greedy-algorithm-of-buying-cars), a part of at least 5 improves when split into 3 and the rest. Avoid a final 1 by turning `3 + 1` into `2 + 2`.
 
 Compare two ways of using the last four units. Keeping 4 or taking two 2s gives the same product, while taking a 3 and a 1 reduces it. This is the small exception to watch for when repeatedly taking threes.
 

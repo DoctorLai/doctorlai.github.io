@@ -23,6 +23,6 @@ Sort by right endpoint. For `[1, 6]`, `[2, 4]` and `[4, 9]`, place the first poi
 
 Move a point covering the earliest finish as far right as that finish. It cannot lose a later-ending interval that it already covered.
 
-Suppose the next interval starts exactly at the last selected point. It is already covered because the intervals are closed. A strict comparison on that boundary would add an unnecessary extra point.
+Suppose the next interval starts exactly at the last selected point. It is already covered because the intervals are closed. A [strict comparison on that boundary](/posts/teaching-kids-day-533-determine-if-two-events-have-conflict-intersections-of-two-intervals) would add an unnecessary extra point.
 
 Put the first arrow at the earliest right endpoint. Moving it rightwards to that point from anywhere inside the first interval cannot lose another interval it already hit, since none ends any earlier.

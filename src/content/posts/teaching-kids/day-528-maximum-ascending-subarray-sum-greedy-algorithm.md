@@ -23,7 +23,7 @@ For `[2, 5, 5, 8, 9]`, the first run totals 7. The second 5 starts a new run wor
 
 With positive entries, extending an increasing run always improves its sum. A version allowing negative entries would have to consider starting fresh even on a rise.
 
-The comparison is between consecutive input values, not between the new value and the running sum. The sum may be much larger than a perfectly good next step.
+The comparison is between consecutive input values, not between the new value and the [running sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python). The sum may be much larger than a perfectly good next step.
 
 ```python
 a = [2, 5, 5, 8, 9]

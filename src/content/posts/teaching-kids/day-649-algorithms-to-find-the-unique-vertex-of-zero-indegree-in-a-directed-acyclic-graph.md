@@ -25,4 +25,4 @@ Mark every destination of a victory edge. Return a team only when exactly one ve
 
 An isolated team has no incoming edges either. If the input contains only a list of played matches, start with the full range of team numbers rather than just the numbers seen in those matches.
 
-In a finite graph with no directed cycles, trace incoming arrows backwards from any team. We must eventually reach an unbeaten team. If there is only one, every such backwards walk ends there.
+In a finite graph with [no directed cycles](/posts/teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs), trace incoming arrows backwards from any team. We must eventually reach an unbeaten team. If there is only one, every such [backwards walk](/posts/teaching-kids-day-148-reverse-a-graph-adjacency-list) ends there.

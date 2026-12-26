@@ -22,7 +22,7 @@ For `[1, 5]` and `[3, 8]` that gives `[3, 5]`. Once the first interval ends, it 
 
 Compare `[1, 3]` and `[3, 6]`. Whether they share a point depends on whether the endpoints are included.
 
-An inclusive interval allows the answer to be a single point. For half-open intervals we would change the last comparison from `<=` to `<`.
+An [inclusive interval](/posts/teaching-kids-day-524-count-days-spent-together-intersection-of-two-intervals-plus-line-sweep-algorithm) allows the answer to be a single point. For half-open intervals we would change the last comparison from `<=` to `<`.
 
 ```python
 a, b = (1, 3), (3, 6)

@@ -21,9 +21,9 @@ What does a depth-first traversal need when we replace recursion with a stack?
 
 Push the starting vertex. On each pop count it, then push its unvisited and unrestricted neighbours. Mark vertices as they enter the stack so an undirected edge does not send us back to the parent.
 
-Try a long chain with one blocked middle vertex. The explicit stack avoids a deep series of Python calls.
+Try a long chain with one blocked middle vertex. The [explicit stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) avoids a deep series of Python calls.
 
-A set of exclusions can be checked without changing the adjacency list. Running the search again with a different set then uses exactly the same graph.
+A set of exclusions can be checked without changing the [adjacency list](/posts/teaching-kids-day-44-introduction-to-graph-data-structure). Running the search again with a different set then uses exactly the same graph.
 
 ```python
 graph = [[1, 2], [0, 3], [0], [1]]

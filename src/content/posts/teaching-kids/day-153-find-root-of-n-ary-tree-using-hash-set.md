@@ -20,9 +20,9 @@ A tree's root is the only node that nobody lists as a child.
 
 Suppose A lists B and C, and C lists D. Start with all four nodes as candidates and remove every child reference. Only A remains.
 
-Use node identity if values can repeat. Finding two candidates would tell us that the input cannot be a single connected tree.
+Use [node identity](/posts/teaching-kids-day-472-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree-via-recursive-depth-first-search-algorithm) if values can repeat. Finding two candidates would tell us that the input cannot be a single connected tree.
 
-The set difference works on the whole list of candidates. It also handles a one-node tree because there are no children to remove.
+The [set difference](/posts/teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set) works on the whole list of candidates. It also handles a one-node tree because there are no children to remove.
 
 ```python
 nodes = set("ABCD")

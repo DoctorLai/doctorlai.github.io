@@ -22,7 +22,7 @@ Place one queen per row. A square `(r, c)` is unavailable if a previous queen us
 
 On a four-by-four board try columns `[1, 3, 0, 2]` in row order. Undo all three marks when retreating so another branch can reuse the squares.
 
-We can check a finished arrangement without drawing the board. Four distinct entries in each set mean that no pair of queens shares that line.
+We can check a finished arrangement without drawing the board. Four [distinct entries in each set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) mean that no pair of queens shares that line.
 
 ```python
 cols = [1, 3, 0, 2]

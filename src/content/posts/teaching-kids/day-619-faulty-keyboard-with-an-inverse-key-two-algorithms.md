@@ -21,7 +21,7 @@ An unusual keyboard reverses everything typed so far whenever it sees `i`.
 
 Typing `abi` produces `ba`. Append c, then press i once more, and the text becomes `cab`. Reversing the whole buffer each time works but can revisit many characters.
 
-A deque and a direction flag avoid those repeated reversals. Insert at the active end and read in the final direction once.
+A [deque](/posts/teaching-kids-day-51-double-ended-queue-to-perform-a-bfs-to-sum-nodes-in-a-tree) and a direction flag avoid those repeated reversals. Insert at the active end and read in the final direction once.
 
 For short strings, the direct simulation makes a useful check on the deque solution. Each occurrence of `i` reverses only the characters already typed.
 

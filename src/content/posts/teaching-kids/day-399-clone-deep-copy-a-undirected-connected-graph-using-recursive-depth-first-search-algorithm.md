@@ -21,8 +21,8 @@ Why must a graph clone be recorded before cloning its neighbours?
 
 Take two vertices A and B connected in both directions. While copying A, the recursive call for B immediately encounters A again. A map from original vertices to new vertices can return the copy already under construction.
 
-Insert the empty clone first, then populate its neighbour list. Test that changing a cloned label leaves the original untouched.
+Insert the empty clone first, then populate its neighbour list. Test that changing a cloned label [leaves the original untouched](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python).
 
-Consider two distinct vertices that both carry the label A. If the map uses the label as its key, those vertices collapse into one. Use the original node's identity to preserve the structure.
+Consider two distinct vertices that both carry the label A. If the map uses the label as its key, those vertices collapse into one. Use the [original node's identity](/posts/teaching-kids-day-472-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree-via-recursive-depth-first-search-algorithm) to preserve the structure.
 
 Draw the cycle `A–B–D–C–A`. From A we can reach D through either B or C. Both routes in the clone must reach the **same** copy of D. Creating a separate D for each route would break the cycle.

@@ -21,7 +21,7 @@ How far does a finger travel when every key is on one row?
 
 For keyboard `abcde`, start at index 0 and type `bed`. The moves cost 1, 3 and 1, for a total of 5. The next move always starts at the previous key.
 
-Build a map from character to position before reading the word. What does typing the same character twice contribute?
+Build a [map from character to position](/posts/teaching-kids-day-298-introduction-to-hash-function) before reading the word. What does typing the same character twice contribute?
 
 Pressing the same key twice adds no travel for the second press. Include the starting position in the list of stops so the first move is counted too.
 
@@ -32,4 +32,4 @@ stops = [0] + [pos[c] for c in "beed"]
 print(sum(abs(a - b) for a, b in pairwise(stops)))  # 5
 ```
 
-The keyboard need not be alphabetical. If z sits next to a, moving between them costs one step despite the gap between their character codes. Compute distances from the supplied layout.
+The keyboard need not be alphabetical. If z sits next to a, moving between them costs one step despite the gap between their [character codes](/posts/teaching-kids-day-72-introduction-to-ascii). Compute distances from the supplied layout.

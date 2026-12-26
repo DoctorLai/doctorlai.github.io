@@ -23,7 +23,7 @@ Try 121. Choosing 29 gives `29 + 92 = 121`, so the search can stop. For a candid
 
 For a nonnegative target no candidate needs to exceed the target. Include zero itself, particularly when testing a target of zero.
 
-A generator lets us stop after finding the first witness. There can be several answers, so a different witness from the one on the board is not necessarily a mistake.
+A [generator](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator) lets us stop after finding the first witness. There can be several answers, so a different witness from the one on the board is not necessarily a mistake.
 
 ```python
 target = 121

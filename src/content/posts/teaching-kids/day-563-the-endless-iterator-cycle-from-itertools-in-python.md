@@ -19,9 +19,9 @@ lesson:
 
 How can a finite collection supply an endless sequence of operations?
 
-Cycling through `min` and `max` gives `min, max, min, max, …`. This is useful when consecutive pairs need alternating operations. Put a limit on the consumer, for example by pairing it with a finite sequence of inputs.
+Cycling through `min` and `max` gives `min, max, min, max, …`. This is useful when consecutive pairs need alternating operations. Put a limit on the consumer, for example by [pairing it with a finite sequence](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python) of inputs.
 
-A cycle over a one-pass iterator has to remember values from its first trip. What happens if that input never ends?
+A cycle over a [one-pass iterator](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield) has to remember values from its first trip. What happens if that input never ends?
 
 An infinite source never reaches the replay stage of `cycle`, so the saved items can keep accumulating. With a finite source, `islice` gives us a convenient way to inspect just a few repetitions.
 

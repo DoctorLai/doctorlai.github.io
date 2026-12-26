@@ -19,7 +19,7 @@ lesson:
 
 A lower and upper bound on a maximum can be handled by two simpler counts.
 
-Count slices whose maximum is at most the upper limit, then subtract those entirely below the lower limit. For `[2, 1, 4]` with limits 2 and 3, the first count is three and the second is one.
+Count slices whose maximum is at most the upper limit, then subtract those [entirely below the lower limit](/posts/teaching-kids-day-215-count-odd-numbers-in-an-interval-range). For `[2, 1, 4]` with limits 2 and 3, the first count is three and the second is one.
 
 On each pass a valid run of length `k` contributes `k` new slices ending at its newest element.
 
@@ -38,4 +38,4 @@ a = [2, 1, 4]
 print(at_most(a, 3) - at_most(a, 1))  # 2
 ```
 
-With an upper bound of 3, the next 4 ends every active slice. Restart the count at zero there. On the other hand, each smaller value extends all active slices and starts one new singleton.
+With an upper bound of 3, the next 4 ends every active slice. Restart the count at zero there. On the other hand, each smaller value [extends all active slices](/posts/teaching-kids-day-514-number-of-zero-filled-subarrays-groupby-algorithm-plus-math-counting) and starts one new singleton.

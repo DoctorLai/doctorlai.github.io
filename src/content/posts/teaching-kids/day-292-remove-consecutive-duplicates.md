@@ -22,7 +22,7 @@ Split `XXXYYX` into runs `XXX`, `YY` and `X`. Keep one from each to obtain `XYX`
 
 A one-pass solution appends a character only when it differs from the last kept one. The original length minus the result length gives the deletion count.
 
-Keep each run's label and discard the iterator over its copies. The resulting string has one letter for each transition plus the initial letter, if there is one.
+Keep [each run's label](/posts/teaching-kids-day-154-using-groupby-algorithm-to-compress-string) and discard the iterator over its copies. The resulting string has one letter for each transition plus the initial letter, if there is one.
 
 ```python
 from itertools import groupby

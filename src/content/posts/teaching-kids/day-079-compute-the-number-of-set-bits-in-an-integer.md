@@ -16,7 +16,7 @@ lesson:
   related: [238, 103, 75]
 ---
 
-How can we count the ones in a binary number without examining all its zeroes?
+How can we count the ones in a [binary number](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) without examining all its zeroes?
 
 For 20 the bits are `10100`. Applying `n & (n - 1)` clears the lowest one, giving `10000`. Repeat once to reach zero.
 

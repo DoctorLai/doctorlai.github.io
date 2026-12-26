@@ -17,7 +17,7 @@ lesson:
   related: [580, 492]
 ---
 
-The k largest values determine a maximum sum, but sorting them may destroy the subsequence.
+The k largest values determine a maximum sum, but sorting them may destroy the [subsequence](/posts/teaching-kids-day-105-is-subsequence-algorithm-via-two-pointer).
 
 In `[3, 1, 5, 2, 4]`, the three winners are 5, 4 and 3. Their original positions put them in the order `[3, 5, 4]`.
 

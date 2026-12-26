@@ -23,6 +23,6 @@ For any integer `x > 2`, dividing x by `x - 1` leaves 1. Starting at 5, we can t
 
 Every number from 2 through the starting value eventually appears. Starting at 1 is the exception because that number is already on the board.
 
-Draw a table of the legal new numbers starting from 5. Even if several appear on the same day, a set will keep each only once. The eventual count depends on the reachable numbers, not the order in which they are added.
+Draw a table of the legal new numbers starting from 5. Even if several appear on the same day, a [set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) will keep each only once. The eventual count depends on the reachable numbers, not the order in which they are added.
 
 The starting value 1 is an exception. It is already written on the board, even though no division by 1 gives remainder one. For a start above 1, no later step can introduce it.

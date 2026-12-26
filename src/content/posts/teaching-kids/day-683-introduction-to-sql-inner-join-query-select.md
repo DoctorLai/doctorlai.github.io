@@ -26,4 +26,4 @@ The result counts matching pairs rather than pupils. Predict the row count if Be
 
 Now add a submission whose pupil ID is not in the pupils table. An inner join leaves that submission out, just as it leaves out Ben. A result with fewer rows than expected is a good reason to check both sides of the match.
 
-In the salary exercise, read the employees table twice with different aliases. Match the employee's manager ID to the manager's own ID. Each joined row now has the two salaries we need to compare.
+In the salary exercise, [read the employees table twice](/posts/teaching-kids-day-689-sql-to-determine-the-binary-tree-node-types-left-right-join-process-elimination) with different aliases. Match the employee's manager ID to the manager's own ID. Each joined row now has the two salaries we need to compare.

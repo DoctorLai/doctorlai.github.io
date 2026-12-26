@@ -22,8 +22,8 @@ Can a tree node find its children by joining a table to itself?
 
 Give the table two aliases, parent and child. Match the parent's ID to the child's parent ID. A left join keeps a parent row even when no child exists, which is how we recognise a leaf.
 
-A node with two children produces two matches. Group by node before reporting its type, and give the root condition priority.
+A node with two children [produces two matches](/posts/teaching-kids-day-683-introduction-to-sql-inner-join-query-select). Group by node before reporting its type, and give the root condition priority.
 
 Count the matched child ID rather than using `COUNT(*)`. A left join still creates one result row for a leaf, but the child ID on that row is null. The two counts therefore give different answers.
 
-Draw a binary tree with five nodes and three leaves. Its four edges give four parent-child matches. The three leaves add one unmatched row each, so the join produces seven rows before grouping them back into five nodes.
+Draw a [binary tree](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) with five nodes and three leaves. Its four edges give four parent-child matches. The three leaves add one unmatched row each, so the join produces seven rows before grouping them back into five nodes.

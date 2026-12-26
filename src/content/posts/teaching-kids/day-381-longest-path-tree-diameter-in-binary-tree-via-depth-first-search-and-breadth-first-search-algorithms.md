@@ -21,7 +21,7 @@ Why run two traversals to measure the diameter of a tree?
 
 On the chain `A–B–C–D`, starting at B gives a maximum distance of two. Start again at the furthest endpoint D and the distance to A is three, the true diameter.
 
-Add parent edges before searching from a leaf. In a tree either breadth-first or depth-first traversal can measure distances because every pair has just one simple path.
+Add [parent edges](/posts/teaching-kids-day-329-converting-binary-trees-to-undirectional-graphs-via-dfs-and-bfs-algorithms) before searching from a leaf. In a tree either breadth-first or [depth-first traversal](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) can measure distances because every pair has just one simple path.
 
 The first traversal may have several equally distant choices. In a star, every leaf is a possible first endpoint. Starting the second walk at any one of them gives distance two to another leaf.
 

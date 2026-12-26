@@ -21,7 +21,7 @@ How long should a search for a factorial equation continue?
 
 For `n² + 19n = n!`, try nonnegative integers while maintaining the factorial by multiplication. At 4 the left side is 92 and the right side 24. At 5 both equal 120.
 
-To investigate larger inputs, compare growth factors. Beyond 5 the factorial multiplies by at least six each step, while the quadratic grows by less than a factor of two.
+To investigate larger inputs, compare [growth factors](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity). Beyond 5 the factorial multiplies by at least six each step, while the [quadratic](/posts/teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation) grows by less than a factor of two.
 
 We can reuse the current product at each trial. Including zero explicitly tests the convention that zero factorial is one.
 

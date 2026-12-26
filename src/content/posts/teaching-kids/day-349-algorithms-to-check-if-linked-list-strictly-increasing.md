@@ -25,4 +25,4 @@ A one-node list has no offending pair. There is no need to copy all the values o
 
 If we want to explain a failed check, return the position of the first bad pair as well. For `1 → 3 → 3 → 8`, the failure starts at position 1 when counting from zero.
 
-For a sorted list, removing adjacent duplicates makes the remaining values strictly increasing. Without the sorting guarantee, `3 → 1 → 3` has no equal neighbours yet still fails the increasing-order test.
+For a sorted list, [removing adjacent duplicates](/posts/teaching-kids-day-326-remove-duplicates-from-sorted-array-via-two-pointer-algorithm) makes the remaining values strictly increasing. Without the sorting guarantee, `3 → 1 → 3` has no equal neighbours yet still fails the increasing-order test.

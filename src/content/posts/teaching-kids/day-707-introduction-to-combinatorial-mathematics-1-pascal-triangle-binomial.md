@@ -32,4 +32,4 @@ from math import comb
 print([comb(5, k) for k in range(6)])  # [1, 5, 10, 10, 5, 1]
 ```
 
-Add the numbers across the row for five children. Each child can be in or out of a group, giving `2^5 = 32` groups altogether. The six entries split those groups by size, from zero to five.
+Add the numbers across the row for five children. Each child can be [in or out of a group](/posts/teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search), giving `2^5 = 32` groups altogether. The six entries split those groups by size, from zero to five.

@@ -32,4 +32,4 @@ def power_of_two(n):
 print([n for n in range(17) if power_of_two(n)])  # [1, 2, 4, 8, 16]
 ```
 
-In binary, subtracting one from `10000` gives `01111`. There is no shared one-bit. Starting with `10100` instead gives `10011`, so the leading one survives the AND.
+[In binary](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms), subtracting one from `10000` gives `01111`. There is no shared one-bit. Starting with `10100` instead gives `10011`, so the leading one survives the AND.

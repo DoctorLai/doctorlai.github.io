@@ -21,7 +21,7 @@ A run of a's is allowed before a run of b's, but can we ever go back?
 
 Group `aaabb` into runs and read just the labels `a, b`. In `aabba`, the run labels are `a, b, a`. That last transition proves a b appeared before an a.
 
-For this two-letter alphabet, searching for the neighbouring pair `ba` checks the same rule. Try a string containing only b's.
+For this two-letter alphabet, [searching for the neighbouring pair `ba`](/posts/teaching-kids-day-250-implement-the-string-find-method-in-python) checks the same rule. Try a string containing only b's.
 
 A word consisting of only one letter cannot contain a b followed by an a. It therefore passes the same test as a word containing both runs in the correct order.
 

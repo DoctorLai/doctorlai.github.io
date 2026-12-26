@@ -23,7 +23,7 @@ In `apple egg gala`, the e connects the first two words and g connects the next 
 
 Compare the letters on either side of each space, then check the wraparound. For a single word, only the final comparison remains.
 
-Pair every word with the next word by rotating the list once. The very last pair then checks the return to the first word without a separate test.
+Pair every word with the next word by [rotating the list once](/posts/teaching-kids-day-424-algorithms-to-rotate-an-array). The very last pair then checks the return to the first word without a separate test.
 
 ```python
 words = "apple egg gala".split()

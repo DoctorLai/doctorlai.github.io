@@ -21,7 +21,7 @@ Finding missing numbers becomes a set difference when we know the complete range
 
 For `[4, 3, 2, 2]` the allowed values are 1 through 4. The observed set contains 2, 3 and 4, leaving 1 absent.
 
-Either remove observed numbers from a set of all candidates or build a seen set and scan the expected range. The latter naturally reports missing values in increasing order.
+Either remove observed numbers from a set of all candidates or build a [seen set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) and scan the expected range. The latter naturally reports missing values in increasing order.
 
 The original length determines the candidate range even when the set has fewer entries. Using the length of the set would miss missing numbers at the high end.
 

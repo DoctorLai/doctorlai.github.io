@@ -19,9 +19,9 @@ lesson:
 
 The size of the left subtree tells us the root's rank.
 
-With four nodes on the left, the root is fifth in inorder. A request for rank three belongs on the left. A request for rank seven becomes rank two on the right.
+With four nodes on the left, the root is fifth in [inorder](/posts/teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-iteration). A request for rank three belongs on the left. A request for rank seven becomes rank two on the right.
 
-Counting subtrees afresh can repeat a lot of work. If the tree receives many rank queries, consider storing the sizes with its nodes.
+Counting subtrees afresh can [repeat a lot of work](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python). If the tree receives many rank queries, consider storing the sizes with its nodes.
 
 Stored sizes turn each comparison into a constant-time decision, but the sizes must stay correct. Inserting one leaf increments the counts along the path to the root, while leaving every unrelated branch alone.
 

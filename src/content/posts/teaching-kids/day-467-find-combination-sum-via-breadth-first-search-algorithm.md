@@ -21,8 +21,8 @@ A queue can organise sum combinations by how many digits have been chosen.
 
 Start with an empty path, target 9 and three slots. Extend each path with a larger unused digit. At the third layer, `[1, 2, 6]`, `[1, 3, 5]` and `[2, 3, 4]` all finish at zero.
 
-Discard a branch when the remaining positive digits cannot possibly fit its remaining sum.
+[Discard a branch](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations) when the remaining positive digits cannot possibly fit its remaining sum.
 
-Suppose the current prefix ends in 5 and two slots remain. The smallest legal continuation is 6 and 7. If the remaining target is below 13, skip the whole branch before adding any children to the queue.
+Suppose the current prefix ends in 5 and two slots remain. The smallest legal continuation is 6 and 7. If the remaining target is below 13, skip the whole branch before adding any children to the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples).
 
 A target reached too early is a dead end. If the queue holds `[2, 7]` for target 9 and we still need one digit, every legal next digit is positive and would overshoot.

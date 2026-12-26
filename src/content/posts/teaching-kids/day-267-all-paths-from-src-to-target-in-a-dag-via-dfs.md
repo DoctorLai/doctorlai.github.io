@@ -20,8 +20,8 @@ Listing every path needs different bookkeeping from checking reachability.
 
 With edges `A → B → D` and `A → C → D`, D belongs to two answers. A global visited set that prevents the second visit would lose a path.
 
-Keep the current path, copy it at the target and undo the last append on return. A directed acyclic graph guarantees that following edges cannot loop forever.
+Keep the current path, copy it at the target and [undo the last append on return](/posts/teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search). A directed acyclic graph guarantees that following edges cannot loop forever.
 
 The number of routes can grow quickly even in a small graph. Put two independent forks one after another, with each fork rejoining before the next. There are four complete routes, and adding another fork doubles that count.
 
-If only the **count** of routes matters, we can reuse the count from a shared vertex. Give the destination one empty continuation, then add the children's counts at every earlier vertex.
+If only the **count** of routes matters, we can [reuse the count](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm) from a shared vertex. Give the destination one empty continuation, then add the children's counts at every earlier vertex.

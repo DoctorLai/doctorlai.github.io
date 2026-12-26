@@ -18,7 +18,7 @@ lesson:
 
 How can we reverse letters without moving the punctuation?
 
-In `a-bC!`, skip the final exclamation mark, then exchange a and C. Skip the hyphen as the pointers approach one another. The result is `C-ba!`.
+In `a-bC!`, skip the final exclamation mark, then exchange a and C. Skip the hyphen as [the pointers approach one another](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted). The result is `C-ba!`.
 
 Only swap when both ends point to letters. Try an input containing no letters at all and check that neither pointer walks outside the string.
 

@@ -23,6 +23,6 @@ If A has children B and C, adding edges both ways lets a walk from B reach C thr
 
 The new representation permits walking straight back to the previous node. Track visited nodes or carry the parent when exploring the undirected tree.
 
-A tree with seven vertices has six edges. After we give each edge a reverse direction, there should be twelve entries across the neighbour lists. A different count is a good reason to check the conversion.
+[A tree with seven vertices](/posts/teaching-kids-day-446-tree-detection-algorithm-via-breadth-first-search-determine-a-binary-tree) has six edges. After we give each edge a reverse direction, there should be twelve entries across the neighbour lists. A different count is a good reason to check the conversion.
 
-For the distance exercise, start a queue at the chosen node after adding the parent links. Stop after exactly `k` batches. The remaining queue contains the nodes at distance `k`, including the start when `k` is zero.
+For the distance exercise, start a queue at the chosen node after adding the parent links. Stop after [exactly `k` batches](/posts/teaching-kids-day-87-bfs-algorithm-to-compute-the-maximum-depth-of-the-binary-tree). The remaining queue contains the nodes at distance `k`, including the start when `k` is zero.

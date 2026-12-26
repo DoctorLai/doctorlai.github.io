@@ -18,9 +18,9 @@ lesson:
 
 How can we recognise a palindrome without copying the word?
 
-Reversing `level` gives an easy comparison. Two pointers can do less work: compare the two l's, then the two e's, and stop at the centre. On `lever` the very first pair disagrees.
+Reversing `level` gives an easy comparison. [Two pointers](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted) can do less work: compare the two l's, then the two e's, and stop at the centre. On `lever` the very first pair disagrees.
 
-Try a phrase containing spaces and mixed case. Decide which characters count before moving either pointer.
+Try a phrase containing spaces and [mixed case](/posts/teaching-kids-day-72-introduction-to-ascii). Decide which characters count before moving either pointer.
 
 Here I choose to ignore punctuation, spaces and case. Keeping only letters and digits makes the comparison rule explicit.
 

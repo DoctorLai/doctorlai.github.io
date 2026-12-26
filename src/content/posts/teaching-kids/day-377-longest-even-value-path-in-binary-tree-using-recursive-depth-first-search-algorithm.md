@@ -19,7 +19,7 @@ lesson:
 
 The longest all-even path can bend at a node without reaching the root.
 
-An even node with downward even chains of lengths two and three can join them into a path of six nodes including itself. A parent can extend only the longer arm, not the full bend.
+An even node with downward even chains of lengths two and three can join them into a path of six nodes including itself. A parent can extend only [the longer arm](/posts/teaching-kids-day-86-recursive-algorithm-to-compute-the-maximum-depth-of-binary-tree), not the full bend.
 
 Return one arm to the caller and update a separate best path. An odd node breaks an arm but its children still need checking.
 

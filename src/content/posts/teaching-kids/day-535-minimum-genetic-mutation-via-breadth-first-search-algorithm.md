@@ -19,10 +19,10 @@ lesson:
 
 Changing one letter at a time gives an unweighted shortest-path puzzle.
 
-Use toy words `cat`, `cot`, `cog` and `dog`. With only these spellings allowed, one-letter changes take us from `cat` to `dog` in three moves. Each queue layer adds one change.
+Use toy words `cat`, `cot`, `cog` and `dog`. With only these spellings allowed, one-letter changes take us from `cat` to `dog` in three moves. Each [queue layer](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm) adds one change.
 
 Remember which words have already entered the queue. A missing link may make a destination unreachable even if the endpoints differ in only a few places.
 
 A word differing in two positions needs at least two moves. That lower bound does not guarantee that an intermediate word is allowed. Removing `cot` from the example breaks the only first step out of `cat`.
 
-Write the previous word beside each new word as it joins the queue. Reading those notes backwards from `dog` recovers a route. Checking that neighbours differ in exactly one position verifies each step.
+Write the previous word beside each new word as it joins the queue. Reading those notes backwards from `dog` recovers a route. Checking that neighbours [differ in exactly one position](/posts/teaching-kids-day-169-using-hash-set-to-find-out-almost-same-strings) verifies each step.

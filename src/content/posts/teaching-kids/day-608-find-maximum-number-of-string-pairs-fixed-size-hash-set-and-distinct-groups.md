@@ -23,6 +23,6 @@ For two letters, put the smaller first. Both `za` and `az` now use the key `az`.
 
 A fixed table indexed by the two letters is enough for a fixed alphabet. What changes if repeated words are allowed?
 
-With repeated input words, the pair `ab, ab` would use the same sorted key but would not be a reversal. To handle that variation, keep separate counts for each spelling and take the smaller of the two counts.
+With repeated input words, the pair `ab, ab` would use the [same sorted key](/posts/teaching-kids-day-464-two-algorithms-to-group-anagrams) but would not be a reversal. To handle that variation, keep separate counts for each spelling and take the smaller of the two counts.
 
-For distinct lowercase two-letter words, a group with two different letters can have at most two members. There are only two orders for those letters. That is why one full group contributes exactly one pair.
+For distinct lowercase two-letter words, a group with two different letters can have at most two members. There are [only two orders](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination) for those letters. That is why one full group contributes exactly one pair.

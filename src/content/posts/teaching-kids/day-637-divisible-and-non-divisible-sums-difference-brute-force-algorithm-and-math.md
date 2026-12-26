@@ -23,7 +23,7 @@ Start with the total of all numbers from 1 through 10, which is 55. The multiple
 
 For a general divisor `m`, the multiples sum to `m × k(k+1)/2` where `k = n // m`.
 
-The formula still works when there are no multiples in the range. With `m > n`, the quotient is zero and we keep the entire triangular sum.
+The formula still works when there are no multiples in the range. With `m > n`, the quotient is zero and we keep the [entire triangular sum](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares).
 
 ```python
 def difference(n, m):

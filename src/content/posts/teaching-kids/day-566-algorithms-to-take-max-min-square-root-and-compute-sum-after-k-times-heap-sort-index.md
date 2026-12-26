@@ -19,7 +19,7 @@ lesson:
 
 Repeatedly changing the largest pile is a good reason to use a heap.
 
-Start with `[25, 9, 4]`. Replacing the largest pile with its integer square root gives `[5, 9, 4]`. The next largest is 9, so after two steps the total is 12.
+Start with `[25, 9, 4]`. Replacing the largest pile with its [integer square root](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root) gives `[5, 9, 4]`. The next largest is 9, so after two steps the total is 12.
 
 Remove and reinsert just one value each time. Compare this with sorting the whole collection again after every replacement.
 

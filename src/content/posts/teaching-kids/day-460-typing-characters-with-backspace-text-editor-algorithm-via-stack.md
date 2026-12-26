@@ -19,7 +19,7 @@ lesson:
 
 An editor's backspace operation acts on the most recent surviving character.
 
-Read `ab<-c` as a, b, a backspace token and c. Push ordinary characters onto a stack and pop for the two-character token. The remaining text is `ac`.
+Read `ab<-c` as a, b, a backspace token and c. Push ordinary characters onto a [stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) and pop for the two-character token. The remaining text is `ac`.
 
 Advance the input pointer past both characters of the token. A backspace at the beginning should not try to pop an empty stack.
 

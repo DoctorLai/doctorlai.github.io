@@ -19,7 +19,7 @@ lesson:
 
 A three-by-three face contains more than nine squares.
 
-Count nine unit squares, four squares of side two and the whole face. That gives 14 squares. To include all rectangles, choose two of the four horizontal lines and two of the four vertical lines: `6 × 6 = 36`.
+Count nine unit squares, four squares of side two and the whole face. That gives 14 squares. To include all rectangles, [choose two of the four](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination) horizontal lines and two of the four vertical lines: `6 × 6 = 36`.
 
 Across six separate faces there are 84 squares and 216 rectangles including squares. How many are nonsquare?
 

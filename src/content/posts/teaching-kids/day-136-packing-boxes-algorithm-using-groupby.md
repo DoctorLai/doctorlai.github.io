@@ -18,7 +18,7 @@ lesson:
 
 Packing equal neighbours into boxes is different from grouping every copy of a value.
 
-For `[2, 2, 5, 2]`, the desired boxes are `[2, 2]`, `[5]` and `[2]`. Sorting first would join the two runs of 2 and lose their positions.
+For `[2, 2, 5, 2]`, the desired boxes are `[2, 2]`, `[5]` and `[2]`. Sorting first would join the [two runs of 2](/posts/teaching-kids-day-318-run-length-encoding-compression-algorithm) and lose their positions.
 
 Python's `groupby` supplies an iterator per run. Materialise each box before advancing the shared input iterator.
 
@@ -30,4 +30,4 @@ values = [2, 2, 5, 2]
 print([list(run) for _, run in groupby(values)])  # [[2, 2], [5], [2]]
 ```
 
-For the longest run of a letter in `aabbbbaa`, the two groups of a's have length two each. The four b's win even though the two letters occur equally often overall.
+For the [longest run of a letter](/posts/teaching-kids-day-640-longer-contiguous-segments-of-ones-than-zeros-in-a-binary-string-three-algorithms) in `aabbbbaa`, the two groups of a's have length two each. The four b's win even though the two letters occur equally often overall.

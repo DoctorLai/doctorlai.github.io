@@ -21,7 +21,7 @@ An array difference asks about membership, not how many copies appear.
 
 For `[1, 2, 2, 3]` and `[2, 4]`, the first-only values are 1 and 3 and the second-only value is 4. A set discards the repeated 2 without changing either answer.
 
-Compute both directional differences. Their union is the symmetric difference, but returning just that union would lose which side supplied each value.
+Compute both directional differences. Their union is the [symmetric difference](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph), but returning just that union would lose which side supplied each value.
 
 Sorting the two sets is helpful when comparing printed results. It changes the presentation but not which side each value belongs to.
 

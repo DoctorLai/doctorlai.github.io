@@ -19,7 +19,7 @@ lesson:
 
 Which remainders can be paired to make a sum divisible by k?
 
-For `k = 5`, a remainder of 1 needs a 4 and a 2 needs a 3. Their counts must match. Remainder zero pairs with itself, so its count must be even.
+For `k = 5`, a remainder of 1 needs a 4 and a 2 needs a 3. Their [counts](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) must match. Remainder zero pairs with itself, so its count must be even.
 
 For even `k`, the halfway remainder also pairs with itself. Try two numbers with remainder 3 when `k = 6`.
 

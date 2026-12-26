@@ -19,7 +19,7 @@ lesson:
 
 Two overlapping chances to roll consecutive sixes are not independent.
 
-Over three rolls, six outcomes start with two sixes and six end with two sixes. The outcome `666` belongs to both sets. Subtract that overlap to get eleven successes among 216 equally likely outcomes.
+Over three rolls, six outcomes start with two sixes and six end with two sixes. The outcome `666` [belongs to both sets](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). [Subtract that overlap](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm) to get eleven successes among 216 equally likely outcomes.
 
 If the question required exactly two sixes in a row, which outcome would need to be excluded altogether?
 

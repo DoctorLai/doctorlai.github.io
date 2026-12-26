@@ -19,7 +19,7 @@ lesson:
 
 Adding one edge at a time gives a different test for a tree.
 
-Start with each vertex in its own set. Join the endpoints of each edge. If they already have the same representative, the new edge closes a cycle.
+Start with each vertex in its own set. Join the endpoints of each edge. If they already have [the same representative](/posts/teaching-kids-day-269-disjoint-set-find-if-path-exists-in-graph-via-union-find), the new edge [closes a cycle](/posts/teaching-kids-day-332-introduction-to-kruskals-minimum-spanning-tree-graph-algorithm).
 
 For four vertices, three successful joins leave one component. With fewer successful joins the graph is disconnected, even if no cycle was found.
 

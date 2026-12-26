@@ -30,4 +30,4 @@ a = [4000, 3000, 1000, 2000]
 print((sum(a) - min(a) - max(a)) / (len(a) - 2))  # 2500.0
 ```
 
-Add the same amount to every salary. The highest and lowest positions stay the same, and the average of the remaining salaries must increase by that amount. This checks the divisor as well as the sum.
+Add the same amount to every salary. The highest and lowest positions stay the same, and the [average of the remaining salaries](/posts/teaching-kids-day-174-remove-one-number-to-make-target-average) must increase by that amount. This checks the divisor as well as the sum.

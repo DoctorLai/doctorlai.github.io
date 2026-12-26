@@ -24,4 +24,4 @@ When the target is the root or the parent has no second child, there is no sibli
 
 Change the example by removing 12. Finding 4 still succeeds, but checking the other link of its parent now gives `None`. That is different from failing to find 4 at all.
 
-In the cousins exercise, two nodes must have the same depth but **different** parents. Store the parent with each queue entry. A single level then contains everything needed to distinguish cousins from siblings.
+In the cousins exercise, two nodes must have the same depth but **different** parents. Store the parent with each [queue entry](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples). A single level then contains everything needed to distinguish cousins from siblings.

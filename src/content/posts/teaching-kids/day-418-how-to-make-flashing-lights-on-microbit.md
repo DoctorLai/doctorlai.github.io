@@ -24,6 +24,6 @@ Visit the 25 positions on the micro:bit display with a row loop and a column loo
 
 Try using several brightness levels instead of two states in the simulator. In the linked grid exercise, the previous frame determines the next one instead of a random choice.
 
-For testing, replace the random choices with an L shape along the left and bottom edges. If the programmer has mixed up rows and columns, the picture will run along the top and right edges instead.
+For testing, replace the random choices with an L shape along the left and bottom edges. If the programmer has [mixed up rows and columns](/posts/teaching-kids-day-55-algorithm-to-transpose-a-matrix), the picture will run along the top and right edges instead.
 
 Try alternating a picture with its opposite. Each pixel that was on becomes off and vice versa. After two updates the original picture should return, giving us a repeatable check on all 25 positions.

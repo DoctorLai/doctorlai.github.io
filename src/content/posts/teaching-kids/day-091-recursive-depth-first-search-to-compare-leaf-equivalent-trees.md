@@ -20,9 +20,9 @@ Two very different trees can tell the same story at their leaves.
 
 Traverse left before right and record only nodes with no children. A tree with leaves 2, 5 and 8 can match a differently shaped tree as long as those three values arrive in that order.
 
-Try yielding leaves one at a time. After matching the last pair, check that neither traversal has an extra leaf.
+Try [yielding leaves one at a time](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator). After matching the last pair, check that neither traversal has an extra leaf.
 
-A plain `zip` stops with the shorter stream. That can hide an extra leaf at the end of the other tree, so test unequal-length walks as well as different values.
+A plain [`zip`](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python) stops with the shorter stream. That can hide an extra leaf at the end of the other tree, so test unequal-length walks as well as different values.
 
 ```python
 from itertools import zip_longest

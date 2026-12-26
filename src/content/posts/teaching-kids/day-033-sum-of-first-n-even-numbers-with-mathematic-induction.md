@@ -24,4 +24,4 @@ Assume the first `n` even numbers total `n(n+1)`. Add `2(n+1)` and factor the re
 
 Factoring out `n + 1` gives `(n + 1)(n + 2)`. For the next rectangle after 4 by 5, the area grows from 20 to 30, exactly ten extra squares.
 
-Pair the terms from opposite ends. In `2 + 4 + 6 + 8 + 10`, each outside pair totals 12 and the unpaired middle term is 6. The average term is therefore 6.
+Pair the terms from opposite ends. In `2 + 4 + 6 + 8 + 10`, each outside pair totals 12 and the unpaired middle term is 6. The [average term](/posts/teaching-kids-day-14-compute-the-average-and-median) is therefore 6.

@@ -24,4 +24,4 @@ Check the base case at 1. Then try the same two steps for the square sum `n(n+1)
 
 For the square sum, factor out `n + 1` after adding `(n + 1)²`. The part that remains above the denominator 6 is `2n² + 7n + 6`, which factors into `(n + 2)(2n + 3)`.
 
-Think of a staircase with rows of one through five tiles. A second copy, turned upside down, completes a rectangle five tiles high and six wide. Half of 30 checks the sum at 5.
+Think of a [staircase with rows](/posts/teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-math) of one through five tiles. A second copy, turned upside down, completes a rectangle five tiles high and six wide. Half of 30 checks the sum at 5.

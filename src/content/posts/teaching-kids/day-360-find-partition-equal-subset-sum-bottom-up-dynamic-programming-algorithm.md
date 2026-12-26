@@ -23,7 +23,7 @@ For `[2, 3, 5]`, start with just zero reachable. Adding 2 creates 2. Adding 3 cr
 
 With one boolean array, process sums in descending order for each item. Going upwards could reuse the current item before the next round.
 
-Here each new set is calculated from the preceding set before any values are added. That snapshot plays the same role as traversing the boolean table backwards.
+Here each new set is calculated from the preceding set before any values are added. That [snapshot](/posts/teaching-kids-day-435-cascading-algorithm-to-find-all-subsets) plays the same role as [traversing the boolean table backwards](/posts/teaching-kids-day-374-0-1-knapsack-space-optimised-dynamic-programming-algorithm).
 
 ```python
 reachable = {0}

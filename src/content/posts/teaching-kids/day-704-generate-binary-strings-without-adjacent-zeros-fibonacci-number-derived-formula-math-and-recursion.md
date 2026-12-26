@@ -22,9 +22,9 @@ Why does Fibonacci arithmetic appear when zeroes may not be adjacent?
 
 A valid string can start with 1 followed by any shorter valid string. If it starts with 0 and has another position, it must start with 01. These disjoint cases leave lengths `n - 1` and `n - 2`.
 
-The empty string contributes one possibility and length one has two. The next counts are 3, 5 and 8. Listing the strings still takes time proportional to the output.
+The empty string contributes one possibility and length one has two. The next counts are 3, 5 and 8. Listing the strings still takes [time proportional to the output](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity).
 
-Counting avoids the cost of building each complete string. At length five we need only the two preceding counts, five and eight, to find the next one.
+Counting avoids the cost of building each complete string. At length five we need only the [two preceding counts](/posts/teaching-kids-day-100-climbing-the-stairs-using-dynamic-programming-algorithm), five and eight, to find the next one.
 
 ```python
 a, b = 1, 2

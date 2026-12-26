@@ -22,7 +22,7 @@ What work does Python's `@cache` decorator save?
 
 A recursive Fibonacci calculation asks for the same arguments through many branches. Decorate the function and the first completed call for each argument supplies the result for later calls with that argument.
 
-Count executions inside the function body before and after a second call. Cached arguments must be hashable, and the answer should not depend on changing state outside the arguments.
+Count executions inside the function body before and after a second call. Cached arguments must be [hashable](/posts/teaching-kids-day-298-introduction-to-hash-function), and the answer should not depend on changing state outside the arguments.
 
 A cache hit means the stored answer was used instead of calling the body again. Python can tell us how many hits and misses occurred without adding our own counter.
 

@@ -19,7 +19,7 @@ lesson:
 
 The best buying price must come before the selling price.
 
-In `[7, 1, 5, 3, 6, 4]`, remember the lowest price seen so far. At 6 the earlier 1 offers a gain of 5. The initial 7 cannot be used as a selling price for that purchase.
+In `[7, 1, 5, 3, 6, 4]`, remember the [lowest price seen so far](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python). At 6 the earlier 1 offers a gain of 5. The initial 7 cannot be used as a selling price for that purchase.
 
 Compare testing every pair with keeping just a minimum and a best gain. A falling sequence should allow no trade.
 

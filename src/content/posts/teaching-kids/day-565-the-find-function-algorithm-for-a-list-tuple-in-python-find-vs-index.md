@@ -31,4 +31,4 @@ pos = next((i for i, x in enumerate(items) if x == 7), None)
 print(items[pos] if pos is not None else "missing")  # 7
 ```
 
-A search for the first occurrence can stop at the first match. The linked removal problem must continue past it. In `[4, 1, 4]`, reporting index 0 tells us nothing about the second 4.
+A search for the first occurrence can stop at the first match. The linked [removal problem](/posts/teaching-kids-day-254-inplace-algorithms-to-remove-elements) must continue past it. In `[4, 1, 4]`, reporting index 0 tells us nothing about the second 4.

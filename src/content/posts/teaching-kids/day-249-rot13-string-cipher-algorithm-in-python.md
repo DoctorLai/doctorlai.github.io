@@ -18,7 +18,7 @@ lesson:
 
 A rotating alphabet is a useful exercise in wraparound arithmetic.
 
-Number the lowercase letters from zero to 25. Adding 13 to the position of `a` gives `n`; applying the same rule to `z` wraps around to `m`. Use the remainder modulo 26 to stay inside the alphabet.
+Number the lowercase letters from zero to 25. Adding 13 to the position of `a` gives `n`; applying the same rule to `z` wraps around to `m`. Use the [remainder modulo 26](/posts/teaching-kids-day-458-index-into-an-infinite-string-find-substring) to stay inside the alphabet.
 
 Handle uppercase letters relative to their own starting point and copy punctuation unchanged. Check that `Az!` becomes `Nm!`.
 
@@ -31,4 +31,4 @@ table = str.maketrans(letters + letters.upper(), shifted + shifted.upper())
 print("Az!".translate(table))  # Nm!
 ```
 
-In the shifting-letters exercise the shift varies by position. A shift of 28 gives the same letter as a shift of 2 because the first 26 steps make one complete trip around the alphabet.
+In the shifting-letters exercise the shift varies by position. A shift of 28 gives the same letter as a shift of 2 because the first 26 steps make [one complete trip around the alphabet](/posts/teaching-kids-day-424-algorithms-to-rotate-an-array).

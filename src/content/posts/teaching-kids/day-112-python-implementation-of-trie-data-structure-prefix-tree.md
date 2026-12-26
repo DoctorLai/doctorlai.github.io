@@ -20,7 +20,7 @@ A trie shares the work of spelling words with the same prefix.
 
 Insert `car`, `cart` and `cat`. The first two edges are shared. One branch ends at r and continues to t, while the other goes straight to t.
 
-Mark the end of every complete word. Without that mark, searching for `ca` would confuse reaching a valid prefix with finding a word.
+Mark the end of every complete word. Without that mark, searching for `ca` would confuse reaching a [valid prefix](/posts/teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm) with finding a word.
 
 A word-ending mark also helps when deleting a key. Removing `car` should clear its mark but keep the three edges leading to `cart`. Only an unused suffix can safely be discarded.
 

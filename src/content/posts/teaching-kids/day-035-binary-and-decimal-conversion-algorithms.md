@@ -31,4 +31,4 @@ for bit in "1101":
 print(value)  # 13
 ```
 
-A linked list with the most significant bit first lets us use exactly the same rule. Reading `1`, `0`, `1` gives running values 1, 2 and 5. We never need the length of the list.
+A [linked list](/posts/teaching-kids-day-39-the-linked-list-data-structure) with the most significant bit first lets us use exactly the same rule. Reading `1`, `0`, `1` gives running values 1, 2 and 5. We never need the length of the list.

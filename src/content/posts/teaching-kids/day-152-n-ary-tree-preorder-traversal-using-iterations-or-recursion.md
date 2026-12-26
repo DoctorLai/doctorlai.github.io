@@ -20,7 +20,7 @@ Preorder visits a parent before any of its children.
 
 For root A with children B, C and D, visit A and recurse on B first. If B has a child E, the full order is `A B E C D`.
 
-An explicit stack takes the last item pushed first. Push D, C and B in that order to reproduce the recursive visit order.
+An [explicit stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) takes the last item pushed first. Push D, C and B in that order to reproduce the recursive visit order.
 
 Here the child lists are already in reading order. The reversal only controls how they enter the stack; it does not change the stored tree.
 
@@ -34,4 +34,4 @@ while stack:
 print("".join(order))  # ABECD
 ```
 
-Try giving the first child a child of its own. Preorder visits that grandchild before the second child of the root. This small addition distinguishes a stack walk from a queue walk on the same drawing.
+Try giving the first child a child of its own. Preorder visits that grandchild before the second child of the root. This small addition distinguishes a [stack walk from a queue walk](/posts/teaching-kids-day-575-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree) on the same drawing.

@@ -20,7 +20,7 @@ Repeated exact division reveals whether a number is a power of three.
 
 Starting at 81 gives 27, 9, 3 and finally 1. Starting at 45 gives 15 and 5, where the remainder prevents another exact division.
 
-Accept 1 because the exponent can be zero. Reject nonpositive inputs before the loop: dividing zero by three would never change it.
+Accept 1 because the [exponent can be zero](/posts/teaching-kids-day-54-logarithm-algorithm-to-compute-the-power-x-n-function). Reject nonpositive inputs before the loop: dividing zero by three would never change it.
 
 Using integer division avoids any rounding near a power. Only divide after checking the remainder.
 

@@ -29,4 +29,4 @@ values = [9, 1, 7, 7, 3]
 print([sum(x >= t for x in values) for t in (7, 8)])  # [3, 1]
 ```
 
-For any candidate `x`, count how many entries are at least `x`. If that count is below `k`, increasing `x` can only make it worse. That one-way change is what makes binary search possible.
+For any candidate `x`, count how many entries are at least `x`. If that count is below `k`, increasing `x` can only make it worse. That [one-way change](/posts/teaching-kids-day-56-binary-search-algorithm-to-find-first-bad-version) is what makes binary search possible.

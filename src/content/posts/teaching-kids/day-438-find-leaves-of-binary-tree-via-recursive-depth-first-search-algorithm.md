@@ -21,8 +21,8 @@ Which leaves appear after the original leaves are removed?
 
 Give each leaf removal round zero. A parent is ready one round after the last of its children disappears, so its round is one plus the larger child round, treating empty branches as -1.
 
-Append each node to the bucket for its round during a postorder traversal. This simulates repeated pruning without changing a single pointer.
+Append each node to the bucket for its round during a [postorder traversal](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms). This simulates repeated pruning without changing a single pointer.
 
-A chain of four nodes takes four rounds because exactly one new leaf appears per round. A perfect tree with seven nodes takes only three. The height determines the number of rounds, not the number of nodes.
+A chain of four nodes takes four rounds because exactly one new leaf appears per round. A [perfect tree](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) with seven nodes takes only three. The height determines the number of rounds, not the number of nodes.
 
 Two leaves at different depths can disappear together. A node waits for its last child to disappear, so its removal round depends on the longest path **below** it, regardless of its distance from the root.

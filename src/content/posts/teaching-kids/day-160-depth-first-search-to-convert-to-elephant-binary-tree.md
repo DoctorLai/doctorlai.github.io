@@ -20,8 +20,8 @@ How can each tree node remember the weight of everything below it?
 
 In an elephant tree, each new value is the original sum of its subtree. A root 3 above leaves 2 and 5 becomes 10, while the leaves stay unchanged.
 
-Perform the updates after visiting the children. Their new values are already the complete sums we need, so adding the grandchildren separately would count them twice.
+Perform the updates [after visiting the children](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms). Their new values are already the complete sums we need, so adding the grandchildren separately would count them twice.
 
 The transformed root provides a useful check: it must contain the sum of all the original values. Applying the transformation twice will generally change the result because the second walk starts with the totals from the first.
 
-The same walk can count repeated subtree sums. A root worth 2 with two leaves worth 3 gives totals 3, 3 and 8. Recording one tally per completed node makes 3 the most frequent sum.
+The same walk can count repeated subtree sums. A root worth 2 with two leaves worth 3 gives totals 3, 3 and 8. Recording one tally per completed node makes 3 the [most frequent sum](/posts/teaching-kids-day-340-python-function-to-find-the-mode-in-an-array-most-frequent-number).

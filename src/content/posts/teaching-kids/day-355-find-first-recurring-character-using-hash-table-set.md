@@ -19,9 +19,9 @@ lesson:
 
 The first character to repeat need not be the first character in the string.
 
-In `abccba`, c is the first character encountered twice, although a was read first. Keep a set of earlier characters and return immediately when membership succeeds.
+In `abccba`, c is the first character encountered twice, although a was read first. Keep a [set of earlier characters](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) and return immediately when membership succeeds.
 
-A frequency table built from the entire string would tell us which characters repeat, but we would still need their order of arrival.
+A [frequency table](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) built from the entire string would tell us which characters repeat, but we would still need their order of arrival.
 
 A left-to-right scan answers the first-repeat question immediately. It also returns a useful position, the index at which we first have enough information to decide.
 

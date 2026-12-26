@@ -29,4 +29,4 @@ text = "A2Z!"
 print("".join(chr(ord(c) + 32) if "A" <= c <= "Z" else c for c in text))  # a2z!
 ```
 
-Lowercase letters keep the same order as their uppercase partners. The offset from A to D is three, so adding three to the code for a gives d. This also works without memorising the numeric codes.
+Lowercase letters keep the same order as their [uppercase partners](/posts/teaching-kids-day-489-greatest-english-letter-in-upper-and-lower-case). The offset from A to D is three, so adding three to the code for a gives d. This also works without memorising the numeric codes.

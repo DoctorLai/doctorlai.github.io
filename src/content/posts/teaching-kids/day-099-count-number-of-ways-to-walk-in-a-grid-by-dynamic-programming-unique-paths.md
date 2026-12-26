@@ -22,7 +22,7 @@ If moves are only right or down, a path arrives from above or from the left. Ini
 
 In a two-row, three-column grid the bottom row becomes 1, 2, 3. Draw the three routes and locate the down step in each.
 
-On a three-by-three grid, a route to the opposite corner contains two down steps and two right steps. Choosing the two positions for the down steps is a second way to get the answer.
+On a three-by-three grid, a route to the opposite corner contains two down steps and two right steps. [Choosing the two positions](/posts/teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-recursion-dynamic-programming-math) for the down steps is a second way to get the answer.
 
 ```python
 from math import comb

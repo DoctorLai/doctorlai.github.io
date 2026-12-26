@@ -22,6 +22,6 @@ Sort `[1, 6]`, `[2, 3]`, `[5, 8]` and `[10, 12]` by start. The second interval i
 
 Save the longest merged span when a gap appears, and check the final span after the loop.
 
-For inclusive integer intervals, `[1, 8]` contains eight positions but the endpoints are seven units apart. Check whether the problem wants a count of integer points or a geometric length before subtracting the endpoints.
+For [inclusive integer intervals](/posts/teaching-kids-day-524-count-days-spent-together-intersection-of-two-intervals-plus-line-sweep-algorithm), `[1, 8]` contains eight positions but the endpoints are seven units apart. Check whether the problem wants a [count of integer points](/posts/teaching-kids-day-630-count-the-intersection-points-given-intervals-line-sweep-algorithm) or a geometric length before subtracting the endpoints.
 
 Consider `[1, 10]`, `[2, 3]` and `[9, 12]`. The last two do not touch each other, yet all three merge. Compare the next start with the furthest end reached, not just the previous interval's end.

@@ -23,7 +23,7 @@ Write zero there because no line can touch an empty list. For equal final entrie
 
 Fill the grid for `[2, 5, 2]` and `[5, 2]`. The lower-right entry should be two.
 
-The last row of the small table is a useful intermediate test. Its entries refer to progressively longer prefixes of the second list, starting with the empty one.
+The last row of the small table is a useful intermediate test. Its entries refer to progressively longer [prefixes](/posts/teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm) of the second list, starting with the empty one.
 
 ```python
 a, b = [2, 5, 2], [5, 2]

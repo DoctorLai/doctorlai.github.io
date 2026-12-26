@@ -19,7 +19,7 @@ lesson:
 
 Counting words is not the same as counting spaces.
 
-To keep the first three words of `read the next chapter`, split into words, slice the first three and join them with one space. The answer is `read the next`.
+To keep the first three words of `read the next chapter`, split into words, [slice the first three](/posts/teaching-kids-day-22-list-in-python) and join them with one space. The answer is `read the next`.
 
 If input spacing must be preserved exactly, scan for the boundary after the third word instead. A split followed by a join normalises whitespace.
 

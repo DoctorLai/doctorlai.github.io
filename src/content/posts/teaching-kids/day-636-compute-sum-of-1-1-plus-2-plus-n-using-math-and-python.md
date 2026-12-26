@@ -19,11 +19,11 @@ lesson:
 
 The reciprocals of triangular numbers hide a telescoping sum.
 
-The kth triangular number is `k(k+1)/2`. Its reciprocal can be written as `2/k - 2/(k+1)`. Adding neighbouring terms cancels the interior fractions.
+The [kth triangular number](/posts/teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-math) is `k(k+1)/2`. Its reciprocal can be written as `2/k - 2/(k+1)`. Adding neighbouring terms cancels the interior fractions.
 
 The first `n` terms therefore total `2 - 2/(n+1)`. Check `n = 3` using `1 + 1/3 + 1/6`, then predict the limiting value.
 
-The difference between the partial sum and 2 is exactly `2/(n+1)`. That tells us how close we are to the limit without computing all the terms.
+The difference between the [partial sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) and 2 is exactly `2/(n+1)`. That tells us how close we are to the limit without computing all the terms.
 
 ```python
 from fractions import Fraction

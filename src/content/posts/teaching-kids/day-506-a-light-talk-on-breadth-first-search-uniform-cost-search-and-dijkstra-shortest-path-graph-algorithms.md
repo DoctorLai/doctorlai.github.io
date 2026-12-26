@@ -23,6 +23,6 @@ With unit edges, a queue processes vertices in increasing distance. Give one dir
 
 Uniform-cost search orders work by accumulated cost and can stop when the goal is settled. Continuing the same process gives Dijkstra distances to the other reachable vertices.
 
-Try giving every edge the same positive cost, say 3. The cheapest path is now exactly the one with the fewest edges, and multiplying its edge count by three gives the total cost. A plain queue is enough in this special case.
+Try giving every edge [the same positive cost](/posts/teaching-kids-day-501-single-source-shortest-path-algorithm-in-a-directed-unweighted-graph-using-breadth-first-search), say 3. The cheapest path is now exactly the one with the fewest edges, and multiplying its edge count by three gives the total cost. A plain queue is enough in this special case.
 
-The stopping rule changes too. A breadth-first walk can settle the distance when a vertex first joins the queue. In a weighted search with nonnegative costs, wait until the cheapest entry for that vertex comes out.
+The stopping rule changes too. A breadth-first walk can settle the distance when a vertex first joins the queue. In a weighted search with nonnegative costs, wait until the [cheapest entry](/posts/teaching-kids-day-42-introduction-to-heap-and-priority-queue) for that vertex comes out.

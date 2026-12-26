@@ -18,7 +18,7 @@ lesson:
 
 The bottom-left value is the first value on the deepest occupied level.
 
-In a left-to-right breadth-first traversal, save the first node of each new queue batch. If a higher level begins with 2 but the next contains just a 7 far to the right, the answer becomes 7.
+In a left-to-right [breadth-first traversal](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm), save the first node of each new [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) batch. If a higher level begins with 2 but the next contains just a 7 far to the right, the answer becomes 7.
 
 An alternative is to queue right children first and keep the very last node visited.
 

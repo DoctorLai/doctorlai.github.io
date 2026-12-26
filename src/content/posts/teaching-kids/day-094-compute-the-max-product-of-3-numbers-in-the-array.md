@@ -33,4 +33,4 @@ def best(nums):
 print(best([-9, -5, -3, -2]), best([-9, -5, -3, 0]))  # -30 0
 ```
 
-A full sort is optional. Keep the three largest and the two smallest values seen so far, including repeated values. When the scan ends, those five slots contain everything needed for the two products.
+A full sort is optional. Keep the three largest and the [two smallest values](/posts/teaching-kids-day-597-algorithms-to-find-two-smallest-numbers-buy-two-chocolates-heap-sorting-linear-scan) seen so far, including repeated values. When the scan ends, those five slots contain everything needed for the two products.

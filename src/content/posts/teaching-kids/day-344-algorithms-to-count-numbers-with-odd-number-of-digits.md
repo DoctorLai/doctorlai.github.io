@@ -19,7 +19,7 @@ lesson:
 
 The number of digits changes only when we cross a power of ten.
 
-The numbers 7 and 100 have odd digit counts, but 98 has two digits. Repeated integer division by ten counts positions without any floating-point rounding.
+The numbers 7 and 100 have odd digit counts, but 98 has two digits. [Repeated integer division by ten](/posts/teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods) counts positions without any floating-point rounding.
 
 Treat zero as a one-digit number. For a signed input, take the magnitude first so the minus sign is not mistaken for a digit.
 

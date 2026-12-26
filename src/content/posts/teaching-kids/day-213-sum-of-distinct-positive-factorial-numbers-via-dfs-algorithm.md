@@ -37,4 +37,4 @@ def possible(n, choices):
 print(possible(9, [6, 2, 1]), possible(4, [6, 2, 1]))  # True False
 ```
 
-For a fixed target, reaching the same remaining sum with the same unused factorials gives the same subproblem. Remembering that pair of values is enough to reuse an answer.
+For a fixed target, reaching the same remaining sum with the same unused factorials gives the same subproblem. Remembering that pair of values is enough to [reuse an answer](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python).

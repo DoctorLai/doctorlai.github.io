@@ -24,7 +24,7 @@ For `ab3c4`, push a and b. The 3 removes b, then c arrives and the 4 removes c. 
 
 A stack records exactly the letters still available for cancellation. Test two adjacent digits to see why looking only at the previous input character fails.
 
-Two consecutive digits can delete two letters in reverse order. In `abc12` the first digit removes c and the second removes b, even though its immediate neighbour in the input is another digit.
+Two consecutive digits can delete two letters [in reverse order](/posts/teaching-kids-day-4-reversing-a-list-using-stack). In `abc12` the first digit removes c and the second removes b, even though its immediate neighbour in the input is another digit.
 
 ```python
 stack = []

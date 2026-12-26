@@ -18,7 +18,7 @@ lesson:
 
 What stays constant when letters are exchanged between two strings?
 
-Swaps can move letters around, but the combined count of each letter never changes. Two identical final strings require every combined count to be even. For `aa` and `bb`, exchanging one a for one b in the right positions gives `ab` twice.
+Swaps can move letters around, but the [combined count of each letter](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) never changes. Two identical final strings require every combined count to be even. For `aa` and `bb`, exchanging one a for one b in the right positions gives `ab` twice.
 
 With unlimited cross-string swaps we can also rearrange one string using the other as temporary storage.
 

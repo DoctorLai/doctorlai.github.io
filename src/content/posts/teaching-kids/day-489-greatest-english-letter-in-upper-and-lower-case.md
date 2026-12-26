@@ -21,7 +21,7 @@ We want the largest letter that appears in both cases, not simply the largest ch
 
 In `aAbBC`, C has no lowercase partner, while a and b both occur in two forms. The answer is B.
 
-Build a set and inspect uppercase letters from Z downwards, testing both cases. Do not lowercase the whole input first, or the evidence that both forms occurred will disappear.
+[Build a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) and inspect uppercase letters from Z downwards, testing both cases. Do not lowercase the whole input first, or the evidence that both forms occurred will disappear.
 
 Checking from Z downwards avoids collecting and sorting the qualifying letters. The first success already has the greatest possible rank.
 

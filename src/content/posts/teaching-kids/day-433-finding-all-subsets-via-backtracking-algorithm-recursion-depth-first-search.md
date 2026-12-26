@@ -25,4 +25,4 @@ Append before the take branch and pop afterwards. Store a copy at each leaf so l
 
 At the bottom of the search, an empty path is a completed choice too. Forgetting to save it gives three subsets of two items instead of four, which is easy to miss on a longer input.
 
-Once a subset is complete, save a copy of the path. If every answer points to the same list, undoing the last choice also removes it from the results we thought we had saved.
+Once a subset is complete, save a copy of the path. If every answer [points to the same list](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python), undoing the last choice also removes it from the results we thought we had saved.

@@ -18,7 +18,7 @@ lesson:
 
 Counting odd numbers in a range should take the same time for ten numbers or a million.
 
-Through a nonnegative endpoint `n` there are `(n + 1) // 2` odd numbers. Subtract the count strictly below the lower endpoint to get the inclusive answer.
+Through a nonnegative endpoint `n` there are `(n + 1) // 2` odd numbers. [Subtract the count strictly below](/posts/teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums) the lower endpoint to get the inclusive answer.
 
 For 3 through 9 the counts are 5 and 1, leaving four odds. Try a one-number interval with an even endpoint.
 

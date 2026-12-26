@@ -18,10 +18,10 @@ lesson:
 
 Cutting a single tree edge separates one complete subtree from everything else.
 
-If the node values sum to 20, look for a proper subtree worth 10. Removing its incoming edge then leaves 10 on each side. Compute subtree totals after visiting the children.
+If the node values sum to 20, look for a proper subtree worth 10. Removing its incoming edge then leaves 10 on each side. Compute subtree totals [after visiting the children](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms).
 
 A total of zero needs special care. The root itself always has the full sum, but it has no incoming edge to cut.
 
 Compare a single node worth zero with two zero-valued nodes joined by an edge. Both trees have a total of zero, but only the second has a legal cut. Excluding the root from the candidate list fixes the first case.
 
-With integer values an odd total rules out an equal split immediately. For an even total, a matching subtree is enough: disconnecting it leaves the total minus that same half on the other side.
+With integer values an odd total rules out an [equal split](/posts/teaching-kids-day-359-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm) immediately. For an even total, a matching subtree is enough: disconnecting it leaves the total minus that same half on the other side.

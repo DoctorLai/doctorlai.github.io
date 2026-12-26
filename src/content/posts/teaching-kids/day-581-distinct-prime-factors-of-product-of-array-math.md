@@ -19,7 +19,7 @@ lesson:
 
 We can count the different prime factors of a product without ever forming the product.
 
-For `[12, 15, 25]`, the first number contributes 2 and 3. The second contributes 3 and 5, and the last repeats 5. The combined set is `{2, 3, 5}`.
+For `[12, 15, 25]`, the first number contributes 2 and 3. The second contributes 3 and 5, and the last repeats 5. The [combined set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) is `{2, 3, 5}`.
 
 For these small integers, remove repeated copies of each divisor as you find it. The multiplicities do not change the set.
 

@@ -22,7 +22,7 @@ In `banana`, the three-letter pattern `ana` fits at indices 1 and 3. A first-mat
 
 Test an empty pattern too. Python's `find` returns zero for that case and -1 for an absent nonempty pattern.
 
-To report overlapping matches, advance just one character after each starting position. Moving by the whole pattern length would miss the second `ana`.
+To report [overlapping matches](/posts/teaching-kids-day-341-repeated-k-length-substrings-sliding-window), advance just one character after each starting position. Moving by the whole pattern length would miss the second `ana`.
 
 ```python
 text, pattern = "banana", "ana"

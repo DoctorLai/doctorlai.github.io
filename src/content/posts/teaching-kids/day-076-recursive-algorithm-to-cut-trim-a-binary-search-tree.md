@@ -18,10 +18,10 @@ lesson:
 
 A search tree lets us trim an entire branch after one comparison.
 
-Keep the values from 4 to 8. At a node worth 3, the node and its whole left subtree are too small. The trimmed right subtree can take its place.
+Keep the values from 4 to 8. At a node worth 3, the node and its [whole left subtree](/posts/teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree) are too small. The trimmed right subtree can take its place.
 
 At a node inside the interval, keep the node and trim both links. Try a tree whose original root lies outside the interval.
 
-The caller must use the root returned by the trimming function. When all keys are below the lower bound, that return value is empty even if the original root still exists elsewhere in memory.
+The [caller must use the root returned](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python) by the trimming function. When all keys are below the lower bound, that return value is empty even if the original root still exists elsewhere in memory.
 
 Trimming does not require reinserting the survivors. If 4 is too small but its right child 7 is allowed, that child can take its place. All the retained keys still obey their ancestors' bounds.

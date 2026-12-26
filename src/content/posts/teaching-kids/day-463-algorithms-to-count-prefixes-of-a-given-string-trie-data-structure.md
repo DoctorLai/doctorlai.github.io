@@ -21,9 +21,9 @@ Many candidate prefixes can share the same path through a trie.
 
 Insert `a`, `ab`, `abc` and `b`. Walking the query `abcd` follows three word endings before the missing d edge. All three are prefixes, while `b` is not.
 
-If the input contains repeated words, store a count at each terminal node. A boolean marker would lose their multiplicity.
+If the input contains repeated words, store a count at each terminal node. A boolean marker would lose their [multiplicity](/posts/teaching-kids-day-251-implement-the-counter-method-in-python).
 
-If there is only one query, a loop over `startswith` may be all we need. A trie earns its construction cost when we share it across many queries with common prefixes.
+If there is only one query, a loop over `startswith` may be all we need. A trie earns its construction cost when we share it across many queries with [common prefixes](/posts/teaching-kids-day-187-longest-common-prefix-algorithm).
 
 ```python
 words = ["a", "ab", "abc", "b"]

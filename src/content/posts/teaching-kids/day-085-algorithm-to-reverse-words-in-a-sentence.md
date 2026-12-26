@@ -18,7 +18,7 @@ lesson:
 
 Reversing the order of words should leave every word readable.
 
-Split `red   blue green` into words, reverse the list and join with single spaces. The result is `green blue red`, not a sentence written backwards character by character.
+Split `red   blue green` into words, [reverse the list](/posts/teaching-kids-day-4-reversing-a-list-using-stack) and join with single spaces. The result is `green blue red`, not a sentence written backwards character by character.
 
 Compare Python's `split()` with `split(' ')` on a string with leading spaces. Which one produces empty words?
 

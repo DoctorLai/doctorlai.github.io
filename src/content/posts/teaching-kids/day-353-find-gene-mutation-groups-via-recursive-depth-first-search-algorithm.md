@@ -23,6 +23,6 @@ With `pin`, `pan`, `fan` and `fog`, a call on `pin` finds `pan`, which finds `fa
 
 After that call returns, `fog` is still unmarked and starts another component. Draw the calls separately from the graph edges.
 
-Returning from a recursive call does not erase a word's group membership. Unlike a search that needs every possible path, this traversal should keep its marks when it returns to an earlier word.
+Returning from a [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) does not erase a word's group membership. Unlike a search that needs [every possible path](/posts/teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs), this traversal should keep its marks when it returns to an earlier word.
 
 A word with no neighbours still starts a group. Mark it before the recursive loop. The loop then makes zero calls, and the outer scan moves on without overlooking that singleton.

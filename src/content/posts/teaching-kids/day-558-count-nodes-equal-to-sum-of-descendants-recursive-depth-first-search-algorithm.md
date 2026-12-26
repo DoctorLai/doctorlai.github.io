@@ -23,6 +23,6 @@ Suppose a root worth 5 has two leaves worth 2 and 3. The child subtrees total 5,
 
 A leaf has no descendants and therefore compares its value with zero. Use that case to distinguish descendants from a whole subtree.
 
-Consider a single leaf with value zero. Its descendant sum is zero, so it qualifies. A single leaf with value 5 does not, even though its subtree sum is exactly 5.
+Consider a single leaf with value zero. Its descendant sum is zero, so it qualifies. A single leaf with value 5 does not, even though its [subtree sum](/posts/teaching-kids-day-149-subtree-with-maximum-value-via-recursive-dfs-algorithm) is exactly 5.
 
 Put a new root worth 10 above the example tree. Its descendants include the old root 5 as well as 2 and 3, so the new root also qualifies. Passing only the old descendant sum would miss it.

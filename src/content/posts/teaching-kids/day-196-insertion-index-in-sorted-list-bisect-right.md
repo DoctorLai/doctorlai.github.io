@@ -20,9 +20,9 @@ Where should a new value go if equal values must stay ahead of it?
 
 In `[1, 3, 3, 5]`, the right insertion point for 3 is index 3. Everything before that index is at most 3; everything from it onwards is greater.
 
-When the midpoint equals the target, continue to the right. Compare with the left insertion point at index 1.
+When the [midpoint](/posts/teaching-kids-day-2-from-linear-search-to-binary-search-algorithm) equals the target, continue to the right. Compare with the left insertion point at index 1.
 
-The two searches also locate the whole run of equal values. Their difference is zero for a key that does not appear.
+The two searches also locate the whole [run of equal values](/posts/teaching-kids-day-154-using-groupby-algorithm-to-compress-string). Their difference is zero for a key that does not appear.
 
 ```python
 from bisect import bisect_left, bisect_right

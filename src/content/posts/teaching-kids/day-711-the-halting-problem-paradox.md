@@ -23,7 +23,7 @@ Could a program always tell us whether another program will eventually stop?
 
 Imagine a perfect checker that takes a program and its input. Build a contrary program that asks the checker about running its input on itself. If the checker predicts a stop, the contrary program loops. If it predicts a loop, the program stops.
 
-Now give the contrary program its own description. Either prediction contradicts what happens. That rules out a universal checker, not every individual termination test. Compare a finite linked list: revisiting the same node proves a cycle because its next link is fixed.
+Now give the contrary program its own description. Either prediction [contradicts what happens](/posts/teaching-kids-day-706-two-ways-to-prove-square-root-of-two-is-irrational-proof-by-contradiction-and-geometric-infinite-descent). That rules out a universal checker, not every individual termination test. Compare a [finite linked list](/posts/teaching-kids-day-39-the-linked-list-data-structure): revisiting the same node proves a cycle because its next link is fixed.
 
 A timeout does not settle the question either. Two programs can behave identically for the first million steps and then differ on the next one: one stops and the other keeps going. Stopping the experiment tells us how long we waited, not whether the program would ever have finished.
 

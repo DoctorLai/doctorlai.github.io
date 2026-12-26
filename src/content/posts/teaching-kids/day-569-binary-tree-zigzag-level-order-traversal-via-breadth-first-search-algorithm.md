@@ -25,4 +25,4 @@ Keep enqueuing children from left to right. Reverse only the collected values on
 
 An alternative to reversing a completed row is to fill it at the appropriate index. For a row of width `w`, the item visited at position `i` goes to `w - 1 - i` on a backwards level.
 
-Keep two levels separate when changing direction. A root with children B and C might print `C, B` on the second row, but B's children must still enter the queue before C's for the third row.
+Keep two levels separate when changing direction. A root with children B and C might print `C, B` on the second row, but B's children must still enter the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) before C's for the third row.

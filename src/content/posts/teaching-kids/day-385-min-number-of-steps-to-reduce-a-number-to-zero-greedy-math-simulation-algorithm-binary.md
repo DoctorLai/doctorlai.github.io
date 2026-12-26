@@ -19,11 +19,11 @@ lesson:
 
 The bits of a number tell us how many steps it takes to reach zero.
 
-For 14, the rule gives `14 → 7 → 6 → 3 → 2 → 1 → 0`. The binary form `1110` has three ones to remove by subtraction and three positions to discard by halving.
+For 14, the rule gives `14 → 7 → 6 → 3 → 2 → 1 → 0`. The [binary form](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) `1110` has three ones to remove by subtraction and three positions to discard by halving.
 
 For positive inputs add the one-bit count to the bit length minus one. Handle zero separately.
 
-Compare the formula with a direct simulation for a small range. Powers of two are particularly revealing because each new power needs just one more halving.
+Compare the formula with a direct simulation for a small range. [Powers of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two) are particularly revealing because each new power needs just one more halving.
 
 ```python
 def steps(n):

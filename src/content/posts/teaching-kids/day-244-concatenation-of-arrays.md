@@ -20,7 +20,7 @@ Repeating an array twice gives every original position two destinations.
 
 For `[7, 3, 9]`, copy 7 into positions 0 and 3, 3 into 1 and 4, and 9 into 2 and 5. The second destination is always the first plus the original length.
 
-Python can express the result as `nums + nums`. What is copied if the elements themselves are mutable lists?
+Python can express the result as `nums + nums`. What is copied if the elements themselves are [mutable lists](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python)?
 
 Concatenation creates a new outer list but reuses the objects in its slots. Watch both entries change after just one append.
 

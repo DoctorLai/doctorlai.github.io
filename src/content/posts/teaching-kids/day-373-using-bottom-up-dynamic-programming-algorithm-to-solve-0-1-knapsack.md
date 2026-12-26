@@ -21,8 +21,8 @@ Each row of a knapsack table answers questions about one more available item.
 
 For an item weighing 3 and worth 5, the entry at capacity 7 compares the previous row's value at 7 with that row's value at 4 plus 5.
 
-The two alternatives both read from the previous row. Using the current row for the second alternative would allow us to take another copy.
+The two alternatives both read from the previous row. Using the current row for the second alternative would allow us to [take another copy](/posts/teaching-kids-day-362-max-profit-of-rod-cutting-unbounded-knapsack-via-top-down-dynamic-programming-algorithm).
 
 The table needs a column for capacity zero as well. With positive weights that column stays zero, so an exact fit can safely read the previous row's first entry.
 
-To adapt the table to equal partition, make the capacity half the total and let each item's value equal its weight. A best score exactly equal to capacity then certifies that one group fits the target sum.
+To adapt the table to [equal partition](/posts/teaching-kids-day-359-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm), make the capacity half the total and let each item's value equal its weight. A best score exactly equal to capacity then certifies that one group fits the target sum.

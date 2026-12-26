@@ -19,7 +19,7 @@ lesson:
 
 A run of three zeroes is a valid three-digit substring even though its numeric value is zero.
 
-Scan `1000222777` in windows of three. The equal-digit candidates are `000`, `222` and `777`. Since every candidate has the same length, string comparison finds the largest directly.
+Scan `1000222777` in [windows of three](/posts/teaching-kids-day-194-substrings-of-size-three-with-distinct-characters). The equal-digit candidates are `000`, `222` and `777`. Since every candidate has the same length, string comparison finds the largest directly.
 
 Use an empty string to mean no answer. Converting to integers could lose the leading zeroes of a valid result.
 
@@ -31,4 +31,4 @@ triples = (str(d) * 3 for d in range(9, -1, -1))
 print(next((t for t in triples if t in s), ""))  # 777
 ```
 
-A run of four 7s supplies two overlapping copies of `777`. Both are valid windows, but the exercise asks for the largest value, so there is no need to store them separately.
+A run of four 7s supplies two [overlapping copies](/posts/teaching-kids-day-341-repeated-k-length-substrings-sliding-window) of `777`. Both are valid windows, but the exercise asks for the largest value, so there is no need to store them separately.

@@ -22,7 +22,7 @@ The list `[2, 4, 8, 10]` sums to 24. To average 6 across the three survivors we 
 
 Replace the last two numbers by 6 and 12. The total stays the same, but now removing 6 leaves exactly the average we wanted.
 
-The target gives us just one possible value to remove. Checking membership in the original list is enough; there is no need to build and average a new list for every possible deletion.
+The target gives us just one possible value to remove. [Checking membership in the original list](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) is enough; there is no need to build and average a new list for every possible deletion.
 
 ```python
 nums = [2, 4, 6, 12]

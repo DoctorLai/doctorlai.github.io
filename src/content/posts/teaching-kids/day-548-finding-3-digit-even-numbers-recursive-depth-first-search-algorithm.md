@@ -19,7 +19,7 @@ lesson:
 
 A search for three-digit even numbers can discard invalid prefixes immediately.
 
-Build the number left to right. Reject zero in the hundreds place and odd digits in the units place. After choosing a digit, decrement its count before recursing and restore it on return.
+Build the number left to right. Reject zero in the hundreds place and [odd digits in the units place](/posts/teaching-kids-day-225-largest-odd-number-in-string). After choosing a digit, decrement its count before recursing and [restore it on return](/posts/teaching-kids-day-111-recursive-permutation-algorithm).
 
 With `[2, 2, 8]` the distinct results are 228, 282 and 822. Branching by digit value avoids duplicating the two identical twos.
 

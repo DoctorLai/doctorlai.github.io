@@ -32,4 +32,4 @@ items[:] = [3]
 print(other, other is items)  # [3] True
 ```
 
-For Move Zeroes, start with `items = [0, 3, 1, 0]` and set `other = items`. After the call, `other` should show `[3, 1, 0, 0]`. The original list must change in place, and the nonzero values must keep their order.
+For Move Zeroes, start with `items = [0, 3, 1, 0]` and set `other = items`. After the call, `other` should show `[3, 1, 0, 0]`. The original list must [change in place](/posts/teaching-kids-day-254-inplace-algorithms-to-remove-elements), and the nonzero values must keep their order.

@@ -18,7 +18,7 @@ lesson:
 
 Two edges can be enough to identify the centre of a star.
 
-In the edges `(4, 2)` and `(7, 4)`, the repeated endpoint is 4. Every pair of distinct edges in a star shares the same centre, so there is no need to build the full adjacency list.
+In the edges `(4, 2)` and `(7, 4)`, the repeated endpoint is 4. Every pair of distinct edges in a star shares the same centre, so there is no need to build the full [adjacency list](/posts/teaching-kids-day-44-introduction-to-graph-data-structure).
 
 Draw a path of four vertices. Why would examining only its first two edges be misleading without the star guarantee?
 

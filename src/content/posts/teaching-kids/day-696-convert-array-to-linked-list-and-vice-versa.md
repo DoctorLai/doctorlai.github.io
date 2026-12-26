@@ -24,6 +24,6 @@ Read `[4, 8, 3]` from left to right, attaching each new node after a tail pointe
 
 Walk the links back into a new array. An empty input should survive that round trip too.
 
-A second construction reads the array backwards and inserts each item at the head. Every insertion then costs constant time and the two reversals of order cancel. Try it on a list with repeated values to check that no copies disappear.
+A second construction reads the array backwards and [inserts each item at the head](/posts/teaching-kids-day-345-insert-into-linked-list-node-insertion-algorithm). Every insertion then costs [constant time](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) and the two reversals of order cancel. Try it on a list with repeated values to check that no copies disappear.
 
 Convert `[4, 4, 1]` to nodes and back. The two fours must occupy different nodes, even though their values match. An empty array should also make the round trip through an empty head.

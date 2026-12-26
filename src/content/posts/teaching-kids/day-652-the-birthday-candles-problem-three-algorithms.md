@@ -21,9 +21,9 @@ Which birthday brings the total number of candles to 231?
 
 If the nth birthday uses n candles, the running total is `n(n+1)/2`. Since `21 × 22 / 2 = 231`, the answer is the twenty-first birthday.
 
-Try accumulating one birthday at a time, binary searching the increasing totals and solving the quadratic. A target of 232 tests whether each method checks exact equality.
+Try accumulating one birthday at a time, binary searching the increasing totals and [solving the quadratic](/posts/teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation). A target of 232 tests whether each method checks exact equality.
 
-Multiplying the triangular sum by eight and adding one produces an odd square, `(2n + 1)²`. This gives a direct integer test for the proposed total.
+Multiplying the [triangular sum](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares) by eight and adding one produces an odd square, `(2n + 1)²`. This gives a direct integer test for the proposed total.
 
 ```python
 from math import isqrt

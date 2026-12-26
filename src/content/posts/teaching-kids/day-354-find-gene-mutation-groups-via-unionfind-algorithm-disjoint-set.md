@@ -25,4 +25,4 @@ Count distinct representatives after testing the pairs. A second link inside an 
 
 For four toy words we begin with four groups. Two successful joins leave two groups. A third comparison between words already linked through a chain should leave the count unchanged.
 
-A shared representative tells us whether a route exists between two words. It cannot tell us the fewest changes needed. To count those steps, keep the original neighbour links and visit them in layers.
+A shared representative tells us whether a route exists between two words. It cannot tell us the [fewest changes needed](/posts/teaching-kids-day-535-minimum-genetic-mutation-via-breadth-first-search-algorithm). To count those steps, keep the original neighbour links and [visit them in layers](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm).

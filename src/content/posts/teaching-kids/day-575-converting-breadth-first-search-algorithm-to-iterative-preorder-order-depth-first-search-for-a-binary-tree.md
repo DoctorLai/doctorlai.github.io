@@ -19,7 +19,7 @@ lesson:
 
 Can one small change turn a breadth-first worklist into a preorder traversal?
 
-A queue removes the oldest pending node, so it finishes the current level first. A stack removes the newest one, letting the traversal descend immediately.
+A [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) removes the oldest pending node, so it finishes the current level first. A [stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) removes the newest one, letting the traversal descend immediately.
 
 For preorder, push the right child before the left. On a root A with left child B, right child C and B's child D, the order becomes A, B, D, C.
 

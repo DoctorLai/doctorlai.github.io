@@ -18,7 +18,7 @@ lesson:
 
 A repeated running total marks a stretch whose sum is zero.
 
-For `[1, 1, -1, -1, 1]`, the prefix totals including the starting zero are `0, 1, 2, 1, 0, 1`. The two zeroes are four positions apart.
+For `[1, 1, -1, -1, 1]`, the [prefix totals](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) including the starting zero are `0, 1, 2, 1, 0, 1`. The two zeroes are four positions apart.
 
 Store the first position of each total. Replacing it with a later occurrence can only shorten any future interval ending at that same total.
 
@@ -34,4 +34,4 @@ for end, x in enumerate([1, 1, -1, -1, 1], 1):
 print(best)  # 4
 ```
 
-For a binary array, give a zero weight `-1` and a one weight `+1`. Equal numbers of the two symbols then give a sum of zero. The repeated-total test finds the longest balanced stretch.
+For a binary array, give a zero weight `-1` and a one weight `+1`. [Equal numbers of the two symbols](/posts/teaching-kids-day-551-check-if-there-is-a-path-with-equal-number-of-0s-and-1s-maze-recursion-memoization-dynamic-programming) then give a sum of zero. The repeated-total test finds the longest balanced stretch.

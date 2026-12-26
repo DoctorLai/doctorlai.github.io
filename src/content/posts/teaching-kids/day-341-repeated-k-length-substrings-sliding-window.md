@@ -19,11 +19,11 @@ lesson:
 
 Overlapping windows can reveal a repeated pattern that disjoint chunks miss.
 
-For `ababa` and length three, the windows are `aba`, `bab` and `aba`. The first and last share a character. Move the start by one each time and store windows already seen.
+For `ababa` and length three, the windows are `aba`, `bab` and `aba`. The first and last share a character. Move the start by one each time and store [windows already seen](/posts/teaching-kids-day-355-find-first-recurring-character-using-hash-table-set).
 
 If a pattern appears three times, a second set can keep it from appearing twice in the answer.
 
-Start positions rather than just counts show where the overlap occurs. In a string of length five, the last possible start for a three-letter window is index two.
+Start positions rather than just counts show where the overlap occurs. In a string of length five, the [last possible start](/posts/teaching-kids-day-250-implement-the-string-find-method-in-python) for a three-letter window is index two.
 
 ```python
 from collections import defaultdict

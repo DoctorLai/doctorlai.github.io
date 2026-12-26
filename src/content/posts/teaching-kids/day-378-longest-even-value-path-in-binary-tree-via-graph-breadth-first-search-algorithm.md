@@ -19,7 +19,7 @@ lesson:
 
 Removing odd-valued nodes turns a tree into a collection of smaller even trees.
 
-Within each remaining component, start a breadth-first search anywhere. A furthest vertex gives one end of a diameter. Search from that endpoint to find the other.
+Within each remaining component, start a [breadth-first search](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm) anywhere. A furthest vertex gives one end of a [diameter](/posts/teaching-kids-day-379-longest-path-tree-diameter-in-binary-tree-via-recursive-depth-first-search-algorithm). Search from that endpoint to find the other.
 
 The distance counts edges, so add one for a path length measured in vertices. A lone even node contributes one, while an empty forest contributes zero.
 

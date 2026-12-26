@@ -24,4 +24,4 @@ Draw a root with two matching children and a different grandchild. A test that c
 
 When testing on paper, label each edge with a tick if its endpoints agree. In a nonempty tree of `n` nodes, exactly `n - 1` ticks are needed for success.
 
-A tree containing only its root needs zero comparisons. It passes because there is no second value to disagree with the first. This also gives a stopping rule for the recursive call at each leaf.
+A tree containing only its root needs zero comparisons. It passes because there is no second value to disagree with the first. This also gives a [stopping rule for the recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) at each leaf.

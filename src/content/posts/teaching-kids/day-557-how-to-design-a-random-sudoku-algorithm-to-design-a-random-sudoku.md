@@ -21,8 +21,8 @@ Making a Sudoku puzzle involves two different questions: can it be solved, and i
 
 Begin with a valid completed board. Erase one entry and count solutions, stopping after finding two. Keep the deletion only if exactly one completion remains.
 
-Shuffle the order of candidate deletions for variety. A solver that stops at the first solution cannot make the uniqueness check.
+[Shuffle the order](/posts/teaching-kids-day-316-the-fisher-yates-random-shuffle-algorithm-in-python) of candidate deletions for variety. A solver that stops at the first solution cannot make the uniqueness check.
 
 Removing a clue cannot invalidate the completed grid we started with. It can only make room for other solutions. That makes a second valid completion the important event to look for during generation.
 
-To get a different completed board before removing clues, exchange every 1 with every 7. Each row, column and box still contains all nine digits exactly once. Swapping only one occurrence would break that guarantee.
+To get a different completed board before removing clues, exchange every 1 with every 7. Each row, column and box still contains [all nine digits exactly once](/posts/teaching-kids-day-380-check-if-every-row-column-contains-1-n-xor-and-hash-set). Swapping only one occurrence would break that guarantee.

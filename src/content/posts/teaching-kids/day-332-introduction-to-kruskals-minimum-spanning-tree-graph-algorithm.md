@@ -21,8 +21,8 @@ Kruskal's algorithm chooses inexpensive edges without letting them close a cycle
 
 Give triangle ABC edge costs 1, 2 and 3 and connect D to C for 5. After taking the two cheapest triangle edges, A, B and C already belong to one component. Skip the third triangle edge and take the link to D.
 
-A disjoint-set structure tells us whether the next edge really joins two components.
+A disjoint-set structure tells us whether the next edge really [joins two components](/posts/teaching-kids-day-448-tree-detection-algorithm-via-union-find-plus-disjoint-set-determine-a-binary-tree).
 
-The three chosen edges in the example cost 8 altogether. A tree on four vertices cannot use more than three edges, and the link to D is unavoidable because it is D's only connection.
+The three chosen edges in the example cost 8 altogether. [A tree on four vertices](/posts/teaching-kids-day-446-tree-detection-algorithm-via-breadth-first-search-determine-a-binary-tree) cannot use more than three edges, and the link to D is unavoidable because it is D's only connection.
 
 A triangle with three equal edge costs has three possible minimum trees. Any pair of edges connects the vertices. A test that expects one particular pair would reject two perfectly good answers.

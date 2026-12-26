@@ -33,4 +33,4 @@ for i in range(4, 0, -1):
 print(left == 0)  # True
 ```
 
-The same choice works for distinct powers of three. The smaller powers below 27 add up to only `1 + 3 + 9 = 13`. A target of 28 therefore forces 27, leaving 1.
+The same choice works for distinct [powers of three](/posts/teaching-kids-day-74-algorithms-to-check-integer-power-of-three). The smaller powers below 27 add up to only [`1 + 3 + 9 = 13`](/posts/teaching-kids-day-422-sum-of-geometric-progression-math-proof-and-python-function). A target of 28 therefore forces 27, leaving 1.

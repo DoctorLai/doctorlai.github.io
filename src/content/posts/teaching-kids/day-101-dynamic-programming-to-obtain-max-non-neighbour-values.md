@@ -20,7 +20,7 @@ Choosing a large number now can block two better neighbours.
 
 In `[6, 10, 6]` the middle choice earns 10, but the ends together earn 12. At each position compare skipping it with adding its value to the best result two positions back.
 
-The best prefix totals are 6, 10 and 12. Only the last two totals are needed for the next decision.
+The best prefix totals are 6, 10 and 12. Only the [last two totals](/posts/teaching-kids-day-3-computing-fibonacci-numbers-using-3-methods) are needed for the next decision.
 
 The first variable holds the best total before the previous house. Both right-hand expressions are evaluated before either variable changes.
 

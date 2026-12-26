@@ -22,7 +22,7 @@ Reading `[3, 5, 2, 7, 9, 1]`, the counter reaches two, resets at 2 and finally r
 
 A total count of odd numbers would miss the adjacency rule. Try alternating odd and even values to expose the difference.
 
-The running count can be reset on the first even number. A loop with an early return also works on an iterator whose total length is unknown.
+The running count can be reset on the first even number. A loop with an early return also works on an [iterator whose total length is unknown](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator).
 
 ```python
 def three_odds(nums):

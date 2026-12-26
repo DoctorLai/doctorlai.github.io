@@ -21,7 +21,7 @@ Three consecutive integers have an especially convenient average.
 
 Call the middle number `m`. Its neighbours are `m - 1` and `m + 1`, so their total together is exactly `3m`. For 33 the answer is 10, 11 and 12.
 
-A total of 34 cannot work because the middle value would not be an integer. Try zero and a negative multiple of three too.
+A total of 34 cannot work because the middle value would not be an integer. Try zero and a negative [multiple of three](/posts/teaching-kids-day-371-math-proof-of-rule-integer-divisible-by-3) too.
 
 Python's `divmod` gives the middle value and tells us whether the division was exact. The same calculation works for negative multiples of three.
 

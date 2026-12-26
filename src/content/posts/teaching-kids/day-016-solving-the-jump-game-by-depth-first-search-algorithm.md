@@ -24,4 +24,4 @@ Mark the current index before descending into either branch. A return to a marke
 
 A dead end means that one branch has failed, not that the target is unreachable. In the three-item example, crossing out the move back to 0 leaves the move from 1 to 2 available.
 
-At any given index the next two choices are fixed. Arriving there by a longer route cannot unlock a new jump, so a visited mark can stay in place even after the recursive call returns.
+At any given index the next two choices are fixed. Arriving there by a longer route cannot unlock a new jump, so a visited mark can stay in place even after the [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) returns.

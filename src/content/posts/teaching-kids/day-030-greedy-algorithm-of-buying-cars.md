@@ -22,7 +22,7 @@ With a budget of 10 and prices `[7, 2, 4, 3]`, buying the first car leaves room 
 
 The cheapest three have the smallest possible three-car total. Once even the cheapest next car is unaffordable, no rearrangement can buy a larger number.
 
-We can check the shopping rule without trying every combination. Stop on the first unaffordable price because all the remaining prices are at least as large.
+We can check the shopping rule without [trying every combination](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations). Stop on the first unaffordable price because all the remaining prices are at least as large.
 
 ```python
 budget, bought = 10, 0

@@ -18,7 +18,7 @@ lesson:
 
 How many length-five palindromes can we build from just a and b if letters may repeat?
 
-Choose the first two letters and the middle letter freely. The last two positions are forced by the mirror rule. There are `2³ = 8` choices, including `ababa`.
+Choose the first two letters and the middle letter freely. The last two positions are forced by the [mirror rule](/posts/teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrome). There are `2³ = 8` choices, including `ababa`.
 
 For an even length there is no independent centre. Count distinct letters in the alphabet, not their occurrences in the input.
 
@@ -29,4 +29,4 @@ letters = set("abba")
 print([len(letters) ** ((k + 1) // 2) for k in range(1, 6)])  # [2, 2, 4, 4, 8]
 ```
 
-With a fixed bag of letters the free choices change. For `aabb`, choosing `ab` as the left half forces `ba` on the right. The only other choice is `ba`, giving `baab`.
+With a [fixed bag of letters](/posts/teaching-kids-day-454-longest-palindrome-string-from-set-of-characters) the free choices change. For `aabb`, choosing `ab` as the left half forces `ba` on the right. The only other choice is `ba`, giving `baab`.

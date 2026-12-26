@@ -23,7 +23,7 @@ For `a TALE of TWO`, make one- and two-letter words lowercase. For longer words,
 
 Use two positions to mark the current word's start and end. Remember to process the last word even when the title has no trailing space.
 
-Python's `capitalize` also lowercases the remaining characters. That saves a second operation on a long word written entirely in capitals.
+Python's `capitalize` also [lowercases the remaining characters](/posts/teaching-kids-day-72-introduction-to-ascii). That saves a second operation on a long word written entirely in capitals.
 
 ```python
 words = "a TALE of TWO".split()

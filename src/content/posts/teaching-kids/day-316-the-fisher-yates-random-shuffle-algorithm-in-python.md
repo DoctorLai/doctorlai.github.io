@@ -19,9 +19,9 @@ lesson:
 
 Choosing a random swap partner from the whole array at every step can bias a shuffle.
 
-For three cards, Fisher–Yates chooses one of three for the last position and one of the remaining two for the middle. The first position is then forced. Six equally likely choice sequences give six orders.
+For three cards, Fisher–Yates chooses one of three for the last position and one of the remaining two for the middle. The first position is then forced. Six [equally likely choice sequences](/posts/teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three-dices-math) give six orders.
 
-Compare with three unrestricted swaps. Their 27 equally likely choices cannot split evenly among six permutations.
+Compare with three unrestricted swaps. Their 27 equally likely choices cannot split evenly among [six permutations](/posts/teaching-kids-day-111-recursive-permutation-algorithm).
 
 The upper limit of each random choice must include the current position. Otherwise a card could never stay in its starting slot on the very first step, ruling out a perfectly valid outcome.
 

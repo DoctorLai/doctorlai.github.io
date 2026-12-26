@@ -18,7 +18,7 @@ lesson:
 
 Choosing a tree node prevents us from choosing its children, but not its grandchildren.
 
-Return two sums from every subtree: the best including the root and the best excluding it. Including a node forces both children into their excluded states. Excluding it lets each child choose independently.
+Return [two sums from every subtree](/posts/teaching-kids-day-274-recursive-dfs-to-compute-the-max-average-of-a-binary-subtree): the best including the root and the best excluding it. Including a node forces both children into their excluded states. Excluding it lets each child choose independently.
 
 For a root worth 5 with leaves 4 and 3, skipping the root earns 7.
 

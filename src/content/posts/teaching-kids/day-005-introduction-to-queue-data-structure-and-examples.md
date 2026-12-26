@@ -32,4 +32,4 @@ jobs.append("D")
 print(finished, jobs[0])  # A B
 ```
 
-For the recent-calls exercise, the queue holds timestamps. A call at time 100 is still inside the window at 3100. At 3101 we can discard it for good because later calls only move the window forwards.
+For the recent-calls exercise, the queue holds timestamps. A call at time 100 is still inside the window at 3100. At 3101 we can discard it for good because later calls only [move the window forwards](/posts/teaching-kids-day-281-longest-substring-with-2-distinct-characters-by-sliding-window).

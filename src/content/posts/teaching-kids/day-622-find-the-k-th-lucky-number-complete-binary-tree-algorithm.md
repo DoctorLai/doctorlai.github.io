@@ -19,7 +19,7 @@ lesson:
 
 A complete binary tree gives the lucky numbers in the right order.
 
-Start with an empty root. Each left child appends 7 and each right child appends 8. Reading level by level gives the one-digit numbers, then all four two-digit numbers, then eight three-digit numbers.
+Start with an empty root. Each left child appends 7 and each right child appends 8. Reading [level by level](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) gives the one-digit numbers, then all four two-digit numbers, then eight three-digit numbers.
 
 Instead of building the entire tree, trace a node's route to the root and reverse the recorded left and right choices.
 

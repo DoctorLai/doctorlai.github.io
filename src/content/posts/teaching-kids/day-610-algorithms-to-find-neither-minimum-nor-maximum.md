@@ -19,7 +19,7 @@ lesson:
 
 Finding a value that is neither smallest nor largest does not require scanning a whole distinct array.
 
-Take any three distinct entries, for example 9, 2 and 5. Their middle value 5 already has witnesses on both sides. No later entry can make it the overall minimum or maximum.
+Take any three distinct entries, for example 9, 2 and 5. Their [middle value](/posts/teaching-kids-day-14-compute-the-average-and-median) 5 already has witnesses on both sides. No later entry can make it the overall minimum or maximum.
 
 Sorting just the three values is enough. With fewer than three distinct values, no candidate can have both witnesses.
 

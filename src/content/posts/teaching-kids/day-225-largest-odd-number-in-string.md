@@ -22,7 +22,7 @@ Scan `4205360` from the right. Skip the last 0 and 6, then stop at 3. Keeping ev
 
 Cutting more from the left cannot improve this positive number. If the scan never encounters an odd digit, there is no nonempty odd substring.
 
-We can slice directly after the final odd digit. Searching from the end means we only inspect the unwanted suffix and one useful digit.
+We can slice directly after the final odd digit. Searching from the end means we only inspect the [unwanted suffix](/posts/teaching-kids-day-598-remove-trailing-zeros-from-a-string-strip-lstrip-rstrip) and one useful digit.
 
 ```python
 def odd_prefix(s):

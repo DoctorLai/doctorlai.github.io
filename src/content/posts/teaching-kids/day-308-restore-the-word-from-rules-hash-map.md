@@ -19,7 +19,7 @@ lesson:
 
 Adjacent-letter rules can reveal an entire word even when they arrive out of order.
 
-For `C-D`, `A-B` and `B-C`, map each letter to its successor. The only starting letter that never appears as a destination is A. Following the map gives ABCD.
+For `C-D`, `A-B` and `B-C`, map each letter to its successor. The only starting letter that [never appears as a destination](/posts/teaching-kids-day-369-minimum-starting-nodes-to-visit-graph-topological-sort-indegree) is A. Following the map gives ABCD.
 
 The method relies on a single chain of distinct letters. What would two different successors for B tell us about that assumption?
 
@@ -34,4 +34,4 @@ while word[-1] in after:
 print(word)  # ABCD
 ```
 
-In the array exercise, an adjacent pair does not tell us which element comes first. Store both directions, start at an endpoint with one neighbour and skip the element we just came from.
+In the array exercise, an adjacent pair does not tell us which element comes first. [Store both directions](/posts/teaching-kids-day-44-introduction-to-graph-data-structure), start at an endpoint with one neighbour and skip the element we just came from.

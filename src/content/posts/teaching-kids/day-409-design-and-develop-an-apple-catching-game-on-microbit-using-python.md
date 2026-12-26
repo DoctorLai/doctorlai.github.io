@@ -18,7 +18,7 @@ lesson:
   related: [410, 408]
 ---
 
-What state does a five-column apple-catching game need?
+What [state](/posts/teaching-kids-day-390-define-tic-tac-toe-using-game-theory-terminologies) does a five-column apple-catching game need?
 
 Keep the falling apple's column and row and the bowl's column on the bottom row. On each tick, read the buttons, limit the bowl to columns 0 through 4 and advance the apple.
 

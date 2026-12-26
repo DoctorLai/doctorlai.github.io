@@ -28,4 +28,4 @@ For length three we get `9 × 9 × 8 = 648` possibilities. Adding the 91 shorter
 print(sum(len(set(str(n))) == len(str(n)) for n in range(1000)))  # 739
 ```
 
-Ten places are enough to use every decimal digit. An eleventh place would force a repeat, so raising the limit from `10^10` to `10^11` adds no new answers.
+Ten places are enough to use every decimal digit. An eleventh place would [force a repeat](/posts/teaching-kids-day-666-n-repeated-element-in-size-2n-array-pigeonhole-principle), so raising the limit from `10^10` to `10^11` adds no new answers.

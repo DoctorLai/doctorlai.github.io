@@ -25,4 +25,4 @@ Changing colour offers `k - 1` choices. Keeping the same colour is allowed only 
 
 For a single colour the first two posts have one possible painting, but three posts have none. This is a particularly good test of the branch that tries to change colour: it has zero alternatives.
 
-Once the current colour has been used twice in a row, the next post has `k - 1` choices. Whichever new colour we choose, the run length resets to one. The names of the colours need not appear in the cache.
+Once the current colour has been used twice in a row, the next post has `k - 1` choices. Whichever new colour we choose, the [run length](/posts/teaching-kids-day-318-run-length-encoding-compression-algorithm) resets to one. The names of the colours need not appear in [the cache](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python).

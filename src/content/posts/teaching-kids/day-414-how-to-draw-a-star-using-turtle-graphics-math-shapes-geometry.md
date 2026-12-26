@@ -23,6 +23,6 @@ A regular pentagon advances one fifth of a full turn at each corner. To draw a s
 
 The turtle turns through 720 degrees before returning to its original heading. Compare that with the 360 degrees of the pentagon.
 
-The jump of two vertices eventually reaches all five because 2 and 5 share no factor greater than one. Try the same jump around six vertices: the turtle returns after visiting only three of them.
+The jump of two vertices eventually reaches all five because 2 and 5 [share no factor greater than one](/posts/teaching-kids-day-13-algos-of-greatest-common-divisor-and-least-common-multiples). Try the same jump around six vertices: the turtle returns after visiting only three of them.
 
 Draw the five points of the star on a circle and number them 0 to 4. Stepping by two gives `0, 2, 4, 1, 3, 0`. The list tells us exactly when to stop drawing.

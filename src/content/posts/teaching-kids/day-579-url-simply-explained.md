@@ -31,4 +31,4 @@ parts = urlsplit("https://example.org/lessons?day=5#notes")
 print(parts.query, parts.fragment)  # day=5 notes
 ```
 
-In a short-link service, the short path is a lookup key. The stored destination still needs its original query and fragment. Dropping the fragment could land a reader at the top of a long page instead of the requested heading.
+In a short-link service, the short path is a [lookup key](/posts/teaching-kids-day-298-introduction-to-hash-function). The stored destination still needs its original query and fragment. Dropping the fragment could land a reader at the top of a long page instead of the requested heading.

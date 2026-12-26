@@ -23,7 +23,7 @@ For three picks there are four splits: take zero, one, two or three from the lef
 
 Start with all three on the right. Each step adds one left card and returns one right card, letting us compare the four totals in constant extra space.
 
-A small list of prefix and suffix totals makes all the choices visible at once. Include the empty choice on each side or the two extreme splits disappear.
+A small list of [prefix and suffix totals](/posts/teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums) makes all the choices visible at once. Include the empty choice on each side or the two extreme splits disappear.
 
 ```python
 from itertools import accumulate

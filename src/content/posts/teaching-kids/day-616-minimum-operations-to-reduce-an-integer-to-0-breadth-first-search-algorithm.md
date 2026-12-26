@@ -21,8 +21,8 @@ An operation-count problem becomes a shortest-path problem when every move has e
 
 From 7, neighbours include 6, 8, 5 and 3. The queue reaches 8 in one step and zero from 8 in another. No single power of two equals 7, so two steps are optimal.
 
-Mark previously seen integers. For a classroom search on small inputs, set a finite range and compare the result with the bit-based method.
+Mark previously seen integers. For a classroom search on small inputs, set a finite range and compare the result with the [bit-based method](/posts/teaching-kids-day-615-minimum-operations-to-reduce-an-integer-to-0-greedy-based-on-binary-bits).
 
-Make the search layers visible by writing down the newly reached numbers after each round. If the range is capped at 7 for the example, the useful neighbour 8 vanishes. This explains why an upper bound equal to the start can give the wrong answer.
+Make the [search layers](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm) visible by writing down the newly reached numbers after each round. If the range is capped at 7 for the example, the useful neighbour 8 vanishes. This explains why an upper bound equal to the start can give the wrong answer.
 
 For 9, one route visits 8 and another visits 1 before reaching zero. A visited set lets the queue keep just the first arrival at zero. Both routes have the same length, so neither improves the distance.

@@ -18,10 +18,10 @@ lesson:
 
 A sum just above the target needs the opposite comparison from a sum just below it.
 
-Look for the least sum greater than 10 in `[1, 4, 6, 8]`. The outer sum 9 is too small. Moving the left pointer forward gives 12, a candidate. Moving the right pointer back gives 10, which fails the strict test.
+Look for the least sum greater than 10 in `[1, 4, 6, 8]`. The outer sum 9 is too small. [Moving the left pointer forward](/posts/teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted) gives 12, a candidate. Moving the right pointer back gives 10, which fails the strict test.
 
 Keep 12. Equality would have changed the answer.
 
-Try a limit greater than every possible pair sum. If no pair qualifies, the loop should leave a distinct “not found” result rather than returning the largest pair it happened to inspect.
+Try a limit greater than every possible pair sum. If no pair qualifies, the loop should leave a distinct [“not found” result](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index) rather than returning the largest pair it happened to inspect.
 
 To reuse a solver for the largest sum below a limit, negate the numbers and the limit before sorting. A sum of 12 just above 11 becomes `-12` just below `-11`. Negate the result once more to recover the original sum.

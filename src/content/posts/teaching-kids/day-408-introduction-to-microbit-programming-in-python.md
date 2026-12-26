@@ -22,7 +22,7 @@ A five-by-five display is a small grid we can program one pixel at a time.
 
 Number the rows and columns from zero. The middle LED is at `(2, 2)`. Lighting `(0, 0)`, `(1, 1)` and the remaining equal-coordinate pairs draws a diagonal.
 
-Try drawing the opposite diagonal in the micro:bit simulator. Which coordinate should become `4 - x`? The two lines share the centre pixel.
+Try drawing the [opposite diagonal](/posts/teaching-kids-day-246-square-matrix-diagonal-sum) in the micro:bit simulator. Which coordinate should become `4 - x`? The two lines share the centre pixel.
 
 On a five-column display, the coordinates on the opposite diagonal add to four. There is just one position where those coordinates are also equal.
 

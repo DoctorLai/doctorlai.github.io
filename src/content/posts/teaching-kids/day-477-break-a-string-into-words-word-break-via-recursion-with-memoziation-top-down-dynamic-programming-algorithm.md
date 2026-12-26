@@ -21,9 +21,9 @@ A word that matches the beginning of a string can still lead to a dead end.
 
 For `cars` with dictionary `car`, `ca` and `rs`, taking `car` leaves an unusable s. Taking `ca` leaves `rs`, which succeeds.
 
-Try each matching prefix and cache the answer by the starting index of the remaining suffix. Reaching the end means the entire string was covered.
+Try each [matching prefix](/posts/teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm) and cache the answer by the starting index of the remaining suffix. Reaching the end means the entire string was covered.
 
-A cached search can keep just an integer position as its changing argument. The original word and dictionary stay the same from call to call.
+A [cached search](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) can keep just an integer position as its changing argument. The original word and dictionary stay the same from call to call.
 
 ```python
 from functools import cache

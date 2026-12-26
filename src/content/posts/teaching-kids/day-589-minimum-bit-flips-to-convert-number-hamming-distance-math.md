@@ -19,7 +19,7 @@ lesson:
 
 Which bit positions need to change to turn 10 into 7?
 
-In binary the numbers are `1010` and `0111`. Their XOR is `1101`, with three set bits. Each one marks a disagreement that needs at least one flip.
+In binary the numbers are `1010` and `0111`. Their [XOR](/posts/teaching-kids-day-83-find-the-single-number-in-array) is `1101`, with three set bits. Each one marks a disagreement that needs at least one flip.
 
 Flipping each marked position once reaches the target, so the lower bound is achievable. Try numbers with different binary lengths by padding the shorter one with zeroes.
 
@@ -30,4 +30,4 @@ difference = 10 ^ 7
 print(format(difference, "04b"), difference.bit_count())  # 1101 3
 ```
 
-The highest set bit matters too. Going from 0 to 16 changes only one position even though the written binary representation grows from one character to five. Leading zeroes do not count as extra flips.
+The highest set bit matters too. Going from 0 to 16 changes only one position even though the written [binary representation](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) grows from one character to five. Leading zeroes do not count as extra flips.

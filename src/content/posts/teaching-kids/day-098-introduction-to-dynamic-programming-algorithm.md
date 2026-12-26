@@ -20,7 +20,7 @@ Why does remembering a Fibonacci answer change the running time so much?
 
 Both branches of `F(6)` eventually request `F(3)`. A memo table lets the first request compute it and later requests reuse the value. Only the arguments 0 through 6 need entries.
 
-A bottom-up loop fills those entries in dependency order. Cross out each value after its last use and count how many slots you really need.
+A bottom-up loop fills those entries in [dependency order](/posts/teaching-kids-day-370-topological-sort-algorithm-on-directed-graphs-course-schedule-bfs). Cross out each value after its last use and count how many slots you really need.
 
 A small experiment makes the cache visible. The first request computes seven distinct inputs; the second request for six can be answered immediately.
 

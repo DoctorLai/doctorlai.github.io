@@ -19,10 +19,10 @@ lesson:
 
 A depth-first traversal may discover a deeper leaf after adding several shallower ones.
 
-Keep the deepest level seen and its running leaf sum. A deeper leaf replaces both records; a leaf at the same depth adds to the sum. Ignore shallower leaves.
+Keep the deepest level seen and its [running leaf sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python). A deeper leaf replaces both records; a leaf at the same depth adds to the sum. Ignore shallower leaves.
 
 Try a left leaf worth 9 and two deeper right-hand leaves worth 2 and 3. The final result is 5, not 14.
 
-Visit the deeper branch first and then swap the two branches. Both walks should produce five. If the second walk includes the shallower 9, the depth check is missing from the addition step.
+Visit the deeper branch first and then [swap the two branches](/posts/teaching-kids-day-62-invert-a-binary-tree-in-5-minutes-google-interview-question). Both walks should produce five. If the second walk includes the shallower 9, the depth check is missing from the addition step.
 
 Equal depths need a different update from greater depths. The first leaf at a new depth replaces the old sum. A second leaf at that depth adds to it, even when its value is negative.

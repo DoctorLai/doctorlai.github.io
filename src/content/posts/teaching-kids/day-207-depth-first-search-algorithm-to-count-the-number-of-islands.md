@@ -18,10 +18,10 @@ lesson:
 
 How can we count islands without counting every beach separately?
 
-Sweep the grid. Each unvisited land cell begins one island. A depth-first search marks all its connected land before the sweep resumes, so a second cell from that island will not start another count.
+Sweep the grid. Each unvisited land cell begins one island. A [depth-first search](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) marks all its connected land before the sweep resumes, so a second cell from that island will not start another count.
 
 Put two land cells on opposite corners of a two-by-two grid. With edge neighbours only, they form two islands.
 
-An island consisting of all the cells in a long, winding corridor can make the recursion unusually deep. An explicit stack keeps the same marking rule while avoiding a Python call for every turn in the corridor.
+An island consisting of all the cells in a long, winding corridor can make the recursion unusually deep. An [explicit stack](/posts/teaching-kids-day-673-reachable-nodes-with-restrictions-graph-theory-iterative-depth-first-search-algorithm-undirected-unweighted-graph) keeps the same marking rule while avoiding a Python call for every turn in the corridor.
 
 Two land cells touching only at a corner count as separate islands when movement is limited to up, down, left and right. A two-by-two diagonal is the smallest drawing that catches an extra direction.

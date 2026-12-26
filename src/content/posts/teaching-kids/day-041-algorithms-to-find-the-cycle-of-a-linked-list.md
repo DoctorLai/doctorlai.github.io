@@ -20,7 +20,7 @@ How can we detect a cycle without remembering every node we have visited?
 
 On `A → B → C → D → B`, a slow pointer takes one step while a fast pointer takes two. Once both are in the loop, the faster pointer gains one position per round and must catch up.
 
-Compare node identities, not values. Two separate nodes may store exactly the same number.
+Compare [node identities](/posts/teaching-kids-day-67-algorithms-to-compute-the-intersection-of-two-linked-lists), not values. Two separate nodes may store exactly the same number.
 
 Draw the slow and fast positions after each round. Starting together at A gives `(B, C)`, then `(C, B)`, then `(D, D)`. The meeting point proves there is a loop, but it need not be the loop's entrance.
 

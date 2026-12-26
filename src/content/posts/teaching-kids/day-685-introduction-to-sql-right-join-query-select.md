@@ -22,7 +22,7 @@ What does the word “right” change in a SQL join?
 
 Write the submissions table first and the pupils table second. A `RIGHT JOIN` on pupil ID preserves every pupil, including those with no matching submission. A pupil with two submissions still appears twice.
 
-Swap the order of the tables and use a left join instead. Compare the selected columns explicitly, since a wildcard can change their order.
+Swap the order of the tables and use a left join instead. Compare the [selected columns](/posts/teaching-kids-day-517-introduction-to-sql-and-the-select) explicitly, since a wildcard can change their order.
 
 Draw a box around the table whose rows must all survive, then decide which join to use. If that table is on the right, a right join preserves it even when every column from the other table is null.
 

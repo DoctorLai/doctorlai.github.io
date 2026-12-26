@@ -23,7 +23,7 @@ A move keeps the selected character while removing matching neighbours of that k
 
 Choosing repeated letters until no duplicates remain reaches that lower bound. A set supplies the length without simulating the moves.
 
-Each surviving letter needs a different place in the answer. This gives a quick way to check examples with a long run of a single letter and examples with no repeats at all.
+Each surviving letter needs a different place in the answer. This gives a quick way to check examples with a [long run of a single letter](/posts/teaching-kids-day-318-run-length-encoding-compression-algorithm) and examples with no repeats at all.
 
 ```python
 words = ["abaca", "aaaaa", "abcde"]

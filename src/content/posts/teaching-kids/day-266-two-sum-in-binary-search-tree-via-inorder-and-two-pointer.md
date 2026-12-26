@@ -24,4 +24,4 @@ Stop before the pointers meet. A single node worth 5 cannot supply both halves o
 
 If the tree contains a single 5, the sorted list has just one position and the two pointers meet immediately. A tree containing 4 and 6 does have a valid pair for 10, even though neither entry is the average twice.
 
-Two simultaneous walks can avoid writing the whole sorted list. Visit left branches first for the smaller key and right branches first for the larger one. Stop before the two walks use the same node.
+Two simultaneous walks can avoid writing the whole sorted list. [Visit left branches first](/posts/teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-iteration) for the smaller key and right branches first for the larger one. Stop before the two walks use the same node.

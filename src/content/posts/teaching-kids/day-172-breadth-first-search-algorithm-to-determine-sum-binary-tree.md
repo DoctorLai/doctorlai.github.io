@@ -18,7 +18,7 @@ lesson:
 
 A sum tree can be checked one family at a time.
 
-Visit a root worth 9 with children 4 and 5. The sum fits, but we still need to check their children. Queue each existing child and validate every non-leaf the same way.
+Visit a root worth 9 with children 4 and 5. The sum fits, but we still need to check their children. [Queue each existing child](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) and validate every non-leaf the same way.
 
 Treat a missing child as zero. Do not test a leaf against two missing children, or every nonzero leaf would fail.
 

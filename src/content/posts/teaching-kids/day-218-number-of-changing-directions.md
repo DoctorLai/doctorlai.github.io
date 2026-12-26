@@ -22,7 +22,7 @@ For heights `[1, 4, 4, 2, 5]`, ignore the flat step. The nonzero slopes have sig
 
 Keep the last nonzero direction. A plateau should neither create a turn by itself nor erase the direction from which we arrived.
 
-Differences tell us which way we moved. Dropping zero differences before comparing signs lets a flat stretch sit inside one continuous climb.
+Differences tell us which way we moved. Dropping zero differences before comparing signs lets a [flat stretch](/posts/teaching-kids-day-68-algorithm-to-check-if-array-is-monotonic) sit inside one continuous climb.
 
 ```python
 from itertools import pairwise

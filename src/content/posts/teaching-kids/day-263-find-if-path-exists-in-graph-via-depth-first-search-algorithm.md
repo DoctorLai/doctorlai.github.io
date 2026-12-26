@@ -20,8 +20,8 @@ A depth-first path search can abandon a branch without losing the rest of the gr
 
 For edges A–B, A–C and C–D, a visit to B may find no route forward. Return to A and try C before declaring D unreachable.
 
-Mark each vertex on entry. Otherwise the undirected edge A–B can send the search backwards and forwards indefinitely.
+Mark each vertex on entry. Otherwise the [undirected edge](/posts/teaching-kids-day-44-introduction-to-graph-data-structure) A–B can send the search backwards and forwards indefinitely.
 
 If all we want is a yes or no, we can return as soon as a branch reaches D. To print the actual route, also remember which vertex first led to each new one.
 
-For an undirected edge, the next vertex lists the previous one as a neighbour. Even a graph with just two vertices can send a recursive search back and forth forever unless it remembers the visit.
+For an undirected edge, the next vertex lists the previous one as a neighbour. Even a graph with just two vertices can send a [recursive search](/posts/teaching-kids-day-1-recursion-in-five-minutes) back and forth forever unless it remembers the visit.

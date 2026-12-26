@@ -21,7 +21,7 @@ A glass in a pyramid can receive overflow from two parents.
 
 Pour four units into a top glass of capacity one. It passes 1.5 to each child. Each child keeps one and sends 0.25 along each outgoing edge, so the centre glass two rows down receives 0.5.
 
-Cache the amounts arriving at each glass. Clamp only the reported fill level; the excess is needed to compute the next row.
+[Cache the amounts](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) arriving at each glass. Clamp only the reported fill level; the excess is needed to compute the next row.
 
 The glasses at the extreme left and right each have only one parent. Treat a parent outside the row as contributing zero. This also makes the symmetry of the two edge glasses a useful test.
 

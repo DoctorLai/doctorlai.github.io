@@ -18,9 +18,9 @@ lesson:
 
 Breadth-first search discovers which vertices are reachable one edge at a time.
 
-Give 0 neighbours 1 and 2, and connect 2 to 3. The first queue batch finds 1 and 2; the next discovers 3. A disconnected vertex 4 never enters the queue.
+Give 0 neighbours 1 and 2, and connect 2 to 3. The first queue batch finds 1 and 2; the next discovers 3. A disconnected vertex 4 never enters [the queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples).
 
-Mark vertices when enqueuing them. For an undirected graph, adding both directions of every edge is essential.
+Mark vertices when enqueuing them. For an [undirected graph](/posts/teaching-kids-day-44-introduction-to-graph-data-structure), adding both directions of every edge is essential.
 
 A visited set can double as a record of the whole connected component. After this search ends, we can answer several questions about reachability from 0 without running it again.
 

@@ -19,9 +19,9 @@ lesson:
 
 Cousins in a tree share a depth but have different parents.
 
-Give B and C the same parent A. Their children D and E are cousins if D belongs to B and E to C. Merely finding both nodes in the same queue batch would also accept siblings.
+Give B and C the same parent A. Their children D and E are cousins if D belongs to B and E to C. Merely finding both nodes in the same [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) batch would also accept siblings.
 
-Record the parent with each queued node. A depth-first version can instead save the parent and depth when it finds each target.
+Record the parent with each queued node. A [depth-first version](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) can instead save the parent and depth when it finds each target.
 
 If a whole breadth-first level contains only one target, the other target cannot be its cousin at a later level. That gives us an early stopping rule even when we have not visited the whole tree.
 

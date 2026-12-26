@@ -25,4 +25,4 @@ Track the current path to avoid cycles. Reaching a vertex with more depth remain
 
 Consider a target three edges from the start. A limit of two should fail even when the search sees the target as a neighbour of the last permitted vertex. Test the limit against the number of edges actually travelled.
 
-A vertex reached in one step has more search budget left than the same vertex reached in three. A simple visited flag can wrongly discard the shorter arrival. Record the best remaining budget or limit the mark to the current path.
+A vertex reached in one step has more search budget left than the same vertex reached in three. A [simple visited flag](/posts/teaching-kids-day-542-nearest-exit-from-entrance-in-maze-via-recursive-depth-first-search-algorithm-dfs) can wrongly discard the shorter arrival. Record the best remaining budget or limit the mark to the current path.

@@ -22,7 +22,7 @@ Treat `7 → 1` as 17 and `5 → 9` as 95. The units add to 12, so write 2 and c
 
 Both lists are empty now, but the last carry still needs a node. The result `2 → 1 → 1` represents 112.
 
-Here the lists of digits stand in for walks along the two chains. `divmod` supplies the next carry and the digit to write in a single step.
+Here the lists of digits stand in for walks along [the two chains](/posts/teaching-kids-day-39-the-linked-list-data-structure). `divmod` supplies the next carry and the digit to write in a single step.
 
 ```python
 from itertools import zip_longest
@@ -36,4 +36,4 @@ if carry:
 print(out)  # [2, 1, 1]
 ```
 
-Try adding 1 to 999. Once the shorter chain ends, treat its missing digits as zero. The carry continues through the two remaining nines and creates a fourth digit.
+Try adding 1 to 999. Once the shorter chain ends, treat its [missing digits as zero](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python). The carry continues through the two remaining nines and creates a fourth digit.

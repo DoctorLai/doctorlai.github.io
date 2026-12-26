@@ -18,7 +18,7 @@ lesson:
 
 A clockwise quarter turn sends the top row to the right edge.
 
-In a square of side `n`, position `(r, c)` moves to `(c, n - 1 - r)`. Transpose first, then reverse every row to perform exactly those two coordinate changes.
+In a square of side `n`, position `(r, c)` moves to `(c, n - 1 - r)`. Transpose first, then [reverse every row](/posts/teaching-kids-day-4-reversing-a-list-using-stack) to perform exactly those two coordinate changes.
 
 Trace the top-left corner of a three-by-three grid. Repeat the rotation four times and the original layout should return.
 

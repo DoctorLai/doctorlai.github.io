@@ -20,7 +20,7 @@ Two Sum asks for two different positions, even if their values are equal.
 
 For `[3, 3, 7]` and target 6, trying every pair works. Sorting also lets two pointers close in on the answer, provided we keep the original indices.
 
-With a dictionary, look for `6 - x` before storing `x`. The second 3 finds the first one. Reversing those two operations could pair an element with itself.
+With a [dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function), look for `6 - x` before storing `x`. The second 3 finds the first one. Reversing those two operations could pair an element with itself.
 
 A useful test is to give the function only one 3. It must not find a pair until the second copy arrives.
 

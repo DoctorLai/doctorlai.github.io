@@ -19,7 +19,7 @@ lesson:
 
 A prefix comparison ends as soon as a character differs or the whole prefix has matched.
 
-For `sun`, the words `sunny` and `sunset` qualify, but `Sunday` fails a case-sensitive comparison. A word shorter than the required prefix cannot qualify.
+For `sun`, the words `sunny` and `sunset` qualify, but `Sunday` fails a [case-sensitive comparison](/posts/teaching-kids-day-72-introduction-to-ascii). A word shorter than the required prefix cannot qualify.
 
 Try the same idea from the right for suffixes. In Python, compare your loop with `startswith` and `endswith`, including the empty string.
 

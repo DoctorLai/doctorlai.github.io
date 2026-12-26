@@ -24,4 +24,4 @@ In a recursive version return the updated subtree root at each step. Assigning t
 
 Insert a value that is already present and decide on a rule before coding. Returning the existing node leaves the tree unchanged, whereas storing a separate count lets us remember repeated insertions without violating a strict order.
 
-Insert into an empty tree first. The new node must become the root. Returning that node also solves the recursive case: a parent simply assigns the returned root to its missing child link.
+Insert into an empty tree first. The new node must become the root. Returning that node also solves the [recursive case](/posts/teaching-kids-day-1-recursion-in-five-minutes): a parent simply assigns the returned root to its missing child link.

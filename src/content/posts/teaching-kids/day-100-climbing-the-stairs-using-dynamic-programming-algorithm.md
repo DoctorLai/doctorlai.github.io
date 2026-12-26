@@ -18,7 +18,7 @@ lesson:
 
 How many different climbs finish on step four?
 
-A final one-step move comes from step three; a final two-step move comes from step two. These cases cannot overlap. The counts are 3 and 2, making 5 climbs.
+A final one-step move comes from step three; a final two-step move comes from step two. These [cases cannot overlap](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm). The counts are 3 and 2, making 5 climbs.
 
 Give step zero one way to be reached: the empty climb. That makes a single jump from the ground count correctly in the recurrence.
 

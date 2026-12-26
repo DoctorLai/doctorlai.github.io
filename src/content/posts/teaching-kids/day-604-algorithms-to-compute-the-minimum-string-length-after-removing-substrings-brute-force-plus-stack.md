@@ -21,7 +21,7 @@ Removing one adjacent pattern can create another across the gap.
 
 For `ACDB`, removing `CD` exposes `AB`, which can also disappear. A scan that simply skips the original matches would leave two letters unnecessarily.
 
-Keep the surviving prefix on a stack. When the arriving letter completes an allowed pair with the top, pop that top instead of pushing the new letter.
+Keep the surviving prefix on a [stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack). When the arriving letter completes an allowed pair with the top, pop that top instead of pushing the new letter.
 
 The final stack is the part of the string that survived every deletion. We never need to move backwards through the input to examine a newly formed pair.
 

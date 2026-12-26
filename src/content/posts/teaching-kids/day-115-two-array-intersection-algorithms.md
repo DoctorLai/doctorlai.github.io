@@ -20,9 +20,9 @@ How should duplicates affect an array intersection?
 
 For `[2, 2, 3]` and `[2, 2, 4]` a set intersection contains just 2. If matches consume copies, the answer instead contains two twos.
 
-For the second interpretation, keep counts from the first array and decrement one after each successful match. Sorting both arrays and walking them together gives another way to enforce the same limit.
+For the second interpretation, keep counts from the first array and decrement one after each successful match. Sorting both arrays and [walking them together](/posts/teaching-kids-day-559-algorithms-to-find-minimum-common-value-of-two-sorted-arrays-binary-search-two-pointer-brute-force-hash-set-intersection) gives another way to enforce the same limit.
 
-Intersecting counters keeps the smaller frequency for each value. Expanding the result gives back a list with those multiplicities.
+Intersecting [counters](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) keeps the smaller frequency for each value. Expanding the result gives back a list with those multiplicities.
 
 ```python
 from collections import Counter

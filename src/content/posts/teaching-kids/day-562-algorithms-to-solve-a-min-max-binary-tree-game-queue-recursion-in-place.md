@@ -21,7 +21,7 @@ Each round of the min-max game halves the number of entries.
 
 Take `[3, 5, 2, 8]`. The first pair contributes its minimum, 3. The second contributes its maximum, 8. The next round takes the minimum of those two, leaving 3.
 
-Write results into the beginning of the same array. At each step the destination is no farther right than the pair we just finished reading.
+Write results into the [beginning of the same array](/posts/teaching-kids-day-254-inplace-algorithms-to-remove-elements). At each step the destination is no farther right than the pair we just finished reading.
 
 Each round starts on a minimum again. Choosing the operation from the position in the new row, rather than the value at that position, keeps the pattern independent of the input.
 

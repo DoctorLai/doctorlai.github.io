@@ -18,7 +18,7 @@ lesson:
 
 An unmatched closing parenthesis tells us exactly when an insertion is unavoidable.
 
-Scan `())(` with a counter of unmatched opens. The second close has nothing to match, so insert an opening parenthesis before it. At the end one open remains and needs a closing partner.
+Scan `())(` with a [counter of unmatched opens](/posts/teaching-kids-day-209-back-tracking-algorithm-to-generate-parentheses). The second close has nothing to match, so insert an opening parenthesis before it. At the end one open remains and needs a closing partner.
 
 The two repairs cost two insertions. A final balance of zero alone would have missed both errors.
 

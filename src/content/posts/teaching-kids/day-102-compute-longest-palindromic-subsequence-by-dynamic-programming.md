@@ -24,4 +24,4 @@ A one-letter interval has length one. What length should an empty interval contr
 
 The empty interval should contribute zero, so equal neighbours give `2 + 0 = 2`. A negative starting value would spoil even the smallest two-letter palindrome.
 
-In `abca`, we can keep `aba` or `aca` by dropping one letter. Neither appears as a continuous slice. This is a quick test for an accidental solution to the substring problem.
+In `abca`, we can keep `aba` or `aca` by dropping one letter. Neither appears as a continuous slice. This is a quick test for an accidental solution to the [substring problem](/posts/teaching-kids-day-456-longest-palindromic-substring-expand-around-center).

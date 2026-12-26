@@ -21,7 +21,7 @@ When many shipments share the same network, it can be worth computing all route 
 
 Set each port's distance to itself to zero and each direct voyage to one. For every intermediate port, test whether going through it shortens the current distance between each ordered pair.
 
-A route `A → B → C` costs two, but the return journey might not exist. Preserve direction when adding the requested shipping costs.
+A route `A → B → C` costs two, but [the return journey might not exist](/posts/teaching-kids-day-488-recursive-depth-first-search-graph-algorithm-to-determine-a-strongly-connected-component). Preserve direction when adding the requested shipping costs.
 
 A shipment from a port to itself costs zero voyages. Initialising the diagonal incorrectly can charge it for going around a cycle. Also check that an unreachable destination is handled before summing the costs.
 

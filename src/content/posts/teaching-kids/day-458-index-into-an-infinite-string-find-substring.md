@@ -19,7 +19,7 @@ lesson:
 
 An infinite repeated word needs only a finite index calculation.
 
-Take `abcabc…` and request positions 4 through 8, excluding 9. The remainders modulo 3 are 1, 2, 0, 1 and 2, giving `bcabc`.
+Take `abcabc…` and request positions 4 through 8, excluding 9. The [remainders modulo 3](/posts/teaching-kids-day-249-rot13-string-cipher-algorithm-in-python) are 1, 2, 0, 1 and 2, giving `bcabc`.
 
 Even if the starting position is a billion, the work depends on the requested length. There is no reason to construct all the earlier repetitions.
 

@@ -20,7 +20,7 @@ The hour hand keeps moving between the numbered marks.
 
 At 3:30 the minute hand is at 180 degrees. The hour hand has moved halfway from 3 to 4, reaching 105 degrees. Their separation is 75 degrees, not 90.
 
-Compute the absolute difference, then compare it with the rest of the circle. Try 11:05 to see why the shorter arc matters.
+Compute the absolute difference, then compare it with the rest of the circle. Try 11:05 to see why the [shorter arc](/posts/teaching-kids-day-504-distance-between-bus-stops-shortest-distance-in-simple-undirected-weighted-regular-graph) matters.
 
 At 11:05 the hands are at 332.5 and 30 degrees. The direct difference is large because it crosses the zero mark the long way around.
 

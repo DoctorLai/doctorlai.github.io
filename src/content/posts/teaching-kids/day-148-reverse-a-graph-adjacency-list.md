@@ -22,7 +22,7 @@ For `A → B`, `A → C` and `B → C`, the reversed neighbours of C are A and B
 
 Create an empty list for every vertex first. Otherwise A, which now has no outgoing edges, might vanish.
 
-Reversing the result again should restore all the original arrows. The order of neighbours may change, so compare the edge sets rather than the printed lists.
+Reversing the result again should restore all the original arrows. The order of neighbours may change, so compare the [edge sets](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) rather than the printed lists.
 
 ```python
 graph = {"A": ["B", "C"], "B": ["C"], "C": []}
@@ -33,4 +33,4 @@ for u, neighbours in graph.items():
 print(back["A"], back["C"])  # [] ['A', 'B']
 ```
 
-A route from A to D becomes a route from D to A in the reversed graph. Starting a search at D after reversal finds every original starting point that could reach D.
+A route from A to D becomes a route from D to A in the reversed graph. Starting a [search at D after reversal](/posts/teaching-kids-day-488-recursive-depth-first-search-graph-algorithm-to-determine-a-strongly-connected-component) finds every original starting point that could reach D.

@@ -19,10 +19,10 @@ lesson:
 
 How many nonempty contiguous slices can a list of length four have?
 
-A slice is determined by two distinct boundaries chosen from the five spaces around and between the items. Choosing two gives ten slices. Counting by length gives the same `4 + 3 + 2 + 1`.
+A slice is determined by two distinct boundaries chosen from the five spaces around and between the items. [Choosing two](/posts/teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-recursion-dynamic-programming-math) gives ten slices. Counting by length gives the same `4 + 3 + 2 + 1`.
 
 For nine digits the count is 45. Repeated values do not change the number of positions available.
 
-Counting by starting position gives the same result. The first item can start nine slices, the second eight and the last just one. The sum is `9 × 10 / 2`, exactly the boundary count.
+Counting by starting position gives the same result. The first item can start nine slices, the second eight and the last just one. The sum is [`9 × 10 / 2`](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares), exactly the boundary count.
 
 For the zero-filled exercise, split at each nonzero entry. A run of three zeroes gives six slices and a separate run of two gives three. No valid slice can bridge the gap, so the counts add to nine.

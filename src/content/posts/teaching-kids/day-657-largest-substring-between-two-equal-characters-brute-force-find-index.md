@@ -23,7 +23,7 @@ For each index, find the last occurrence of that character. In `cbzxyc`, the out
 
 Repeated `rfind` calls make a straightforward reference solution. Compare it with storing the first and last positions in one pass.
 
-For a small alphabet, we can search once per distinct character instead of once per index. Subtracting one excludes the two matching endpoints from the measured length.
+For a small alphabet, we can search [once per distinct character](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) instead of once per index. Subtracting one excludes the two matching endpoints from the measured length.
 
 ```python
 s = "cbzxyc"

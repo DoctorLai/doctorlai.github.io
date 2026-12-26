@@ -21,7 +21,7 @@ What does the exclamation mark mean when it appears before a number?
 
 Here `!3` counts permutations of three items with no fixed points. Of the six orders of ABC, only BCA and CAB displace every item. Thus `!3 = 2` and `(!3 + 3) × !3 = 10`.
 
-Compare this with `3! = 6`. Cache the smaller derangement counts when extending the calculation to longer lists.
+Compare this with `3! = 6`. [Cache the smaller derangement counts](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) when extending the calculation to longer lists.
 
 For the empty permutation there is one arrangement that fixes no positions. Starting there rather than at zero makes the recurrence produce the correct single swap for two items.
 
@@ -32,4 +32,4 @@ for n in range(2, 6):
 print(d)  # [1, 0, 1, 2, 9, 44]
 ```
 
-An ordinary factorial counts all assignments. For three items, list the six permutations and cross out every row that keeps even one item in place. This explains why `!3` and `3!` have different values.
+An ordinary factorial counts all assignments. For three items, list the [six permutations](/posts/teaching-kids-day-111-recursive-permutation-algorithm) and cross out every row that keeps even one item in place. This explains why `!3` and `3!` have different values.

@@ -23,7 +23,7 @@ Sort `[6, 4, 5, 3]` and check that each successive difference is exactly one. A 
 
 Checking only the endpoints can be misleading. `[1, 2, 2, 4]` has the right range for four consecutive integers but is missing 3.
 
-There is also a set-based check. Once duplicates are ruled out, four distinct integers spread over exactly four integer positions cannot leave a gap.
+There is also a [set-based check](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). Once duplicates are ruled out, four distinct integers spread over exactly four integer positions cannot leave a gap.
 
 ```python
 def consecutive(a):

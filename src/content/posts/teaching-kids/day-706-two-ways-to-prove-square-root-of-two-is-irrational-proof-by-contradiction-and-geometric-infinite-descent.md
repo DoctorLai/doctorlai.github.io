@@ -21,7 +21,7 @@ lesson:
 
 Could a square with integer sides have an integer diagonal?
 
-Suppose `a² = 2b²` with a and b sharing no common factor. The square on the left is even, so a is even. Substituting `a = 2k` makes `b² = 2k²`, so b is even too. This contradicts the starting assumption.
+Suppose `a² = 2b²` with a and b [sharing no common factor](/posts/teaching-kids-day-403-math-simplified-fractions-where-denominator-is-less-than-or-equal-to-n). The square on the left is even, so a is even. Substituting `a = 2k` makes `b² = 2k²`, so b is even too. This contradicts the starting assumption.
 
 There is also a descent argument. A right isosceles triangle with legs b and hypotenuse a would give a smaller one with legs `a - b` and hypotenuse `2b - a`. Check the squares. Positive integer lengths cannot shrink forever.
 

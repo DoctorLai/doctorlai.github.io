@@ -19,7 +19,7 @@ lesson:
 
 How do we count shared days when both endpoints are included?
 
-One person visits from 10 to 14 May and another from 13 to 17 May. The later arrival is the 13th and the earlier departure is the 14th, so the overlap lasts two days.
+One person visits from 10 to 14 May and another from 13 to 17 May. The later arrival is the 13th and the earlier departure is the 14th, so the [overlap lasts two days](/posts/teaching-kids-day-193-interval-overlaps-via-two-pointer-algorithm).
 
 Convert dates to day numbers, then take `max(0, end - start + 1)`. A single shared date should count as one.
 

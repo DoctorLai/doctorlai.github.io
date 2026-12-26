@@ -19,7 +19,7 @@ lesson:
 
 What does “second highest” mean if the top salary occurs twice?
 
-For `[90, 90, 75, 60]`, the second row after sorting still holds 90. The second distinct value is 75. In SQL remove duplicates before skipping the first row; in Python sort a set or track two distinct leaders.
+For `[90, 90, 75, 60]`, the second row after sorting still holds 90. The second distinct value is 75. In SQL remove duplicates before skipping the first row; in Python [sort a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) or track two distinct leaders.
 
 If every salary is equal, the result should indicate a missing value rather than repeat the maximum.
 

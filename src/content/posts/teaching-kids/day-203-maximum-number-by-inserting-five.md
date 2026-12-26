@@ -22,7 +22,7 @@ To maximise 923 after inserting 5, put it before the first smaller digit to get 
 
 Equal digits can be skipped. Append the 5 if no earlier position improves the number.
 
-Comparing the digits as text keeps insertion separate from the sign. Here is a small exhaustive check that also considers placing 5 after the last digit.
+Comparing [the digits as text](/posts/teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods) keeps insertion separate from the sign. Here is a small exhaustive check that also considers placing 5 after the last digit.
 
 ```python
 s = "923"

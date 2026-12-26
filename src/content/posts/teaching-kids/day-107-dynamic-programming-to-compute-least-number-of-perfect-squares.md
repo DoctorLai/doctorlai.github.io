@@ -31,4 +31,4 @@ for n in range(1, 14):
 print(best[12:])  # [3, 2]
 ```
 
-For 18, taking the largest possible square first gives `16 + 1 + 1`. Trying 9 as the first square gives `9 + 9`. The table must consider smaller squares even when a larger one fits.
+For 18, taking the [largest possible square first](/posts/teaching-kids-day-163-dynamic-programming-greedy-to-compute-the-min-change) gives `16 + 1 + 1`. Trying 9 as the first square gives `9 + 9`. The table must consider smaller squares even when a larger one fits.

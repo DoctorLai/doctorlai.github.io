@@ -21,8 +21,8 @@ What does one complete bubble-sort pass guarantee?
 
 Scan `[4, 2, 3, 1]`, swapping inverted neighbours. The successive swaps carry 4 to the final slot. That position never needs another comparison.
 
-Shorten the unsorted range after each pass. If a full pass makes no swaps, every neighbouring pair is already in order and the algorithm can stop.
+Shorten the unsorted range after each pass. If a full pass makes no swaps, every [neighbouring pair is already in order](/posts/teaching-kids-day-68-algorithm-to-check-if-array-is-monotonic) and the algorithm can stop.
 
-Trace the number of swaps on a sorted list and on a reversed list. A flag lets the first input finish after a single pass, whereas the second needs every neighbouring pair to cross eventually.
+Trace the [number of swaps](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) on a sorted list and on a reversed list. A flag lets the first input finish after a single pass, whereas the second needs every neighbouring pair to cross eventually.
 
 During a left-to-right pass, a large value can travel all the way to the end. A small value moving left can advance only one position per pass. Put 1 at the very end of an otherwise sorted list to see the difference.

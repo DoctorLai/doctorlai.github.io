@@ -25,4 +25,4 @@ Draw a second copy to form a parallelogram. This gives a geometric reason for th
 
 The perpendicular height can meet an extension of the base outside the triangle. Draw an obtuse triangle and extend the base with a dotted line. The area rule still works even though the altitude falls outside the outline.
 
-With three points on a line the perpendicular height is zero, so the area is zero too. In the largest-triangle exercise we can leave such triples in the search without giving them a special score.
+With [three points on a line](/posts/teaching-kids-day-226-max-number-of-points-on-a-line) the perpendicular height is zero, so the area is zero too. In the largest-triangle exercise we can leave such triples in the search without giving them a special score.

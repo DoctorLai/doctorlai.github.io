@@ -21,7 +21,7 @@ Can a priority queue supply the next digit for a minimum-sum split?
 
 Put the digits 6, 1, 8 and 2 in a min-heap. Removing them in order gives 1, 2, 6 and 8. Alternate destinations to obtain 16 and 28.
 
-Appending a digit is `value * 10 + digit`. Compare the heap's repeated removals with a ten-entry frequency table for a very long input.
+Appending a digit is `value * 10 + digit`. Compare the heap's repeated removals with a [ten-entry frequency table](/posts/teaching-kids-day-350-counting-sort-algorithm-in-python) for a very long input.
 
 Each heap removal gives the smallest digit still available. Taking pairs makes the alternation visible, but remember that the last pair might contain only one digit.
 

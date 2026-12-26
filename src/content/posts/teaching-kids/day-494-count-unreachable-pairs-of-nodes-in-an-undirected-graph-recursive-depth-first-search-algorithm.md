@@ -19,11 +19,11 @@ lesson:
 
 Two vertices cannot reach one another exactly when they belong to different components.
 
-Suppose a depth-first traversal finds component sizes 3, 2 and 1. The first three vertices each miss three others. The next two each miss the remaining singleton. That gives `3 × 3 + 2 × 1 = 11` pairs.
+Suppose a [depth-first traversal](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) finds component sizes 3, 2 and 1. The first three vertices each miss three others. The next two each miss the remaining singleton. That gives `3 × 3 + 2 × 1 = 11` pairs.
 
 Subtract each completed component from the remaining count before multiplying so every pair is counted once.
 
-Another check starts with all the pairs and removes the ones inside each component. This gives the same result without relying on the order in which we discovered the groups.
+Another check starts with [all the pairs](/posts/teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-recursion-dynamic-programming-math) and removes the ones inside each component. This gives the same result without relying on the order in which we discovered the groups.
 
 ```python
 from math import comb

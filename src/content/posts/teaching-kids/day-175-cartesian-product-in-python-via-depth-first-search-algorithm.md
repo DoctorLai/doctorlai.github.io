@@ -20,7 +20,7 @@ A Cartesian product makes one independent choice from each group.
 
 With colours red and blue and sizes S, M and L, choosing red creates three branches. Choosing blue creates the other three. Each complete path contains one colour and one size.
 
-Append a choice, recurse on the next group and remove the choice on return. An empty group leaves no complete paths.
+Append a choice, recurse on the next group and [remove the choice on return](/posts/teaching-kids-day-111-recursive-permutation-algorithm). An empty group leaves no complete paths.
 
 The built-in iterator makes a useful check for a handwritten depth-first version. The final group changes fastest in this ordering.
 

@@ -21,9 +21,9 @@ Count and Say describes consecutive runs, not overall character frequencies.
 
 Read `111221` as three ones, two twos and one one. Writing the count before each digit produces `312211`. The last 1 cannot be combined with the opening group.
 
-To generate a requested term recursively, generate the preceding term first and describe it once. Start with the single digit 1.
+To generate a requested term [recursively](/posts/teaching-kids-day-1-recursion-in-five-minutes), generate the preceding term first and describe it once. Start with the single digit 1.
 
-`groupby` splits a run only when the character changes. That is exactly the boundary needed before we say how many copies of the previous digit appeared.
+[`groupby`](/posts/teaching-kids-day-136-packing-boxes-algorithm-using-groupby) splits a run only when the character changes. That is exactly the boundary needed before we say how many copies of the previous digit appeared.
 
 ```python
 from itertools import groupby

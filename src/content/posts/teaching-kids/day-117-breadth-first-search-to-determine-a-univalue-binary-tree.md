@@ -18,10 +18,10 @@ lesson:
 
 A univalue tree needs only one reference value for the whole traversal.
 
-Save the root's value and put it in a queue. Each removal compares one node with the saved value before appending its children. A single disagreement ends the search.
+Save the root's value and put it in a [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples). Each removal compares one node with the saved value before appending its children. A single disagreement ends the search.
 
 Try a tree where the only different node is the last leaf. Counting the visits shows why the worst case is linear even with early exit.
 
-A different shape can expose the cost of the queue. In a chain it holds at most one pending node, while a perfect tree may leave nearly half its nodes waiting together on the last level.
+A different shape can expose the cost of the queue. In a chain it holds at most one pending node, while a [perfect tree](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) may leave nearly half its nodes waiting together on the last level.
 
 A single node passes whatever its value. For a stronger test, put the only different value on the last leaf in queue order. The search must inspect that leaf before it can safely say yes.

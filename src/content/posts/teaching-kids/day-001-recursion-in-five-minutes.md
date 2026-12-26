@@ -18,7 +18,7 @@ lesson:
 
 What does a recursive call leave unfinished?
 
-To add the numbers from 1 to 4, write `total(4) = 4 + total(3)`. Each call puts one addition on hold. At `total(0)` we can finally return zero, and the waiting additions give 1, 3, 6 and 10.
+To add the [numbers from 1 to 4](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares), write `total(4) = 4 + total(3)`. Each call puts one addition on hold. At `total(0)` we can finally return zero, and the waiting additions give 1, 3, 6 and 10.
 
 Draw the four waiting calls. What happens if the argument starts at -1 and the only stopping test is equality with zero?
 

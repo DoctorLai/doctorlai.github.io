@@ -20,7 +20,7 @@ lesson:
 
 A table of node identifiers and parent identifiers contains enough information to classify each node.
 
-A missing parent makes a root. Otherwise an identifier that appears in the parent column has a child and is an inner node. The remaining identifiers are leaves.
+A [missing parent makes a root](/posts/teaching-kids-day-153-find-root-of-n-ary-tree-using-hash-set). Otherwise an identifier that appears in the parent column has a child and is an inner node. The remaining identifiers are leaves.
 
 Check the root condition first. An existence test for children also avoids the surprising behaviour of `NOT IN` when a subquery contains a null.
 

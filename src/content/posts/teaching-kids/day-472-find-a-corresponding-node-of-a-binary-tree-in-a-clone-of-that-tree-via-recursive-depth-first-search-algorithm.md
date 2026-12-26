@@ -19,7 +19,7 @@ lesson:
 
 How do we locate the copy of a particular node when several nodes share its value?
 
-Walk the original and cloned trees together. Every left turn in one traversal is a left turn in the other. When the original reference is the target, return its travelling partner.
+Walk the original and [cloned trees](/posts/teaching-kids-day-64-revisit-the-symmetric-binary-tree-by-using-clone-and-invert) together. Every left turn in one traversal is a left turn in the other. When the [original reference](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python) is the target, return its travelling partner.
 
 Test with two equal-valued siblings and select the right one. A value comparison could accidentally return the left copy.
 

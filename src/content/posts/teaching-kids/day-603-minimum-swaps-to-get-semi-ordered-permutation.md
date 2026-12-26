@@ -31,4 +31,4 @@ left, right = a.index(1), a.index(len(a))
 print(left + len(a) - 1 - right - (right < left))  # 4
 ```
 
-Try the smallest reversed permutation, `[2, 1]`. Each number appears one step from its destination, but one swap moves them both. This is the smallest example where adding the distances overcounts.
+Try the smallest [reversed permutation](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination), `[2, 1]`. Each number appears one step from its destination, but one swap moves them both. This is the smallest example where [adding the distances overcounts](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm).

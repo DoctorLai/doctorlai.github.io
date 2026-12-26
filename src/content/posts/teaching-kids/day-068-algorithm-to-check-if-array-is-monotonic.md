@@ -18,7 +18,7 @@ lesson:
 
 Equal neighbours tell us nothing about the direction of a sequence.
 
-In `[4, 4, 2, 2, 1]` the first change is down and every later change agrees. Append 3 and we now have evidence of both a decrease and an increase.
+In `[4, 4, 2, 2, 1]` the first change is down and every later change agrees. Append 3 and we now have evidence of [both a decrease and an increase](/posts/teaching-kids-day-218-number-of-changing-directions).
 
 Track those two facts separately. As soon as both are true the list cannot be monotonic, regardless of what follows.
 

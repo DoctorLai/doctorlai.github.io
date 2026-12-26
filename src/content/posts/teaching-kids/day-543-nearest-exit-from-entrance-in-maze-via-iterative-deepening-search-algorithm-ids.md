@@ -23,6 +23,6 @@ Try all paths of at most one move, then two, then three. If the first successful
 
 Avoid revisiting a cell on the same path. A maze with no exit also needs a stopping condition, such as exhausting all possible simple path lengths.
 
-Each new depth limit starts a fresh search. A square reached at the old limit has never had its neighbours explored from that route, so carrying a global visited set into the next round could hide the exit.
+[Each new depth limit](/posts/teaching-kids-day-507-depth-first-limit-search-and-iterative-deepening-search-algorithm-on-unweighted-graph) starts a fresh search. A square reached at the old limit has never had its neighbours explored from that route, so carrying a [global visited set](/posts/teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs) into the next round could hide the exit.
 
 After a search with limit 4 fails, a success at limit 5 must use five moves. If it used fewer, the preceding round would have found it too. This is what turns the first success into a minimum.

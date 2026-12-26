@@ -23,7 +23,7 @@ With `[-2, 3, -1, 4, -7]`, the best sums ending at successive positions are -2, 
 
 Kadane's update compares starting over with extending the previous best. Keep the global maximum separate from the last running value.
 
-The best interval may finish before the last element. Printing both answers helps catch a version that mistakenly returns only the last running sum.
+The best interval may finish before the last element. Printing both answers helps catch a version that mistakenly returns only the last [running sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python).
 
 ```python
 a = [-2, 3, -1, 4, -7]

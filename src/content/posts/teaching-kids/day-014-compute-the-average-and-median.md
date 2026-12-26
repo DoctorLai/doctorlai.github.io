@@ -30,4 +30,4 @@ values = [2, 3, 4, 5, 186]
 print(mean(values), median(values))  # 40 4
 ```
 
-Suppose the next value arrives after we have thrown away the list. A running sum and a count still give the new mean. For the median we need to know how the new value fits among the old ones.
+Suppose the next value arrives after we have thrown away the list. A [running sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) and a count still give the new mean. For the median we need to know [how the new value fits](/posts/teaching-kids-day-196-insertion-index-in-sorted-list-bisect-right) among the old ones.

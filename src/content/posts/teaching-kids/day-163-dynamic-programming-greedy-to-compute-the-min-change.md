@@ -20,7 +20,7 @@ Does taking the largest available coin always minimise the count?
 
 For 41 cents with American coins, take 25, 10, 5 and 1. Division and remainder give the number of each denomination without subtracting one coin at a time.
 
-Now change the denominations to 1, 3 and 4. Making 6 greedily takes three coins, whereas two 3s suffice. The coin system matters.
+Now change the denominations to 1, 3 and 4. Making 6 [greedily](/posts/teaching-kids-day-30-greedy-algorithm-of-buying-cars) takes three coins, whereas two 3s suffice. The coin system matters.
 
 This trace records the coins rather than just their number. It makes it easy to check both that the bill is paid exactly and that the largest available coin was always taken first.
 
@@ -33,4 +33,4 @@ for value in (25, 10, 5, 1):
 print(coins)  # [25, 10, 5, 1]
 ```
 
-For the table version, cover up the last coin of a payment of 6. The amount underneath is 5, 3 or 2. One of those amounts, 3, needs just one coin, so putting the last coin back gives a two-coin payment.
+For the [table version](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm), cover up the last coin of a payment of 6. The amount underneath is 5, 3 or 2. One of those amounts, 3, needs just one coin, so putting the last coin back gives a two-coin payment.

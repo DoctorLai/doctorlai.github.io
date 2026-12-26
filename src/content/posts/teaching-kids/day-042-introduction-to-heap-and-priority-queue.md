@@ -22,7 +22,7 @@ Put jobs with priorities 6, 2, 5 and 1 in a min-heap. The next job has priority 
 
 The next minimum is 2, even though the remaining array need not be sorted. Which comparisons can the heap avoid?
 
-The heap only promises that its first item is minimal. Ask for the next value there rather than assuming the second slot was the runner-up.
+The heap only promises that its first item is minimal. Ask for the next value there rather than assuming the second slot was the [runner-up](/posts/teaching-kids-day-597-algorithms-to-find-two-smallest-numbers-buy-two-chocolates-heap-sorting-linear-scan).
 
 ```python
 from heapq import heapify, heappop

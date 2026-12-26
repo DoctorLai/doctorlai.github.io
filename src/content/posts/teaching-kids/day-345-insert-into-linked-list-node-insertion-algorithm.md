@@ -23,6 +23,6 @@ To place X after B in `A → B → C`, first save the link to C in X. Only then 
 
 Trace insertion at the end too. The new node should inherit the old tail's empty link.
 
-Count the links you must follow before making the change. Inserting after a known node costs only a few assignments, but looking up the node by position can still take a full traversal.
+Count the links you must follow before making the change. Inserting after a known node costs only a few assignments, but looking up the node by position can still take a [full traversal](/posts/teaching-kids-day-325-length-of-a-linked-list-recursion-iterative-algorithm).
 
 Inserting at the end of a one-node list is a good pointer check. The original node must remain the head and the inserted node must have an empty next link.

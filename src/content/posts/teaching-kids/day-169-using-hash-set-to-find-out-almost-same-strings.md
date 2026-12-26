@@ -22,6 +22,6 @@ Replace the middle character of `cat` and `cot` with a marker. Both produce `c*t
 
 The removed letters must differ if duplicate input words are allowed. Keeping the marker in the key also prevents mismatches at different positions from being confused.
 
-A pair sharing a mask at two different positions would have to agree everywhere. That observation helps explain why identical words need special treatment when the requirement is exactly one difference rather than at most one.
+A pair sharing a mask at two different positions would have to agree everywhere. That observation helps explain why identical words need special treatment when the requirement is [exactly one difference](/posts/teaching-kids-day-352-find-gene-mutation-groups-via-depth-first-search-algorithm) rather than at most one.
 
 For instance, deleting the first letter of `ab` or the last letter of `ba` gives `b`. The originals differ in both positions. The masks `*b` and `b*` keep those two cases apart.

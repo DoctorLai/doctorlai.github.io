@@ -24,7 +24,7 @@ For `[3, 8, 12]`, the small numbers total 11 and the other group totals 12. Choo
 
 Because we can choose either group, the important test is whether the two sums differ, not which group has more entries.
 
-If the total is odd, the two groups cannot possibly tie. An even total needs the full comparison. Keeping separate sums also makes it easy to show which group wins.
+If [the total is odd](/posts/teaching-kids-day-359-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm), the two groups cannot possibly tie. An even total needs the full comparison. Keeping separate sums also makes it easy to show which group wins.
 
 ```python
 a = [3, 8, 12]

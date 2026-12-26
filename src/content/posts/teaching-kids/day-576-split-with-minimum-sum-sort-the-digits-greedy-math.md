@@ -23,7 +23,7 @@ Sort the digits of 4325 into 2, 3, 4 and 5. Give alternate digits to the two num
 
 Alternation keeps the lengths close, while sorting puts smaller digits in more expensive positions. Try an odd number of digits and include a zero.
 
-For four digits, alternate positions in the sorted spelling give us the two numbers directly. Slicing also works with an odd number of digits because one slice naturally gets the extra character.
+For four digits, [alternate positions](/posts/teaching-kids-day-401-sort-even-and-odd-indices-independently-merge-and-sort-algorithm) in the sorted spelling give us the two numbers directly. Slicing also works with an odd number of digits because one slice naturally gets the extra character.
 
 ```python
 digits = "".join(sorted("4325"))

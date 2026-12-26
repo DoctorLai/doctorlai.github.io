@@ -18,11 +18,11 @@ lesson:
 
 How can we prove that a sentence contains every English letter?
 
-Insert the lowercase letters of `the quick brown fox jumps over the lazy dog` into a set. Repeated letters occupy no extra positions. After filtering to a through z, a set of size 26 is sufficient.
+Insert the lowercase letters of `the quick brown fox jumps over the lazy dog` into a set. Repeated letters occupy no extra positions. After filtering to a through z, a [set of size 26](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) is sufficient.
 
 Without filtering, spaces or punctuation could take the place of a missing letter in the count.
 
-Instead of returning a boolean, we can have the program tell us which letters are missing. That makes it easier to repair a near-pangram.
+Instead of returning a boolean, we can have the program tell us [which letters are missing](/posts/teaching-kids-day-626-two-algorithms-to-find-all-numbers-disappeared-in-an-array-hash-set). That makes it easier to repair a near-pangram.
 
 ```python
 from string import ascii_lowercase

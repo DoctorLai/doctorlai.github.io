@@ -22,7 +22,7 @@ For a nonnegative integer, first find the integer square root of `n // 4`. Doubl
 
 For 27 the smaller problem is 6, whose integer root is 2. Compare 5 squared with 27 to choose between 4 and 5. Stop directly at 0 and 1.
 
-Each recursive step removes two binary digits of the input. On the way back up, a single square comparison decides whether to add one.
+Each [recursive step](/posts/teaching-kids-day-1-recursion-in-five-minutes) removes [two binary digits](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) of the input. On the way back up, a single square comparison decides whether to add one.
 
 ```python
 def root(n):

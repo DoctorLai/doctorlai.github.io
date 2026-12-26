@@ -24,4 +24,4 @@ Draw the links after each assignment. What needs to change if B becomes the new 
 
 To put B first, point it at the old head and then let the head refer to B. This works even for an empty list, where the old head is simply `None`.
 
-Finding a place to insert and changing the links have different costs. With a pointer to A, inserting after it takes two link assignments. Finding the hundredth node from the head first takes 99 steps.
+Finding a place to insert and changing the links have [different costs](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity). With a pointer to A, inserting after it takes two link assignments. Finding the hundredth node from the head first takes 99 steps.

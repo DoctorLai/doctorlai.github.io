@@ -22,7 +22,7 @@ There are plenty of even numbers in a factorial, so count the fives instead. Up 
 
 Divide repeatedly by 5 and add the integer quotients. At which input does a third term first appear?
 
-The third term arrives at 125, which contains three factors of five. Checking the totals at 124 and 125 reveals the jump.
+The third term arrives at 125, which contains [three factors of five](/posts/teaching-kids-day-581-distinct-prime-factors-of-product-of-array-math). Checking the totals at 124 and 125 reveals the jump.
 
 ```python
 def zeros(n):

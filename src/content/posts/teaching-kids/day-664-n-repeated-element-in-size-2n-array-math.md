@@ -19,7 +19,7 @@ lesson:
 
 Can the sum of the array reveal the value repeated n times?
 
-For `[4, 1, 4, 3, 4, 2]`, the ordinary sum is 18. Adding each distinct value once gives 10. The difference 8 comes from the two extra copies of 4.
+For `[4, 1, 4, 3, 4, 2]`, the ordinary sum is 18. Adding [each distinct value once](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) gives 10. The difference 8 comes from the two extra copies of 4.
 
 Subtract the sum of the set from the full sum and divide by `n - 1`. It is the extra copies, not all n copies, that remain.
 

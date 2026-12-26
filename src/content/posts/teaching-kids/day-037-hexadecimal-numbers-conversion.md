@@ -20,7 +20,7 @@ A hexadecimal digit is a short name for four binary digits.
 
 Divide 254 by 16. The quotient is 15 and the remainder is 14, written `F` and `E`. Reading `FE` back gives `15 × 16 + 14`.
 
-Write the same number as `1111 1110`. Converting one group at a time explains why powers of two fit hexadecimal so neatly.
+Write the same number as `1111 1110`. Converting one group at a time explains why [powers of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two) fit hexadecimal so neatly.
 
 Python can check both directions of the conversion. The width in the binary format pads a small number with zeroes without changing its value.
 

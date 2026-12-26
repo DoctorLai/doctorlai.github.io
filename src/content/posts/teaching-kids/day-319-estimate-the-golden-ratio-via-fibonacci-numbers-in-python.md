@@ -21,7 +21,7 @@ Successive Fibonacci ratios give increasingly good guesses for the golden ratio.
 
 Dividing neighbouring terms gives `3/2`, `5/3`, `8/5` and `13/8`. Those values move back and forth around 1.618. Each new ratio equals one plus the reciprocal of the previous one.
 
-If the ratios converge to a positive value `r`, then `r = 1 + 1/r`. Solve that quadratic and compare with the next ratio.
+If the ratios converge to a positive value `r`, then `r = 1 + 1/r`. [Solve that quadratic](/posts/teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation) and compare with the next ratio.
 
 Start the division only after the previous term has become nonzero. Rounding the displayed ratio is fine because the next term uses the exact integers, not that rounded value.
 

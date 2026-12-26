@@ -21,7 +21,7 @@ How do we choose the smallest palindrome among all minimum-change repairs?
 
 In `egcfe`, the outer e's already agree. The inner g and f require one replacement. Changing g to f gives `efcfe`, which is smaller than changing f to g.
 
-For each mismatched pair one edit is unavoidable. Copy the smaller character to both positions, leaving matching pairs and any middle character untouched.
+For each mismatched pair one edit is unavoidable. Copy the [smaller character](/posts/teaching-kids-day-72-introduction-to-ascii) to both positions, leaving matching pairs and any middle character untouched.
 
 A central character in an odd-length word never needs to move. Visiting just half the indices lets us update both ends of each pair together.
 

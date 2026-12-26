@@ -23,7 +23,7 @@ For `k` colours, let `F(n)` count valid paintings. A final run of one contribute
 
 Start with `F(1) = k` and `F(2) = k²`. With two colours the next counts are 6 and 10.
 
-The previous two counts are sufficient. Advancing them together makes the storage independent of the fence length.
+The [previous two counts](/posts/teaching-kids-day-3-computing-fibonacci-numbers-using-3-methods) are sufficient. Advancing them together makes the storage independent of the fence length.
 
 ```python
 k = 2
@@ -33,4 +33,4 @@ for length in range(3, 5):
 print(previous, current)  # 6 10
 ```
 
-For two colours and four posts there are sixteen unrestricted paintings. Four begin with a triple and four end with a triple. The two solid colours occur in both groups, leaving `16 - 4 - 4 + 2 = 10` valid paintings.
+For two colours and four posts there are sixteen unrestricted paintings. Four begin with a triple and four end with a triple. The two solid colours [occur in both groups](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm), leaving `16 - 4 - 4 + 2 = 10` valid paintings.

@@ -21,9 +21,9 @@ A number with consecutive increasing digits has at most one legal extension.
 
 From 23 we may append 4 to make 234, then 5 to make 2345. A number ending in 9 cannot grow. Begin one chain at each digit from 1 to 9.
 
-Breadth-first processing groups candidates by digit count. Stop extending a branch as soon as the next number exceeds the upper bound.
+[Breadth-first processing](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm) groups candidates by digit count. Stop extending a branch as soon as the next number exceeds the upper bound.
 
-Every valid positive multi-digit number is a contiguous slice of `123456789`. That observation gives an independent way to check both searches without using a queue or recursion.
+Every valid positive multi-digit number is a [contiguous slice](/posts/teaching-kids-day-339-compute-the-number-of-sublists-by-combination-in-math) of `123456789`. That observation gives an independent way to check both searches without using a queue or recursion.
 
 ```python
 digits = "123456789"

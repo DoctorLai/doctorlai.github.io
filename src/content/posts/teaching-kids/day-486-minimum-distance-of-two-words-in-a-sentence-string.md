@@ -21,8 +21,8 @@ The most recent occurrence of the other word is the only one that can give the c
 
 In `red green blue red`, the first red and blue have one word between them. The final red sits next to blue, improving the distance to zero.
 
-Keep two last-seen indices. Subtract one from their absolute difference when measuring intervening words rather than steps between positions.
+Keep two [last-seen indices](/posts/teaching-kids-day-487-longest-substring-without-repeating-characters-another-version-of-two-pointer-sliding-window-algorithm). Subtract one from their absolute difference when measuring intervening words rather than steps between positions.
 
-If one word never appears, no finite gap is meaningful. Keep the best result unset until a pair has actually been seen. In particular, zero is a valid result for neighbouring words and cannot signal failure.
+If one word never appears, no finite gap is meaningful. Keep the best result unset until a pair has actually been seen. In particular, zero is a valid result for neighbouring words and cannot [signal failure](/posts/teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index).
 
 In the linked problem, adjacent words have distance one because it asks for the difference between indices. The number of words **between** them is zero. The same two positions answer both questions.

@@ -22,7 +22,7 @@ In `11011101`, a zero ends the first run at two. The next run reaches three, the
 
 Update the best whenever a one arrives. Otherwise an input such as `1111`, which has no closing zero, can fool the algorithm.
 
-Splitting at zeroes gives an independent check on the running counter. Adjacent zeroes produce empty pieces, which contribute a length of zero.
+[Splitting at zeroes](/posts/teaching-kids-day-351-algorithm-to-truncate-sentence-via-split-function) gives an independent check on the running counter. Adjacent zeroes produce empty pieces, which contribute a length of zero.
 
 ```python
 bits = "11011101"

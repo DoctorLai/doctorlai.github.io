@@ -22,6 +22,6 @@ Read the child slots from left to right. Once a missing child appears, set a fla
 
 A root with a left child only passes. Move that same child to the right and the empty left slot now comes first.
 
-Number the occupied slots as in a one-based array heap. A complete tree of five nodes must fill slots 1 through 5. Seeing a node in slot 6 means some earlier slot is missing.
+Number the occupied slots as in a one-based [array heap](/posts/teaching-kids-day-259-how-to-verify-a-max-heap). A complete tree of five nodes must fill slots 1 through 5. Seeing a node in slot 6 means some earlier slot is missing.
 
 Once we start reading a new level, can we clear the gap flag? A root with only a left child and a grandchild on the far left shows why we cannot. The empty slot above the grandchild already rules out completeness.

@@ -23,7 +23,7 @@ On `[3, 9, 7, 8]` with target 6, the first qualifying value is 9. The expression
 
 Try a target above every entry. Supplying a default to `next` makes that outcome explicit.
 
-A generator gives us the position as easily as the value. Ask for both together so that a repeated value cannot make us lose track of the first match.
+A [generator](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator) gives us the position as easily as the value. Ask for both together so that a repeated value cannot make us lose track of the first match.
 
 ```python
 values = [3, 9, 7, 8]
@@ -31,4 +31,4 @@ matches = ((i, x) for i, x in enumerate(values) if x >= 6)
 print(next(matches, None))  # (1, 9)
 ```
 
-The insertion problem promises sorted input. On `[3, 7, 8, 9]`, the first value at least 6 sits at index 1. If no value qualifies, the correct insertion point is the length of the list.
+The insertion problem promises sorted input. On `[3, 7, 8, 9]`, the first value at least 6 sits at index 1. If no value qualifies, the correct [insertion point](/posts/teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-or-bisect-right) is the length of the list.

@@ -18,7 +18,7 @@ lesson:
 
 A range sum in a search tree can skip branches that cannot contribute.
 
-For an inclusive interval from 6 to 10, a node worth 5 rules out its entire left subtree. A node worth 12 rules out its right one. Inside the interval, add the node and inspect both relevant branches.
+For an [inclusive interval](/posts/teaching-kids-day-36-compute-the-intersection-of-the-intervals) from 6 to 10, a node worth 5 rules out its entire left subtree. A node worth 12 rules out its right one. Inside the interval, add the node and inspect both relevant branches.
 
 Test a value equal to either endpoint so a strict comparison does not silently drop it.
 

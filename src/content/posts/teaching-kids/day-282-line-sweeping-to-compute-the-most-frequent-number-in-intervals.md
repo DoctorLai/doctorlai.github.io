@@ -18,11 +18,11 @@ lesson:
 
 A sweep can count overlapping integer intervals without visiting every integer.
 
-For `[2, 5]` and `[4, 7]`, add one at 2 and 4, then subtract one at 6 and 8. The running count first reaches two at 4.
+For `[2, 5]` and `[4, 7]`, add one at 2 and 4, then subtract one at 6 and 8. The [running count](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) first reaches two at 4.
 
 Place the subtraction after the inclusive endpoint. Process changes at the same coordinate together and update only on a strict improvement to keep the smallest winning coordinate.
 
-Try an interval ending where the next one begins. Both intervals cover that coordinate, so the overlap must be counted before the first interval is removed.
+Try an interval [ending where the next one begins](/posts/teaching-kids-day-533-determine-if-two-events-have-conflict-intersections-of-two-intervals). Both intervals cover that coordinate, so the overlap must be counted before the first interval is removed.
 
 ```python
 from collections import Counter

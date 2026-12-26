@@ -21,7 +21,7 @@ How many different ways can a walker leave a grid within a move budget?
 
 From a corner of a two-by-two grid, two moves lead out immediately. The other two reach corners with two exits each. With a budget of two steps that gives `2 + 2 × 2 = 6` paths.
 
-Count a path once when it first leaves. Cache by row, column and remaining moves so repeated visits with different budgets stay distinct.
+Count a path once when it first leaves. [Cache](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) by row, column and remaining moves so repeated visits with different budgets stay distinct.
 
 Which condition should we test first? A move that leaves the board on the very last step is a success. Check whether the position is outside before rejecting a state with no moves left.
 

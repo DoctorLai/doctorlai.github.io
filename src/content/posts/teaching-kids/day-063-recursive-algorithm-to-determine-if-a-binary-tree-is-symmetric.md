@@ -20,8 +20,8 @@ Two branches can have identical values and still fail the mirror test.
 
 Suppose both children are 2 and both have only a left child worth 3. The outer left 3 needs a matching outer right 3, which is missing.
 
-Compare a pair of nodes at a time. Both absent succeeds, exactly one absent fails, and equal values let us recurse on the two crosswise pairs.
+Compare a pair of nodes at a time. Both absent succeeds, exactly one absent fails, and equal values let us [recurse on the two crosswise pairs](/posts/teaching-kids-day-1-recursion-in-five-minutes).
 
-Trace the two calls for the grandchildren of a symmetric root. The outer call compares left-left with right-right, whereas the inner one compares left-right with right-left. Pairing the two left children would test equality instead.
+Trace the two calls for the grandchildren of a symmetric root. The outer call compares left-left with right-right, whereas the inner one compares left-right with right-left. Pairing the two left children would [test equality](/posts/teaching-kids-day-216-recursive-dfs-algorithm-to-check-if-two-binary-trees-are-same) instead.
 
 Two equal grandchildren on the same side of their respective parents can be misleading. Draw both as left children and then move one to the right. The list of values stays fixed while the symmetry changes.

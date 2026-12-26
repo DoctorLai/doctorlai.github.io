@@ -33,4 +33,4 @@ for _ in range(9):
 print(round(b / a, 5), round(1 + sqrt(2), 5))  # 2.41421 2.41421
 ```
 
-The ratio rule explains the name “silver” by comparison with the golden ratio. A Fibonacci step gives `1 + 1/r` from the previous ratio `r`. Doubling the latest term changes just the 1 at the front to 2.
+The ratio rule explains the name “silver” by comparison with the golden ratio. A [Fibonacci step](/posts/teaching-kids-day-3-computing-fibonacci-numbers-using-3-methods) gives `1 + 1/r` from the previous ratio `r`. Doubling the latest term changes just the 1 at the front to 2.

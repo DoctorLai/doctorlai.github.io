@@ -20,7 +20,7 @@ Why does a smaller Roman numeral sometimes subtract instead of add?
 
 In `XIV`, X contributes 10, I comes before a larger V and contributes -1, then V contributes 5. The result is 14.
 
-Look one symbol ahead when deciding the sign, treating the last symbol as positive. This evaluates a valid numeral; checking whether a spelling is legal is a separate task.
+[Look one symbol ahead](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield) when deciding the sign, treating the last symbol as positive. This evaluates a valid numeral; checking whether a spelling is legal is a separate task.
 
 A small table makes the sign test easy to trace. Compare the same symbols in a different order before trying longer numbers.
 

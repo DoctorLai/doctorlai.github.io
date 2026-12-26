@@ -19,7 +19,7 @@ lesson:
 
 Why can we ignore a trailing binary zero in this operation-count problem?
 
-For an even target, take an optimal signed sum of powers of two. Any unit terms can be paired: opposite signs cancel and equal signs combine into a two. Now halve every term.
+For an even target, take an optimal signed sum of [powers of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two). Any unit terms can be paired: opposite signs cancel and equal signs combine into a two. Now halve every term.
 
 Doubling a solution also preserves its length, so an even number and its half cost the same. For odd inputs compare removing or adding a unit before halving.
 

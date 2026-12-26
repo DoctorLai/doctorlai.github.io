@@ -19,11 +19,11 @@ lesson:
 
 A position that gives the opponent no winning reply is worth finding.
 
-In the halving game, a move subtracts one or halves the number, rounding down. Reaching zero wins. From 1 the player wins immediately. From 2 both moves give the opponent 1, so 2 loses.
+In the halving game, a move [subtracts one or halves the number](/posts/teaching-kids-day-385-min-number-of-steps-to-reduce-a-number-to-zero-greedy-math-simulation-algorithm-binary), rounding down. Reaching zero wins. From 1 the player wins immediately. From 2 both moves give the opponent 1, so 2 loses.
 
 From 3 we can leave 2. Work out the next few positions by asking whether any move reaches a losing position.
 
-Work from small positions upwards. Zero is losing for the player about to move because the previous turn has already finished the game.
+Work [from small positions upwards](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm). Zero is losing for the player about to move because the previous turn has already finished the game.
 
 ```python
 win = [False]

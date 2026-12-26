@@ -22,6 +22,6 @@ In `[4, 1, 4, 2, 3, 3]`, only 1 and 2 occur once, so the sum is 3. A frequency t
 
 For a streaming version, add a value on its first appearance and subtract it on its second. Later copies change nothing.
 
-Follow the running total for `[5, 2, 5, 5]`: it goes 5, 7, 2, 2. The third appearance of 5 does nothing because that value has already lost its unique status.
+Follow the [running total](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) for `[5, 2, 5, 5]`: it goes 5, 7, 2, 2. The third appearance of 5 does nothing because that value has already lost its unique status.
 
 Negative numbers make a useful check. In `[-4, 2]` the unique sum is `-2`. Appending another `-4` removes its contribution and raises the sum to 2.

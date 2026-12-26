@@ -19,7 +19,7 @@ lesson:
 
 How do we delete every listed value, including a whole run at the head?
 
-Put the forbidden values in a set. For `2 → 2 → 3 → 4` and forbidden values 2 and 4, a dummy predecessor lets us bypass both leading twos, retain 3 and unlink 4.
+Put the [forbidden values in a set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph). For `2 → 2 → 3 → 4` and forbidden values 2 and 4, a dummy predecessor lets us bypass both leading twos, retain 3 and unlink 4.
 
 After bypassing a node, check the new successor without advancing the predecessor. Return the dummy's next link.
 

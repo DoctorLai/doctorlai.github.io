@@ -21,7 +21,7 @@ A key can make a previously locked room reachable.
 
 Start with room 0 containing a key to 2. Room 2 contains a key to 1, and room 1 points back to 0. The third key adds nothing because room 0 has already been visited.
 
-Use a queue for breadth-first exploration or a stack for depth-first exploration. Either way, an unvisited room at the end is unreachable.
+Use a [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) for breadth-first exploration or a [stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) for depth-first exploration. Either way, an unvisited room at the end is unreachable.
 
 This example deliberately includes a key that leads back to a room we have already visited. Recording rooms before adding them to the worklist makes that key harmless.
 

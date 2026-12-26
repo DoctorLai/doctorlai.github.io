@@ -21,7 +21,7 @@ How many complete staircase rows can eight coins fill?
 
 Rows of length 1, 2 and 3 consume six coins. The two left over cannot finish row four. The answer is the largest `k` with `k(k + 1) / 2` no greater than the supply.
 
-Try subtracting successive row lengths, then binary searching the same inequality. Test exactly six coins and one fewer.
+Try subtracting successive row lengths, then [binary searching](/posts/teaching-kids-day-2-from-linear-search-to-binary-search-algorithm) the same inequality. Test exactly six coins and one fewer.
 
 Test just below and just above a triangular number. The extra coin after a complete row is the start of the next row, not a whole new step.
 

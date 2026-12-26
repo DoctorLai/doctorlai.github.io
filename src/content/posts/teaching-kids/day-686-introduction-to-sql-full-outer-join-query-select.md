@@ -26,4 +26,4 @@ Filter for an absent key on either side to find the incomplete records. Use the 
 
 If both tables call their key `id`, the expression `COALESCE(names.id, scores.id)` picks the non-null one. Selecting only `names.id` would leave us unable to identify the pupil with a score but no name record.
 
-For the missing-information exercise, two left joins can supply the two lists we need. First find names with no salary, then salaries with no name. A complete employee appears in neither list.
+For the missing-information exercise, two left joins can supply the two lists we need. First find [names with no salary](/posts/teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set), then salaries with no name. A complete employee appears in neither list.

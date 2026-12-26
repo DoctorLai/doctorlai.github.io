@@ -21,7 +21,7 @@ How many ways can we choose two people from a group of five?
 
 Counting ordered selections gives `5 × 4`, but every pair appears twice, so the answer is ten. Alternatively split the choices into those including a particular person and those excluding that person: four plus six.
 
-The second method gives Pascal's recurrence. A table avoids repeating branches of the recursive calculation.
+The second method gives [Pascal's recurrence](/posts/teaching-kids-day-52-pascal-triangle-algorithms-and-applications). A table avoids [repeating branches](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm) of the recursive calculation.
 
 Python's `comb` is a useful check on both the table and the recursive version. Choosing two items to keep is equivalent to choosing three to leave out.
 

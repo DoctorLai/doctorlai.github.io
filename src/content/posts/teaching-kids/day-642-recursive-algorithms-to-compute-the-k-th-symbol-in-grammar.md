@@ -25,4 +25,4 @@ Row four begins `01101001`. Trace position 6 back to the single starting zero an
 
 Position 6 is the second child of position 3, itself the first child of position 2. That position is the second child of the original 0. Two flips bring the answer back to 0.
 
-Write `k - 1` in binary. Each one records a turn towards a second child and therefore one flip. For position 6 the binary digits of 5 are `101`, with two flips that cancel.
+Write `k - 1` in binary. Each one records a turn towards a second child and therefore one flip. For position 6 the [binary digits of 5](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) are `101`, with two flips that cancel.

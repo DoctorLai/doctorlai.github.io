@@ -36,4 +36,4 @@ a[i] = x
 print(a)  # [1, 3, 4, 6]
 ```
 
-Stop shifting when the entry on the left is **equal** to the incoming one. Inserting after earlier ties keeps their order. On an already sorted list each insertion then needs just one comparison.
+Stop shifting when the entry on the left is **equal** to the incoming one. [Inserting after earlier ties](/posts/teaching-kids-day-196-insertion-index-in-sorted-list-bisect-right) keeps their order. On an already sorted list each insertion then needs just one comparison.

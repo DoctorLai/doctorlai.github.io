@@ -21,9 +21,9 @@ Anagram grouping starts by choosing a key that is independent of character order
 
 Sorting maps `rat`, `tar` and `art` to `art`. A second method uses a fixed tuple of counts, with one slot per allowed character. Both keys preserve repetitions.
 
-Try adding `tart`. A key made from just the distinct letters would put it in the wrong group.
+Try adding `tart`. A key made from [just the distinct letters](/posts/teaching-kids-day-550-count-pairs-of-similar-strings-bruterforce-hash-map-counter-and-bit-masking) would put it in the wrong group.
 
-Keep the words themselves as the dictionary values, not just their counts. Then the grouping key can be thrown away once the groups have been assembled.
+Keep the words themselves as the [dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function) values, not just their counts. Then the grouping key can be thrown away once the groups have been assembled.
 
 ```python
 from collections import defaultdict

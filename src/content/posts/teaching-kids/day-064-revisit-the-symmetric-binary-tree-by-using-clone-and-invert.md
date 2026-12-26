@@ -18,10 +18,10 @@ lesson:
 
 What would happen if we compared a tree with its reflection?
 
-Clone the tree, invert the clone, then compare corresponding nodes of the original and the copy. Matching values alone are not enough: every missing child must match too.
+Clone the tree, invert the clone, then [compare corresponding nodes](/posts/teaching-kids-day-216-recursive-dfs-algorithm-to-check-if-two-binary-trees-are-same) of the original and the copy. Matching values alone are not enough: every missing child must match too.
 
 Try using two references to the original instead of making a clone. Inverting through one reference also changes the other, so even a lopsided tree would pass.
 
-A shallow copy of the root does not solve the sharing problem if its children are mutable. Change a grandchild in the copy and inspect the original before trusting the mirror test.
+A [shallow copy](/posts/teaching-kids-day-22-list-in-python) of the root does not solve the sharing problem if its children are mutable. Change a grandchild in the copy and inspect the original before trusting the mirror test.
 
 The copy gives us a picture we can inspect, at the cost of one new node per original node. To answer only yes or no, we can compare opposite branches directly and stop at the first mismatch.

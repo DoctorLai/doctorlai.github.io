@@ -23,6 +23,6 @@ From A, suppose the edges to B and C cost 4 and 7. Take B for 4. If B reaches C 
 
 Keep crossing edges in a min-heap and discard a candidate whose far endpoint has already joined the tree. The priority is the edge cost, not the full distance from A.
 
-A shortest-path calculation on the same triangle would assign C a distance of 5 from A through B. Prim's candidate edge for C costs just 1. The two algorithms can use a similar heap while giving the numbers in it different meanings.
+A [shortest-path calculation](/posts/teaching-kids-day-505-introduction-to-dijkstra-single-source-shortest-path-graph-algorithm) on the same triangle would assign C a distance of 5 from A through B. Prim's candidate edge for C costs just 1. The two algorithms can use a similar heap while giving the numbers in it different meanings.
 
 Start the algorithm at a different vertex and record the chosen edges. Their order can change. On a connected graph the final cost must agree with the cost found by sorting all edges and applying Kruskal's rule.

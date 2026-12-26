@@ -23,7 +23,7 @@ Push 1, 2 and 3 in that order. To pop 2 first, stop after pushing 2 and remove i
 
 Whenever the top matches the next requested value, pop it. For `3, 1, 2`, the 2 trapped above 1 shows why the simulation fails.
 
-After a push, several consecutive pops may become possible. A `while` rather than a single `if` handles the case where removing the top exposes the next requested value.
+After a push, several consecutive pops may become possible. A `while` rather than a single `if` handles the case where [removing the top](/posts/teaching-kids-day-4-reversing-a-list-using-stack) exposes the next requested value.
 
 ```python
 def valid(order):
@@ -39,4 +39,4 @@ def valid(order):
 print(valid([2, 3, 1]), valid([3, 1, 2]))  # True False
 ```
 
-For three distinct pushes, write out all six possible output orders. Five work, including the original order if we pop each value immediately. The one failure gives a small, complete test of the simulation.
+For three distinct pushes, write out [all six possible output orders](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination). Five work, including the original order if we pop each value immediately. The one failure gives a small, complete test of the simulation.

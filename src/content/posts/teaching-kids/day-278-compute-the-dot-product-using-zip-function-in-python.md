@@ -22,7 +22,7 @@ For vectors `[2, 3, 4]` and `[5, 0, -1]`, the products are 10, 0 and -4. Their s
 
 Ordinary `zip` stops at the shorter input. Try `zip(a, b, strict=True)` if unequal dimensions should be reported instead of silently ignored.
 
-The products can be generated one at a time. In Python 3.10 and later the strict check runs as `sum` consumes the pairs.
+The products can be [generated one at a time](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator). In Python 3.10 and later the strict check runs as `sum` consumes the pairs.
 
 ```python
 a, b = [2, 3, 4], [5, 0, -1]

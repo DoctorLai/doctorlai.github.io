@@ -18,7 +18,7 @@ lesson:
 
 Where does the cut go when we rotate a string?
 
-Cut `abcde` after `ab` and the result is `cdeab`. Put two copies of the original together and that rotation appears as a window starting at index 2.
+Cut `abcde` after `ab` and the result is `cdeab`. Put [two copies of the original](/posts/teaching-kids-day-244-concatenation-of-arrays) together and that rotation appears as a window starting at index 2.
 
 Every possible cut gives one such window. Check the lengths first, since a shorter substring of the doubled word need not be a rotation.
 

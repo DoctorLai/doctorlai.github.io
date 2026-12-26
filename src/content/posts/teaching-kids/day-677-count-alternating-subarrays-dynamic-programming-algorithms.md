@@ -23,7 +23,7 @@ For `[0, 1, 0, 0]`, the counts are 1, 2, 3 and 1. A different next bit extends e
 
 Sum the four counts to obtain seven. Every subarray is counted exactly once because it has a unique final position.
 
-Count the suffixes ending here rather than keeping every subarray. A tie with the previous bit forces a restart at one, not zero, because the current bit alone is valid.
+Count the suffixes ending here rather than keeping every subarray. A tie with the previous bit [forces a restart at one](/posts/teaching-kids-day-528-maximum-ascending-subarray-sum-greedy-algorithm), not zero, because the current bit alone is valid.
 
 ```python
 a = [0, 1, 0, 0]
@@ -34,4 +34,4 @@ for i, bit in enumerate(a):
 print(total)  # 7
 ```
 
-A fully alternating run of length four contributes `1 + 2 + 3 + 4 = 10` subarrays. With four identical bits only the four singletons survive. These are the largest and smallest counts for that length.
+A fully alternating run of length four contributes [`1 + 2 + 3 + 4 = 10`](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares) subarrays. With four identical bits only the four singletons survive. These are the largest and smallest counts for that length.

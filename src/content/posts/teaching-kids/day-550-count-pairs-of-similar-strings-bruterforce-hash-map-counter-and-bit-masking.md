@@ -19,9 +19,9 @@ lesson:
 
 Two words are similar here when they use the same set of letters.
 
-For `ab`, `baa`, `b` and `aab`, three words use exactly a and b. Those three make three unordered pairs. Repetitions inside one word do not matter.
+For `ab`, `baa`, `b` and `aab`, three words use exactly a and b. Those three make three [unordered pairs](/posts/teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-recursion-dynamic-programming-math). Repetitions inside one word do not matter.
 
-Represent each lowercase letter with one bit. When another word has the same mask as `k` previous words, it adds exactly `k` pairs.
+Represent each lowercase letter with one bit. When another word has the same mask as `k` previous words, it [adds exactly `k` pairs](/posts/teaching-kids-day-705-number-of-equivalent-domino-pairs-hash-table-combination).
 
 A `frozenset` provides another key that ignores order and repetition. Unlike a mutable set, it can be used directly in a counter.
 

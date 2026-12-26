@@ -16,11 +16,11 @@ lesson:
   related: [40, 47, 8]
 ---
 
-How can we compare the ends of a singly linked list when there are no backward links?
+How can we compare the ends of a [singly linked list](/posts/teaching-kids-day-39-the-linked-list-data-structure) when there are no backward links?
 
 Find the middle with two speeds, reverse the second half and walk the two halves together. For `1 → 2 → 3 → 2 → 1`, the central 3 does not need a partner.
 
-After comparing, reverse the half again if the caller expects the original list to remain intact.
+After comparing, reverse the half again if the caller expects the [original list to remain intact](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python).
 
 Before restoring the second half, save the result of the comparison. Returning immediately on a mismatch can leave the caller with a broken list precisely on the inputs where the answer is false.
 

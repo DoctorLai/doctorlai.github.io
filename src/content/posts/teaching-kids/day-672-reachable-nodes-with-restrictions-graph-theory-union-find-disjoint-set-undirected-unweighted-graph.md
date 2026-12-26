@@ -23,6 +23,6 @@ For edges `(0, 1)`, `(1, 2)` and `(0, 3)`, restricting 1 removes the first two e
 
 Read the size at the representative of 0. Counting all unrestricted vertices would incorrectly include the stranded vertex 2.
 
-The choices of representative in a disjoint set do not have to match the starting labels. If 0 is attached under 3, the group size now belongs to 3. Follow the representative links before reading it.
+The choices of representative in a disjoint set do not have to match the starting labels. If 0 is attached under 3, the group size now belongs to 3. Follow the [representative links](/posts/teaching-kids-day-269-disjoint-set-find-if-path-exists-in-graph-via-union-find) before reading it.
 
-Two allowed vertices may still belong to different groups. Before joining an edge, check **both** endpoints. Testing only the first would make the answer depend on which way the same undirected edge was written.
+Two allowed vertices may still belong to different groups. Before joining an edge, check **both** endpoints. Testing only the first would make the answer depend on which way the same [undirected edge](/posts/teaching-kids-day-44-introduction-to-graph-data-structure) was written.

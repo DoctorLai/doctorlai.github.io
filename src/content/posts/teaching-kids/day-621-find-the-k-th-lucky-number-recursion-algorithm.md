@@ -23,7 +23,7 @@ Odd positive ranks end in 7 and even ones in 8. The prefix has rank `(k - 1) // 
 
 For rank 6, recurse to rank 2, which gives 8, then append another 8. Try tracing rank 7 across the boundary into three-digit numbers.
 
-The parent ranks for 7 are 3, 1 and finally 0. All three positive ranks are odd, so every return from the recursion appends a 7.
+The parent ranks for 7 are 3, 1 and finally 0. All three positive ranks are odd, so every [return from the recursion](/posts/teaching-kids-day-1-recursion-in-five-minutes) appends a 7.
 
 ```python
 def lucky(k):

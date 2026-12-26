@@ -18,7 +18,7 @@ lesson:
 
 What does an accumulating iterator remember between yields?
 
-Feed it 4, 1 and 6. It should yield 4, 5 and 11. Each new output combines just the previous total and the incoming value, so the whole prefix need not be stored.
+Feed it 4, 1 and 6. It should [yield](/posts/teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a-generator) 4, 5 and 11. Each new output combines just the previous total and the incoming value, so the whole prefix need not be stored.
 
 Replace addition with `max`. The outputs now describe the largest value seen up to each position.
 

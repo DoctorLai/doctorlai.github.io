@@ -22,7 +22,7 @@ Reading `aaabbba` gives three runs: `a3`, `b3` and `a1`. The last a cannot be co
 
 Use `groupby` to consume one run at a time. Decide whether a singleton needs a count and how to store counts larger than nine.
 
-The count of a run is the number of items consumed from its iterator. Try twelve identical characters to check that a two-digit count stays intact.
+The count of a run is the number of items consumed from its iterator. Try twelve identical characters to check that a [two-digit count](/posts/teaching-kids-day-317-run-length-decoding-decompression-algorithm) stays intact.
 
 ```python
 from itertools import groupby
