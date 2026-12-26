@@ -230,8 +230,9 @@ Additional Microsoft certifications include Azure, AI, security, GitHub, Power P
 
 ---
 
-## GOOGLE CLOUD CERTIFICATION
+## AMD AND GOOGLE CLOUD CERTIFICATIONS
 
+- **[AMD ROCm Certified Associate](https://www.credly.com/badges/3ceda343-f48b-483e-8230-fcf346e06b82)** — December 2026
 - **[Generative AI Leader](https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0)** — Google Cloud Certified, March 2026
 
 ---

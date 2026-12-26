@@ -6,7 +6,7 @@
   "type": "module",
   "description": "Portfolio, CV, publications and posts of Zhihua Lai, published at https://doctorlai.github.io",
   "engines": {
-    "node": "^22.23.4 || ^24.0.0 || >=26.0.0"
+    "node": "^22.23.4 || ^24.16.0 || >=26.3.0"
   },
   "scripts": {
     "dev": "astro dev",

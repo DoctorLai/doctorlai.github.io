@@ -32,6 +32,11 @@ Microsoft Certified
 
 - See full list of certifications at [here](https://doctorlai.github.io/microsoft-certifications).
 
+AMD Certified
+--------------
+
+- [AMD ROCm Certified Associate](https://www.credly.com/badges/3ceda343-f48b-483e-8230-fcf346e06b82), December 26, 2026.
+
 Google Cloud Certified
 --------------
 

@@ -6,13 +6,19 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- Live demo links to the online tutorials for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/) on the homepage, Projects page and Chinese profile.
-- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/sitemap.xml) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/sitemap.xml).
+- [AMD ROCm Certified Associate](https://doctorlai.github.io/certifications#other), earned on 26 December 2026.
+
+### Changed
+
+- [Certifications](https://doctorlai.github.io/certifications) shows AMD and Google Cloud above the Microsoft certifications, and the homepage now lists them too.
+- [Just Here for the Soy Sauce](https://doctorlai.github.io/posts/2026/ipinyou-real-time-bidding-contest) now links to my longer HelloACM article, [Real-Time Bidding (RTB) Algorithms Explained](https://helloacm.com/real-time-bidding-rtb-algorithms-explained-my-experience-in-the-ipinyou-algorithm-competition/).
 
 ## 2026-12-26
 
 ### Added
 
+- Live demo links to the online tutorials for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/) on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/sitemap.xml) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/sitemap.xml).
 - One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way. In most lessons, ideas in the notes also link to the lessons that explain them.
 - My other [posts](https://doctorlai.github.io/posts/) now link to each other, and to pages with more background.
 

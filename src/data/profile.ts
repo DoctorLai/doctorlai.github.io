@@ -134,17 +134,30 @@ export const profile = {
       { label: 'Codeforces', href: 'https://codeforces.com/submissions/DoctorLai' },
     ] satisfies ProfileLink[],
   },
+  /** Certifications from issuers other than Microsoft, newest first. */
   otherCertifications: [
+    {
+      issuer: 'AMD',
+      /** Without the issuer, which the site shows first: the full name is AMD ROCm Certified Associate. */
+      name: 'ROCm Certified Associate',
+      domains: ['AI', 'HPC', 'GPU'],
+      /** Issue date on the credential, as `YYYY-MM-DD`. */
+      earned: '2026-12-26',
+      url: 'https://www.credly.com/badges/3ceda343-f48b-483e-8230-fcf346e06b82',
+    },
     {
       issuer: 'Google Cloud',
       code: 'PR000309',
       name: 'Generative AI Leader',
-      /** Issue date on the credential, as `YYYY-MM-DD`. */
+      domains: ['AI'],
       earned: '2026-03-27',
       url: 'https://www.credly.com/badges/501acfa5-9745-4f0f-bdbb-b0021a9322c0',
     },
   ],
 };
+
+/** Each issuer in `otherCertifications` once, for headings. */
+export const otherIssuers = [...new Set(profile.otherCertifications.map(({ issuer }) => issuer))];
 
 for (const { name, earned } of profile.otherCertifications) {
   const date = new Date(earned);

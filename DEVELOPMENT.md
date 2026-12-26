@@ -17,7 +17,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
-| `/certifications`                                               | `microsoft-certifications.md` and retirement dates       |
+| `/certifications`                                               | `microsoft-certifications.md` and `src/data/profile.ts`  |
 | `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
 | `/teaching-kids`                                                | `src/content/posts/teaching-kids/*.md`                   |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
@@ -49,7 +49,7 @@ the full tag index. Page one keeps its URL; later pages add `page/2`, `page/3` a
 ## Commands
 
 Use Node.js 22.23.4 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
-The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.json`.
+The tools also support 24.16 or later in the 24.x line, and 26.3 or newer; see `engines` in `package.json`.
 
 The build prints the CV with Playwright's headless Chromium. Install it once, and again after
 `playwright-core` is updated, with `npx playwright-core install --only-shell chromium`. On Debian
@@ -119,9 +119,10 @@ before Astro adds them to its collections.
   on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
   AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
   `README.md` by hand. The exam table on `/ch` uses the same records as `/certifications`;
-  add the Chinese name to `certificationNamesZh`. Certifications from other issuers (currently
-  Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
-  `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
+  add the Chinese name to `certificationNamesZh`. Certifications from other issuers, such as AMD, are
+  `otherCertifications` in `src/data/profile.ts`, newest first, with `earned` as the `YYYY-MM-DD`
+  issue date. The site lists them and their issuers from there; add them to `README.md` and
+  `notes.md` by hand. When Microsoft announces that an exam will retire (see its
   [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),
   add the exam code and date to `src/content/certification-retirements.yaml`. `/certifications`
   labels the exam Retiring until that date and Retired from then on.
@@ -285,7 +286,7 @@ must be set to **GitHub Actions** (Settings → Pages).
   Dependabot groups them. Two are pinned to the versions that Astro itself uses:
   `@astrojs/markdown-satteri`, which configures Markdown in `astro.config.mjs`, and
   `@astrojs/internal-helpers`, so that the Markdown loader reads front matter the way Astro does
-  when deciding whether a file is a draft. If Astro needs a newer Node.js, raise `engines` in
+  when deciding whether a file is a draft. If any update needs a newer Node.js, raise `engines` in
   `package.json` and the version in this guide and [CONTRIBUTING.md](CONTRIBUTING.md) too.
 - `overrides` in `package.json` gives `svgo`, which Astro installs, newer versions of `css-select`
   and `css-what`, because the ones it asks for have known vulnerabilities. Remove it once `svgo`
