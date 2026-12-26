@@ -2,6 +2,7 @@
 title: "Apple's 'goto fail' Bug: The TLS Check That Never Ran"
 description: How one extra jump in Apple's TLS library let a client trust the wrong server, and which checks can catch that mistake before a merge.
 date: 2026-12-14
+updated: 2026-12-26
 tags: [Apple, TLS, Static Analysis, Software Engineering]
 ---
 
@@ -30,5 +31,7 @@ The connection could still be encrypted, but with the wrong party. Someone able 
 - Treat Clang’s [unreachable-code warning](https://clang.llvm.org/docs/DiagnosticsReference.html#wunreachable-code) as an error (`-Werror=unreachable-code`).
 - Run [clang-tidy’s braces check](https://clang.llvm.org/extra/clang-tidy/checks/readability/braces-around-statements.html) and check formatting with `clang-format` so reviewers can see which statements belong to each `if`.
 - Test rejection, not just success: a valid signature should pass, and an invalid one must stop the handshake. A verifier that skips the check can still pass every valid-signature test.
+
+The same checks are just as useful for [code written by an AI agent](/posts/2026/code-is-becoming-cheaper).
 
 _This post was first published on [helloacm.com](https://helloacm.com/apples-famous-goto-fail-bug-how-one-extra-line-of-code-broke-ssl-security/) and [苹果著名的 goto fail 漏洞：多写了一行代码，竟然让 SSL 安全验证失效了！](https://justyy.com/archives/73173)._

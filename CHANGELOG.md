@@ -6,7 +6,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way.
+- One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way. My other [posts](https://doctorlai.github.io/posts/) now link to each other too.
 
 ## 2026-12-24
 

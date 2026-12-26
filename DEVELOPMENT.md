@@ -187,7 +187,7 @@ and in the RSS feed, and gets links to the newer and older post at its bottom. P
 `date`, not by folder. Each tag gets a page at `/posts/tags/<tag>`; symbols are spelled out in the
 URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `draft: true` to
 preview a post with `npm run dev` without publishing it. Add each post image to the
-[gallery](#images) before publishing.
+[gallery](#images) before publishing. Link one to three relevant posts in the text.
 
 No post or gallery source file may be named `index.md`, even with a `slug:` override. The resolved
 entry ID must not end in an `index` segment or be a page path such as `page/2`, post IDs must not

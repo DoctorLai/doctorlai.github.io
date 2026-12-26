@@ -2,7 +2,7 @@
 title: 'Is 1,000,003 Prime? Trial Division with 6k ± 1'
 description: How a Python primality test can get the same answer with 334 remainder checks instead of 1,000,001, and why 49 is a useful test case.
 date: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-26
 tags: [Algorithms, Number Theory, Prime Numbers, Python, Competitive Programming, LeetCode, Teaching]
 ---
 
@@ -20,7 +20,7 @@ Here's the second reason I like 49. It's `6 × 8 + 1`, but it's also `7 × 7`. T
 
 ## The Python test
 
-`isqrt(n)` gives the exact integer part of √n. Python's `range` excludes its upper bound, so I add one. The check on `d + 2` keeps the second member of the last pair within the limit.
+`isqrt(n)` gives [the exact integer part of √n](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root). Python's `range` excludes its upper bound, so I add one. The check on `d + 2` keeps the second member of the last pair within the limit.
 
 ```python
 from math import isqrt
@@ -54,7 +54,7 @@ For 1,000,003, the integer square root is 1,000. The last pair we try is (995, 9
 
 The square-root bound cuts the worst-case number of divisions from **O(n) to O(√n)**. Skipping multiples of 2 and 3 reduces the constant factor. The table counts `%` operations, not elapsed time.
 
-This is a small example of *wheel factorisation*. If we also check 5 up front, only eight candidates out of every 30 remain. For lots of queries below a known limit, I'd build a Sieve of Eratosthenes instead. For a single very large integer, I'd consider Miller–Rabin.
+This is a small example of *wheel factorisation*. If we also check 5 up front, only eight candidates out of every 30 remain. For lots of queries below a known limit, I'd build a [Sieve of Eratosthenes](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) instead. For a single very large integer, I'd consider Miller–Rabin.
 
 ## Teaching Kids Programming: Day 774
 
@@ -64,7 +64,7 @@ On 13 December 2026, the kids and I worked through [LeetCode 3770: Largest Prime
 
 On the left of the board, we crossed out the forms divisible by 2 or 3. That left `6k + 1` and `6k + 5`. The second is one less than the next multiple of six: `6k + 5 = 6(k + 1) − 1`. That's where the **6k ± 1** in trial division comes from.
 
-As of 16 December 2026, the latest episode in my [Teaching Kids Programming playlist on YouTube](https://www.youtube.com/watch?v=uMD-9jdqxOA&list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A) was [Day 711, on the halting problem](https://www.youtube.com/watch?v=le6cyVQzXfg). We recorded that lesson on 22 June 2025, so my uploads were 63 episodes (about 18 months) behind schedule.
+As of 16 December 2026, the latest episode in my [Teaching Kids Programming playlist on YouTube](https://www.youtube.com/watch?v=uMD-9jdqxOA&list=PL0tRUxz8YTPSnMC2Rc17zE8DcQcyOlc4A) was [Day 711, on the halting problem](https://www.youtube.com/watch?v=le6cyVQzXfg). We recorded that lesson on 22 June 2025, so [my uploads were 63 episodes (about 18 months) behind schedule](/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube).
 
 _Adapted from the original articles. Text, code and illustration: [HelloACM](https://helloacm.com/about/), [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/)._
 

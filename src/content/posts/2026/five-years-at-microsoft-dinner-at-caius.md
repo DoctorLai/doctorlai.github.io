@@ -2,10 +2,11 @@
 title: 'Five Years at Microsoft Research Cambridge: Dinner at Gonville & Caius'
 description: I celebrated five years at Microsoft over a three-course dinner in the Senior Parlour at Gonville & Caius College. My former manager was there for his twentieth anniversary.
 date: 2026-12-14
+updated: 2026-12-26
 tags: [Microsoft, Microsoft Research, Cambridge, Work Anniversary]
 ---
 
-In July I received [my five-year crystal](/posts/2026/five-and-a-half-years-at-microsoft) from Microsoft Research Cambridge. On 6 October 2026, about a dozen of us sat down for the service awards dinner in the Senior Parlour at Gonville & Caius College, University of Cambridge. My former manager was celebrating twenty years. Each employee could invite one family member to the dinner.
+In July, five years after [joining Microsoft Research Cambridge](/posts/2026/joining-my-dream-company-microsoft), I received [my five-year crystal](/posts/2026/five-and-a-half-years-at-microsoft). On 6 October 2026, about a dozen of us sat down for the service awards dinner in the Senior Parlour at Gonville & Caius College, University of Cambridge. My former manager was celebrating twenty years. Each employee could invite one family member to the dinner.
 
 [![Ghibli-style illustration of two smiling diners leaning together for a selfie in the Senior Parlour.](../../images/caius-dinner/illustrated-selfie.png)](/images/caius-dinner/illustrated-selfie)
 

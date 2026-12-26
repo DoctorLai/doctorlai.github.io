@@ -2,6 +2,7 @@
 title: 'Joining My Dream Company: Microsoft!'
 description: I was about ten when I started programming on MS-DOS 6.22. Twenty-five years later, I joined Microsoft Research Cambridge as a senior software engineer.
 date: 2026-12-16
+updated: 2026-12-26
 tags: [Microsoft, Microsoft Research, Career, MS-DOS, Windows]
 ---
 
@@ -28,4 +29,4 @@ _In August 2021, I wrote a longer account in Chinese of how I joined Microsoft R
 
 ## Update: 16 December 2026
 
-I've decided to accept Microsoft's generous Voluntary Exit Offer (VEO). My last day at Microsoft will be 31 December 2026.
+I've decided to accept Microsoft's generous Voluntary Exit Offer (VEO). My last day at Microsoft will be 31 December 2026, after [five and a half years](/posts/2026/five-and-a-half-years-at-microsoft).

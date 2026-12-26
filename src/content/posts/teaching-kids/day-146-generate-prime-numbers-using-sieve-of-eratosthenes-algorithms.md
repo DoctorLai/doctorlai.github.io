@@ -37,3 +37,5 @@ print([i for i, keep in enumerate(prime) if keep])  # [2, 3, 5, 7, 11, 13, 17, 1
 ```
 
 The linked problem counts primes **below** a limit. With limit 11 the answer is four: 2, 3, 5 and 7. Raising the limit to 12 is what finally admits 11.
+
+To test one large number on its own, [trial division with 6k ± 1](/posts/2026/optimising-prime-testing) needs far less work than a full sieve.

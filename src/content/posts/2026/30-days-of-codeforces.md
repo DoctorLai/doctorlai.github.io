@@ -2,6 +2,7 @@
 title: '30 Days of Codeforces: Will I Ever Run Out of Problems?'
 description: I've solved 37 problems in the past month. If I solve one on the train to London and another on the way home, can I catch up with Codeforces?
 date: 2026-12-17
+updated: 2026-12-26
 tags: [Codeforces, Competitive Programming, Algorithms, Python]
 ---
 
@@ -27,7 +28,7 @@ Even at three a day, I'd still need about 31 years. And the pace varies. I count
 
 I think I'll stick to one a day. I'll certainly never get bored.
 
-In the near future, if I commute to London by train, I plan to solve a problem on my iPad on the way in. If I get it accepted before I reach London, I'll have a second problem for the journey home. If not, I'll still have the first one.
+In the near future, if I commute to London by train, I plan to [solve a problem on my iPad](/posts/2026/weekend-coffee-and-coding-at-costa) on the way in. If I get it accepted before I reach London, I'll have a second problem for the journey home. If not, I'll still have the first one.
 
 ## Happy New Year!
 

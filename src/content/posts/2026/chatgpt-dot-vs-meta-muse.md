@@ -2,6 +2,7 @@
 title: "ChatGPT's Dot vs Meta's Muse: When AI Starts the Conversation"
 description: ChatGPT's Dot remembered my micro:bit lesson and suggested a Christmas workshop in Cambridge for me and the boys before I thought to ask.
 date: 2026-12-17
+updated: 2026-12-26
 tags: [AI, ChatGPT, OpenAI, Meta, AI Agents]
 ---
 
@@ -11,11 +12,11 @@ I hadn't asked Dot what to do over the Christmas holidays.
 
 Cambridge's Centre for Computing History is running a workshop called [Pico-Powered Pines](https://www.computinghistory.org.uk/det/77618/Pico-Powered-Pines-Monday-21st-December-2026/) on 21 December. You wire seven LEDs to a Raspberry Pi Pico 2 W and write a web page to control the lights on your Christmas tree from your mobile phone.
 
-What caught my eye was Dot's reason for sending it to me. It said the workshop “made me think of your micro:bit flashing-lights lesson”. Years ago, I [taught children how to make the lights flash on a BBC micro:bit](/posts/2026/teaching-microbit-at-chesterton#tutorials-in-english).
+What caught my eye was Dot's reason for sending it to me. It said the workshop “made me think of your [micro:bit flashing-lights lesson](/posts/teaching-kids-day-418-how-to-make-flashing-lights-on-microbit)”. Years ago, I [taught children how to make the lights flash on a BBC micro:bit](/posts/2026/teaching-microbit-at-chesterton#tutorials-in-english).
 
 [![Dot flags falling disk space and repeated Cloudflare alerts, then suggests a Christmas tree workshop because it remembers my micro:bit lesson.](../../images/chatgpt-dot/messages.png)](/images/chatgpt-dot/messages)
 
-For years, I started every conversation with a chatbot. I asked a question and it replied. Now **Dot starts the conversation**. That's what I mean by a proactive assistant.
+For years, I started every conversation with a chatbot. [I asked a question and it replied](/posts/2026/why-keep-blogging-in-the-ai-era#ai-is-changing-how-people-acquire-knowledge). Now **Dot starts the conversation**. That's what I mean by a proactive assistant.
 
 I think these AI assistants are beginning to feel quite alive. “I saw this and thought of you” is the sort of message I'd expect from a friend.
 

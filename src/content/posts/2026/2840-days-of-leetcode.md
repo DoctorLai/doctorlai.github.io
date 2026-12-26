@@ -2,7 +2,7 @@
 title: '2,840 Days of LeetCode: Why Problem-Solving Skills Still Matter in the Age of AI'
 description: What a 2,840-day coding streak, recent interviews and Codeforces with my children taught me about why problem-solving skills still matter in the age of AI.
 date: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-26
 tags: [LeetCode, Codeforces, Algorithms, Competitive Programming, AI, Coding Interview]
 ---
 
@@ -44,7 +44,7 @@ One of my children joked that every Codeforces problem feels like an English rea
 
 We have recently been sorting problems by the number of successful solvers, starting with relatively easy problems, typically Problem A from various contests.
 
-On Codeforces, maintaining a daily activity streak requires solving at least one previously unsolved problem.
+On Codeforces, [maintaining a daily activity streak](/posts/2026/30-days-of-codeforces) requires solving at least one previously unsolved problem.
 
 My son asked me an interesting question:
 
@@ -66,11 +66,11 @@ Rather than worrying about running out of problems, perhaps the more realistic c
 
 ## AI Can Write Code, but Thinking Still Matters
 
-What we are really training by solving programming problems every day is our ability to think, rather than simply our ability to write code.
+What we are really training by [solving programming problems every day](/posts/2026/weekend-coffee-and-coding-at-costa) is our ability to think, rather than simply our ability to write code.
 
 I think the emergence of AI is somewhat different from the invention of the calculator.
 
-Calculators can replace repetitive arithmetic operations, but they do not eliminate the value of mathematical thinking. Similarly, AI can automate a significant portion of code generation, but problem-solving skills remain incredibly important.
+Calculators can replace repetitive arithmetic operations, but they do not eliminate the value of mathematical thinking. Similarly, [AI can automate a significant portion of code generation](/posts/2026/code-is-becoming-cheaper), but problem-solving skills remain incredibly important.
 
 Data structures and algorithms, software architecture, distributed system design, performance optimisation and engineering trade-offs are precisely the kinds of knowledge that enable us to use AI effectively, formulate high-quality prompts and critically evaluate AI-generated solutions.
 

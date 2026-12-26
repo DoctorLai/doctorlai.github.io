@@ -2,6 +2,7 @@
 title: 'Just Here for the Soy Sauce: Coming 22nd in a Real-Time Bidding Contest'
 description: How do you decide what an ad is worth while the web page is still loading? In 2013 I entered iPinYou's contest to write an algorithm for it, and came 22nd in season two.
 date: 2026-12-24
+updated: 2026-12-26
 tags: [Real-Time Bidding, Google AdSense, Algorithms, Machine Learning, Python]
 ---
 
@@ -50,7 +51,7 @@ def getBidPrice(self, bidRequest):
 
 Random bids have one thing going for them: they can't overfit, because they ignore the data completely. When I first wrote about the contest in 2014, I said they don't do too badly, either. That depends on the budget. Researchers from UCL and iPinYou [tested random bidding on the contest data](https://arxiv.org/abs/1407.7073) the same year. On the season-two ads, with half of the original budget, random bids scored 60% as much as bids based on predicted clicks. With 1/32 of it, they managed only 9%.
 
-To predict a click, you might look at the day of the week, the browser and whether the ad is at the top of the page. Naive Bayes is a simple way to turn all that into a probability. Sadly, I didn't know much about machine learning back then. I got round to naive Bayes in 2017, for [a rock-paper-scissors bot that was also playing at random](https://helloacm.com/applying-naive-bayes-algorithm-in-rock-scissor-paper-game/).
+To predict a click, you might look at the day of the week, the browser and whether the ad is at the top of the page. [Naive Bayes](/posts/teaching-kids-day-304-introduction-to-probability-and-naive-bayes-theorem-math) is a simple way to turn all that into a probability. Sadly, I didn't know much about machine learning back then. I got round to naive Bayes in 2017, for [a rock-paper-scissors bot that was also playing at random](https://helloacm.com/applying-naive-bayes-algorithm-in-rock-scissor-paper-game/).
 
 ## It's official
 
