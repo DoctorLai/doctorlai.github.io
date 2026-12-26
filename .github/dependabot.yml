@@ -17,6 +17,8 @@ updates:
       eslint:
         patterns: ['eslint', '@eslint/*']
       minor-and-patch:
+        # Without patterns, this group would outrank wildcards such as '@astrojs/*' above.
+        patterns: ['*']
         update-types: [minor, patch]
     ignore:
       # @astrojs/check supports TypeScript 5 and 6.
