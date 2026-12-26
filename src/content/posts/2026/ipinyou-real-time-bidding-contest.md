@@ -53,6 +53,8 @@ Random bids have one thing going for them: they can't overfit, because they igno
 
 To predict a click, you might look at the day of the week, the browser and whether the ad is at the top of the page. [Naive Bayes](/posts/teaching-kids-day-304-introduction-to-probability-and-naive-bayes-theorem-math) is a simple way to turn all that into a probability. Sadly, I didn't know much about machine learning back then. I got round to naive Bayes in 2017, for [a rock-paper-scissors bot that was also playing at random](https://helloacm.com/applying-naive-bayes-algorithm-in-rock-scissor-paper-game/).
 
+I've since written a longer article on HelloACM, [Real-Time Bidding (RTB) Algorithms Explained](https://helloacm.com/real-time-bidding-rtb-algorithms-explained-my-experience-in-the-ipinyou-algorithm-competition/). It shows a simple way to turn a predicted click-through rate into a bid, and compares spending the budget with the [knapsack problem](/posts/teaching-kids-day-372-0-1-knapsack-problem-via-top-down-dynamic-programming-algorithm).
+
 ## It's official
 
 iPinYou later confirmed my result in [a letter](/images/ipinyou-contest/letter), complete with a red company seal.
