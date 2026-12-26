@@ -144,6 +144,8 @@ export const profile = {
       /** Issue date on the credential, as `YYYY-MM-DD`. */
       earned: '2026-12-26',
       url: 'https://www.credly.com/badges/3ceda343-f48b-483e-8230-fcf346e06b82',
+      /** Optional related post, linked from the card. */
+      post: '/posts/2026/introduction-to-amd-rocm',
     },
     {
       issuer: 'Google Cloud',

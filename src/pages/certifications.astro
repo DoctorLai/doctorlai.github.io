@@ -55,7 +55,7 @@ const countByLevel = (level: CertificationLevel) =>
       <h2 id="other">{issuers}</h2>
     </div>
     <ul class="card-grid">
-      {otherCertifications.map(({ issuer, name, domains, earned, url }) => (
+      {otherCertifications.map(({ issuer, name, domains, earned, url, post }) => (
         <li class="card">
           <p class="muted">
             <strong>{issuer}</strong>
@@ -66,6 +66,7 @@ const countByLevel = (level: CertificationLevel) =>
             <ExternalLink href={url} aria-label={`Credential for ${issuer} ${name}`}>
               Credential
             </ExternalLink>
+            {post && <a href={post}>Post</a>}
             <time class="muted" datetime={earned}>
               {formatDate(new Date(earned))}
             </time>

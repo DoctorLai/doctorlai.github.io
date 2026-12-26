@@ -214,7 +214,7 @@ describe('/certifications', () => {
     const section = $('main section').first();
     const cards = section.find('.card');
     expect(cards).toHaveLength(profile.otherCertifications.length);
-    for (const [index, { issuer, name, earned, url }] of profile.otherCertifications.entries()) {
+    for (const [index, { issuer, name, earned, url, post }] of profile.otherCertifications.entries()) {
       const card = cards.eq(index);
       expect(section.find('h2').text()).toContain(issuer);
       expect(card.text()).toContain(issuer);
@@ -222,6 +222,10 @@ describe('/certifications', () => {
       expect(card.find('time').attr('datetime')).toBe(earned);
       expect(card.find('a').attr('href')).toBe(url);
       expect(page('/')(`section[aria-labelledby="certifications"] a[href="${url}"]`), name).toHaveLength(1);
+      if (post) {
+        expect(card.find(`a[href="${post}"]`), name).toHaveLength(1);
+        expect(page(post)(`.prose a[href="${url}"]`), post).toHaveLength(1);
+      }
     }
   });
 
