@@ -17,7 +17,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
 | `/projects`                                                     | `src/content/projects.yaml`                              |
-| `/certifications`                                               | `microsoft-certifications.md` and retirement dates       |
+| `/certifications`                                               | `microsoft-certifications.md` and `src/data/profile.ts`  |
 | `/cpd`                                                          | `src/content/cpd.yaml` and the certification sources     |
 | `/teaching-kids`                                                | `src/content/posts/teaching-kids/*.md`                   |
 | `/posts/`, `/posts/<slug>`, `/posts/tags/`, `/posts/tags/<tag>` | `src/content/posts/**/*.md`                              |
@@ -119,9 +119,10 @@ before Astro adds them to its collections.
   on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
   AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
   `README.md` by hand. The exam table on `/ch` uses the same records as `/certifications`;
-  add the Chinese name to `certificationNamesZh`. Certifications from other issuers (currently
-  Google Cloud) are `otherCertifications` in `src/data/profile.ts`, with `earned` as the
-  `YYYY-MM-DD` issue date. When Microsoft announces that an exam will retire (see its
+  add the Chinese name to `certificationNamesZh`. Certifications from other issuers, such as AMD, are
+  `otherCertifications` in `src/data/profile.ts`, newest first, with `earned` as the `YYYY-MM-DD`
+  issue date. The site lists them and their issuers from there; add them to `README.md` and
+  `notes.md` by hand. When Microsoft announces that an exam will retire (see its
   [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),
   add the exam code and date to `src/content/certification-retirements.yaml`. `/certifications`
   labels the exam Retiring until that date and Retired from then on.

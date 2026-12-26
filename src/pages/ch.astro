@@ -4,7 +4,7 @@ import ExternalLink from '../components/ExternalLink.astro';
 import ProjectLinks from '../components/ProjectLinks.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { certificationNamesZh, projectDescriptionsZh, rolesZh } from '../data/chinese';
-import { profile, projectCategories } from '../data/profile';
+import { otherIssuers, profile, projectCategories } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCertifications, getExperiences, getPosts, getProjects, getPublications } from '../lib/content';
 import { toIsoDate } from '../lib/dates';
@@ -213,11 +213,16 @@ const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'long', timeZone: 'UT
       </details>
     </section>
 
-    <section class="section" aria-labelledby="google云认证">
-      <SectionHeader id="google云认证" title="Google Cloud 认证" href="/certifications#other" linkLabel="证书详情" />
+    <section class="section" aria-labelledby="其他认证">
+      <SectionHeader
+        id="其他认证"
+        title={`${otherIssuers.join('、')} 认证`}
+        href="/certifications#other"
+        linkLabel="证书详情"
+      />
       {profile.otherCertifications.map((cert) => (
         <p>
-          <time datetime={cert.earned}>{date.format(new Date(cert.earned))}</time> · {cert.code} ·
+          <time datetime={cert.earned}>{date.format(new Date(cert.earned))}</time> · {cert.code && `${cert.code} · `}
           <ExternalLink href={cert.url} lang="en">
             {cert.issuer} · {cert.name}
           </ExternalLink>

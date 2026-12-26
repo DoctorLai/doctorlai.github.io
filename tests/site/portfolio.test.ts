@@ -208,6 +208,23 @@ describe('/certifications', () => {
       expect(label.text().trim().split(/\s/)[0], code).toBe(date <= today ? 'Retired' : 'Retiring');
     });
   });
+
+  it('shows other issuers first, under a heading that names each of them, and links them from the home page', () => {
+    const $ = page('/certifications');
+    const section = $('main section').first();
+    const cards = section.find('.card');
+    expect(cards).toHaveLength(profile.otherCertifications.length);
+    for (const [index, { issuer, name, earned, url }] of profile.otherCertifications.entries()) {
+      const card = cards.eq(index);
+      expect(section.find('h2').text()).toContain(issuer);
+      expect(card.text()).toContain(issuer);
+      expect(card.find('h3').text()).toBe(name);
+      expect(card.find('time').attr('datetime')).toBe(earned);
+      expect(card.find('a').attr('href')).toBe(url);
+      expect(page('/')(`section[aria-labelledby="certifications"] a[href="${url}"]`), name).toHaveLength(1);
+    }
+  });
+
   it('shows a card for every row of microsoft-certifications.md', () => {
     const $ = page('/certifications');
     const certifications = parseCertificationsMarkdown(readSource('microsoft-certifications.md'));

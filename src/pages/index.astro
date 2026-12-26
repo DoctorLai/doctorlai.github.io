@@ -5,7 +5,7 @@ import PostList from '../components/PostList.astro';
 import ProjectLinks from '../components/ProjectLinks.astro';
 import PublicationItem from '../components/PublicationItem.astro';
 import SectionHeader from '../components/SectionHeader.astro';
-import { initials, profile, projectCategories } from '../data/profile';
+import { initials, otherIssuers, profile, projectCategories } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import {
   getCertifications,
@@ -236,9 +236,16 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
       <SectionHeader id="certifications" title="Certifications" href="/certifications" linkLabel="All certifications" />
       <p>
         <strong>{certifications.length} Microsoft certifications</strong> by exam code, including{' '}
-        {expertCertifications.length} at Expert level:
+        {expertCertifications.length} at Expert level, plus {new Intl.ListFormat('en-GB').format(otherIssuers)}:
       </p>
       <ul class="chips">
+        {profile.otherCertifications.map(({ issuer, name, url }) => (
+          <li>
+            <ExternalLink class="chip" href={url}>
+              {issuer} · {name}
+            </ExternalLink>
+          </li>
+        ))}
         {expertCertifications.map((certification) => (
           <li>
             <ExternalLink class="chip" href={certification.credential.url} title={certification.name}>

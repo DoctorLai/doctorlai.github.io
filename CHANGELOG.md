@@ -4,8 +4,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- [AMD ROCm Certified Associate](https://doctorlai.github.io/certifications#other), earned on 26 December 2026.
+
 ### Changed
 
+- [Certifications](https://doctorlai.github.io/certifications) shows AMD and Google Cloud above the Microsoft certifications, and the homepage now lists them too.
 - [Just Here for the Soy Sauce](https://doctorlai.github.io/posts/2026/ipinyou-real-time-bidding-contest) now links to my longer HelloACM article, [Real-Time Bidding (RTB) Algorithms Explained](https://helloacm.com/real-time-bidding-rtb-algorithms-explained-my-experience-in-the-ipinyou-algorithm-competition/).
 
 ## 2026-12-26

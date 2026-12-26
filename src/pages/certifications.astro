@@ -1,6 +1,6 @@
 ---
 import ExternalLink from '../components/ExternalLink.astro';
-import { profile } from '../data/profile';
+import { otherIssuers, profile } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { retirementLabel, type CertificationLevel } from '../lib/certifications';
 import { getCertifications, getRetirements } from '../lib/content';
@@ -9,26 +9,25 @@ import { formatDate, toIsoDate } from '../lib/dates';
 const certifications = getCertifications();
 const retirements = await getRetirements();
 const today = toIsoDate(new Date());
+const retirementDates = 'https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams';
+const { otherCertifications } = profile;
+const issuers = new Intl.ListFormat('en-GB').format(otherIssuers);
 const countByLevel = (level: CertificationLevel) =>
   certifications.filter((certification) => certification.level === level).length;
 ---
 
 <BaseLayout
   title="Certifications"
-  description={`Zhihua Lai's ${certifications.length} Microsoft certifications by exam code across Azure, AI, security, GitHub, data and Power Platform.`}
+  description={`Zhihua Lai's ${certifications.length} Microsoft certifications by exam code across Azure, AI, security, GitHub, data and Power Platform, plus ${issuers}.`}
 >
   <header class="page-header">
     <h1>Certifications</h1>
     <p>
-      {certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform. Each
-      exam code counts separately, including AI-900 and AI-901. The original table is at{' '}
-      <a href="/microsoft-certifications">/microsoft-certifications</a>. See my{' '}
+      {certifications.length} Microsoft certifications across Azure, AI, security, GitHub, data and Power Platform, plus{' '}
+      {otherCertifications.length} from {issuers}. Each Microsoft exam code counts separately, including AI-900 and
+      AI-901. The original table is at <a href="/microsoft-certifications">/microsoft-certifications</a>. See my{' '}
       <a href="/cpd">Continuous Professional Development (CPD) log</a> for dated passes and renewals. Retiring and
-      Retired labels show Microsoft's{' '}
-      <ExternalLink href="https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams">
-        exam retirement dates
-      </ExternalLink>
-      .
+      Retired labels show Microsoft's <ExternalLink href={retirementDates}>exam retirement dates</ExternalLink>.
     </p>
   </header>
 
@@ -46,10 +45,35 @@ const countByLevel = (level: CertificationLevel) =>
       <span>Associate level</span>
     </li>
     <li class="stat">
-      <strong>{profile.otherCertifications.length}</strong>
-      <span>Google Cloud</span>
+      <strong>{otherCertifications.length}</strong>
+      <span>{issuers}</span>
     </li>
   </ul>
+
+  <section class="section" aria-labelledby="other">
+    <div class="section-header">
+      <h2 id="other">{issuers}</h2>
+    </div>
+    <ul class="card-grid">
+      {otherCertifications.map(({ issuer, name, domains, earned, url }) => (
+        <li class="card">
+          <p class="muted">
+            <strong>{issuer}</strong>
+          </p>
+          <h3>{name}</h3>
+          <p class="card-text">{domains.join(' · ')}</p>
+          <p class="card-footer">
+            <ExternalLink href={url} aria-label={`Credential for ${issuer} ${name}`}>
+              Credential
+            </ExternalLink>
+            <time class="muted" datetime={earned}>
+              {formatDate(new Date(earned))}
+            </time>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   <section class="section" aria-labelledby="microsoft">
     <div class="section-header">
@@ -86,28 +110,6 @@ const countByLevel = (level: CertificationLevel) =>
           </li>
         );
       })}
-    </ul>
-  </section>
-
-  <section class="section" aria-labelledby="other">
-    <div class="section-header">
-      <h2 id="other">Google Cloud</h2>
-    </div>
-    <ul class="card-grid">
-      {profile.otherCertifications.map((certification) => (
-        <li class="card">
-          <p class="muted">
-            <strong>{certification.issuer}</strong>
-          </p>
-          <h3>{certification.name}</h3>
-          <p class="card-footer">
-            <ExternalLink href={certification.url}>Credential</ExternalLink>
-            <time class="muted" datetime={certification.earned}>
-              {formatDate(new Date(certification.earned))}
-            </time>
-          </p>
-        </li>
-      ))}
     </ul>
   </section>
 </BaseLayout>
