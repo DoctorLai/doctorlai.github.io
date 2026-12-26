@@ -6,6 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- Live demo links to the online tutorials for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/) on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/sitemap.xml) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/sitemap.xml).
+
+## 2026-12-26
+
+### Added
+
 - One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way. In most lessons, ideas in the notes also link to the lessons that explain them.
 - My other [posts](https://doctorlai.github.io/posts/) now link to each other, and to pages with more background.
 
