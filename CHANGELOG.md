@@ -4,14 +4,15 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- [A Light Introduction to AMD ROCm](https://doctorlai.github.io/posts/2026/introduction-to-amd-rocm), linked from my AMD certificate on the [Certifications](https://doctorlai.github.io/certifications#other) page, with a [chart of what limits an MI300X](https://doctorlai.github.io/images/mi300x-roofline).
+- Added a LinkedIn link to [A Light Introduction to AMD ROCm](https://doctorlai.github.io/posts/2026/introduction-to-amd-rocm).
 
 ## 2026-12-26
 
 ### Added
 
+- [A Light Introduction to AMD ROCm](https://doctorlai.github.io/posts/2026/introduction-to-amd-rocm), linked from my AMD certificate on the [Certifications](https://doctorlai.github.io/certifications#other) page, with a [chart of what limits an MI300X](https://doctorlai.github.io/images/mi300x-roofline).
 - [AMD ROCm Certified Associate](https://doctorlai.github.io/certifications#other), earned on 26 December 2026.
 - Live demo links to the online tutorials for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/) on the homepage, Projects page and Chinese profile.
 - [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Steem Proxy Node](https://doctorlai.github.io/steem-proxy-cloudflare/sitemap.xml) and [Simple QR Code](https://doctorlai.github.io/simple-qr-code/sitemap.xml).
