@@ -1,9 +1,9 @@
 import { runInNewContext } from 'node:vm';
-import { load } from 'cheerio';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
 import { adsense, comments, projectSitemaps } from '../../src/data/site';
 import { assertBuilt, builtFiles, isPublicFile, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
+import { load } from './dom';
 
 beforeAll(assertBuilt);
 

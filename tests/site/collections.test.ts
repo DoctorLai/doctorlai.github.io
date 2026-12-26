@@ -1,10 +1,10 @@
 import type { CollectionEntry } from 'astro:content';
-import { load } from 'cheerio';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { itemsPerPage } from '../../src/data/site';
 import { formatYearMonth, YEAR_MONTH_PATTERN } from '../../src/lib/dates';
 import { tagSlug } from '../../src/lib/posts';
 import { assertBuilt, markdownEntries, page, read, resolve, SITE } from './dist';
+import { load } from './dom';
 
 beforeAll(assertBuilt);
 

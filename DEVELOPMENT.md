@@ -287,6 +287,9 @@ must be set to **GitHub Actions** (Settings → Pages).
   `@astrojs/internal-helpers`, so that the Markdown loader reads front matter the way Astro does
   when deciding whether a file is a draft. If Astro needs a newer Node.js, raise `engines` in
   `package.json` and the version in this guide and [CONTRIBUTING.md](CONTRIBUTING.md) too.
+- `overrides` in `package.json` gives `svgo`, which Astro installs, newer versions of `css-select`
+  and `css-what`, because the ones it asks for have known vulnerabilities. Remove it once `svgo`
+  asks for fixed versions.
 - Astro 7 renders Markdown with Sätteri, so Markdown plugins go in
   `satteri({ hastPlugins, mdastPlugins })` in `astro.config.mjs`. The older
   `markdown.remarkPlugins`/`rehypePlugins` options only work with the `unified()` processor from

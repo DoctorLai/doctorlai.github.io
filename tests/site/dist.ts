@@ -5,8 +5,8 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { load, type CheerioAPI } from 'cheerio';
 import { parse } from 'yaml';
+import { load, type Page } from './dom';
 
 export const SITE = 'https://doctorlai.github.io';
 const DIST = fileURLToPath(new URL('../../dist/', import.meta.url));
@@ -61,10 +61,10 @@ export function isPublicFile(file: string): boolean {
   return isFile(fileURLToPath(new URL(`public${file}`, ROOT)));
 }
 
-const pages = new Map<string, CheerioAPI>();
+const pages = new Map<string, Page>();
 
 /** Parsed HTML of the page served at `urlPath` (or of a built file such as `/404.html`). */
-export function page(urlPath: string): CheerioAPI {
+export function page(urlPath: string): Page {
   const resolved = resolve(urlPath);
   if (!resolved) throw new Error(`Nothing is built for ${urlPath}`);
   let $ = pages.get(resolved.file);
@@ -76,7 +76,7 @@ export function page(urlPath: string): CheerioAPI {
 }
 
 /** Astro's meta-refresh pages generated for `redirects` in astro.config.mjs. */
-export function isRedirectPage($: CheerioAPI): boolean {
+export function isRedirectPage($: Page): boolean {
   return $('meta[http-equiv="refresh"]').length > 0;
 }
 
