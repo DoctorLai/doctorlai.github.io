@@ -49,7 +49,7 @@ the full tag index. Page one keeps its URL; later pages add `page/2`, `page/3` a
 ## Commands
 
 Use Node.js 22.23.4 or later in the 22.x line (`.nvmrc` selects 22 for nvm and CI).
-The tools also support Node.js 24.x and 26 or newer; see `engines` in `package.json`.
+The tools also support 24.16 or later in the 24.x line, and 26.3 or newer; see `engines` in `package.json`.
 
 The build prints the CV with Playwright's headless Chromium. Install it once, and again after
 `playwright-core` is updated, with `npx playwright-core install --only-shell chromium`. On Debian
@@ -286,7 +286,7 @@ must be set to **GitHub Actions** (Settings → Pages).
   Dependabot groups them. Two are pinned to the versions that Astro itself uses:
   `@astrojs/markdown-satteri`, which configures Markdown in `astro.config.mjs`, and
   `@astrojs/internal-helpers`, so that the Markdown loader reads front matter the way Astro does
-  when deciding whether a file is a draft. If Astro needs a newer Node.js, raise `engines` in
+  when deciding whether a file is a draft. If any update needs a newer Node.js, raise `engines` in
   `package.json` and the version in this guide and [CONTRIBUTING.md](CONTRIBUTING.md) too.
 - `overrides` in `package.json` gives `svgo`, which Astro installs, newer versions of `css-select`
   and `css-what`, because the ones it asks for have known vulnerabilities. Remove it once `svgo`
