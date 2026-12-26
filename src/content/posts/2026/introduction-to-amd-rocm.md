@@ -82,4 +82,6 @@ Not every AMD GPU works with every version of ROCm, so check the [compatibility 
 
 What I enjoyed most is how little of this is really about AMD. Slow memory and rounding errors are a problem on anyone's GPU.
 
+_[LinkedIn post](https://www.linkedin.com/posts/doctorlai_amd-rocm-gpucomputing-share-7542643751924465664-CiBY/)_
+
 _AMD ROCm™ is a trademark of Advanced Micro Devices, Inc._
