@@ -130,8 +130,9 @@ export function collectTags(entries: readonly DatedEntry[]): TagSummary[] {
 const LATIN_WORD = /[\p{Script=Latin}\p{N}]+(?:['’-][\p{Script=Latin}\p{N}]+)*/gu;
 const CJK_CHARACTER = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu;
 
-/** Estimated reading time in whole minutes (at least 1), counting CJK text by character. */
-export function readingTimeMinutes(text: string): number {
+/** Estimated reading time in whole minutes (at least 1), counting CJK text by character but not link addresses. */
+export function readingTimeMinutes(markdown: string): number {
+  const text = markdown.replace(/\]\([^)\n]*\)/g, ']');
   const words = text.match(LATIN_WORD)?.length ?? 0;
   const characters = text.match(CJK_CHARACTER)?.length ?? 0;
   return Math.max(1, Math.round(words / 220 + characters / 400));

@@ -159,4 +159,8 @@ describe('readingTimeMinutes', () => {
     expect(readingTimeMinutes('word '.repeat(660))).toBe(3);
     expect(readingTimeMinutes('字'.repeat(1200))).toBe(3);
   });
+
+  it('ignores the addresses of links', () => {
+    expect(readingTimeMinutes('[word](https://example.com/a/b/c) '.repeat(220))).toBe(1);
+  });
 });

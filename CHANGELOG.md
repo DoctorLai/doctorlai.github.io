@@ -9,6 +9,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way. In most lessons, ideas in the notes also link to the lessons that explain them.
 - My other [posts](https://doctorlai.github.io/posts/) now link to each other, and to pages with more background.
 
+### Fixed
+
+- Reading times no longer count the words in link addresses. Six [posts](https://doctorlai.github.io/posts/) looked one minute longer than they are.
+
 ## 2026-12-24
 
 ### Added
