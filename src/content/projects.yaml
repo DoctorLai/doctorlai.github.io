@@ -44,7 +44,7 @@
   url: 'https://github.com/DoctorLai/sokoban-web'
   description: Sokoban web game (推箱子网页游戏).
   category: web
-  demo: 'https://doctorlai.github.io/sokoban-web'
+  demo: 'https://doctorlai.github.io/sokoban-web/'
 
 - id: steem-proxy-cloudflare
   name: Steem Proxy Node (Cloudflare Snippet)
@@ -60,7 +60,7 @@
   url: 'https://github.com/DoctorLai/hex-viewer'
   description: Simple file viewer in hex.
   category: web
-  demo: 'https://doctorlai.github.io/hex-viewer'
+  demo: 'https://doctorlai.github.io/hex-viewer/'
 
 - id: markdown-html-converter
   name: Markdown to HTML Converter
