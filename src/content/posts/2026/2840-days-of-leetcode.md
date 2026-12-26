@@ -30,7 +30,7 @@ Based on my interview experiences over the past two or three months, coding inte
 
 Several leading technology companies continue to ask variations of LeetCode problems, while others have introduced AI-enabled live coding interviews. These typically involve being given an existing repository, quickly understanding its codebase, fixing bugs, implementing new features, and discussing how the solution could be deployed at scale.
 
-Regardless of how interview formats evolve, software engineers still need strong fundamentals, particularly in data structures and algorithms.
+Regardless of how interview formats evolve, software engineers still need strong fundamentals, particularly in [data structures and algorithms](/teaching-kids).
 
 Companies may not necessarily ask questions taken directly from LeetCode, but LeetCode remains an excellent resource for learning and practising problem-solving skills. Its convenience is another advantage: most problems only require implementing a given function, without worrying about input and output handling.
 
@@ -86,7 +86,7 @@ Several companies asked variations of LeetCode Hard problems. After completing t
 
 ## The Power of Compounding
 
-The power of compounding is enormous.
+[The power of compounding](/posts/teaching-kids-day-538-compound-interests-and-eulers-number-math-constant-e) is enormous.
 
 Compared with my previous three attempts at [Google interviews](https://helloacm.com/google-finals-close-to-l5-offered-l4-and-a-big-pie-in-the-sky/), I found this year's Google coding interview noticeably easier and received very strong feedback.
 

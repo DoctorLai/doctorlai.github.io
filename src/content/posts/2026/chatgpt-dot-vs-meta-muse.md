@@ -30,7 +30,7 @@ The clue is the little Gmail icon beside “Latest disk alert” in the first sc
 
 The [plugin directory](https://chatgpt.com/plugins) shows the tools available to Dot. To let it read my emails, I had to connect my Gmail account and grant it access. Now it can flag an important email I might have missed. With Google Calendar connected, it can also draw my attention to an appointment I've overlooked.
 
-My server already emails me when disk space runs low. Dot put the figures from several alerts together: 5.0 GB free, then 3.4 GB, then 2.8 GB. It also spotted that I'd hit the daily request limit for Cloudflare Workers three days in a row. It asked, “Want me to check which Worker is using the most requests? I won’t change anything.”
+My server already emails me when disk space runs low. Dot put the figures from several alerts together: 5.0 GB free, then 3.4 GB, then 2.8 GB. It also spotted that I'd hit the [daily request limit for Cloudflare Workers](https://developers.cloudflare.com/workers/platform/limits/) three days in a row. It asked, “Want me to check which Worker is using the most requests? I won’t change anything.”
 
 [![My ChatGPT plugin settings show “Allow low-risk tools” as the default permission.](../../images/chatgpt-dot/permissions.png)](/images/chatgpt-dot/permissions)
 

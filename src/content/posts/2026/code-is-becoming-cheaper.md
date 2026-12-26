@@ -33,7 +33,7 @@ But imagine opening the app to prepare a WeChat post. You need your nine files i
 
 ## What gets cheaper, and what doesn't?
 
-On earlier side projects, the time it took to write the first version was often enough to put me off starting. Even if I finished it, would I have gone back and added 25 interface languages? Now I can ask an agent to work on translations, tests, documentation or a deployment workflow. One person can take on work that used to make more sense spread across a small team.
+On earlier [side projects](/projects), the time it took to write the first version was often enough to put me off starting. Even if I finished it, would I have gone back and added 25 interface languages? Now I can ask an agent to work on translations, tests, documentation or a deployment workflow. One person can take on work that used to make more sense spread across a small team.
 
 That changes [which skills I need](https://helloacm.com/when-ai-writes-the-code-what-skills-do-developers-still-need/). If the requirement just says “split a picture”, both a browser app and a service that uploads the original file could pass a demo. Choosing between them takes a conversation about privacy and running costs. [Checking the output](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters) still takes arithmetic. Neither question goes away when generating another implementation takes minutes.
 

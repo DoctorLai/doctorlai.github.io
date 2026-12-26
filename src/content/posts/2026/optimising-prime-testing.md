@@ -52,9 +52,9 @@ For 1,000,003, the integer square root is 1,000. The last pair we try is (995, 9
 | 2, then odd numbers up to 1,000 | 500 |
 | 2 and 3, then 6k ± 1 up to 1,000 | 334 |
 
-The square-root bound cuts the worst-case number of divisions from **O(n) to O(√n)**. Skipping multiples of 2 and 3 reduces the constant factor. The table counts `%` operations, not elapsed time.
+The square-root bound cuts the worst-case number of divisions from **[O(n) to O(√n)](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity)**. Skipping multiples of 2 and 3 reduces the constant factor. The table counts `%` operations, not elapsed time.
 
-This is a small example of *wheel factorisation*. If we also check 5 up front, only eight candidates out of every 30 remain. For lots of queries below a known limit, I'd build a [Sieve of Eratosthenes](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) instead. For a single very large integer, I'd consider Miller–Rabin.
+This is a small example of *[wheel factorisation](https://en.wikipedia.org/wiki/Wheel_factorization)*. If we also check 5 up front, only eight candidates out of every 30 remain. For lots of queries below a known limit, I'd build a [Sieve of Eratosthenes](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) instead. For a single very large integer, I'd consider [Miller–Rabin](https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test).
 
 ## Teaching Kids Programming: Day 774
 

@@ -130,8 +130,8 @@ When you open a website that uses programmatic advertising, an automated adverti
 The simplified workflow looks like this:
 
 1. A user opens a webpage, creating an advertising impression opportunity.
-2. A Supply-Side Platform (SSP) makes the advertising opportunity available to an Ad Exchange.
-3. Demand-Side Platforms (DSPs), acting on behalf of advertisers, evaluate the advertising opportunity and decide whether and how much to bid, based on factors such as the ad placement, webpage content, and available user information.
+2. A [Supply-Side Platform (SSP)](https://en.wikipedia.org/wiki/Supply-side_platform) makes the advertising opportunity available to an Ad Exchange.
+3. [Demand-Side Platforms (DSPs)](https://en.wikipedia.org/wiki/Demand-side_platform), acting on behalf of advertisers, evaluate the advertising opportunity and decide whether and how much to bid, based on factors such as the ad placement, webpage content, and available user information.
 4. The Ad Exchange selects the winning advertisement according to its auction rules and eligibility requirements.
 5. The winning advertisement is displayed to the user, and the publisher earns the corresponding advertising revenue under the applicable payment model.
 

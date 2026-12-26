@@ -21,7 +21,7 @@ In my LinkedIn post that day, I included a screenshot of `chkdsk` running under 
 602,704 bytes free
 ```
 
-That's 640 KB of conventional memory. The Surface Pro 7 on the left of my desk arrived in [my welcome pack](https://helloacm.com/welcome-pack-swag-from-microsoft-research-cambridge/) three days before I started. It had 16 GB of RAM.
+That's [640 KB](/posts/teaching-kids-day-599-introduction-to-units-of-information-byte-kb-mb-gb-tb-pb) of conventional memory. The Surface Pro 7 on the left of my desk arrived in [my welcome pack](https://helloacm.com/welcome-pack-swag-from-microsoft-research-cambridge/) three days before I started. It had 16 GB of RAM.
 
 _Adapted from my 5 July 2021 LinkedIn post, "Joining my Dream Company - Microsoft!" You can [view the saved screenshot](https://justyy.com/wp-content/uploads/2021/08/joining-microsoft.jpg) if the [original LinkedIn article](https://www.linkedin.com/pulse/joining-my-dream-company-microsoft-zhihua-lai/) is unavailable._
 

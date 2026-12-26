@@ -22,7 +22,7 @@ I matched the [problems](https://codeforces.com/api/problemset.problems) to thei
 
 At two a day, I'd solve 730 problems a year. Take away the 721 new ones and I'm catching up by **nine problems a year**.
 
-11,487 ÷ 9 works out to about **1,276 years**. I've ignored leap years. I don't think the odd 29 February is going to save me!
+11,487 ÷ 9 works out to about **1,276 years**. I've ignored [leap years](/posts/teaching-kids-day-367-day-of-the-year-leap-year-algorithm). I don't think the odd 29 February is going to save me!
 
 Even at three a day, I'd still need about 31 years. And the pace varies. I counted 816 problems from contests in 2025, so two a day wouldn't even have kept up that year.
 

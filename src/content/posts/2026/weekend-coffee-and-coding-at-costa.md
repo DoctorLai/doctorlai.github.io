@@ -2,6 +2,7 @@
 title: 'Weekend Coffee and Coding at Costa: A Hobby for Life'
 description: After nearly eight years of solving coding problems every day, I still look forward to my Sunday walk to Costa and a green “Accepted” on my iPad.
 date: 2026-12-21
+updated: 2026-12-26
 tags: [LeetCode, Algorithms, Coding Interview, AI, Costa Coffee]
 ---
 
@@ -15,7 +16,7 @@ I used to go to [Kanto](https://justyy.com/archives/70770) as well. Costa has mo
 
 My usual order at Costa was a coffee and a croissant. I could get 8% cashback on Costa gift cards and an extra Green Point for bringing my own cup. Then it occurred to me that, since I drink black coffee, I might as well fill the cup before I leave home. If I forget it, I order a latte or one of the seasonal drinks that would take a bit more effort to make myself.
 
-It reminds me of chess boxing. One round at the chessboard, the next in the ring, then back to the board. My budget version goes **walk, code, walk**. I get 40 minutes of exercise, my brain gets a workout in the middle, and nobody punches me.
+It reminds me of [chess boxing](https://en.wikipedia.org/wiki/Chess_boxing). One round at the chessboard, the next in the ring, then back to the board. My budget version goes **walk, code, walk**. I get 40 minutes of exercise, my brain gets a workout in the middle, and nobody punches me.
 
 ## A second use for my interview book
 
@@ -25,7 +26,7 @@ All I needed was a cheap Bluetooth keyboard and my phone turned sideways.
 
 [![A phone displaying C++ code in landscape mode, propped on a box and a thick green book behind a small Bluetooth keyboard.](../../images/leetcode-phone-keyboard.jpg)](/images/leetcode-phone-keyboard)
 
-If you zoom in, you can see I was solving *Maximum Binary Tree*. And the book I was using to prop up my phone? *Cracking the Coding Interview*.
+If you zoom in, you can see I was solving *[Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/)*. And the book I was using to prop up my phone? *[Cracking the Coding Interview](https://www.crackingthecodinginterview.com/)*.
 
 I've [solved at least one problem a day since 2 March 2019](/posts/2026/2840-days-of-leetcode). Over the years I've got better at spotting a familiar algorithm in an unfamiliar problem. These days I rarely get nervous about the coding round of an interview. There's very little cramming to do when I've already been practising for nearly eight years.
 

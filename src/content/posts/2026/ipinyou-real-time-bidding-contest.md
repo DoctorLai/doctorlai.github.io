@@ -24,13 +24,13 @@ Take a 336 × 280 ad slot on one of my blogs. In 2014, AdSense let me open it up
 
 When you open the page, an ad exchange auctions off that one view. The bidders are demand-side platforms (DSPs), which buy ads on behalf of advertisers. They're told the page's address, which browser you're using and a few other details. In 2013, Google's exchange gave them 100 milliseconds to reply. Any slower and you'd be left waiting for the ad. I explained [who's who in these auctions](/posts/2026/why-keep-blogging-in-the-ai-era#teaching-my-kids-about-internet-advertising-and-rtb) in an earlier post.
 
-At the time, the highest bidder won but paid the second-highest price, a bit like eBay. AdSense [moved to first-price auctions](https://blog.google/products/adsense/our-move-to-a-first-price-auction/) in 2021, so winners now pay what they bid.
+At the time, the highest bidder won but paid [the second-highest price](https://en.wikipedia.org/wiki/Vickrey_auction), a bit like eBay. AdSense [moved to first-price auctions](https://blog.google/products/adsense/our-move-to-a-first-price-auction/) in 2021, so winners now pay what they bid.
 
 Why go to all that trouble for one ad? Because showing a sports car to someone's granny is probably a waste of money. A good algorithm spots who's likely to click and saves its budget for them.
 
 ## One function to write
 
-iPinYou gave us logs of real auctions to learn from and kept some back to test us on. Every team had the same budget. If your algorithm bid more than the price in the log, it won that ad and paid the logged price. You scored a point for each click, plus a bonus if the person went on to do what the advertiser wanted, such as buying something. That was the offline stage. The top few teams then went on to bid for live ads.
+iPinYou gave us [logs of real auctions](https://contest.ipinyou.com/) to learn from and kept some back to test us on. Every team had the same budget. If your algorithm bid more than the price in the log, it won that ad and paid the logged price. You scored a point for each click, plus a bonus if the person went on to do what the advertiser wanted, such as buying something. That was the offline stage. The top few teams then went on to bid for live ads.
 
 It all came down to one function, `getBidPrice`. This is from [iPinYou's sample code](https://web.archive.org/web/20131010110659/http://contest.ipinyou.com/submission_python.shtml):
 

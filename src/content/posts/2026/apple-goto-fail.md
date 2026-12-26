@@ -10,7 +10,7 @@ tags: [Apple, TLS, Static Analysis, Software Engineering]
 
 _Illustration: [HelloACM](https://helloacm.com/about/), [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/)._
 
-In 2014, Apple's Secure Transport library could accept a server's TLS key exchange without verifying its signature (CVE-2014-1266). Two `goto fail;` statements looked like part of the same `if`, but without braces only the first was conditional. The second jumped past the signature check. Despite its name, `fail` just cleaned up and returned the previous operation's status, which could be success.
+In 2014, Apple's Secure Transport library could accept a server's TLS key exchange without verifying its signature ([CVE-2014-1266](https://nvd.nist.gov/vuln/detail/CVE-2014-1266)). Two `goto fail;` statements looked like part of the same `if`, but without braces only the first was conditional. The second jumped past the signature check. Despite its name, `fail` just cleaned up and returned the previous operation's status, which could be success.
 
 Here’s the same mistake in a C file writer, rather than Apple’s TLS code. If the header write succeeds, the function returns zero without ever writing the body:
 
