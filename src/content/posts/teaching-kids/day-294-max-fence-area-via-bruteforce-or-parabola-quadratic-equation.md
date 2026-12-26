@@ -3,7 +3,7 @@ slug: teaching-kids-day-294-max-fence-area-via-bruteforce-or-parabola-quadratic-
 title: "Max Fence Area via Bruteforce or Parabola Quadratic Equation"
 description: "How much area can 32 units of fence enclose if a wall supplies the fourth side?"
 date: 2021-09-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Area optimization, Quadratic functions, Brute force]
 lesson:
   day: 294
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Gg411F7vP/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-max-fence-area-via-bruteforce-algorithm-or-parabola-quadratic-equation/
   practice: https://leetcode.com/problems/container-with-most-water/
+  related: [453]
 ---
 
 How much area can 32 units of fence enclose if a wall supplies the fourth side?

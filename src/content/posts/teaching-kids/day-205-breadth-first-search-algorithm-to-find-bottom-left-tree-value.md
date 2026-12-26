@@ -3,7 +3,7 @@ slug: teaching-kids-day-205-breadth-first-search-algorithm-to-find-bottom-left-t
 title: "Breadth First Search Algorithm to Find Bottom Left Tree Value"
 description: "The bottom-left value is the first value on the deepest occupied level."
 date: 2021-06-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Bottom-left node]
 lesson:
   day: 205
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1fU4y1V7L1/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-find-bottom-left-tree-value/
   leetcode: https://leetcode.com/problems/find-bottom-left-tree-value/
+  related: [206, 92, 468]
 ---
 
 The bottom-left value is the first value on the deepest occupied level.
 
-In a left-to-right breadth-first traversal, save the first node of each new queue batch. If a higher level begins with 2 but the next contains just a 7 far to the right, the answer becomes 7.
+In a left-to-right [breadth-first traversal](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm), save the first node of each new [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) batch. If a higher level begins with 2 but the next contains just a 7 far to the right, the answer becomes 7.
 
 An alternative is to queue right children first and keep the very last node visited.
 

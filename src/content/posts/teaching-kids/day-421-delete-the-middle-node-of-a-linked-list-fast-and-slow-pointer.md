@@ -3,7 +3,7 @@ slug: teaching-kids-day-421-delete-the-middle-node-of-a-linked-list-fast-and-slo
 title: "Delete the Middle Node of a Linked List (Fast and Slow Pointer)"
 description: "Which link must change when we delete the middle of a list?"
 date: 2022-03-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Fast and slow pointers, Middle node, Node deletion]
 lesson:
   day: 421
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7072099336133280292
   helloacm: https://helloacm.com/teaching-kids-programming-delete-the-middle-node-of-a-linked-list-fast-and-slow-pointer/
   leetcode: https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/
+  related: [40, 245]
 ---
 
 Which link must change when we delete the middle of a list?

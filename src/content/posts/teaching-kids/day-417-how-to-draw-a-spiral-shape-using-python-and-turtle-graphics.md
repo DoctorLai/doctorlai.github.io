@@ -3,7 +3,7 @@ slug: teaching-kids-day-417-how-to-draw-a-spiral-shape-using-python-and-turtle-g
 title: "How to Draw a Spiral Shape using Python and Turtle Graphics?"
 description: "A small change to the length of each turtle step turns a square into a spiral."
 date: 2022-03-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Turtle graphics, Spirals, Loops, Python]
 lesson:
   day: 417
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7070258451858850311
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-draw-a-spiral-shape-using-python-and-turtle-graphics/
   practice: https://leetcode.com/problems/spiral-matrix/
+  related: [406, 414, 420]
 ---
 
 A small change to the length of each turtle step turns a square into a spiral.

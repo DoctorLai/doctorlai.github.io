@@ -3,7 +3,7 @@ slug: teaching-kids-day-569-binary-tree-zigzag-level-order-traversal-via-breadth
 title: "Binary Tree Zigzag Level Order Traversal (via Breadth First Search Algorithm)"
 description: "A zigzag traversal changes how we report a level, not which children belong to the next level."
 date: 2023-02-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Zigzag traversal]
 lesson:
   day: 569
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7203728235807375887
   helloacm: https://helloacm.com/teaching-kids-programming-binary-tree-zigzag-level-order-traversal-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+  related: [468, 210]
 ---
 
 A zigzag traversal changes how we report a level, not which children belong to the next level.
@@ -24,4 +25,4 @@ Keep enqueuing children from left to right. Reverse only the collected values on
 
 An alternative to reversing a completed row is to fill it at the appropriate index. For a row of width `w`, the item visited at position `i` goes to `w - 1 - i` on a backwards level.
 
-Keep two levels separate when changing direction. A root with children B and C might print `C, B` on the second row, but B's children must still enter the queue before C's for the third row.
+Keep two levels separate when changing direction. A root with children B and C might print `C, B` on the second row, but B's children must still enter the [queue](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) before C's for the third row.

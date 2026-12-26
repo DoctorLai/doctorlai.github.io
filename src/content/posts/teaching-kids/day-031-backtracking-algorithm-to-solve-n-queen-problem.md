@@ -3,7 +3,7 @@ slug: teaching-kids-day-31-backtracking-algorithm-to-solve-n-queen-problem
 title: "Backtracking Algorithm to Solve N-queen Problem"
 description: "A queen threatens more than its column, but we only need three sets to remember the danger."
 date: 2020-12-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, N-Queens, Constraint satisfaction, Sets]
 lesson:
   day: 31
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV13f4y1e7RW/
   helloacm: https://helloacm.com/teaching-kids-programming-backtracking-algorithm-to-solve-n-queen-problem/
   leetcode: https://leetcode.com/problems/n-queens-ii/
+  related: [195, 592, 118]
 ---
 
 A queen threatens more than its column, but we only need three sets to remember the danger.
@@ -21,7 +22,7 @@ Place one queen per row. A square `(r, c)` is unavailable if a previous queen us
 
 On a four-by-four board try columns `[1, 3, 0, 2]` in row order. Undo all three marks when retreating so another branch can reuse the squares.
 
-We can check a finished arrangement without drawing the board. Four distinct entries in each set mean that no pair of queens shares that line.
+We can check a finished arrangement without drawing the board. Four [distinct entries in each set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) mean that no pair of queens shares that line.
 
 ```python
 cols = [1, 3, 0, 2]

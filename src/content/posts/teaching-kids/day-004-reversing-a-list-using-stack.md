@@ -3,7 +3,7 @@ slug: teaching-kids-day-4-reversing-a-list-using-stack
 title: "Reversing a List using Stack"
 description: "A stack can turn arrival order into its exact opposite."
 date: 2020-11-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, List reversal, Stacks, LIFO]
 lesson:
   day: 4
@@ -13,13 +13,14 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ua4y1W7mr/
   helloacm: https://helloacm.com/teaching-kids-programming-reversing-a-list-using-stack/
   practice: https://leetcode.com/problems/reverse-string/
+  related: [5, 23, 47]
 ---
 
 A stack can turn arrival order into its exact opposite.
 
 Push the letters of `STAR` from left to right. The first letter is buried at the bottom, so four pops spell `RATS`. Every item enters and leaves once, but the stack holds the whole word before we start reading it.
 
-Try reversing the same list by swapping its two ends and moving inward. Which version needs extra space?
+Try reversing the same list by [swapping its two ends](/posts/teaching-kids-day-285-reverse-only-letters-via-two-pointer-algorithm) and moving inward. Which version needs extra space?
 
 With a list we can exchange two items without a second container. The middle letter of an odd-length word stays put.
 

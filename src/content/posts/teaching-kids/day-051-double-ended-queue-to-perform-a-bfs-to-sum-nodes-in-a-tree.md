@@ -3,7 +3,7 @@ slug: teaching-kids-day-51-double-ended-queue-to-perform-a-bfs-to-sum-nodes-in-a
 title: "Double-Ended Queue to Perform a BFS to Sum Nodes in a Tree"
 description: "A queue lets us add tree values in exactly the order we see them."
 date: 2021-01-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Breadth-first search, Trees, Deque]
 lesson:
   day: 51
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iX4y1M7Es/
   helloacm: https://helloacm.com/deque-bfs-sum-of-tree-nodes/
   practice: https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/
+  related: [125, 5]
 ---
 
 A queue lets us add tree values in exactly the order we see them.
@@ -23,4 +24,4 @@ Use `deque.popleft()` so that removing a node does not shift a whole list. What 
 
 Set the total to zero before testing the queue. An empty tree adds nothing, and a tree with a single negative value should return that value rather than zero.
 
-To find the level with the biggest sum, save the queue length before adding any children. Reset the subtotal after that many removals. If two levels tie, keeping the first maximum gives the shallower level.
+To find the level with the biggest sum, [save the queue length](/posts/teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs) before adding any children. Reset the subtotal after that many removals. If two levels tie, keeping the first maximum gives the shallower level.

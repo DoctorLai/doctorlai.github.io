@@ -3,7 +3,7 @@ slug: teaching-kids-day-282-line-sweeping-to-compute-the-most-frequent-number-in
 title: "Line Sweeping to Compute the Most Frequent Number in Intervals"
 description: "A sweep can count overlapping integer intervals without visiting every integer."
 date: 2021-09-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Line sweep, Intervals, Difference arrays]
 lesson:
   day: 282
@@ -13,15 +13,16 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11q4y1N7HG/
   helloacm: https://helloacm.com/teaching-kids-programming-line-sweeping-algorithm-to-compute-the-most-frequent-number-in-intervals/
   practice: https://leetcode.com/problems/points-that-intersect-with-cars/
+  related: [630, 469, 692]
 ---
 
 A sweep can count overlapping integer intervals without visiting every integer.
 
-For `[2, 5]` and `[4, 7]`, add one at 2 and 4, then subtract one at 6 and 8. The running count first reaches two at 4.
+For `[2, 5]` and `[4, 7]`, add one at 2 and 4, then subtract one at 6 and 8. The [running count](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) first reaches two at 4.
 
 Place the subtraction after the inclusive endpoint. Process changes at the same coordinate together and update only on a strict improvement to keep the smallest winning coordinate.
 
-Try an interval ending where the next one begins. Both intervals cover that coordinate, so the overlap must be counted before the first interval is removed.
+Try an interval [ending where the next one begins](/posts/teaching-kids-day-533-determine-if-two-events-have-conflict-intersections-of-two-intervals). Both intervals cover that coordinate, so the overlap must be counted before the first interval is removed.
 
 ```python
 from collections import Counter

@@ -3,7 +3,7 @@ slug: teaching-kids-day-586-find-the-width-of-columns-of-a-grid-zip-function-mat
 title: "Find the Width of Columns of a Grid (Zip Function, Matrix Transpose)"
 description: "A minus sign takes up a column position too."
 date: 2023-04-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Matrices, Transposition, zip]
 lesson:
   day: 586
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7225228108633702950
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-width-of-columns-of-a-grid-zip-function-matrix-transpose/
   leetcode: https://leetcode.com/problems/find-the-width-of-columns-of-a-grid/
+  related: [55, 59]
 ---
 
 A minus sign takes up a column position too.

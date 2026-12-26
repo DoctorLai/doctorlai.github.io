@@ -3,7 +3,7 @@ slug: teaching-kids-day-465-gray-code-by-recursive-mirror-algorithm
 title: "Gray Code by Recursive Mirror Algorithm"
 description: "How can we double a Gray code while changing just one bit at each step?"
 date: 2022-05-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Gray code, Binary numbers, Reflection]
 lesson:
   day: 465
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7095307858438259208
   helloacm: https://helloacm.com/teaching-kids-programming-gray-code-by-recursive-mirror-algorithm/
   leetcode: https://leetcode.com/problems/gray-code/
+  related: [81, 642]
 ---
 
 How can we double a Gray code while changing just one bit at each step?
@@ -22,7 +23,7 @@ Begin with `0, 1`. Prefix the original order with 0 and the reversed order with 
 
 At the join, the old suffix is identical on both sides, so only the added bit changes. Check that the final word also differs from the first in one position.
 
-To test a circular Gray code, include the step from the last word back to the first. Each XOR should have exactly one set bit.
+To test a circular Gray code, include the step from the last word back to the first. Each [XOR](/posts/teaching-kids-day-83-find-the-single-number-in-array) should have [exactly one set bit](/posts/teaching-kids-day-75-algorithms-of-power-of-two).
 
 ```python
 codes = [0b00, 0b01, 0b11, 0b10]

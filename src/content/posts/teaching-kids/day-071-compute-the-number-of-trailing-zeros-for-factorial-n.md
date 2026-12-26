@@ -3,7 +3,7 @@ slug: teaching-kids-day-71-compute-the-number-of-trailing-zeros-for-factorial-n
 title: "Compute the Number of Trailing Zeros for Factorial N"
 description: "A trailing zero needs a pair of factors, 2 and 5."
 date: 2021-01-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Factorials, Trailing zeros, Prime factors]
 lesson:
   day: 71
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1hA411u7m1/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-trailing-zeros-for-factorial-n/
   practice: https://leetcode.com/problems/factorial-trailing-zeroes/
+  related: [10, 330]
 ---
 
 A trailing zero needs a pair of factors, 2 and 5.
@@ -21,7 +22,7 @@ There are plenty of even numbers in a factorial, so count the fives instead. Up 
 
 Divide repeatedly by 5 and add the integer quotients. At which input does a third term first appear?
 
-The third term arrives at 125, which contains three factors of five. Checking the totals at 124 and 125 reveals the jump.
+The third term arrives at 125, which contains [three factors of five](/posts/teaching-kids-day-581-distinct-prime-factors-of-product-of-array-math). Checking the totals at 124 and 125 reveals the jump.
 
 ```python
 def zeros(n):

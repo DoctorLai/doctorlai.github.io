@@ -3,7 +3,7 @@ slug: teaching-kids-day-56-binary-search-algorithm-to-find-first-bad-version
 title: "Binary Search Algorithm to Find First Bad Version"
 description: "We need the earliest bad version, not just any bad version."
 date: 2021-01-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, First bad version, Monotone predicates, Lower bound]
 lesson:
   day: 56
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Sy4y1H778/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-find-first-bad-version/
   leetcode: https://leetcode.com/problems/first-bad-version/
+  related: [2, 322, 491]
 ---
 
 We need the earliest bad version, not just any bad version.

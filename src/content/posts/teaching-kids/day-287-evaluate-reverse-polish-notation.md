@@ -3,7 +3,7 @@ slug: teaching-kids-day-287-evaluate-reverse-polish-notation
 title: "Evaluate Reverse Polish Notation"
 description: "A postfix expression tells us when both operands are ready."
 date: 2021-09-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Reverse Polish notation, Expression evaluation, Stacks]
 lesson:
   day: 287
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV13f4y1w78P/
   helloacm: https://helloacm.com/teaching-kids-programming-evaluate-reverse-polish-notation/
   leetcode: https://leetcode.com/problems/evaluate-reverse-polish-notation/
+  related: [25, 4, 498]
 ---
 
 A postfix expression tells us when both operands are ready.

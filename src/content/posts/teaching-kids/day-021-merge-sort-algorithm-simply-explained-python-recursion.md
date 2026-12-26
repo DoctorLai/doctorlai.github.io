@@ -3,7 +3,7 @@ slug: teaching-kids-day-21-merge-sort-algorithm-simply-explained-python-recursio
 title: "Merge Sort Algorithm Simply Explained (Python Recursion)"
 description: "Merge sort does the difficult work on the way back up the recursion tree."
 date: 2020-12-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Merge sort, Recursion, Divide and conquer]
 lesson:
   day: 21
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1oV41187z1/
   helloacm: https://helloacm.com/teaching-kids-programming-mergesort-simply-explained/
   leetcode: https://leetcode.com/problems/sort-an-array/
+  related: [20, 57, 19]
 ---
 
 Merge sort does the difficult work on the way back up the recursion tree.
@@ -23,4 +24,4 @@ At every level the merges handle four values in total. How many levels would the
 
 Eight values need three merge rounds: pairs, groups of four and finally one group of eight. Label equal values with their starting positions and check that the left half wins a tie at every round.
 
-Try five cards instead of a power of two. Splitting into two and three still works: during the final merge each comparison needs only the front card of each sorted pile.
+Try five cards instead of a [power of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two). Splitting into two and three still works: during the final merge each comparison needs only the front card of each sorted pile.

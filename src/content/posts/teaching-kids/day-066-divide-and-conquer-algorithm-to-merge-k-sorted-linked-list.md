@@ -3,7 +3,7 @@ slug: teaching-kids-day-66-divide-and-conquer-algorithm-to-merge-k-sorted-linked
 title: "Divide and Conquer Algorithm to Merge K Sorted Linked List"
 description: "Why merge sorted lists in pairs instead of adding them to one growing list?"
 date: 2021-01-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Divide and conquer, K-way merge, Sorted lists]
 lesson:
   day: 66
@@ -13,13 +13,14 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1h54y1p7pU/
   helloacm: https://helloacm.com/teaching-kids-programming-divide-and-conquer-algorithm-to-merge-k-sorted-linked-list/
   leetcode: https://leetcode.com/problems/merge-k-sorted-lists
+  related: [57, 19, 659]
 ---
 
 Why merge sorted lists in pairs instead of adding them to one growing list?
 
 For four equally long lists, merge A with B and C with D. Each item participates in one merge that round and one more in the final round.
 
-Doubling the list count adds just one round. If a round has an odd number of lists, carry the unpaired one forward unchanged.
+[Doubling the list count](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity) adds just one round. If a round has an odd number of lists, carry the unpaired one forward unchanged.
 
 The merge steps only need the next item from each input. Python also offers a lazy multiway merge, so we can request just the first few winners.
 

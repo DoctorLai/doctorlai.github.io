@@ -3,7 +3,7 @@ slug: teaching-kids-day-102-compute-longest-palindromic-subsequence-by-dynamic-p
 title: "Compute Longest Palindromic Subsequence by Dynamic Programming"
 description: "A subsequence may skip letters, but it must preserve their order."
 date: 2021-03-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Subsequences, Interval DP]
 lesson:
   day: 102
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xX4y1V7wt/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-longest-palindromic-subsequence-via-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/longest-palindromic-subsequence/
+  related: [455, 108, 650]
 ---
 
 A subsequence may skip letters, but it must preserve their order.
@@ -23,4 +24,4 @@ A one-letter interval has length one. What length should an empty interval contr
 
 The empty interval should contribute zero, so equal neighbours give `2 + 0 = 2`. A negative starting value would spoil even the smallest two-letter palindrome.
 
-In `abca`, we can keep `aba` or `aca` by dropping one letter. Neither appears as a continuous slice. This is a quick test for an accidental solution to the substring problem.
+In `abca`, we can keep `aba` or `aca` by dropping one letter. Neither appears as a continuous slice. This is a quick test for an accidental solution to the [substring problem](/posts/teaching-kids-day-456-longest-palindromic-substring-expand-around-center).

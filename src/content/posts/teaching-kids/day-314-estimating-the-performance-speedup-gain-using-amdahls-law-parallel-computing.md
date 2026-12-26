@@ -3,7 +3,7 @@ slug: teaching-kids-day-314-estimating-the-performance-speedup-gain-using-amdahl
 title: "Estimating the Performance Speedup (Gain) using Amdahls Law (Parallel Computing)"
 description: "Why can four processors fail to make a task four times faster?"
 date: 2021-10-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Amdahl's law, Parallel computing, Speedup]
 lesson:
   day: 314
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7022733662164615710
   helloacm: https://helloacm.com/teaching-kids-programming-estimating-the-performance-speedup-gain-using-amdahls-law/
   practice: https://leetcode.com/problems/minimum-time-to-complete-trips/
+  related: [18]
 ---
 
 Why can four processors fail to make a task four times faster?

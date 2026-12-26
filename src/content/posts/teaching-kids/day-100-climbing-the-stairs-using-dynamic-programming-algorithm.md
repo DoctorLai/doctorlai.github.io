@@ -3,7 +3,7 @@ slug: teaching-kids-day-100-climbing-the-stairs-using-dynamic-programming-algori
 title: "Climbing the Stairs using Dynamic Programming Algorithm"
 description: "How many different climbs finish on step four?"
 date: 2021-02-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Climbing stairs, Fibonacci numbers, Recurrence relations]
 lesson:
   day: 100
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1MX4y1V7kD/
   helloacm: https://helloacm.com/teaching-kids-programming-climbing-the-stairs-using-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/climbing-stairs/
+  related: [3, 98, 99]
 ---
 
 How many different climbs finish on step four?
 
-A final one-step move comes from step three; a final two-step move comes from step two. These cases cannot overlap. The counts are 3 and 2, making 5 climbs.
+A final one-step move comes from step three; a final two-step move comes from step two. These [cases cannot overlap](/posts/teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm). The counts are 3 and 2, making 5 climbs.
 
 Give step zero one way to be reached: the empty climb. That makes a single jump from the ground count correctly in the recurrence.
 

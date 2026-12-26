@@ -3,7 +3,7 @@ slug: teaching-kids-day-517-introduction-to-sql-and-the-select
 title: "Introduction to SQL and the SELECT"
 description: "A SQL query can choose columns and rows independently."
 date: 2022-09-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, SELECT, WHERE, Row filtering]
 lesson:
   day: 517
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7139920342977348128
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-and-the-select/
   leetcode: https://leetcode.com/problems/big-countries/
+  related: [518, 516, 683]
 ---
 
 A SQL query can choose columns and rows independently.

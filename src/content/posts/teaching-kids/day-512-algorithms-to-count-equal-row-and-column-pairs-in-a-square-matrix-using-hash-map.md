@@ -3,7 +3,7 @@ slug: teaching-kids-day-512-algorithms-to-count-equal-row-and-column-pairs-in-a-
 title: "Algorithms to Count Equal Row and Column Pairs in a Square Matrix using Hash Map"
 description: "A matching row can contribute more than one row-column pair."
 date: 2022-08-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Matrices, Row-column matching, Frequency counting]
 lesson:
   day: 512
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7133706763555045925
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-equal-row-and-column-pairs-using-hash-map/
   leetcode: https://leetcode.com/problems/equal-row-and-column-pairs/
+  related: [625, 380, 262]
 ---
 
 A matching row can contribute more than one row-column pair.
 
 In the square with rows `[1, 2]` and `[2, 1]`, each column equals one row, so the count is two. In a two-by-two square filled with 1, every row matches every column, giving four.
 
-Use tuples as dictionary keys and store row frequencies, then add the corresponding frequency for each column.
+Use tuples as [dictionary keys](/posts/teaching-kids-day-298-introduction-to-hash-function) and store [row frequencies](/posts/teaching-kids-day-251-implement-the-counter-method-in-python), then add the corresponding frequency for each column.
 
 Python can turn the rows and columns into the same kind of key. When every entry is 1, looking up either column returns a count of two.
 

@@ -2,6 +2,7 @@
 title: '30 Days of Codeforces: Will I Ever Run Out of Problems?'
 description: I've solved 37 problems in the past month. If I solve one on the train to London and another on the way home, can I catch up with Codeforces?
 date: 2026-12-17
+updated: 2026-12-26
 tags: [Codeforces, Competitive Programming, Algorithms, Python]
 ---
 
@@ -21,13 +22,13 @@ I matched the [problems](https://codeforces.com/api/problemset.problems) to thei
 
 At two a day, I'd solve 730 problems a year. Take away the 721 new ones and I'm catching up by **nine problems a year**.
 
-11,487 ÷ 9 works out to about **1,276 years**. I've ignored leap years. I don't think the odd 29 February is going to save me!
+11,487 ÷ 9 works out to about **1,276 years**. I've ignored [leap years](/posts/teaching-kids-day-367-day-of-the-year-leap-year-algorithm). I don't think the odd 29 February is going to save me!
 
 Even at three a day, I'd still need about 31 years. And the pace varies. I counted 816 problems from contests in 2025, so two a day wouldn't even have kept up that year.
 
 I think I'll stick to one a day. I'll certainly never get bored.
 
-In the near future, if I commute to London by train, I plan to solve a problem on my iPad on the way in. If I get it accepted before I reach London, I'll have a second problem for the journey home. If not, I'll still have the first one.
+In the near future, if I commute to London by train, I plan to [solve a problem on my iPad](/posts/2026/weekend-coffee-and-coding-at-costa) on the way in. If I get it accepted before I reach London, I'll have a second problem for the journey home. If not, I'll still have the first one.
 
 ## Happy New Year!
 

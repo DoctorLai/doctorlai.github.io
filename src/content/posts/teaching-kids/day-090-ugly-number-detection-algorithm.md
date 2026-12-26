@@ -3,7 +3,7 @@ slug: teaching-kids-day-90-ugly-number-detection-algorithm
 title: "Ugly Number Detection Algorithm"
 description: "An ugly number allows only 2, 3 and 5 as prime factors."
 date: 2021-02-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Ugly numbers, Prime factors, Divisibility]
 lesson:
   day: 90
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Sy4y1E7PA/
   helloacm: https://helloacm.com/teaching-kids-programming-ugly-number-detection-algorithm/
   leetcode: https://leetcode.com/problems/ugly-number
+  related: [143, 581]
 ---
 
 An ugly number allows only 2, 3 and 5 as prime factors.
@@ -36,4 +37,4 @@ def ugly(n):
 print(ugly(60), ugly(42))  # True False
 ```
 
-A leftover value need not be prime to disqualify the input. Starting with 98 leaves 49 after dividing out 2. No allowed factor divides 49, so we can stop without finding its factors.
+A leftover value need not be [prime](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) to disqualify the input. Starting with 98 leaves 49 after dividing out 2. No allowed factor divides 49, so we can stop without finding its factors.

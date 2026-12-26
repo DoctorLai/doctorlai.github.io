@@ -3,7 +3,7 @@ slug: teaching-kids-day-688-redistribute-items-to-boxes-knapsack-problem-binary-
 title: "Redistribute Items to Boxes (Knapsack Problem, Binary Search Algorithm, Prefix Sum)"
 description: "How many of the largest boxes are needed to hold a given total?"
 date: 2024-05-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Binary search, Capacity constraints, Sorting]
 lesson:
   day: 688
@@ -15,15 +15,16 @@ lesson:
   weibo: https://weibo.com/1858482220/OoarilN4Z
   helloacm: https://helloacm.com/teaching-kids-programming-redistribute-items-to-boxes-knapsack-problem-binary-search-algorithm/
   leetcode: https://leetcode.com/problems/apple-redistribution-into-boxes/
+  related: [678]
 ---
 
 How many of the largest boxes are needed to hold a given total?
 
 For capacities 7, 4, 3 and 1 in descending order, the prefix capacities are 7, 11, 14 and 15. A load of 12 first fits at index 2, which means three boxes.
 
-The prefix totals never decrease. A lower-bound search is especially useful when many different loads share the same available boxes.
+The [prefix totals](/posts/teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums) never decrease. A lower-bound search is especially useful when many different loads share the same available boxes.
 
-Putting a zero at the front of the cumulative totals makes the insertion position equal to the number of boxes. A load that fills a prefix exactly must not be charged for an extra box.
+Putting a zero at the front of the cumulative totals makes the [insertion position](/posts/teaching-kids-day-196-insertion-index-in-sorted-list-bisect-right) equal to the number of boxes. A load that fills a prefix exactly must not be charged for an extra box.
 
 ```python
 from bisect import bisect_left

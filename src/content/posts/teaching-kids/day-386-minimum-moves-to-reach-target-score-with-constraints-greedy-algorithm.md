@@ -3,7 +3,7 @@ slug: teaching-kids-day-386-minimum-moves-to-reach-target-score-with-constraints
 title: "Minimum Moves to Reach Target Score with Constraints (Greedy Algorithm)"
 description: "Doubling is valuable, but what if we are allowed to do it only twice?"
 date: 2022-01-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Reverse search, Doubling, Minimum operations]
 lesson:
   day: 386
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7054300551831355935
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-moves-to-reach-target-score-with-constraints-greedy-algorithm/
   leetcode: https://leetcode.com/problems/minimum-moves-to-reach-target-score/
+  related: [185, 385]
 ---
 
 Doubling is valuable, but what if we are allowed to do it only twice?

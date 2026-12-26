@@ -3,7 +3,7 @@ slug: teaching-kids-day-260-island-shape-perimeter-algorithm
 title: "Island Shape Perimeter Algorithm"
 description: "Every shared side removes two edges from an island's perimeter."
 date: 2021-08-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Islands, Perimeter, Shared edges]
 lesson:
   day: 260
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1qL411J7En/
   helloacm: https://helloacm.com/teaching-kids-programming-island-shape-perimeter/
   leetcode: https://leetcode.com/problems/island-perimeter/
+  related: [207, 295, 571]
 ---
 
 Every shared side removes two edges from an island's perimeter.

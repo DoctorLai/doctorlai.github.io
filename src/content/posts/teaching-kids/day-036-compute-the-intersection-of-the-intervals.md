@@ -3,7 +3,7 @@ slug: teaching-kids-day-36-compute-the-intersection-of-the-intervals
 title: "Compute the Intersection of the Intervals"
 description: "An intersection starts at the later start and ends at the earlier end."
 date: 2020-12-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Intervals, Intersection, Sorted lists]
 lesson:
   day: 36
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1hT4y1K7hG/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-intersection-of-the-intervals/
   practice: https://leetcode.com/problems/interval-list-intersections/
+  related: [193, 533, 469]
 ---
 
 An intersection starts at the later start and ends at the earlier end.
@@ -21,7 +22,7 @@ For `[1, 5]` and `[3, 8]` that gives `[3, 5]`. Once the first interval ends, it 
 
 Compare `[1, 3]` and `[3, 6]`. Whether they share a point depends on whether the endpoints are included.
 
-An inclusive interval allows the answer to be a single point. For half-open intervals we would change the last comparison from `<=` to `<`.
+An [inclusive interval](/posts/teaching-kids-day-524-count-days-spent-together-intersection-of-two-intervals-plus-line-sweep-algorithm) allows the answer to be a single point. For half-open intervals we would change the last comparison from `<=` to `<`.
 
 ```python
 a, b = (1, 3), (3, 6)

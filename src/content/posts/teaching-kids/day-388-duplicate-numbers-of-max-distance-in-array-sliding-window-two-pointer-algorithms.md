@@ -3,7 +3,7 @@ slug: teaching-kids-day-388-duplicate-numbers-of-max-distance-in-array-sliding-w
 title: "Duplicate Numbers of Max Distance in Array (Sliding Window/Two Pointer Algorithms)"
 description: "How far back must we look for a nearby duplicate?"
 date: 2022-01-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Arrays, Duplicate detection, Two pointers]
 lesson:
   day: 388
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7055049281287225864
   helloacm: https://helloacm.com/teaching-kids-programming-duplicate-numbers-of-max-distance-in-array-sliding-window-two-pointer-algorithms/
   leetcode: https://leetcode.com/problems/contains-duplicate-ii/
+  related: [355, 485, 486]
 ---
 
 How far back must we look for a nearby duplicate?
@@ -22,7 +23,7 @@ In `[1, 2, 3, 1]`, the two ones are three indices apart. A limit of two rejects 
 
 Keep the last index for each number and compare before overwriting it. Alternatively keep a set containing just the previous `k` positions.
 
-The dictionary holds the most recent index, so a successful lookup automatically gives the nearest earlier copy. A limit of zero cannot match two distinct positions.
+The [dictionary](/posts/teaching-kids-day-298-introduction-to-hash-function) holds the most recent index, so a successful lookup automatically gives the nearest earlier copy. A limit of zero cannot match two distinct positions.
 
 ```python
 def nearby(a, k):

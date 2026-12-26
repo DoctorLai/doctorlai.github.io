@@ -3,7 +3,7 @@ slug: teaching-kids-day-568-minimum-distance-between-binary-search-tree-bst-node
 title: "Minimum Distance Between Binary Search Tree (BST) Nodes (Recursive Depth First Search + In-Order Traversal Algorithm)"
 description: "The smallest gap in a search tree appears between neighbouring inorder visits."
 date: 2023-02-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Minimum difference]
 lesson:
   day: 568
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7203477067994759680
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-distance-between-bst-nodes-recursive-depth-first-search-in-order-traversal-algorithm/
   leetcode: https://leetcode.com/problems/minimum-distance-between-bst-nodes/
+  related: [368, 583]
 ---
 
 The smallest gap in a search tree appears between neighbouring inorder visits.
@@ -22,7 +23,7 @@ For keys 1, 4, 6 and 12 in sorted order, the gaps are 3, 2 and 6. Skipping an in
 
 Keep the previous value across recursive calls, rather than resetting it inside each subtree. The closest pair may straddle a parent and its left subtree.
 
-Consecutive keys from an inorder walk can be fed directly to `pairwise`. This keeps the comparison independent of how the tree was built.
+Consecutive keys from an [inorder walk](/posts/teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-iteration) can be fed directly to [`pairwise`](/posts/teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-iterator-yield). This keeps the comparison independent of how the tree was built.
 
 ```python
 from itertools import pairwise

@@ -3,7 +3,7 @@ slug: teaching-kids-day-437-largest-unique-number-via-hash-table-bucket-sorting-
 title: "Largest Unique Number via Hash Table, Bucket Sorting & GroupBy"
 description: "What is the largest number that appears exactly once?"
 date: 2022-04-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Frequency counting, Bucket sort, Unique elements]
 lesson:
   day: 437
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7082511057063051812
   helloacm: https://helloacm.com/teaching-kids-programming-largest-unique-number-via-hash-table-bucket-sorting-and-groupby-algorithms/
   leetcode: https://leetcode.com/problems/largest-unique-number/
+  related: [241, 138]
 ---
 
 What is the largest number that appears exactly once?
 
 In `[8, 8, 7, 5, 5, 2]`, the maximum value 8 fails the uniqueness test. Seven passes and beats the other singleton, 2.
 
-A counter stores frequencies by value. With a small range use buckets; with a sorted array inspect the lengths of consecutive groups. All three approaches must handle an input with no singletons.
+A counter stores frequencies by value. With a small range use [buckets](/posts/teaching-kids-day-350-counting-sort-algorithm-in-python); with a sorted array inspect the lengths of [consecutive groups](/posts/teaching-kids-day-154-using-groupby-algorithm-to-compress-string). All three approaches must handle an input with no singletons.
 
 There is no need to sort the singletons if we need just the largest one. A generator feeds qualifying values directly to `max`.
 

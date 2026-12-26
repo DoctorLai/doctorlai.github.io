@@ -3,7 +3,7 @@ slug: teaching-kids-day-693-find-the-maximum-achievable-number-math-greedy-algor
 title: "Find the Maximum Achievable Number (Math/Greedy Algorithm)"
 description: "How quickly can two numbers meet if both may move one step at a time?"
 date: 2024-06-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Greedy algorithms, Maximum distance, Operation bounds]
 lesson:
   day: 693
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OwhdoqyBS
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-maximum-achievable-number/
   leetcode: https://leetcode.com/problems/find-the-maximum-achievable-number/
+  related: [627, 386]
 ---
 
 How quickly can two numbers meet if both may move one step at a time?

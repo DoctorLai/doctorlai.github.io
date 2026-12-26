@@ -3,7 +3,7 @@ slug: teaching-kids-day-107-dynamic-programming-to-compute-least-number-of-perfe
 title: "Dynamic Programming to Compute Least Number of Perfect Squares"
 description: "Which square should be the last term in a shortest sum of squares?"
 date: 2021-03-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Perfect squares, Unbounded knapsack, Tabulation]
 lesson:
   day: 107
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eV411Y7ev/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-least-number-of-perfect-squares/
   leetcode: https://leetcode.com/problems/perfect-squares/
+  related: [710, 184]
 ---
 
 Which square should be the last term in a shortest sum of squares?
@@ -30,4 +31,4 @@ for n in range(1, 14):
 print(best[12:])  # [3, 2]
 ```
 
-For 18, taking the largest possible square first gives `16 + 1 + 1`. Trying 9 as the first square gives `9 + 9`. The table must consider smaller squares even when a larger one fits.
+For 18, taking the [largest possible square first](/posts/teaching-kids-day-163-dynamic-programming-greedy-to-compute-the-min-change) gives `16 + 1 + 1`. Trying 9 as the first square gives `9 + 9`. The table must consider smaller squares even when a larger one fits.

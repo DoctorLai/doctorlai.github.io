@@ -3,7 +3,7 @@ slug: teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-square
 title: "Math Induction Tool (Sum of Integers & Sum of Squares)"
 description: "A formula for a sum needs both a starting point and a way to grow."
 date: 2020-12-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Mathematical induction, Arithmetic series, Sum of squares]
 lesson:
   day: 17
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Py4y1B7bj/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-math-induction/
   practice: https://leetcode.com/problems/find-the-pivot-integer/
+  related: [32, 544, 33]
 ---
 
 A formula for a sum needs both a starting point and a way to grow.
@@ -23,4 +24,4 @@ Check the base case at 1. Then try the same two steps for the square sum `n(n+1)
 
 For the square sum, factor out `n + 1` after adding `(n + 1)²`. The part that remains above the denominator 6 is `2n² + 7n + 6`, which factors into `(n + 2)(2n + 3)`.
 
-Think of a staircase with rows of one through five tiles. A second copy, turned upside down, completes a rectangle five tiles high and six wide. Half of 30 checks the sum at 5.
+Think of a [staircase with rows](/posts/teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-math) of one through five tiles. A second copy, turned upside down, completes a rectangle five tiles high and six wide. Half of 30 checks the sum at 5.

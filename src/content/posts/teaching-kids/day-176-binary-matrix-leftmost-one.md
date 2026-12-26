@@ -3,7 +3,7 @@ slug: teaching-kids-day-176-binary-matrix-leftmost-one
 title: "Binary Matrix Leftmost One"
 description: "A sorted binary row has just one boundary between zeroes and ones."
 date: 2021-05-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Binary matrices, Sorted rows, Staircase search]
 lesson:
   day: 176
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV14541137Ny/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-matrix-leftmost-one/
   practice: https://leetcode.com/problems/leftmost-column-with-at-least-a-one/
+  related: [61, 56]
 ---
 
 A sorted binary row has just one boundary between zeroes and ones.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-106-multipy-two-integers-without-multipy-division-and-bi
 title: "Multipy Two Integers Without Multipy - Division & Bit Shifting"
 description: "Can we multiply using addition and subtraction alone?"
 date: 2021-03-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Multiplication, Bit shifts, Doubling]
 lesson:
   day: 106
@@ -13,13 +13,14 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1My4y1a7yA/
   helloacm: https://helloacm.com/teaching-kids-programming-multipy-two-integers-without-multiplication-division-and-bit-shifting/
   practice: https://leetcode.com/problems/divide-two-integers/
+  related: [54, 327]
 ---
 
 Can we multiply using addition and subtraction alone?
 
 Think of `7 × 13` as thirteen groups of seven. Double both the group count and the accumulated value by addition: one group gives 7, two give 14, four give 28 and eight give 56.
 
-Take eight, four and one groups to reach thirteen. Handle the sign separately and check what happens when either input is zero.
+Take [eight, four and one groups](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) to reach thirteen. [Handle the sign separately](/posts/teaching-kids-day-199-sign-of-the-product-of-an-array) and check what happens when either input is zero.
 
 For a first version, adding seven thirteen times is easy to check. Doubling groups improves the number of additions because a single addition can now combine two groups of eight, sixteen or more.
 

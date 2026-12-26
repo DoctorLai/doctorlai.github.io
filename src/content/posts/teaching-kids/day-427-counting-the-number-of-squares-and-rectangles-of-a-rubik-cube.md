@@ -3,7 +3,7 @@ slug: teaching-kids-day-427-counting-the-number-of-squares-and-rectangles-of-a-r
 title: "Counting the Number of Squares and Rectangles of a Rubik Cube"
 description: "A three-by-three face contains more than nine squares."
 date: 2022-03-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Rubik's Cube, Grid counting, Rectangles]
 lesson:
   day: 427
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7077673002250273288
   helloacm: https://helloacm.com/teaching-kids-programming-counting-the-number-of-squares-and-rectangles-for-a-nxn-rubik-cube/
   practice: https://leetcode.com/problems/count-submatrices-with-all-ones/
+  related: [426, 519]
 ---
 
 A three-by-three face contains more than nine squares.
 
-Count nine unit squares, four squares of side two and the whole face. That gives 14 squares. To include all rectangles, choose two of the four horizontal lines and two of the four vertical lines: `6 × 6 = 36`.
+Count nine unit squares, four squares of side two and the whole face. That gives 14 squares. To include all rectangles, [choose two of the four](/posts/teaching-kids-day-93-introduction-to-permutation-and-combination) horizontal lines and two of the four vertical lines: `6 × 6 = 36`.
 
 Across six separate faces there are 84 squares and 216 rectangles including squares. How many are nonsquare?
 

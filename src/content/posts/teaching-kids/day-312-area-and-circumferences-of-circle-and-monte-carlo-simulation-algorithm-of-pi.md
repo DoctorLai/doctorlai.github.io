@@ -3,7 +3,7 @@ slug: teaching-kids-day-312-area-and-circumferences-of-circle-and-monte-carlo-si
 title: "Area and Circumferences of Circle and Monte Carlo Simulation Algorithm of PI"
 description: "A square and a circle give us a way to estimate pi by counting dots."
 date: 2021-10-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Probability, Monte Carlo simulation, Pi, Random sampling]
 lesson:
   day: 312
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7022178069741830686
   helloacm: https://helloacm.com/teaching-kids-programming-area-and-circumferences-of-circle-and-monte-carlo-simulation-algorithm-of-pi/
   practice: https://leetcode.com/problems/generate-random-point-in-a-circle/
+  related: [665]
 ---
 
 A square and a circle give us a way to estimate pi by counting dots.
 
-Sample points uniformly in a unit square. The points with `x² + y² ≤ 1` lie inside a quarter circle whose area is `π/4`. If 785 of 1,000 points land inside, the estimate is 3.14.
+Sample points uniformly in a unit square. The points with [`x² + y² ≤ 1`](/posts/teaching-kids-day-50-pythagorean-theorem-and-algorithm-to-find-pythagorean-numbers) lie inside a quarter circle whose area is `π/4`. If 785 of 1,000 points land inside, the estimate is 3.14.
 
 Repeat with a fresh sample. Why should two estimates from the same number of points differ?
 

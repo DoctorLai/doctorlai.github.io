@@ -3,7 +3,7 @@ slug: teaching-kids-day-527-finding-path-sum-in-binary-tree-via-breadth-first-se
 title: "Finding Path Sum in Binary Tree via Breadth First Search Algorithm (and Iterative DFS)"
 description: "An iterative path search needs to carry the sum along with each pending node."
 date: 2022-10-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Path sums, Breadth-first search]
 lesson:
   day: 527
@@ -14,14 +14,15 @@ lesson:
   xigua: https://www.ixigua.com/7153732240856318476
   helloacm: https://helloacm.com/teaching-kids-programming-finding-path-sum-in-binary-tree-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/path-sum/
+  related: [526, 120]
 ---
 
 An iterative path search needs to carry the sum along with each pending node.
 
 Start a queue with `(root, root.value)`. A parent path worth 6 gives its children worth 2 and 5 new totals of 8 and 11. Check the target only at leaves.
 
-Replacing the queue with a stack changes the order in which branches are explored. It should not change whether a matching path exists.
+[Replacing the queue with a stack](/posts/teaching-kids-day-575-converting-breadth-first-search-algorithm-to-iterative-preorder-order-depth-first-search-for-a-binary-tree) changes the order in which branches are explored. It should not change whether a matching path exists.
 
 A node with one child is an easy place to make a mistake. The empty position on the other side does not create a shorter path to a leaf. Keep exploring until both child links are empty.
 
-Two nodes can have the same value but different running totals. For two leaves labelled 5 reached through prefixes of 3 and 7, the queue must distinguish paths worth 8 and 12.
+Two nodes can have the same value but different [running totals](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python). For two leaves labelled 5 reached through prefixes of 3 and 7, the queue must distinguish paths worth 8 and 12.

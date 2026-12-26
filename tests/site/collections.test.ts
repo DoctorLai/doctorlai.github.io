@@ -212,6 +212,7 @@ describe('/teaching-kids', () => {
       lesson && !draft ? [{ ...lesson, slug, title, tags }] : [],
     )
     .sort((a, b) => b.day - a.day);
+  const paths = new Map(lessons.map(({ day, slug }) => [day, `/posts/${slug}`]));
 
   it('lists each published lesson once, newest day first, without loading any players', () => {
     expect($('iframe')).toHaveLength(0);
@@ -229,8 +230,8 @@ describe('/teaching-kids', () => {
   });
 
   it.each(lessons.map((lesson, index) => ({ ...lesson, index })))(
-    'links day $day to its bilingual post, embedded video, mirrors and resources',
-    ({ index, day, title, titleZh, slug, seconds, youtube, tags, ...urls }) => {
+    'links day $day to its bilingual post, embedded video, mirrors, resources and related lessons',
+    ({ index, day, title, titleZh, slug, seconds, youtube, tags, related, ...urls }) => {
       const row = rows.eq(index);
       const href = row.find('h2 a').attr('href')!;
       expect(href).toBe(`/posts/${slug}`);
@@ -261,6 +262,11 @@ describe('/teaching-kids', () => {
       expect(post('meta[name="keywords"]').attr('content')).toContain(titleZh);
       expect(post('article iframe').attr('src')).toBe(`https://www.youtube-nocookie.com/embed/${youtube}`);
       expect(post(`article a[href="/teaching-kids#day-${day}"]`)).toHaveLength(1);
+      expect(
+        post('.related a')
+          .map((_, link) => post(link).attr('href'))
+          .get(),
+      ).toEqual(related.map((other) => paths.get(other)));
       for (const url of [`https://www.youtube.com/watch?v=${youtube}`, ...Object.values(urls)]) {
         expect(row.find(`a[href="${url}"]`)).toHaveLength(1);
         expect(post(`article footer a[href="${url}"]`)).toHaveLength(1);

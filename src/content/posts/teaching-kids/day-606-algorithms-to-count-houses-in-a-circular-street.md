@@ -3,7 +3,7 @@ slug: teaching-kids-day-606-algorithms-to-count-houses-in-a-circular-street
 title: "Algorithms to Count Houses in a Circular Street"
 description: "How can we count the houses on a circular street without seeing any house numbers?"
 date: 2023-06-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Circular traversal, Counting, State marking]
 lesson:
   day: 606
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7250077730169946685
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-houses-in-a-circular-street/
   leetcode: https://leetcode.com/problems/count-houses-in-a-circular-street/
+  related: [611]
 ---
 
 How can we count the houses on a circular street without seeing any house numbers?

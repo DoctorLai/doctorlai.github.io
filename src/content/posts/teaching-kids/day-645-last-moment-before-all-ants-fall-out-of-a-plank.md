@@ -3,7 +3,7 @@ slug: teaching-kids-day-645-last-moment-before-all-ants-fall-out-of-a-plank
 title: "Last Moment Before All Ants Fall Out of a Plank"
 description: "When two identical ants meet and reverse, what changes if we ignore their names?"
 date: 2023-11-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Collisions, Invariants, Travel time]
 lesson:
   day: 645
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7303927123444662795
   helloacm: https://helloacm.com/teaching-kids-programming-last-moment-before-all-ants-fall-out-of-a-plank/
   leetcode: https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/
+  related: [574]
 ---
 
 When two identical ants meet and reverse, what changes if we ignore their names?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-383-two-pointer-algorithm-to-capitalize-the-title-string
 title: "Two Pointer Algorithm to Capitalize the Title String"
 description: "Word length determines which letters get capitalised."
 date: 2022-01-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Strings, Capitalization, Word length]
 lesson:
   day: 383
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7052804942356021773
   helloacm: https://helloacm.com/teaching-kids-programming-two-pointer-algorithm-to-capitalize-the-title-string/
   leetcode: https://leetcode.com/problems/capitalize-the-title/
+  related: [351, 85]
 ---
 
 Word length determines which letters get capitalised.
@@ -22,7 +23,7 @@ For `a TALE of TWO`, make one- and two-letter words lowercase. For longer words,
 
 Use two positions to mark the current word's start and end. Remember to process the last word even when the title has no trailing space.
 
-Python's `capitalize` also lowercases the remaining characters. That saves a second operation on a long word written entirely in capitals.
+Python's `capitalize` also [lowercases the remaining characters](/posts/teaching-kids-day-72-introduction-to-ascii). That saves a second operation on a long word written entirely in capitals.
 
 ```python
 words = "a TALE of TWO".split()

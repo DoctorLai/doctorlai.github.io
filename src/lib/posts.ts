@@ -5,7 +5,7 @@
 
 export interface DatedEntry {
   id: string;
-  data: { date: Date; draft?: boolean; tags?: string[]; lesson?: { day: number } };
+  data: { date: Date; draft?: boolean; tags?: string[]; lesson?: { day: number; related?: number[] } };
 }
 
 /** Drafts are only rendered by `npm run dev`; production builds leave them out. */
@@ -40,6 +40,15 @@ export function adjacentEntries<T extends { id: string }>(sorted: readonly T[], 
   const index = sorted.findIndex((entry) => entry.id === id);
   if (index === -1) return {};
   return { newer: sorted[index - 1], older: sorted[index + 1] };
+}
+
+/** The lessons an entry names in `related`, in that order. Fails the build rather than publish a broken link. */
+export function relatedLessons<T extends DatedEntry>(entries: readonly T[], { id, data }: T): T[] {
+  return (data.lesson?.related ?? []).map((day) => {
+    const match = entries.find((entry) => entry.data.lesson?.day === day);
+    if (!match) throw new Error(`/posts/${id}: related lesson ${day} is not published`);
+    return match;
+  });
 }
 
 /**
@@ -121,8 +130,9 @@ export function collectTags(entries: readonly DatedEntry[]): TagSummary[] {
 const LATIN_WORD = /[\p{Script=Latin}\p{N}]+(?:['’-][\p{Script=Latin}\p{N}]+)*/gu;
 const CJK_CHARACTER = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu;
 
-/** Estimated reading time in whole minutes (at least 1), counting CJK text by character. */
-export function readingTimeMinutes(text: string): number {
+/** Estimated reading time in whole minutes (at least 1), counting CJK text by character but not link addresses. */
+export function readingTimeMinutes(markdown: string): number {
+  const text = markdown.replace(/\]\([^)\n]*\)/g, ']');
   const words = text.match(LATIN_WORD)?.length ?? 0;
   const characters = text.match(CJK_CHARACTER)?.length ?? 0;
   return Math.max(1, Math.round(words / 220 + characters / 400));

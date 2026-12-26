@@ -3,7 +3,7 @@ slug: teaching-kids-day-185-minimum-number-of-operations-to-target-number
 title: "Minimum Number of Operations to Target Number"
 description: "It is easier to undo a doubling when we know the final number."
 date: 2021-05-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Reverse search, Doubling, Minimum operations]
 lesson:
   day: 185
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1dh411v714/
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-number-of-operations-to-target-number/
   practice: https://leetcode.com/problems/broken-calculator/
+  related: [386, 385]
 ---
 
 It is easier to undo a doubling when we know the final number.

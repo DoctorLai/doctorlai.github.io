@@ -2,6 +2,7 @@
 title: 'Code Is Becoming Cheaper: Is This the Best Era to Be a Software Engineer? Vibe Coded a Picture Cutter Web App'
 description: Building a browser-only image splitter with AI made the first version quick. Deciding how it should handle a photo, and which features to leave out, still took engineering judgment.
 date: 2026-12-12
+updated: 2026-12-26
 tags: [AI, Vibe Coding, Software Engineering, GitHub Pages, Open Source]
 ---
 
@@ -20,7 +21,7 @@ Drop a picture onto the page, or choose one from disk. Set the number of rows an
 <figcaption>A 1,024 × 1,536 picture split into six tiles. The three columns are 341, 342 and 341 pixels wide.</figcaption>
 </figure>
 
-Those widths are a useful check on the result. If you divide 1,024 by three and round down to 341 for *every* column, the tiles will look fine in a thumbnail. Put them back together and you'll have only 1,023 pixels. The extra pixel in the middle tile belongs there. That's the sort of detail I want to be able to check for myself, whoever wrote the code.
+Those widths are a useful check on the result. If you divide 1,024 by three and round down to 341 for *every* column, the tiles will look fine in a thumbnail. Put them back together and you'll have only 1,023 pixels. The extra pixel in the middle tile belongs there. That's the sort of detail I want to be able to check for myself, whoever wrote the code. [One duplicated line](/posts/2026/apple-goto-fail) was enough to break Apple's TLS check.
 
 GitHub Pages serves the app; the browser reads the file and produces the downloads. There's no image-processing server to pay for, no database, and no copy of somebody's photo for me to look after. The interface comes in 25 languages, has light and dark themes, and remembers preferences in the same browser. The [source code is on GitHub](https://github.com/doctorlai/cut-picture) under the MIT license.
 
@@ -32,9 +33,9 @@ But imagine opening the app to prepare a WeChat post. You need your nine files i
 
 ## What gets cheaper, and what doesn't?
 
-On earlier side projects, the time it took to write the first version was often enough to put me off starting. Even if I finished it, would I have gone back and added 25 interface languages? Now I can ask an agent to work on translations, tests, documentation or a deployment workflow. One person can take on work that used to make more sense spread across a small team.
+On earlier [side projects](/projects), the time it took to write the first version was often enough to put me off starting. Even if I finished it, would I have gone back and added 25 interface languages? Now I can ask an agent to work on translations, tests, documentation or a deployment workflow. One person can take on work that used to make more sense spread across a small team.
 
-That changes [which skills I need](https://helloacm.com/when-ai-writes-the-code-what-skills-do-developers-still-need/). If the requirement just says “split a picture”, both a browser app and a service that uploads the original file could pass a demo. Choosing between them takes a conversation about privacy and running costs. Checking the output still takes arithmetic. Neither question goes away when generating another implementation takes minutes.
+That changes [which skills I need](https://helloacm.com/when-ai-writes-the-code-what-skills-do-developers-still-need/). If the requirement just says “split a picture”, both a browser app and a service that uploads the original file could pass a demo. Choosing between them takes a conversation about privacy and running costs. [Checking the output](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters) still takes arithmetic. Neither question goes away when generating another implementation takes minutes.
 
 Is this the best time to be a software engineer? For the part of me that keeps a list of tools I'd like to build, it's a good one. I can try an idea before deciding how much of my time it deserves. Other engineers have the same advantage, though, so faster coding needn't mean a shorter working day. For this project my measure of success is simpler: someone can open a page, get the pieces they need, and leave with their photo still on their own device.
 

@@ -3,7 +3,7 @@ slug: teaching-kids-day-103-dynamic-programming-algorithm-to-count-bits-for-n-in
 title: "Dynamic Programming Algorithm to Count Bits for N Integers"
 description: "The bit count for a number can reuse the result for a smaller one."
 date: 2021-03-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Bit manipulation, Hamming weight, Recurrence relations]
 lesson:
   day: 103
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1454y1h7pG/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-count-bits-for-n-integers/
   practice: https://leetcode.com/problems/counting-bits/
+  related: [79, 98]
 ---
 
 The bit count for a number can reuse the result for a smaller one.
 
-Dropping the last binary digit of 13 gives 6. The discarded bit is 1, so the answer for 13 is the answer for 6 plus one.
+Dropping the [last binary digit](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) of 13 gives 6. The discarded bit is 1, so the answer for 13 is the answer for 6 plus one.
 
 Start with `count[0] = 0` and fill the table upwards using `count[i // 2] + i % 2`. Even numbers inherit their parent's count unchanged.
 

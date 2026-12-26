@@ -3,7 +3,7 @@ slug: teaching-kids-day-587-minimum-amount-of-time-to-fill-cups-greedy-simulatio
 title: "Minimum Amount of Time to Fill Cups (Greedy Simulation Algorithm and Math)"
 description: "How many seconds are needed when two different kinds of cups can be filled together?"
 date: 2023-04-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Scheduling, Simulation, Lower bound]
 lesson:
   day: 587
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7226791063120413224
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-amount-of-time-to-fill-cups-greedy-simulation-algorithm-and-math/
   leetcode: https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/
+  related: [566, 42]
 ---
 
 How many seconds are needed when two different kinds of cups can be filled together?

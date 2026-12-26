@@ -3,7 +3,7 @@ slug: teaching-kids-day-598-remove-trailing-zeros-from-a-string-strip-lstrip-rst
 title: "Remove Trailing Zeros From a String (strip, lstrip, rstrip)"
 description: "Removing zeroes from the wrong end changes the meaning of a number string."
 date: 2023-05-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Trailing zeros, Trimming, Python]
 lesson:
   day: 598
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7240553093266407951
   helloacm: https://helloacm.com/teaching-kids-programming-remove-trailing-zeros-from-a-string-strip-lstrip-rstrip/
   leetcode: https://leetcode.com/problems/remove-trailing-zeros-from-a-string/
+  related: [351, 157]
 ---
 
 Removing zeroes from the wrong end changes the meaning of a number string.

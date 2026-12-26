@@ -3,7 +3,7 @@ slug: teaching-kids-day-172-breadth-first-search-algorithm-to-determine-sum-bina
 title: "Breadth First Search Algorithm to Determine Sum Binary Tree"
 description: "A sum tree can be checked one family at a time."
 date: 2021-05-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Sum trees, Breadth-first search, Binary trees]
 lesson:
   day: 172
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ZN411f7MV/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-determine-sum-binary-tree/
   practice: https://leetcode.com/problems/root-equals-sum-of-children/
+  related: [173, 160]
 ---
 
 A sum tree can be checked one family at a time.
 
-Visit a root worth 9 with children 4 and 5. The sum fits, but we still need to check their children. Queue each existing child and validate every non-leaf the same way.
+Visit a root worth 9 with children 4 and 5. The sum fits, but we still need to check their children. [Queue each existing child](/posts/teaching-kids-day-5-introduction-to-queue-data-structure-and-examples) and validate every non-leaf the same way.
 
 Treat a missing child as zero. Do not test a leaf against two missing children, or every nonzero leaf would fail.
 

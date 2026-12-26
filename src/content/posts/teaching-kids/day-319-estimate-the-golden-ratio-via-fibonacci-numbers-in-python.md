@@ -3,7 +3,7 @@ slug: teaching-kids-day-319-estimate-the-golden-ratio-via-fibonacci-numbers-in-p
 title: "Estimate the Golden Ratio via Fibonacci Numbers in Python"
 description: "Successive Fibonacci ratios give increasingly good guesses for the golden ratio."
 date: 2021-10-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Golden ratio, Fibonacci numbers, Convergence]
 lesson:
   day: 319
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7024841592208884255
   helloacm: https://helloacm.com/golden-ratio/
   leetcode: https://leetcode.com/problems/fibonacci-number/
+  related: [331, 3, 398]
 ---
 
 Successive Fibonacci ratios give increasingly good guesses for the golden ratio.
 
 Dividing neighbouring terms gives `3/2`, `5/3`, `8/5` and `13/8`. Those values move back and forth around 1.618. Each new ratio equals one plus the reciprocal of the previous one.
 
-If the ratios converge to a positive value `r`, then `r = 1 + 1/r`. Solve that quadratic and compare with the next ratio.
+If the ratios converge to a positive value `r`, then `r = 1 + 1/r`. [Solve that quadratic](/posts/teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation) and compare with the next ratio.
 
 Start the division only after the previous term has become nonzero. Rounding the displayed ratio is fine because the next term uses the exact integers, not that rounded value.
 

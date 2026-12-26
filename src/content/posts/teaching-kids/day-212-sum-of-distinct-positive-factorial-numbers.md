@@ -3,7 +3,7 @@ slug: teaching-kids-day-212-sum-of-distinct-positive-factorial-numbers
 title: "Sum of Distinct Positive Factorial Numbers"
 description: "Which factorial should we try first when each positive factorial may be used only once?"
 date: 2021-06-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Factorials, Subset sum, Distinct terms]
 lesson:
   day: 212
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV14B4y1M7kG/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-distinct-positive-factorial-numbers/
   practice: https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/
+  related: [213, 10]
 ---
 
 Which factorial should we try first when each positive factorial may be used only once?
@@ -32,4 +33,4 @@ for i in range(4, 0, -1):
 print(left == 0)  # True
 ```
 
-The same choice works for distinct powers of three. The smaller powers below 27 add up to only `1 + 3 + 9 = 13`. A target of 28 therefore forces 27, leaving 1.
+The same choice works for distinct [powers of three](/posts/teaching-kids-day-74-algorithms-to-check-integer-power-of-three). The smaller powers below 27 add up to only [`1 + 3 + 9 = 13`](/posts/teaching-kids-day-422-sum-of-geometric-progression-math-proof-and-python-function). A target of 28 therefore forces 27, leaving 1.

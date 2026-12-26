@@ -3,7 +3,7 @@ slug: teaching-kids-day-55-algorithm-to-transpose-a-matrix
 title: "Algorithm to Transpose a Matrix"
 description: "Transposition swaps two coordinates, even when the matrix is not square."
 date: 2021-01-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Transposition, Rows and columns, Index mapping]
 lesson:
   day: 55
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1CA411H7q9/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-transpose-a-matrix/
   leetcode: https://leetcode.com/problems/transpose-matrix/
+  related: [586, 200, 246]
 ---
 
 Transposition swaps two coordinates, even when the matrix is not square.
@@ -21,7 +22,7 @@ The rows `[1, 2, 3]` and `[4, 5, 6]` become three rows: `[1, 4]`, `[2, 5]`, `[3,
 
 Allocate the new dimensions in reversed order. Applying the operation twice should restore every entry.
 
-Unpacking the rows into `zip` takes one item from each row at a time. The inner conversion gives ordinary lists instead of tuples.
+Unpacking the rows into [`zip`](/posts/teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-python) takes one item from each row at a time. The inner conversion gives ordinary lists instead of tuples.
 
 ```python
 matrix = [[1, 2, 3], [4, 5, 6]]

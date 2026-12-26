@@ -3,7 +3,7 @@ slug: teaching-kids-day-416-how-to-draw-a-chess-board-using-python-and-turtle-gr
 title: "How to Draw a Chess Board using Python and Turtle Graphics?"
 description: "A chessboard pattern needs no separate colour variable for every square."
 date: 2022-02-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Turtle graphics, Chessboard, Parity, Python]
 lesson:
   day: 416
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7069882176162136612
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-draw-a-chess-board-using-python-and-turtle-graphics/
   practice: https://leetcode.com/problems/determine-color-of-a-chessboard-square/
+  related: [406, 417]
 ---
 
 A chessboard pattern needs no separate colour variable for every square.
 
-Number the rows and columns from zero. The parity of `row + column` changes whenever we move horizontally or vertically by one square. Squares on the same diagonal retain their colour.
+Number the rows and columns from zero. The parity of `row + column` changes whenever we move horizontally or vertically by one square. Squares on the [same diagonal](/posts/teaching-kids-day-31-backtracking-algorithm-to-solve-n-queen-problem) retain their colour.
 
 Use nested loops to position the turtle at each corner before filling the square. Check that the first square changes colour on the next row.
 

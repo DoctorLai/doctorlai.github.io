@@ -3,7 +3,7 @@ slug: teaching-kids-day-123-two-sum-algorithm-when-array-is-sorted
 title: "Two Sum Algorithm when Array is Sorted"
 description: "Sorted order tells us which end of a pair to move."
 date: 2021-03-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Two Sum, Sorted arrays, Linear scan]
 lesson:
   day: 123
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV15f4y1t7kP/
   helloacm: https://helloacm.com/teaching-kids-programming-two-sum-algorithm-when-input-array-is-sorted/
   leetcode: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+  related: [119, 171, 266]
 ---
 
 Sorted order tells us which end of a pair to move.
@@ -21,7 +22,7 @@ Look for 9 in `[1, 2, 4, 7, 11]`. The outer pair makes 12. Even the smallest val
 
 The remaining ends give 2 and 7. Convert the positions to one-based indices if the exercise requires them.
 
-We can stop when the pointers meet because one entry cannot be its own partner. Only the returned positions need the extra one.
+We can stop when the pointers meet because one entry cannot be [its own partner](/posts/teaching-kids-day-9-3-different-approaches-to-solve-two-sum-problem). Only the returned positions need the extra one.
 
 ```python
 a = [1, 2, 4, 7, 11]

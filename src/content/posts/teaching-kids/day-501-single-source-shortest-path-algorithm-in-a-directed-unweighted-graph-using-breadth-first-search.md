@@ -3,7 +3,7 @@ slug: teaching-kids-day-501-single-source-shortest-path-algorithm-in-a-directed-
 title: "Single Source Shortest Path Algorithm in a Directed Unweighted Graph using Breadth First Search"
 description: "Shipments from the same port can share a single breadth-first search."
 date: 2022-07-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Breadth-first search, Single-source shortest paths, Directed graphs]
 lesson:
   day: 501
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7123978282294313508
   helloacm: https://helloacm.com/teaching-kids-programming-single-source-shortest-path-algorithm-in-a-directed-unweighted-graph-using-breadth-first-search/
   practice: https://leetcode.com/problems/word-ladder/
+  related: [364, 500, 507]
 ---
 
 Shipments from the same port can share a single breadth-first search.
@@ -24,4 +25,4 @@ Group requests by starting port, run one search per distinct source and look up 
 
 Suppose ten shipments leave A and one leaves B. Only two distance tables are needed, even if all eleven destinations are different. Repeating the same request may add to the bill, but it should not require another search.
 
-A word ladder can be read as an unweighted graph. All words one letter away belong in the first layer. There is no need to compare longer routes to a word once that layer has reached it.
+A [word ladder](/posts/teaching-kids-day-535-minimum-genetic-mutation-via-breadth-first-search-algorithm) can be read as an unweighted graph. All words one letter away belong in the [first layer](/posts/teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search-algorithm). There is no need to compare longer routes to a word once that layer has reached it.

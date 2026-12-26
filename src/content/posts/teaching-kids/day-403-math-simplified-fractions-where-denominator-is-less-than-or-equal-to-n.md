@@ -3,7 +3,7 @@ slug: teaching-kids-day-403-math-simplified-fractions-where-denominator-is-less-
 title: "Math Simplified Fractions where Denominator is Less-than-or-equal-to N"
 description: "How can we list fractions without printing the same rational value twice?"
 date: 2022-02-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Reduced fractions, Greatest common divisor, Coprime integers]
 lesson:
   day: 403
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7062837694820254238
   helloacm: https://helloacm.com/teaching-kids-programming-math-simplified-fractions-where-denominator-is-less-than-or-equal-to-n/
   leetcode: https://leetcode.com/problems/simplified-fractions/
+  related: [13, 529]
 ---
 
 How can we list fractions without printing the same rational value twice?

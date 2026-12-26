@@ -3,7 +3,7 @@ slug: teaching-kids-day-133-find-n-unique-integers-sum-up-to-zero
 title: "Find N Unique Integers Sum up to Zero"
 description: "Pairs of opposite numbers give us a zero sum for free."
 date: 2021-04-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Zero sum, Distinct integers, Opposite pairs]
 lesson:
   day: 133
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1CK411w7i8/
   helloacm: https://helloacm.com/teaching-kids-programming-find-n-unique-integers-sum-up-to-zero/
   leetcode: https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/
+  related: [356, 411]
 ---
 
 Pairs of opposite numbers give us a zero sum for free.

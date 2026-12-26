@@ -3,7 +3,7 @@ slug: teaching-kids-day-602-maximum-number-of-space-partitions-by-n-straight-lin
 title: "Maximum Number of Space Partitions by N Straight Lines (Pizza Cutting Problem, Math, DP, Recursion)"
 description: "Why does a third straight cut sometimes create seven pieces instead of six?"
 date: 2023-06-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Line arrangements, Plane partitioning, Recurrence relations]
 lesson:
   day: 602
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7245347912182399547
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-number-of-space-partitions-by-n-straight-lines-pizza-cutting-problem-math-dp-recursion/
   practice: https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/
+  related: [541, 17]
 ---
 
 Why does a third straight cut sometimes create seven pieces instead of six?

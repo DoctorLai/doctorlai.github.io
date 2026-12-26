@@ -3,7 +3,7 @@ slug: teaching-kids-day-341-repeated-k-length-substrings-sliding-window
 title: "Repeated K-Length Substrings (Sliding Window)"
 description: "Overlapping windows can reveal a repeated pattern that disjoint chunks miss."
 date: 2021-11-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Repeated substrings, Fixed-size windows, Hash sets]
 lesson:
   day: 341
@@ -14,15 +14,16 @@ lesson:
   xigua: https://www.ixigua.com/7035344006364004877
   helloacm: https://helloacm.com/teaching-kids-programming-repeated-k-length-substrings-sliding-window/
   practice: https://leetcode.com/problems/repeated-dna-sequences/
+  related: [264, 591, 194]
 ---
 
 Overlapping windows can reveal a repeated pattern that disjoint chunks miss.
 
-For `ababa` and length three, the windows are `aba`, `bab` and `aba`. The first and last share a character. Move the start by one each time and store windows already seen.
+For `ababa` and length three, the windows are `aba`, `bab` and `aba`. The first and last share a character. Move the start by one each time and store [windows already seen](/posts/teaching-kids-day-355-find-first-recurring-character-using-hash-table-set).
 
 If a pattern appears three times, a second set can keep it from appearing twice in the answer.
 
-Start positions rather than just counts show where the overlap occurs. In a string of length five, the last possible start for a three-letter window is index two.
+Start positions rather than just counts show where the overlap occurs. In a string of length five, the [last possible start](/posts/teaching-kids-day-250-implement-the-string-find-method-in-python) for a three-letter window is index two.
 
 ```python
 from collections import defaultdict

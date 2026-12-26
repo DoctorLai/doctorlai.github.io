@@ -3,7 +3,7 @@ slug: teaching-kids-day-30-greedy-algorithm-of-buying-cars
 title: "Greedy Algorithm of Buying Cars"
 description: "If every car counts equally, which car should we buy first?"
 date: 2020-12-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Sorting, Budget constraints, Selection]
 lesson:
   day: 30
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1y64y1f7Xm/
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-algorithm-of-buying-cars/
   practice: https://leetcode.com/problems/maximum-ice-cream-bars/
+  related: [597, 142]
 ---
 
 If every car counts equally, which car should we buy first?
@@ -21,7 +22,7 @@ With a budget of 10 and prices `[7, 2, 4, 3]`, buying the first car leaves room 
 
 The cheapest three have the smallest possible three-car total. Once even the cheapest next car is unaffordable, no rearrangement can buy a larger number.
 
-We can check the shopping rule without trying every combination. Stop on the first unaffordable price because all the remaining prices are at least as large.
+We can check the shopping rule without [trying every combination](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations). Stop on the first unaffordable price because all the remaining prices are at least as large.
 
 ```python
 budget, bought = 10, 0

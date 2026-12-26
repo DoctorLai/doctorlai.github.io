@@ -3,7 +3,7 @@ slug: teaching-kids-day-604-algorithms-to-compute-the-minimum-string-length-afte
 title: "Algorithms to Compute the Minimum String Length After Removing Substrings (Brute Force + Stack)"
 description: "Removing one adjacent pattern can create another across the gap."
 date: 2023-06-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Strings, Substring removal, Stacks]
 lesson:
   day: 604
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7248246813365535287
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-compute-the-minimum-string-length-after-removing-substrings-brute-force-stack/
   leetcode: https://leetcode.com/problems/minimum-string-length-after-removing-substrings/
+  related: [109, 690, 23]
 ---
 
 Removing one adjacent pattern can create another across the gap.
 
 For `ACDB`, removing `CD` exposes `AB`, which can also disappear. A scan that simply skips the original matches would leave two letters unnecessarily.
 
-Keep the surviving prefix on a stack. When the arriving letter completes an allowed pair with the top, pop that top instead of pushing the new letter.
+Keep the surviving prefix on a [stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack). When the arriving letter completes an allowed pair with the top, pop that top instead of pushing the new letter.
 
 The final stack is the part of the string that survived every deletion. We never need to move backwards through the input to examine a newly formed pair.
 

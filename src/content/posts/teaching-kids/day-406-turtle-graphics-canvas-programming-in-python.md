@@ -3,7 +3,7 @@ slug: teaching-kids-day-406-turtle-graphics-canvas-programming-in-python
 title: "Turtle Graphics/Canvas Programming in Python"
 description: "A turtle remembers its position and the direction it is facing."
 date: 2022-02-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Turtle graphics, Python, Coordinates, Drawing commands]
 lesson:
   day: 406
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7064295205012242957
   helloacm: https://helloacm.com/teaching-kids-programming-turtle-graphics-canvas-programming-in-python/
   practice: https://leetcode.com/problems/walking-robot-simulation/
+  related: [414, 416, 417]
 ---
 
 A turtle remembers its position and the direction it is facing.

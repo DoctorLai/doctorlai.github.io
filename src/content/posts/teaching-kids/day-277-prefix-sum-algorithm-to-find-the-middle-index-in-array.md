@@ -3,7 +3,7 @@ slug: teaching-kids-day-277-prefix-sum-algorithm-to-find-the-middle-index-in-arr
 title: "Prefix Sum Algorithm to Find the Middle Index in Array"
 description: "What does the middle index exclude from the sum on each side?"
 date: 2021-09-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Equilibrium index, Arrays, Running totals]
 lesson:
   day: 277
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV123411i7wJ/
   helloacm: https://helloacm.com/teaching-kids-programming-prefix-sum-algorithm-to-find-the-middle-index-in-array/
   leetcode: https://leetcode.com/problems/find-the-middle-index-in-array/
+  related: [396, 38, 276]
 ---
 
 What does the middle index exclude from the sum on each side?
@@ -37,4 +38,4 @@ def pivot(a):
 print(pivot([2, 3, -1, 8, 4]), pivot([99]))  # 3 0
 ```
 
-More than one position may balance the sums. In `[0, 0, 0]` every position works. Searching from left to right and stopping at the first success returns the required leftmost one.
+More than one position may balance the sums. In `[0, 0, 0]` every position works. Searching from left to right and [stopping at the first success](/posts/teaching-kids-day-301-first-number-equal-or-larger-than-target-using-next-function) returns the required leftmost one.

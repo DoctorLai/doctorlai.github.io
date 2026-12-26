@@ -3,7 +3,7 @@ slug: teaching-kids-day-463-algorithms-to-count-prefixes-of-a-given-string-trie-
 title: "Algorithms to Count Prefixes of a Given String (Trie Data Structure)"
 description: "Many candidate prefixes can share the same path through a trie."
 date: 2022-05-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Tries, Prefix search, Strings, Word counting]
 lesson:
   day: 463
@@ -14,15 +14,16 @@ lesson:
   xigua: https://www.ixigua.com/7094152719312781831
   helloacm: https://helloacm.com/teaching-kids-programming-count-prefixes-of-a-given-string-trie/
   leetcode: https://leetcode.com/problems/count-prefixes-of-a-given-string/
+  related: [112, 415]
 ---
 
 Many candidate prefixes can share the same path through a trie.
 
 Insert `a`, `ab`, `abc` and `b`. Walking the query `abcd` follows three word endings before the missing d edge. All three are prefixes, while `b` is not.
 
-If the input contains repeated words, store a count at each terminal node. A boolean marker would lose their multiplicity.
+If the input contains repeated words, store a count at each terminal node. A boolean marker would lose their [multiplicity](/posts/teaching-kids-day-251-implement-the-counter-method-in-python).
 
-If there is only one query, a loop over `startswith` may be all we need. A trie earns its construction cost when we share it across many queries with common prefixes.
+If there is only one query, a loop over `startswith` may be all we need. A trie earns its construction cost when we share it across many queries with [common prefixes](/posts/teaching-kids-day-187-longest-common-prefix-algorithm).
 
 ```python
 words = ["a", "ab", "abc", "b"]

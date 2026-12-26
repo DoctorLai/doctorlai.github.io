@@ -3,7 +3,7 @@ slug: teaching-kids-day-407-introduction-to-bash-shell-commands
 title: "Introduction to BASH shell/commands"
 description: "A terminal prompt has a location, even when no folder window is open."
 date: 2022-02-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Bash, Command line, Directory navigation]
 lesson:
   day: 407
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7064677146798588424
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-bash-commands/
   practice: https://leetcode.com/problems/tenth-line/
+  related: [311]
 ---
 
 A terminal prompt has a location, even when no folder window is open.

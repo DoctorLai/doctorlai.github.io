@@ -3,7 +3,7 @@ slug: teaching-kids-day-128-algorithms-to-find-center-of-star-graph
 title: "Algorithms to Find Center of Star Graph"
 description: "Two edges can be enough to identify the centre of a star."
 date: 2021-03-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Star graphs, Vertex degree, Graph centre]
 lesson:
   day: 128
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1XK411c7i6/
   helloacm: https://helloacm.com/teaching-kids-programming-find-center-of-star-graph/
   leetcode: https://leetcode.com/problems/find-center-of-star-graph/
+  related: [273, 618]
 ---
 
 Two edges can be enough to identify the centre of a star.
 
-In the edges `(4, 2)` and `(7, 4)`, the repeated endpoint is 4. Every pair of distinct edges in a star shares the same centre, so there is no need to build the full adjacency list.
+In the edges `(4, 2)` and `(7, 4)`, the repeated endpoint is 4. Every pair of distinct edges in a star shares the same centre, so there is no need to build the full [adjacency list](/posts/teaching-kids-day-44-introduction-to-graph-data-structure).
 
 Draw a path of four vertices. Why would examining only its first two edges be misleading without the star guarantee?
 

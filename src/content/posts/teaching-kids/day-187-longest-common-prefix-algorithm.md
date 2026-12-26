@@ -3,7 +3,7 @@ slug: teaching-kids-day-187-longest-common-prefix-algorithm
 title: "Longest Common Prefix Algorithm"
 description: "What part of a word survives every comparison in a list?"
 date: 2021-05-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Longest common prefix, Character comparison, Linear scan]
 lesson:
   day: 187
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eh411Y7Vk/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-common-prefix-algorithm/
   practice: https://leetcode.com/problems/longest-common-prefix/
+  related: [415, 112]
 ---
 
 What part of a word survives every comparison in a list?

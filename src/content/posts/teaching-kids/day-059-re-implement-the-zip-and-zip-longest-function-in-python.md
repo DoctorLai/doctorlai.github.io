@@ -3,7 +3,7 @@ slug: teaching-kids-day-59-re-implement-the-zip-and-zip-longest-function-in-pyth
 title: "Re-implement the zip and zip_longest Function in Python"
 description: "What should happen when two iterators have different lengths?"
 date: 2021-01-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Iterators, zip, zip_longest]
 lesson:
   day: 59
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17T4y1K7oR/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-and-re-implement-the-zip-and-zip_longest-function-in-python/
   practice: https://leetcode.com/problems/merge-strings-alternately/
+  related: [60, 278]
 ---
 
 What should happen when two iterators have different lengths?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-590-compute-average-of-an-array-excluding-max-and-min-ma
 title: "Compute Average of an Array Excluding Max and Min (Math)"
 description: "How can we average the middle salaries without sorting them?"
 date: 2023-05-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Arithmetic mean, Extrema, Linear scan]
 lesson:
   day: 590
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7229785771534877240
   helloacm: https://helloacm.com/teaching-kids-programming-compute-average-of-an-array-excluding-max-and-min/
   leetcode: https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/
+  related: [14, 610]
 ---
 
 How can we average the middle salaries without sorting them?
@@ -29,4 +30,4 @@ a = [4000, 3000, 1000, 2000]
 print((sum(a) - min(a) - max(a)) / (len(a) - 2))  # 2500.0
 ```
 
-Add the same amount to every salary. The highest and lowest positions stay the same, and the average of the remaining salaries must increase by that amount. This checks the divisor as well as the sum.
+Add the same amount to every salary. The highest and lowest positions stay the same, and the [average of the remaining salaries](/posts/teaching-kids-day-174-remove-one-number-to-make-target-average) must increase by that amount. This checks the divisor as well as the sum.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-695-generate-binary-strings-without-adjacent-zeros-recur
 title: "Generate Binary Strings Without Adjacent Zeros (Recursive Depth First Search Algorithm)"
 description: "When can we append a zero without creating two neighbouring zeroes?"
 date: 2024-07-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Binary strings, Depth-first search, Pruning]
 lesson:
   day: 695
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OyvUa78XC
   helloacm: https://helloacm.com/teaching-kids-programming-generate-binary-strings-without-adjacent-zeros-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+  related: [702, 700, 704]
 ---
 
 When can we append a zero without creating two neighbouring zeroes?
@@ -23,7 +24,7 @@ A prefix ending in 1 can take either bit. A prefix ending in 0 can take only 1. 
 
 For length three the results are `010`, `011`, `101`, `110` and `111`. No invalid prefix ever needs to grow into a complete string.
 
-Passing a new prefix to each call means there is no shared list to undo. Visit the zero branch first to get the answers in dictionary order.
+Passing a new prefix to each call means there is no [shared list](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python) to undo. Visit the zero branch first to get the answers in dictionary order.
 
 ```python
 def strings(n, prefix=""):

@@ -3,7 +3,7 @@ slug: teaching-kids-day-410-simple-ai-algorithm-of-decision-rules-trees-in-micro
 title: "Simple AI Algorithm of Decision Rules/Trees in Microbit Apple Catching Game"
 description: "A player can make a useful decision using just two positions."
 date: 2022-02-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, micro:bit, Decision trees, Rule-based AI, Game programming]
 lesson:
   day: 410
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-simple-ai-algorithm-of-decision-rules-trees-in-microbit-apple-catching-game/
   justyy: https://justyy.com/archives/31436
   practice: https://leetcode.com/problems/walking-robot-simulation/
+  related: [409, 303]
 ---
 
 A player can make a useful decision using just two positions.

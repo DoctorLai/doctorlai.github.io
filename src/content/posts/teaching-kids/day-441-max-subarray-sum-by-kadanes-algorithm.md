@@ -3,7 +3,7 @@ slug: teaching-kids-day-441-max-subarray-sum-by-kadanes-algorithm
 title: "Max Subarray Sum by Kadane's Algorithm"
 description: "How can Kadane's algorithm remember the winning subarray as well as its sum?"
 date: 2022-04-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Kadane's algorithm, Maximum subarray, Index tracking]
 lesson:
   day: 441
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7084169051123286535
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-absolute-value-of-sublist-via-kadanes-algorithm/
   practice: https://leetcode.com/problems/maximum-subarray/
+  related: [305, 140]
 ---
 
 How can Kadane's algorithm remember the winning subarray as well as its sum?
 
-In `[2, -5, 4, 3, -1]`, carrying -3 into 4 would be worse than restarting. Save index 2 as the new start. At the next position the running sum reaches 7.
+In `[2, -5, 4, 3, -1]`, carrying -3 into 4 would be worse than restarting. Save index 2 as the new start. At the next position the [running sum](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) reaches 7.
 
 Copy the current start and end when the best improves. Later restarts must not overwrite the boundaries of an earlier winner.
 

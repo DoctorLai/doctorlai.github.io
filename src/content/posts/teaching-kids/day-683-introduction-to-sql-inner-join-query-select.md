@@ -3,7 +3,7 @@ slug: teaching-kids-day-683-introduction-to-sql-inner-join-query-select
 title: "Introduction to SQL Inner Join Query (SELECT)"
 description: "Which rows survive an inner join?"
 date: 2024-05-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Inner join, Join conditions, Matching rows]
 lesson:
   day: 683
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OiQFx5gLO
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/employees-earning-more-than-their-managers/
+  related: [684, 685, 686]
 ---
 
 Which rows survive an inner join?
@@ -25,4 +26,4 @@ The result counts matching pairs rather than pupils. Predict the row count if Be
 
 Now add a submission whose pupil ID is not in the pupils table. An inner join leaves that submission out, just as it leaves out Ben. A result with fewer rows than expected is a good reason to check both sides of the match.
 
-In the salary exercise, read the employees table twice with different aliases. Match the employee's manager ID to the manager's own ID. Each joined row now has the two salaries we need to compare.
+In the salary exercise, [read the employees table twice](/posts/teaching-kids-day-689-sql-to-determine-the-binary-tree-node-types-left-right-join-process-elimination) with different aliases. Match the employee's manager ID to the manager's own ID. Each joined row now has the two salaries we need to compare.

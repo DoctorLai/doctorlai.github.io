@@ -3,7 +3,7 @@ slug: teaching-kids-day-422-sum-of-geometric-progression-math-proof-and-python-f
 title: "Sum of Geometric Progression (Math Proof and Python Function)"
 description: "A shifted copy of a geometric sum can cancel nearly all of its terms."
 date: 2022-03-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Geometric series, Mathematical proof, Python]
 lesson:
   day: 422
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7073981659825046046
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-geometric-progression-math-proof-and-python-function/
   practice: https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/
+  related: [636, 17]
 ---
 
 A shifted copy of a geometric sum can cancel nearly all of its terms.

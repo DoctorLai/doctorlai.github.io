@@ -3,7 +3,7 @@ slug: teaching-kids-day-344-algorithms-to-count-numbers-with-odd-number-of-digit
 title: "Algorithms to Count Numbers with Odd Number of Digits"
 description: "The number of digits changes only when we cross a power of ten."
 date: 2021-11-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Digit counting, Powers of ten, Integer division]
 lesson:
   day: 344
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7036106307761340965
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-odd-number-of-digits/
   practice: https://leetcode.com/problems/find-numbers-with-even-number-of-digits/
+  related: [215, 641, 113]
 ---
 
 The number of digits changes only when we cross a power of ten.
 
-The numbers 7 and 100 have odd digit counts, but 98 has two digits. Repeated integer division by ten counts positions without any floating-point rounding.
+The numbers 7 and 100 have odd digit counts, but 98 has two digits. [Repeated integer division by ten](/posts/teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods) counts positions without any floating-point rounding.
 
 Treat zero as a one-digit number. For a signed input, take the magnitude first so the minus sign is not mistaken for a digit.
 

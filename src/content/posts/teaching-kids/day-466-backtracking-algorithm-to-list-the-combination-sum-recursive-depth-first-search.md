@@ -3,7 +3,7 @@ slug: teaching-kids-day-466-backtracking-algorithm-to-list-the-combination-sum-r
 title: "Backtracking Algorithm to List the Combination Sum (Recursive Depth First Search)"
 description: "Which three different digits from 1 through 9 add to 7?"
 date: 2022-05-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Combination Sum, Depth-first search, Distinct digits]
 lesson:
   day: 466
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7096589084386296334
   helloacm: https://helloacm.com/teaching-kids-programming-backtracking-algorithm-to-list-the-combination-sum-recursive-depth-first-search/
   leetcode: https://leetcode.com/problems/combination-sum-iii/
+  related: [467, 482, 151]
 ---
 
 Which three different digits from 1 through 9 add to 7?
 
 Choosing 1 leaves two digits totalling 6. The pair 2 and 4 works; 3 and 3 violates the distinctness rule. With no 1, the smallest possible total is `2 + 3 + 4 = 9`.
 
-Pass a strictly increasing lower bound to each recursive call. That avoids repeated digits and rearrangements of the same solution.
+Pass a strictly increasing lower bound to each [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes). That avoids repeated digits and [rearrangements of the same solution](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations).
 
 Python's combination iterator supplies a compact check on the search. Since the candidates are already distinct and ordered, there is no need to remove duplicate permutations afterwards.
 

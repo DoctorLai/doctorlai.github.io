@@ -3,7 +3,7 @@ slug: teaching-kids-day-149-subtree-with-maximum-value-via-recursive-dfs-algorit
 title: "Subtree with Maximum Value via Recursive DFS Algorithm"
 description: "The sum returned to a parent is different from the best subtree sum seen so far."
 date: 2021-04-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Subtree sums, Depth-first search, Postorder traversal]
 lesson:
   day: 149
@@ -13,13 +13,14 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Bo4y1f7Pk/
   helloacm: https://helloacm.com/teaching-kids-programming-subtree-with-maximum-value-via-recursive-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/maximum-average-subtree/
+  related: [274, 343]
 ---
 
 The sum returned to a parent is different from the best subtree sum seen so far.
 
 For root -8 with children 5 and 2, the whole subtree totals -1. The subtree rooted at 5 is better, but the parent calculation still needs both child sums.
 
-Visit children first, compute the complete sum and update a separate maximum. Initialise it so an all-negative tree cannot accidentally choose an empty subtree.
+[Visit children first](/posts/teaching-kids-day-29-binary-tree-traversal-algorithms), compute the complete sum and update a separate maximum. Initialise it so an all-negative tree cannot accidentally choose an empty subtree.
 
 A subtree must include every descendant of its root. If a child contributes a negative sum, we cannot simply drop that child to improve the parent's score. That would solve a different problem.
 

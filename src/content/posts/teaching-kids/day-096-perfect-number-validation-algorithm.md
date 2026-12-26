@@ -3,7 +3,7 @@ slug: teaching-kids-day-96-perfect-number-validation-algorithm
 title: "Perfect Number Validation Algorithm"
 description: "A perfect number equals the sum of its positive divisors other than itself."
 date: 2021-02-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Perfect numbers, Divisors, Factor pairs]
 lesson:
   day: 96
@@ -13,13 +13,14 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV13X4y1L7S6/
   helloacm: https://helloacm.com/teaching-kids-programming-perfect-number-validation-algorithm/
   practice: https://leetcode.com/problems/perfect-number/
+  related: [253, 529]
 ---
 
 A perfect number equals the sum of its positive divisors other than itself.
 
 For 28 the divisors 1, 2, 4, 7 and 14 add back to 28. Testing 4 also reveals 7 because `4 × 7 = 28`.
 
-Search only up to the square root and collect factor pairs. For a square such as 36, take care not to add the factor 6 twice.
+Search only up to the [square root](/posts/teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root) and collect factor pairs. For a square such as 36, take care not to add the factor 6 twice.
 
 For a small input we can check the faster pair search against a direct list of proper divisors. The upper limit deliberately excludes the input itself.
 

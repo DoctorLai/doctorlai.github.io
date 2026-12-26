@@ -3,7 +3,7 @@ slug: teaching-kids-day-639-minimum-operations-to-collect-elements-from-end-of-a
 title: "Minimum Operations to Collect Elements from End of Array"
 description: "What is the shortest suffix containing every required number?"
 date: 2023-10-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Arrays, Hash sets, Suffix search]
 lesson:
   day: 639
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7295372870237192745
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-collect-elements/
   leetcode: https://leetcode.com/problems/minimum-operations-to-collect-elements/
+  related: [6, 626]
 ---
 
 What is the shortest suffix containing every required number?
@@ -34,4 +35,4 @@ for moves, x in enumerate(reversed(a), 1):
 print(moves)  # 4
 ```
 
-Only the last occurrence of each required number matters. If those positions are 2, 5 and 7 in an eight-item array, we must reach index 2 from the right, taking six items.
+Only the [last occurrence of each required number](/posts/teaching-kids-day-335-remove-last-duplicate-entries-hash-table) matters. If those positions are 2, 5 and 7 in an eight-item array, we must reach index 2 from the right, taking six items.

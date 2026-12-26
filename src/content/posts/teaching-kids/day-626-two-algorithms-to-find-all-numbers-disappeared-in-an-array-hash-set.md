@@ -3,7 +3,7 @@ slug: teaching-kids-day-626-two-algorithms-to-find-all-numbers-disappeared-in-an
 title: "Two Algorithms to Find All Numbers Disappeared in an Array (Hash Set)"
 description: "Finding missing numbers becomes a set difference when we know the complete range."
 date: 2023-08-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Missing numbers, Arrays, Set difference]
 lesson:
   day: 626
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7276928118315549223
   helloacm: https://helloacm.com/teaching-kids-programming-two-algorithms-to-find-all-numbers-disappeared-in-an-array/
   leetcode: https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/
+  related: [432, 440, 88]
 ---
 
 Finding missing numbers becomes a set difference when we know the complete range.
 
 For `[4, 3, 2, 2]` the allowed values are 1 through 4. The observed set contains 2, 3 and 4, leaving 1 absent.
 
-Either remove observed numbers from a set of all candidates or build a seen set and scan the expected range. The latter naturally reports missing values in increasing order.
+Either remove observed numbers from a set of all candidates or build a [seen set](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph) and scan the expected range. The latter naturally reports missing values in increasing order.
 
 The original length determines the candidate range even when the set has fewer entries. Using the length of the set would miss missing numbers at the high end.
 

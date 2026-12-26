@@ -3,7 +3,7 @@ slug: teaching-kids-day-229-flip-to-zeros
 title: "Flip to Zeros"
 description: "If one move flips an entire suffix, which position should we fix first?"
 date: 2021-07-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Binary strings, Suffix flips, Parity]
 lesson:
   day: 229
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV14X4y1w7Ku/
   helloacm: https://helloacm.com/teaching-kids-programming-flip-to-zeros/
   practice: https://leetcode.com/problems/minimum-suffix-flips/
+  related: [218, 589]
 ---
 
 If one move flips an entire suffix, which position should we fix first?

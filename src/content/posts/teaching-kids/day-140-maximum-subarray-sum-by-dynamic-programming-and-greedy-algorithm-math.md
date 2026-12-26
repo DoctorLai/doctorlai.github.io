@@ -3,7 +3,7 @@ slug: teaching-kids-day-140-maximum-subarray-sum-by-dynamic-programming-and-gree
 title: "Maximum Subarray Sum by Dynamic Programming and Greedy Algorithm (Math)"
 description: "A negative running prefix can only hurt the next subarray."
 date: 2021-04-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Maximum subarray, Kadane's algorithm, Greedy algorithms]
 lesson:
   day: 140
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Fy4y147oD/
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-subarray-by-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/maximum-subarray/
+  related: [305, 441, 528]
 ---
 
 A negative running prefix can only hurt the next subarray.

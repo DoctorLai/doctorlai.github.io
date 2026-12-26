@@ -3,7 +3,7 @@ slug: teaching-kids-day-132-longest-consecutive-run-of-1s-in-binary
 title: "Longest Consecutive Run of 1s in Binary"
 description: "The longest run of ones can be measured one bit at a time."
 date: 2021-03-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Consecutive ones, Run lengths]
 lesson:
   day: 132
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ip4y187Ry/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-consecutive-run-of-1s-in-binary/
   practice: https://leetcode.com/problems/max-consecutive-ones/
+  related: [640, 170]
 ---
 
 The longest run of ones can be measured one bit at a time.
@@ -21,7 +22,7 @@ In `11011101`, a zero ends the first run at two. The next run reaches three, the
 
 Update the best whenever a one arrives. Otherwise an input such as `1111`, which has no closing zero, can fool the algorithm.
 
-Splitting at zeroes gives an independent check on the running counter. Adjacent zeroes produce empty pieces, which contribute a length of zero.
+[Splitting at zeroes](/posts/teaching-kids-day-351-algorithm-to-truncate-sentence-via-split-function) gives an independent check on the running counter. Adjacent zeroes produce empty pieces, which contribute a length of zero.
 
 ```python
 bits = "11011101"

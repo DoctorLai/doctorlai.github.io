@@ -3,7 +3,7 @@ slug: teaching-kids-day-571-algorithms-to-count-surface-area-of-3d-shapes-geomet
 title: "Algorithms to Count Surface Area of 3D Shapes (Geometry and Math)"
 description: "A stack of cubes hides faces both vertically and horizontally."
 date: 2023-02-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Cubes, Surface area, Geometry]
 lesson:
   day: 571
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7205910381523370507
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-surface-area-of-3d-shapes-geometry-and-math/
   leetcode: https://leetcode.com/problems/surface-area-of-3d-shapes/
+  related: [260, 570]
 ---
 
 A stack of cubes hides faces both vertically and horizontally.

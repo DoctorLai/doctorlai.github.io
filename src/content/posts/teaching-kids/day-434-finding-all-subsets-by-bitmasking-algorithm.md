@@ -3,7 +3,7 @@ slug: teaching-kids-day-434-finding-all-subsets-by-bitmasking-algorithm
 title: "Finding All Subsets by Bitmasking Algorithm"
 description: "What does a binary counter have to do with subsets?"
 date: 2022-03-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Subsets, Bitmasks, Binary counting]
 lesson:
   day: 434
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7080640974908555789
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-subsets-by-bitmasking-algorithm/
   leetcode: https://leetcode.com/problems/subsets/
+  related: [433, 435]
 ---
 
 What does a binary counter have to do with subsets?
@@ -22,7 +23,7 @@ Label the bits from right to left with a, b and c. Mask `101` selects a and c; `
 
 For `n` items there are `2ⁿ` masks. Reading all `n` bits per mask explains the work involved in constructing the actual lists.
 
-The test `mask & (1 << i)` asks whether position i is selected. Try two different masks with the same number of set bits and compare which letters they choose.
+The test `mask & (1 << i)` asks whether position i is selected. Try two different masks with the same number of [set bits](/posts/teaching-kids-day-79-compute-the-number-of-set-bits-in-an-integer) and compare which letters they choose.
 
 ```python
 letters = "abc"

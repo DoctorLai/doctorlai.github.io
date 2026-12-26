@@ -3,7 +3,7 @@ slug: teaching-kids-day-456-longest-palindromic-substring-expand-around-center
 title: "Longest Palindromic Substring (Expand Around Center)"
 description: "A palindrome can be centred on a letter or in the gap between two letters."
 date: 2022-04-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Palindromes, Substrings, Centre expansion]
 lesson:
   day: 456
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7090647103177032223
   helloacm: https://helloacm.com/teaching-kids-programming-longest-palindromic-substring-expand-around-center/
   leetcode: https://leetcode.com/problems/longest-palindromic-substring/
+  related: [455, 291]
 ---
 
 A palindrome can be centred on a letter or in the gap between two letters.
@@ -35,4 +36,4 @@ def expand(s, left, right):
 print(expand("noon", 1, 2), expand("racecar", 3, 3))  # noon racecar
 ```
 
-On a word of identical letters, nearly every expansion succeeds until it reaches an edge. That is why trying only a linear number of centres can still require a quadratic number of comparisons.
+On a word of identical letters, nearly every expansion succeeds until it reaches an edge. That is why trying only a linear number of centres can still require a [quadratic number of comparisons](/posts/teaching-kids-day-18-introduction-to-algorithmic-complexity).

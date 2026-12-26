@@ -3,7 +3,7 @@ slug: teaching-kids-day-676-latest-time-you-can-obtain-after-replacing-character
 title: "Latest Time You Can Obtain After Replacing Characters (Decision Tree)"
 description: "The latest time on a clock numbered 00 through 11 is 11:59, not 23:59."
 date: 2024-04-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Clock times, Decision trees, Wildcards]
 lesson:
   day: 676
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7365905929944072715
   helloacm: https://helloacm.com/teaching-kids-programming-latest-time-you-can-obtain-after-replacing-characters-decision-tree/
   leetcode: https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters/
+  related: [532]
 ---
 
 The latest time on a clock numbered 00 through 11 is 11:59, not 23:59.

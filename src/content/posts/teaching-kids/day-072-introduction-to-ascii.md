@@ -3,7 +3,7 @@ slug: teaching-kids-day-72-introduction-to-ascii
 title: "Introduction to ASCII"
 description: "A letter and the number used to represent it are different things."
 date: 2021-01-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, ASCII, Character encoding, Code points]
 lesson:
   day: 72
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ct4y1B7GP/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-ascii/
   practice: https://leetcode.com/problems/to-lower-case/
+  related: [249, 192, 599]
 ---
 
 A letter and the number used to represent it are different things.
@@ -28,4 +29,4 @@ text = "A2Z!"
 print("".join(chr(ord(c) + 32) if "A" <= c <= "Z" else c for c in text))  # a2z!
 ```
 
-Lowercase letters keep the same order as their uppercase partners. The offset from A to D is three, so adding three to the code for a gives d. This also works without memorising the numeric codes.
+Lowercase letters keep the same order as their [uppercase partners](/posts/teaching-kids-day-489-greatest-english-letter-in-upper-and-lower-case). The offset from A to D is three, so adding three to the code for a gives d. This also works without memorising the numeric codes.

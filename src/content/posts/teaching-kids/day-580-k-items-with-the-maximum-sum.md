@@ -3,7 +3,7 @@ slug: teaching-kids-day-580-k-items-with-the-maximum-sum
 title: "K Items With the Maximum Sum"
 description: "If the available values are 1, 0 and -1, which k items give the greatest sum?"
 date: 2023-03-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Top K, Maximum sum, Frequency counting]
 lesson:
   day: 580
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7218575723169219087
   helloacm: https://helloacm.com/teaching-kids-programming-k-items-with-the-maximum-sum/
   leetcode: https://leetcode.com/problems/k-items-with-the-maximum-sum/
+  related: [357, 493]
 ---
 
 If the available values are 1, 0 and -1, which k items give the greatest sum?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-477-break-a-string-into-words-word-break-via-recursion-w
 title: "Break a String into Words (Word Break) via Recursion with Memoziation - Top Down Dynamic Programming Algorithm"
 description: "A word that matches the beginning of a string can still lead to a dead end."
 date: 2022-05-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Word Break, Recursion, Memoization]
 lesson:
   day: 477
@@ -14,15 +14,16 @@ lesson:
   xigua: https://www.ixigua.com/7103308937390195236
   helloacm: https://helloacm.com/teaching-kids-programming-break-a-string-into-words-word-break-via-recursion-with-memoziation-top-down-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/word-break/
+  related: [479, 478]
 ---
 
 A word that matches the beginning of a string can still lead to a dead end.
 
 For `cars` with dictionary `car`, `ca` and `rs`, taking `car` leaves an unusable s. Taking `ca` leaves `rs`, which succeeds.
 
-Try each matching prefix and cache the answer by the starting index of the remaining suffix. Reaching the end means the entire string was covered.
+Try each [matching prefix](/posts/teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm) and cache the answer by the starting index of the remaining suffix. Reaching the end means the entire string was covered.
 
-A cached search can keep just an integer position as its changing argument. The original word and dictionary stay the same from call to call.
+A [cached search](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python) can keep just an integer position as its changing argument. The original word and dictionary stay the same from call to call.
 
 ```python
 from functools import cache

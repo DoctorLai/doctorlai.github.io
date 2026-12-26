@@ -3,7 +3,7 @@ slug: teaching-kids-day-678-greedy-algorithm-to-redistribute-items-to-boxes-knap
 title: "Greedy Algorithm to Redistribute Items to Boxes (Knapsack Problem)"
 description: "When items can be redistributed freely, their original containers no longer matter."
 date: 2024-04-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Capacity constraints, Sorting, Minimum boxes]
 lesson:
   day: 678
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7370371822501495333
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-algorithm-to-redistribute-items-to-boxes-knapsack-problem/
   leetcode: https://leetcode.com/problems/apple-redistribution-into-boxes/
+  related: [688]
 ---
 
 When items can be redistributed freely, their original containers no longer matter.

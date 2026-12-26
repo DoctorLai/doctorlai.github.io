@@ -3,7 +3,7 @@ slug: teaching-kids-day-94-compute-the-max-product-of-3-numbers-in-the-array
 title: "Compute the Max Product of 3 Numbers in the Array"
 description: "The three largest numbers need not give the largest product."
 date: 2021-02-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Maximum product, Negative numbers, Extrema]
 lesson:
   day: 94
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Qf4y1z7YT/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-max-product-of-3-numbers-in-the-array/
   practice: https://leetcode.com/problems/maximum-product-of-three-numbers/
+  related: [204, 199]
 ---
 
 The three largest numbers need not give the largest product.
@@ -32,4 +33,4 @@ def best(nums):
 print(best([-9, -5, -3, -2]), best([-9, -5, -3, 0]))  # -30 0
 ```
 
-A full sort is optional. Keep the three largest and the two smallest values seen so far, including repeated values. When the scan ends, those five slots contain everything needed for the two products.
+A full sort is optional. Keep the three largest and the [two smallest values](/posts/teaching-kids-day-597-algorithms-to-find-two-smallest-numbers-buy-two-chocolates-heap-sorting-linear-scan) seen so far, including repeated values. When the scan ends, those five slots contain everything needed for the two products.

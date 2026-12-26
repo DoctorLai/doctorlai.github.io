@@ -3,7 +3,7 @@ slug: teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set
 title: "Find the Difference of Two Arrays (via Hash Set)"
 description: "An array difference asks about membership, not how many copies appear."
 date: 2022-03-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Arrays, Set difference, Hash sets]
 lesson:
   day: 432
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7079869235723239949
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-difference-of-two-arrays-via-hash-set/
   leetcode: https://leetcode.com/problems/find-the-difference-of-two-arrays/
+  related: [115, 480, 626]
 ---
 
 An array difference asks about membership, not how many copies appear.
 
 For `[1, 2, 2, 3]` and `[2, 4]`, the first-only values are 1 and 3 and the second-only value is 4. A set discards the repeated 2 without changing either answer.
 
-Compute both directional differences. Their union is the symmetric difference, but returning just that union would lose which side supplied each value.
+Compute both directional differences. Their union is the [symmetric difference](/posts/teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph), but returning just that union would lose which side supplied each value.
 
 Sorting the two sets is helpful when comparing printed results. It changes the presentation but not which side each value belongs to.
 

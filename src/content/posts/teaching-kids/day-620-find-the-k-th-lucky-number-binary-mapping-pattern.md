@@ -3,7 +3,7 @@ slug: teaching-kids-day-620-find-the-k-th-lucky-number-binary-mapping-pattern
 title: "Find The K-th Lucky Number (Binary Mapping Pattern)"
 description: "How do the digits 7 and 8 encode a position in the list of lucky numbers?"
 date: 2023-08-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Lucky numbers, Binary numbers, Index mapping]
 lesson:
   day: 620
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7268626655873073664
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-k-th-lucky-number-binary-mapping-pattern/
   leetcode: https://leetcode.com/problems/find-the-k-th-lucky-number/
+  related: [621, 622]
 ---
 
 How do the digits 7 and 8 encode a position in the list of lucky numbers?
 
-The list begins `7, 8, 77, 78, 87, 88`. For one-based rank 5, write `5 + 1` in binary as `110`. Drop the leading one and replace 1 by 8 and 0 by 7 to obtain 87.
+The list begins `7, 8, 77, 78, 87, 88`. For one-based rank 5, write `5 + 1` [in binary](/posts/teaching-kids-day-35-binary-and-decimal-conversion-algorithms) as `110`. Drop the leading one and replace 1 by 8 and 0 by 7 to obtain 87.
 
 The leading bit marks the length group. Check the change from rank 6 to rank 7.
 
@@ -32,4 +33,4 @@ def lucky(k):
 print([lucky(k) for k in range(1, 8)])  # ['7', '8', '77', '78', '87', '88', '777']
 ```
 
-At rank 6, `k + 1` is `111` in binary and the answer is 88. Rank 7 takes us to `1000`, which gives 777. Crossing a power of two adds exactly one digit to the answer.
+At rank 6, `k + 1` is `111` in binary and the answer is 88. Rank 7 takes us to `1000`, which gives 777. Crossing a [power of two](/posts/teaching-kids-day-75-algorithms-of-power-of-two) adds exactly one digit to the answer.

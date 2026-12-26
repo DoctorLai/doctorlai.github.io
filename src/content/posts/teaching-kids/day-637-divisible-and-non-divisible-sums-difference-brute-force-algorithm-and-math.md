@@ -3,7 +3,7 @@ slug: teaching-kids-day-637-divisible-and-non-divisible-sums-difference-brute-fo
 title: "Divisible and Non-divisible Sums Difference (Brute Force Algorithm and Math)"
 description: "Why can we subtract the sum of the multiples twice?"
 date: 2023-10-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Divisibility, Arithmetic series, Multiples]
 lesson:
   day: 637
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7292130612427620904
   helloacm: https://helloacm.com/teaching-kids-programming-divisible-and-non-divisible-sums-difference-brute-force-algorithm-and-math/
   leetcode: https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/
+  related: [588, 371, 697]
 ---
 
 Why can we subtract the sum of the multiples twice?
@@ -22,7 +23,7 @@ Start with the total of all numbers from 1 through 10, which is 55. The multiple
 
 For a general divisor `m`, the multiples sum to `m × k(k+1)/2` where `k = n // m`.
 
-The formula still works when there are no multiples in the range. With `m > n`, the quotient is zero and we keep the entire triangular sum.
+The formula still works when there are no multiples in the range. With `m > n`, the quotient is zero and we keep the [entire triangular sum](/posts/teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-squares).
 
 ```python
 def difference(n, m):

@@ -3,7 +3,7 @@ slug: teaching-kids-day-300-one-way-jump-game-via-backtracking-dp-and-greedy-alg
 title: "One-way Jump Game via Backtracking - DP and Greedy Algorithm"
 description: "How much of a jump game do we need to remember to decide whether the end is reachable?"
 date: 2021-10-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Jump Game, Dynamic programming, Backtracking]
 lesson:
   day: 300
@@ -15,13 +15,14 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-one-way-jump-game-via-backtracking-dp-and-greedy-algorithm/
   justyy: https://justyy.com/archives/45834
   practice: https://leetcode.com/problems/jump-game/
+  related: [15, 16]
 ---
 
 How much of a jump game do we need to remember to decide whether the end is reachable?
 
 For `[2, 3, 1, 1, 4]`, the first jump reaches indices through 2. From reachable index 1 the frontier extends to 4. We never need the exact route.
 
-Backtracking explores individual jumps and dynamic programming records reachable positions. The greedy version stores just the furthest one, since every shorter jump is allowed.
+[Backtracking](/posts/teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-combinations) explores individual jumps and [dynamic programming](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm) records reachable positions. The greedy version stores just the furthest one, since every shorter jump is allowed.
 
 For `[3, 2, 1, 0, 4]` the frontier stops at index 3. We must test whether the next position is reachable before letting its value extend the frontier.
 

@@ -3,7 +3,7 @@ slug: teaching-kids-day-258-arithmetic-sequence-permutation
 title: "Arithmetic Sequence Permutation"
 description: "Can we rearrange a list so every step has the same size?"
 date: 2021-08-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Arithmetic progressions, Permutations, Adjacent differences]
 lesson:
   day: 258
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Hh411B7Dv/
   helloacm: https://helloacm.com/teaching-kids-programming-arithmetic-sequence-permutation/
   practice: https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/
+  related: [440, 368]
 ---
 
 Can we rearrange a list so every step has the same size?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-673-reachable-nodes-with-restrictions-graph-theory-itera
 title: "Reachable Nodes With Restrictions (Graph Theory, Iterative Depth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "What does a depth-first traversal need when we replace recursion with a stack?"
 date: 2024-03-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Stacks]
 lesson:
   day: 673
@@ -14,15 +14,16 @@ lesson:
   xigua: https://www.ixigua.com/7358161429360280114
   helloacm: https://helloacm.com/teaching-kids-programming-reachable-nodes-with-restrictions-graph-theory-iterative-depth-first-search-algorithm-undirected-unweighted-graph/
   leetcode: https://leetcode.com/problems/reachable-nodes-with-restrictions/
+  related: [670, 671, 672]
 ---
 
 What does a depth-first traversal need when we replace recursion with a stack?
 
 Push the starting vertex. On each pop count it, then push its unvisited and unrestricted neighbours. Mark vertices as they enter the stack so an undirected edge does not send us back to the parent.
 
-Try a long chain with one blocked middle vertex. The explicit stack avoids a deep series of Python calls.
+Try a long chain with one blocked middle vertex. The [explicit stack](/posts/teaching-kids-day-4-reversing-a-list-using-stack) avoids a deep series of Python calls.
 
-A set of exclusions can be checked without changing the adjacency list. Running the search again with a different set then uses exactly the same graph.
+A set of exclusions can be checked without changing the [adjacency list](/posts/teaching-kids-day-44-introduction-to-graph-data-structure). Running the search again with a different set then uses exactly the same graph.
 
 ```python
 graph = [[1, 2], [0, 3], [0], [1]]

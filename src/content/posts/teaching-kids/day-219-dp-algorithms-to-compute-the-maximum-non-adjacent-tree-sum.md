@@ -3,7 +3,7 @@ slug: teaching-kids-day-219-dp-algorithms-to-compute-the-maximum-non-adjacent-tr
 title: "DP Algorithms to Compute the Maximum Non-Adjacent Tree Sum"
 description: "Choosing a tree node prevents us from choosing its children, but not its grandchildren."
 date: 2021-06-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Tree DP, Independent sets, Subtree sums]
 lesson:
   day: 219
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1sq4y1s7ZT/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-maximum-non-adjacent-tree-sum/
   practice: https://leetcode.com/problems/house-robber-iii/
+  related: [101, 521, 149]
 ---
 
 Choosing a tree node prevents us from choosing its children, but not its grandchildren.
 
-Return two sums from every subtree: the best including the root and the best excluding it. Including a node forces both children into their excluded states. Excluding it lets each child choose independently.
+Return [two sums from every subtree](/posts/teaching-kids-day-274-recursive-dfs-to-compute-the-max-average-of-a-binary-subtree): the best including the root and the best excluding it. Including a node forces both children into their excluded states. Excluding it lets each child choose independently.
 
 For a root worth 5 with leaves 4 and 3, skipping the root earns 7.
 

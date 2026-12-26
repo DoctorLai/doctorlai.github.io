@@ -3,7 +3,7 @@ slug: teaching-kids-day-308-restore-the-word-from-rules-hash-map
 title: "Restore the Word from Rules (Hash Map)"
 description: "Adjacent-letter rules can reveal an entire word even when they arrive out of order."
 date: 2021-10-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, String reconstruction, Successor links, Ordering]
 lesson:
   day: 308
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7020167983917957668
   helloacm: https://helloacm.com/teaching-kids-programming-restore-the-word-from-rules/
   practice: https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/
+  related: [439, 648]
 ---
 
 Adjacent-letter rules can reveal an entire word even when they arrive out of order.
 
-For `C-D`, `A-B` and `B-C`, map each letter to its successor. The only starting letter that never appears as a destination is A. Following the map gives ABCD.
+For `C-D`, `A-B` and `B-C`, map each letter to its successor. The only starting letter that [never appears as a destination](/posts/teaching-kids-day-369-minimum-starting-nodes-to-visit-graph-topological-sort-indegree) is A. Following the map gives ABCD.
 
 The method relies on a single chain of distinct letters. What would two different successors for B tell us about that assumption?
 
@@ -33,4 +34,4 @@ while word[-1] in after:
 print(word)  # ABCD
 ```
 
-In the array exercise, an adjacent pair does not tell us which element comes first. Store both directions, start at an endpoint with one neighbour and skip the element we just came from.
+In the array exercise, an adjacent pair does not tell us which element comes first. [Store both directions](/posts/teaching-kids-day-44-introduction-to-graph-data-structure), start at an endpoint with one neighbour and skip the element we just came from.

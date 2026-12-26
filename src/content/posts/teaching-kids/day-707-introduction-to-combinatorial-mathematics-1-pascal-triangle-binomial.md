@@ -3,7 +3,7 @@ slug: teaching-kids-day-707-introduction-to-combinatorial-mathematics-1-pascal-t
 title: "Introduction to Combinatorial Mathematics 1 (Pascal Triangle/Binomial)"
 description: "Why does adding two neighbouring entries in Pascal's triangle count combinations?"
 date: 2025-05-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Pascal's triangle, Binomial coefficients, Combinations]
 lesson:
   day: 707
@@ -16,6 +16,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-combinatorial-mathematics-1/
   justyy: https://justyy.com/archives/70410
   practice: https://leetcode.com/problems/pascals-triangle/
+  related: [52, 519, 708]
 ---
 
 Why does adding two neighbouring entries in Pascal's triangle count combinations?
@@ -31,4 +32,4 @@ from math import comb
 print([comb(5, k) for k in range(6)])  # [1, 5, 10, 10, 5, 1]
 ```
 
-Add the numbers across the row for five children. Each child can be in or out of a group, giving `2^5 = 32` groups altogether. The six entries split those groups by size, from zero to five.
+Add the numbers across the row for five children. Each child can be [in or out of a group](/posts/teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search), giving `2^5 = 32` groups altogether. The six entries split those groups by size, from zero to five.

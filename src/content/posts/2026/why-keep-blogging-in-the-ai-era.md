@@ -2,6 +2,7 @@
 title: 'Why Keep Blogging in the AI Era? My Google AdSense Revenue Continues to Decline'
 description: My Google AdSense earnings have dropped by approximately 57% in just three months.
 date: 2026-12-11
+updated: 2026-12-26
 tags: [Blogging, AI, Google AdSense, Real-Time Bidding]
 ---
 
@@ -48,7 +49,7 @@ In the past, whenever I encountered a technical problem, my workflow typically l
 
 Nowadays, I simply ask AI. I can ask follow-up questions, request explanations, refine code, and explore the advantages, disadvantages, and trade-offs of different approaches.
 
-Modern AI assistants are particularly useful because they have memory and contextual awareness. The more you interact with them, the better they can understand you. They can remember your technical background, professional experience, learning progress, interests, and even problems you have encountered previously.
+Modern AI assistants are particularly useful because [they have memory and contextual awareness](/posts/2026/chatgpt-dot-vs-meta-muse). The more you interact with them, the better they can understand you. They can remember your technical background, professional experience, learning progress, interests, and even problems you have encountered previously.
 
 It really feels like having a personal assistant available 24/7.
 
@@ -92,7 +93,7 @@ Writing is also a way of organising my thoughts. Sometimes I think I understand 
 
 It also gives me an opportunity to practise typing and document my life. Looking back at articles I wrote many years ago can be a surprisingly interesting and enjoyable experience.
 
-Secondly, I still want to have my own little piece of land on the Internet: my own domain names, my own personal brand, and my own digital assets.
+Secondly, I still want to have [my own little piece of land on the Internet](/posts/hello-world): my own domain names, my own personal brand, and my own digital assets.
 
 When publishing content on someone else’s platform, I have no control over its rules, algorithms, recommendation mechanisms, or even whether the platform will continue to exist in the future.
 
@@ -122,15 +123,15 @@ Within the programmatic advertising ecosystem, there is a particularly interesti
 
 ### What Is RTB (Real-Time Bidding)?
 
-RTB stands for Real-Time Bidding. It is a mechanism that allows advertisers to bid for individual advertising impressions through automated auctions in real time.
+RTB stands for Real-Time Bidding. It is a mechanism that allows advertisers to [bid for individual advertising impressions](/posts/2026/ipinyou-real-time-bidding-contest) through automated auctions in real time.
 
 When you open a website that uses programmatic advertising, an automated advertising auction may take place behind the scenes within a fraction of a second.
 
 The simplified workflow looks like this:
 
 1. A user opens a webpage, creating an advertising impression opportunity.
-2. A Supply-Side Platform (SSP) makes the advertising opportunity available to an Ad Exchange.
-3. Demand-Side Platforms (DSPs), acting on behalf of advertisers, evaluate the advertising opportunity and decide whether and how much to bid, based on factors such as the ad placement, webpage content, and available user information.
+2. A [Supply-Side Platform (SSP)](https://en.wikipedia.org/wiki/Supply-side_platform) makes the advertising opportunity available to an Ad Exchange.
+3. [Demand-Side Platforms (DSPs)](https://en.wikipedia.org/wiki/Demand-side_platform), acting on behalf of advertisers, evaluate the advertising opportunity and decide whether and how much to bid, based on factors such as the ad placement, webpage content, and available user information.
 4. The Ad Exchange selects the winning advertisement according to its auction rules and eligibility requirements.
 5. The winning advertisement is displayed to the user, and the publisher earns the corresponding advertising revenue under the applicable payment model.
 

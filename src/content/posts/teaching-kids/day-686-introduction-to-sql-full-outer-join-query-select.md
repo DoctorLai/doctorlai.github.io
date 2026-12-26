@@ -3,7 +3,7 @@ slug: teaching-kids-day-686-introduction-to-sql-full-outer-join-query-select
 title: "Introduction to SQL Full Outer Join Query (SELECT)"
 description: "How can we spot missing records on either side of a join?"
 date: 2024-05-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Full outer join, Unmatched rows, NULL values]
 lesson:
   day: 686
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/Olq863IkK
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/employees-with-missing-information/
+  related: [684, 685, 683]
 ---
 
 How can we spot missing records on either side of a join?
@@ -25,4 +26,4 @@ Filter for an absent key on either side to find the incomplete records. Use the 
 
 If both tables call their key `id`, the expression `COALESCE(names.id, scores.id)` picks the non-null one. Selecting only `names.id` would leave us unable to identify the pupil with a score but no name record.
 
-For the missing-information exercise, two left joins can supply the two lists we need. First find names with no salary, then salaries with no name. A complete employee appears in neither list.
+For the missing-information exercise, two left joins can supply the two lists we need. First find [names with no salary](/posts/teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set), then salaries with no name. A complete employee appears in neither list.

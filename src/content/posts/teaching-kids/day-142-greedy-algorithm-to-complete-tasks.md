@@ -3,7 +3,7 @@ slug: teaching-kids-day-142-greedy-algorithm-to-complete-tasks
 title: "Greedy Algorithm to Complete Tasks"
 description: "Who should take the easiest unassigned task?"
 date: 2021-04-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Task assignment, Sorting, Two pointers]
 lesson:
   day: 142
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19K4y1m7oj/
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-algorithm-to-complete-tasks/
   practice: https://leetcode.com/problems/assign-cookies/
+  related: [183, 30]
 ---
 
 Who should take the easiest unassigned task?

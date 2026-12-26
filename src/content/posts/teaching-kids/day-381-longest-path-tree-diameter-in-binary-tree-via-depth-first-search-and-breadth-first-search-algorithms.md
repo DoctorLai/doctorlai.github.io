@@ -3,7 +3,7 @@ slug: teaching-kids-day-381-longest-path-tree-diameter-in-binary-tree-via-depth-
 title: "Longest Path (Tree Diameter) in Binary Tree via Depth First Search and Breadth First Search Algorithms"
 description: "Why run two traversals to measure the diameter of a tree?"
 date: 2022-01-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Tree diameter, Breadth-first search, Depth-first search]
 lesson:
   day: 381
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7051708787740115487
   helloacm: https://helloacm.com/teaching-kids-programming-longest-path-in-binary-tree-via-diameter-algorithm-dfs-bfs/
   leetcode: https://leetcode.com/problems/diameter-of-binary-tree/description/
+  related: [379, 378]
 ---
 
 Why run two traversals to measure the diameter of a tree?
 
 On the chain `A–B–C–D`, starting at B gives a maximum distance of two. Start again at the furthest endpoint D and the distance to A is three, the true diameter.
 
-Add parent edges before searching from a leaf. In a tree either breadth-first or depth-first traversal can measure distances because every pair has just one simple path.
+Add [parent edges](/posts/teaching-kids-day-329-converting-binary-trees-to-undirectional-graphs-via-dfs-and-bfs-algorithms) before searching from a leaf. In a tree either breadth-first or [depth-first traversal](/posts/teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-algorithm) can measure distances because every pair has just one simple path.
 
 The first traversal may have several equally distant choices. In a star, every leaf is a possible first endpoint. Starting the second walk at any one of them gives distance two to another leaf.
 

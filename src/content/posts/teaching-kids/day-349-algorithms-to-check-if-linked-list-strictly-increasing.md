@@ -3,7 +3,7 @@ slug: teaching-kids-day-349-algorithms-to-check-if-linked-list-strictly-increasi
 title: "Algorithms to Check if Linked List Strictly Increasing"
 description: "One neighbouring pair can disprove strict ordering in a linked list."
 date: 2021-12-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Strict ordering, Adjacent comparisons, List traversal]
 lesson:
   day: 349
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7037894174867194398
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-if-linked-list-strictly-increasing/
   practice: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
+  related: [68, 659]
 ---
 
 One neighbouring pair can disprove strict ordering in a linked list.
@@ -24,4 +25,4 @@ A one-node list has no offending pair. There is no need to copy all the values o
 
 If we want to explain a failed check, return the position of the first bad pair as well. For `1 → 3 → 3 → 8`, the failure starts at position 1 when counting from zero.
 
-For a sorted list, removing adjacent duplicates makes the remaining values strictly increasing. Without the sorting guarantee, `3 → 1 → 3` has no equal neighbours yet still fails the increasing-order test.
+For a sorted list, [removing adjacent duplicates](/posts/teaching-kids-day-326-remove-duplicates-from-sorted-array-via-two-pointer-algorithm) makes the remaining values strictly increasing. Without the sorting guarantee, `3 → 1 → 3` has no equal neighbours yet still fails the increasing-order test.

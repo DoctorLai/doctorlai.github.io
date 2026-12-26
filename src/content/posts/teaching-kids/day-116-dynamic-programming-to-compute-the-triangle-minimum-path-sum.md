@@ -3,7 +3,7 @@ slug: teaching-kids-day-116-dynamic-programming-to-compute-the-triangle-minimum-
 title: "Dynamic Programming to Compute the Triangle Minimum Path Sum"
 description: "Choosing the smaller child at every step can lead to an expensive finish."
 date: 2021-03-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Triangle paths, Minimum path sum, Tabulation]
 lesson:
   day: 116
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1tv411a7wJ/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-compute-the-triangle-minimum-path-sum/
   leetcode: https://leetcode.com/problems/triangle/
+  related: [99, 184]
 ---
 
 Choosing the smaller child at every step can lead to an expensive finish.
@@ -31,4 +32,4 @@ for row in reversed(triangle[:-1]):
 print(cost[0])  # 7
 ```
 
-The bottom-up rule can also recover a route. Mark which of the two children offered the smaller total at each step. Starting at the top, follow those marks to read the choices in order.
+The [bottom-up rule](/posts/teaching-kids-day-98-introduction-to-dynamic-programming-algorithm) can also recover a route. Mark which of the two children offered the smaller total at each step. Starting at the top, follow those marks to read the choices in order.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-393-negamax-algorithm-game-theory
 title: "NegaMax Algorithm (Game Theory)"
 description: "A score of five for one player is a score of minus five for the other."
 date: 2022-01-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Negamax, Zero-sum games, Game trees]
 lesson:
   day: 393
@@ -14,11 +14,12 @@ lesson:
   xigua: https://www.ixigua.com/7057271653100683789
   helloacm: https://helloacm.com/teaching-kids-programming-negamax-algorithm-game-theory/
   practice: https://leetcode.com/problems/predict-the-winner/
+  related: [394, 391, 392]
 ---
 
 A score of five for one player is a score of minus five for the other.
 
-In a zero-sum game each recursive call can score a position from the viewpoint of the player about to move. If our two children return 3 and -2 for the opponent, our choices are -3 and 2.
+In a [zero-sum game](/posts/teaching-kids-day-389-introduction-to-two-players-zero-sum-game-number-halving) each [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) can score a position from the viewpoint of the player about to move. If our two children return 3 and -2 for the opponent, our choices are -3 and 2.
 
 Negate each returned score before taking the maximum. This gives one rule for both turns.
 

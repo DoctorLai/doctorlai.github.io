@@ -3,7 +3,7 @@ slug: teaching-kids-day-276-longest-zero-sublist-sum-via-prefix-sum
 title: "Longest Zero Sublist Sum via Prefix Sum"
 description: "A repeated running total marks a stretch whose sum is zero."
 date: 2021-09-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Zero sum, Subarrays, Hash tables]
 lesson:
   day: 276
@@ -13,11 +13,12 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Wq4y1T7Fk/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-zero-sublist-sum-via-prefix-sum/
   practice: https://leetcode.com/problems/contiguous-array/
+  related: [38, 277]
 ---
 
 A repeated running total marks a stretch whose sum is zero.
 
-For `[1, 1, -1, -1, 1]`, the prefix totals including the starting zero are `0, 1, 2, 1, 0, 1`. The two zeroes are four positions apart.
+For `[1, 1, -1, -1, 1]`, the [prefix totals](/posts/teaching-kids-day-155-implement-the-accumulate-function-in-python) including the starting zero are `0, 1, 2, 1, 0, 1`. The two zeroes are four positions apart.
 
 Store the first position of each total. Replacing it with a later occurrence can only shorten any future interval ending at that same total.
 
@@ -33,4 +34,4 @@ for end, x in enumerate([1, 1, -1, -1, 1], 1):
 print(best)  # 4
 ```
 
-For a binary array, give a zero weight `-1` and a one weight `+1`. Equal numbers of the two symbols then give a sum of zero. The repeated-total test finds the longest balanced stretch.
+For a binary array, give a zero weight `-1` and a one weight `+1`. [Equal numbers of the two symbols](/posts/teaching-kids-day-551-check-if-there-is-a-path-with-equal-number-of-0s-and-1s-maze-recursion-memoization-dynamic-programming) then give a sum of zero. The repeated-total test finds the longest balanced stretch.

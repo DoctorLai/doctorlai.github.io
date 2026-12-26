@@ -3,7 +3,7 @@ slug: teaching-kids-day-547-finding-3-digit-even-numbers-permutations-brute-forc
 title: "Finding 3-Digit Even Numbers (Permutations, Brute Force)"
 description: "What makes a three-digit arrangement an even number?"
 date: 2022-12-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Permutations, Even numbers, Brute force]
 lesson:
   day: 547
@@ -14,13 +14,14 @@ lesson:
   xigua: https://www.ixigua.com/7179918021144773172
   helloacm: https://helloacm.com/teaching-kids-programming-finding-3-digit-even-numbers-permutations-brute-force/
   leetcode: https://leetcode.com/problems/finding-3-digit-even-numbers/
+  related: [548, 549, 111]
 ---
 
 What makes a three-digit arrangement an even number?
 
-The first digit cannot be zero, and the last digit must be even. With tiles `[0, 1, 2]`, the legal results are 102, 120 and 210. Each uses every tile at most once.
+The first digit cannot be zero, and the [last digit must be even](/posts/teaching-kids-day-225-largest-odd-number-in-string). With tiles `[0, 1, 2]`, the legal results are 102, 120 and 210. Each uses every tile at most once.
 
-For repeated digits, check the frequency requirements of each even number from 100 through 998. This also gives the output in sorted order.
+For repeated digits, check the [frequency requirements](/posts/teaching-kids-day-251-implement-the-counter-method-in-python) of each even number from 100 through 998. This also gives the output in sorted order.
 
 A small permutation check must reject a leading zero before turning the digits into a number. The set also takes care of repeated tiles.
 

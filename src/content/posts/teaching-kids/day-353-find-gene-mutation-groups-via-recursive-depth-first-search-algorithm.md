@@ -3,7 +3,7 @@ slug: teaching-kids-day-353-find-gene-mutation-groups-via-recursive-depth-first-
 title: "Find Gene Mutation Groups via Recursive Depth First Search Algorithm"
 description: "How can a recursive search mark every member of a group of similar strings?"
 date: 2021-12-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Recursion]
 lesson:
   day: 353
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7039090435372876301
   helloacm: https://helloacm.com/teaching-kids-programming-find-gene-mutation-groups-via-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [352, 354, 536]
 ---
 
 How can a recursive search mark every member of a group of similar strings?
@@ -22,6 +23,6 @@ With `pin`, `pan`, `fan` and `fog`, a call on `pin` finds `pan`, which finds `fa
 
 After that call returns, `fog` is still unmarked and starts another component. Draw the calls separately from the graph edges.
 
-Returning from a recursive call does not erase a word's group membership. Unlike a search that needs every possible path, this traversal should keep its marks when it returns to an earlier word.
+Returning from a [recursive call](/posts/teaching-kids-day-1-recursion-in-five-minutes) does not erase a word's group membership. Unlike a search that needs [every possible path](/posts/teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs), this traversal should keep its marks when it returns to an earlier word.
 
 A word with no neighbours still starts a group. Mark it before the recursive loop. The loop then makes zero calls, and the outer scan moves on without overlooking that singleton.

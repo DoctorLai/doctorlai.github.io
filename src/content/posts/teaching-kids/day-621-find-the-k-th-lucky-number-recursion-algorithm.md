@@ -3,7 +3,7 @@ slug: teaching-kids-day-621-find-the-k-th-lucky-number-recursion-algorithm
 title: "Find The K-th Lucky Number (Recursion Algorithm)"
 description: "The last digit of a lucky number can be recovered directly from its rank."
 date: 2023-08-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Lucky numbers, Parity, Integer division]
 lesson:
   day: 621
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7269063891043222074
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-k-th-lucky-number-recursive-algorithm/
   leetcode: https://leetcode.com/problems/find-the-k-th-lucky-number/
+  related: [622, 620, 642]
 ---
 
 The last digit of a lucky number can be recovered directly from its rank.
@@ -22,7 +23,7 @@ Odd positive ranks end in 7 and even ones in 8. The prefix has rank `(k - 1) // 
 
 For rank 6, recurse to rank 2, which gives 8, then append another 8. Try tracing rank 7 across the boundary into three-digit numbers.
 
-The parent ranks for 7 are 3, 1 and finally 0. All three positive ranks are odd, so every return from the recursion appends a 7.
+The parent ranks for 7 are 3, 1 and finally 0. All three positive ranks are odd, so every [return from the recursion](/posts/teaching-kids-day-1-recursion-in-five-minutes) appends a 7.
 
 ```python
 def lucky(k):

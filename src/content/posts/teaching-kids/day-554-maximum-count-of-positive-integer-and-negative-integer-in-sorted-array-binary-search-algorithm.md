@@ -3,7 +3,7 @@ slug: teaching-kids-day-554-maximum-count-of-positive-integer-and-negative-integ
 title: "Maximum Count of Positive Integer and Negative Integer in Sorted Array (Binary Search Algorithm)"
 description: "Zeroes in the middle of a sorted array belong to neither sign count."
 date: 2023-01-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Sorted arrays, Upper bound, Lower bound]
 lesson:
   day: 554
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7188854450239799847
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-count-of-positive-integer-and-negative-integer-in-sorted-array/
   leetcode: https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/
+  related: [196, 559]
 ---
 
 Zeroes in the middle of a sorted array belong to neither sign count.
@@ -22,7 +23,7 @@ In `[-3, -1, 0, 0, 2]`, the first nonnegative index is 2 and the first positive 
 
 Search for those two boundaries separately. Subtract the second index from the length, then take the larger of the two counts.
 
-Python's two insertion searches put a boundary on each side of the zeroes. No special branch is needed if there are no zeroes at all.
+Python's [two insertion searches](/posts/teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-or-bisect-right) put a boundary on each side of the zeroes. No special branch is needed if there are no zeroes at all.
 
 ```python
 from bisect import bisect_left, bisect_right

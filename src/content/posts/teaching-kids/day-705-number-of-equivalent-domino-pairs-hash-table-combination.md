@@ -3,7 +3,7 @@ slug: teaching-kids-day-705-number-of-equivalent-domino-pairs-hash-table-combina
 title: "Number of Equivalent Domino Pairs (Hash Table / Combination)"
 description: "Turning a domino around does not make a new type of tile."
 date: 2025-05-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Dominoes, Pair counting, Combinations]
 lesson:
   day: 705
@@ -15,11 +15,12 @@ lesson:
   facebook: https://www.facebook.com/justyyuk/videos/1057411543184459
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-equivalent-domino-pairs-hash-table-combination/
   leetcode: https://leetcode.com/problems/number-of-equivalent-domino-pairs/
+  related: [289, 607]
 ---
 
 Turning a domino around does not make a new type of tile.
 
-Give `[2, 5]` and `[5, 2]` the same key by storing the smaller entry first. If three matching tiles are already on the table, a fourth adds three new pairs.
+Give `[2, 5]` and `[5, 2]` the same key by [storing the smaller entry first](/posts/teaching-kids-day-608-find-maximum-number-of-string-pairs-fixed-size-hash-set-and-distinct-groups). If three matching tiles are already on the table, a fourth adds three new pairs.
 
 Add the previous count before incrementing it. For four identical keys the running contributions are 0, 1, 2 and 3, giving six pairs.
 
@@ -36,4 +37,4 @@ for a, b in [(2, 5), (5, 2), (3, 3), (2, 5)]:
 print(pairs)  # 3
 ```
 
-A group of four matching dominoes adds `0 + 1 + 2 + 3 = 6` pairs as the tiles arrive. Choosing two of the four positions directly gives the same six pairs without considering arrival order.
+A group of four matching dominoes adds `0 + 1 + 2 + 3 = 6` pairs as the tiles arrive. [Choosing two of the four positions](/posts/teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-recursion-dynamic-programming-math) directly gives the same six pairs without considering arrival order.

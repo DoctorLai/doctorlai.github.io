@@ -2,7 +2,7 @@
 title: 'Teaching Kids Programming: Day 774 on the Whiteboard, Day 711 on YouTube'
 description: The boys and I have reached Day 774. My video editing is 63 lessons behind, and the last one I uploaded was about the halting problem.
 date: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, LeetCode, Maths]
 ---
 
@@ -14,7 +14,7 @@ I've fallen **63 videos behind**. The boys and I are still doing our programming
 
 Day 774 was our latest lesson, on 13 December. We worked through [LeetCode 3770: Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/). I haven't uploaded the video yet.
 
-Here's a question from that board. If you add the primes in order, starting at 2, you get `2, 5, 10, 17, 28, 41, …`. Why is every other sum even? After 2, every prime we add is odd, so each addition switches the sum from even to odd or back again. We can skip testing the even sums after 2, but we still need to keep adding to them.
+Here's a question from that board. If you add the [primes](/posts/teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms) in order, starting at 2, you get `2, 5, 10, 17, 28, 41, …`. Why is every other sum even? After 2, every prime we add is odd, so each addition switches the sum from even to odd or back again. We can skip testing the even sums after 2, but we still need to keep adding to them.
 
 I wrote up [the two circled cases on the whiteboard](/posts/2026/optimising-prime-testing#teaching-kids-programming-day-774) for anyone who'd like to try the problem before the video is ready.
 

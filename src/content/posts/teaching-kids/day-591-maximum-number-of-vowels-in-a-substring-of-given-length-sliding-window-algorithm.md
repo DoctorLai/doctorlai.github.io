@@ -3,7 +3,7 @@ slug: teaching-kids-day-591-maximum-number-of-vowels-in-a-substring-of-given-len
 title: "Maximum Number of Vowels in a Substring of Given Length (Sliding Window Algorithm)"
 description: "Only two letters can change a vowel count when a window moves by one place."
 date: 2023-05-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Substrings, Vowels, Fixed-size windows]
 lesson:
   day: 591
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7231662488708710945
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-number-of-vowels-in-a-substring-of-given-length-sliding-window-algorithm/
   leetcode: https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/
+  related: [341, 194]
 ---
 
 Only two letters can change a vowel count when a window moves by one place.
@@ -22,7 +23,7 @@ For `abciiidef` with width three, the opening `abc` contains one vowel. Remove t
 
 At that point the search can stop. No window can have more vowels than positions.
 
-The comparison with the vowel set produces a boolean, so the outgoing and incoming contributions are each either zero or one. Include the initial window in the best count before sliding.
+The comparison with the [vowel set](/posts/teaching-kids-day-157-remove-vowels-from-a-string) produces a boolean, so the outgoing and incoming contributions are each either zero or one. Include the initial window in the best count before sliding.
 
 ```python
 s, k = "abciiidef", 3

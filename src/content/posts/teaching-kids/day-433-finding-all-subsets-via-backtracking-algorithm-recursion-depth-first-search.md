@@ -3,7 +3,7 @@ slug: teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recur
 title: "Finding All Subsets via Backtracking Algorithm (Recursion / Depth First Search)"
 description: "A subset can be built by deciding the fate of one element at a time."
 date: 2022-03-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Subsets, Recursion, Depth-first search]
 lesson:
   day: 433
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7080264045994967589
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search/
   leetcode: https://leetcode.com/problems/subsets/
+  related: [434, 435]
 ---
 
 A subset can be built by deciding the fate of one element at a time.
@@ -24,4 +25,4 @@ Append before the take branch and pop afterwards. Store a copy at each leaf so l
 
 At the bottom of the search, an empty path is a completed choice too. Forgetting to save it gives three subsets of two items instead of four, which is easy to miss on a longer input.
 
-Once a subset is complete, save a copy of the path. If every answer points to the same list, undoing the last choice also removes it from the results we thought we had saved.
+Once a subset is complete, save a copy of the path. If every answer [points to the same list](/posts/teaching-kids-day-429-pass-by-values-references-or-object-references-in-python), undoing the last choice also removes it from the results we thought we had saved.

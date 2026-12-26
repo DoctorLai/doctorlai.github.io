@@ -3,7 +3,7 @@ slug: teaching-kids-day-18-introduction-to-algorithmic-complexity
 title: "Introduction to Algorithmic Complexity"
 description: "Counting comparisons makes growth rates visible without a stopwatch."
 date: 2020-12-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Time complexity, Big O notation, Linear search]
 lesson:
   day: 18
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1zV41187VC/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithmic-runtime-and-space-complexity/
   practice: https://leetcode.com/problems/search-insert-position/
+  related: [2, 3, 314]
 ---
 
 Counting comparisons makes growth rates visible without a stopwatch.
@@ -23,4 +24,4 @@ Draw both counts for sizes 8, 16, 32 and 64. What assumption about the input pay
 
 In the worst case the scan counts are 8, 16, 32 and 64. The corresponding binary searches take at most 4, 5, 6 and 7 probes, provided the input is already sorted and we can jump straight to its middle.
 
-Inserting a value is a separate cost. Binary search can find the first slot of a sorted array quickly, but making room there might still mean moving every existing entry one place to the right.
+Inserting a value is a separate cost. Binary search can find the first slot of a sorted array quickly, but making room there might still mean [moving every existing entry](/posts/teaching-kids-day-348-insertion-sort-in-python-simple-sorting-algorithm) one place to the right.

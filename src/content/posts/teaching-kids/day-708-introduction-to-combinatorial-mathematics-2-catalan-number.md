@@ -3,7 +3,7 @@ slug: teaching-kids-day-708-introduction-to-combinatorial-mathematics-2-catalan-
 title: "Introduction to Combinatorial Mathematics 2 (Catalan Number)"
 description: "What do balanced brackets and binary search trees have in common?"
 date: 2025-06-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Catalan numbers, Balanced brackets, Binary search trees]
 lesson:
   day: 708
@@ -16,13 +16,14 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-combinatorial-mathematics-2-catalan-number/
   justyy: https://justyy.com/archives/71225
   practice: https://leetcode.com/problems/unique-binary-search-trees/
+  related: [271, 707]
 ---
 
 What do balanced brackets and binary search trees have in common?
 
-For three bracket pairs, match the first opening bracket with its closing partner. There can be zero, one or two complete pairs inside it. The remaining pairs go after it. Those cases contribute `1 × 2`, `1 × 1` and `2 × 1`, or five strings.
+For three bracket pairs, match the first opening bracket with its [closing partner](/posts/teaching-kids-day-23-check-a-valid-parenthese-string). There can be zero, one or two complete pairs inside it. The remaining pairs go after it. Those cases contribute `1 × 2`, `1 × 1` and `2 × 1`, or five strings.
 
-In a search tree the root makes the same split into left and right keys. Both counts follow the Catalan recurrence when the empty object counts once.
+In a [search tree](/posts/teaching-kids-day-27-algorithms-to-search-in-a-binary-search-tree) the root makes the same split into left and right keys. Both counts follow the Catalan recurrence when the empty object counts once.
 
 We can check the first few Catalan counts without generating any trees. In the sum, `left` counts the keys before the root and the rest belong to the right subtree.
 

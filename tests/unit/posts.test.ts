@@ -6,6 +6,7 @@ import {
   groupByYear,
   isPublished,
   readingTimeMinutes,
+  relatedLessons,
   sortNewestFirst,
   tagSlug,
   type DatedEntry,
@@ -66,6 +67,21 @@ describe('adjacentEntries', () => {
 
   it('returns nothing for an unknown id', () => {
     expect(adjacentEntries(list, 'missing')).toEqual({});
+  });
+});
+
+describe('relatedLessons', () => {
+  const lesson = (day: number, related?: number[]) => entry(`day-${day}`, '2021-01-01', { lesson: { day, related } });
+
+  it('returns the named lessons in order, and none for other posts', () => {
+    const first = lesson(1, [3, 2]);
+    const entries = [first, lesson(2), lesson(3)];
+    expect(relatedLessons(entries, first).map(({ id }) => id)).toEqual(['day-3', 'day-2']);
+    expect(relatedLessons(entries, entry('post', '2021-01-01'))).toEqual([]);
+  });
+
+  it('rejects a lesson that is not published', () => {
+    expect(() => relatedLessons([lesson(1)], lesson(1, [2]))).toThrow('related lesson 2 is not published');
   });
 });
 
@@ -142,5 +158,9 @@ describe('readingTimeMinutes', () => {
   it('counts English words and CJK characters', () => {
     expect(readingTimeMinutes('word '.repeat(660))).toBe(3);
     expect(readingTimeMinutes('字'.repeat(1200))).toBe(3);
+  });
+
+  it('ignores the addresses of links', () => {
+    expect(readingTimeMinutes('[word](https://example.com/a/b/c) '.repeat(220))).toBe(1);
   });
 });
