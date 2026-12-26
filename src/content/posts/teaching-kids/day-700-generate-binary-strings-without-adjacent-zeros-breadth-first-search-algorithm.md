@@ -3,7 +3,7 @@ slug: teaching-kids-day-700-generate-binary-strings-without-adjacent-zeros-bread
 title: "Generate Binary Strings Without Adjacent Zeros (Breadth First Search Algorithm)"
 description: "A queue can generate valid binary strings one length at a time."
 date: 2024-08-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Binary strings, Breadth-first search, Prefix generation]
 lesson:
   day: 700
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-generate-binary-strings-without-adjacent-zeros-breadth-first-search-algorithm/
   justyy: https://justyy.com/archives/67264
   leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+  related: [702, 695, 704]
 ---
 
 A queue can generate valid binary strings one length at a time.

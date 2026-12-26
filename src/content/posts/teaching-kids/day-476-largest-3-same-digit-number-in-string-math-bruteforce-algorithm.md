@@ -3,7 +3,7 @@ slug: teaching-kids-day-476-largest-3-same-digit-number-in-string-math-bruteforc
 title: "Largest 3-Same-Digit Number in String (Math, Bruteforce Algorithm)"
 description: "A run of three zeroes is a valid three-digit substring even though its numeric value is zero."
 date: 2022-05-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Repeated digits, Substrings, Brute force]
 lesson:
   day: 476
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7102769594930037261
   helloacm: https://helloacm.com/teaching-kids-programming-largest-3-same-digit-number-in-string/
   leetcode: https://leetcode.com/problems/largest-3-same-digit-number-in-string/
+  related: [225, 170]
 ---
 
 A run of three zeroes is a valid three-digit substring even though its numeric value is zero.

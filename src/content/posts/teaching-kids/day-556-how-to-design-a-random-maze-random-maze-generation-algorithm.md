@@ -3,7 +3,7 @@ slug: teaching-kids-day-556-how-to-design-a-random-maze-random-maze-generation-a
 title: "How to Design a Random Maze? Random Maze Generation Algorithm"
 description: "How can a random maze still guarantee a route between its cells?"
 date: 2023-01-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Maze generation, Backtracking, Randomization]
 lesson:
   day: 556
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7190140014452277798
   helloacm: https://helloacm.com/teaching-kids-programming-maze-design-algorithm-how-to-generate-a-random-maze/
   leetcode: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+  related: [557, 540, 159]
 ---
 
 How can a random maze still guarantee a route between its cells?

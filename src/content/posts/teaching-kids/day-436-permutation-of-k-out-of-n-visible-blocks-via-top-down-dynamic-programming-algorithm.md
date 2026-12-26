@@ -3,7 +3,7 @@ slug: teaching-kids-day-436-permutation-of-k-out-of-n-visible-blocks-via-top-dow
 title: "Permutation of K out of N Visible Blocks via Top Down Dynamic Programming Algorithm"
 description: "Where can the shortest block go in a row of different heights?"
 date: 2022-04-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Permutations, Visible blocks, Dynamic programming]
 lesson:
   day: 436
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7081761205114634789
   helloacm: https://helloacm.com/teaching-kids-programming-permutation-of-k-out-of-n-visible-blocks-via-top-down-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/
+  related: [147, 104]
 ---
 
 Where can the shortest block go in a row of different heights?

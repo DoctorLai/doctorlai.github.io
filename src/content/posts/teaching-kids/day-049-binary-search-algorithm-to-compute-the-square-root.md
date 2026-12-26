@@ -3,7 +3,7 @@ slug: teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root
 title: "Binary Search Algorithm to Compute the Square Root"
 description: "An integer square root need not have a square equal to the input."
 date: 2021-01-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Integer square root, Perfect squares, Boundary search]
 lesson:
   day: 49
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1dv411x7U7/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-compute-the-square-root/
   leetcode: https://leetcode.com/problems/sqrtx/
+  related: [701, 89, 694]
 ---
 
 An integer square root need not have a square equal to the input.

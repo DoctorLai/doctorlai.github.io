@@ -3,7 +3,7 @@ slug: teaching-kids-day-604-algorithms-to-compute-the-minimum-string-length-afte
 title: "Algorithms to Compute the Minimum String Length After Removing Substrings (Brute Force + Stack)"
 description: "Removing one adjacent pattern can create another across the gap."
 date: 2023-06-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Strings, Substring removal, Stacks]
 lesson:
   day: 604
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7248246813365535287
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-compute-the-minimum-string-length-after-removing-substrings-brute-force-stack/
   leetcode: https://leetcode.com/problems/minimum-string-length-after-removing-substrings/
+  related: [109, 690, 23]
 ---
 
 Removing one adjacent pattern can create another across the gap.

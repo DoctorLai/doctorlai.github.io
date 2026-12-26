@@ -3,7 +3,7 @@ slug: teaching-kids-day-354-find-gene-mutation-groups-via-unionfind-algorithm-di
 title: "Find Gene Mutation Groups via UnionFind Algorithm (Disjoint Set)"
 description: "A disjoint set can build groups without saving a full graph."
 date: 2021-12-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Union-find, Word transformations]
 lesson:
   day: 354
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7039652391683097124
   helloacm: https://helloacm.com/teaching-kids-programming-find-gene-mutation-groups-via-unionfind-algorithm-disjoint-set/
   practice: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [352, 353, 269]
 ---
 
 A disjoint set can build groups without saving a full graph.

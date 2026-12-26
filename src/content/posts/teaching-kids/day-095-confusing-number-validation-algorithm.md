@@ -3,7 +3,7 @@ slug: teaching-kids-day-95-confusing-number-validation-algorithm
 title: "Confusing Number Validation Algorithm"
 description: "Turning a number upside down changes both its digits and their order."
 date: 2021-02-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Digit rotation, Confusing numbers, Validation]
 lesson:
   day: 95
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1zp4y1n7GM/
   helloacm: https://helloacm.com/teaching-kids-programming-confusing-number-validation-algorithm/
   practice: https://leetcode.com/problems/confusing-number/
+  related: [555]
 ---
 
 Turning a number upside down changes both its digits and their order.

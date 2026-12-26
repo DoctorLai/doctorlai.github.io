@@ -3,7 +3,7 @@ slug: teaching-kids-day-8-different-approaches-to-check-if-a-string-is-palindrom
 title: "Different Approaches to Check if a String is Palindrome"
 description: "How can we recognise a palindrome without copying the word?"
 date: 2020-11-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Strings, Palindromes, String reversal]
 lesson:
   day: 8
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1oa4y1p79g/
   helloacm: https://helloacm.com/teaching-kids-programming-different-algorithms-to-check-if-a-string-is-palindrome/
   practice: https://leetcode.com/problems/valid-palindrome/
+  related: [161, 220, 45]
 ---
 
 How can we recognise a palindrome without copying the word?

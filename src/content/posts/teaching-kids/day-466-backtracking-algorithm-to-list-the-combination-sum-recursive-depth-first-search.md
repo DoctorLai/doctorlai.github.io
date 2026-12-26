@@ -3,7 +3,7 @@ slug: teaching-kids-day-466-backtracking-algorithm-to-list-the-combination-sum-r
 title: "Backtracking Algorithm to List the Combination Sum (Recursive Depth First Search)"
 description: "Which three different digits from 1 through 9 add to 7?"
 date: 2022-05-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Combination Sum, Depth-first search, Distinct digits]
 lesson:
   day: 466
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7096589084386296334
   helloacm: https://helloacm.com/teaching-kids-programming-backtracking-algorithm-to-list-the-combination-sum-recursive-depth-first-search/
   leetcode: https://leetcode.com/problems/combination-sum-iii/
+  related: [467, 482, 151]
 ---
 
 Which three different digits from 1 through 9 add to 7?

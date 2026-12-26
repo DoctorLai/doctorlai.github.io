@@ -3,7 +3,7 @@ slug: teaching-kids-day-256-linked-list-jumps-via-recursion
 title: "Linked List Jumps via Recursion"
 description: "A number in a node can tell us how far its new link should jump."
 date: 2021-08-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Recursion, Node jumps, Pointers]
 lesson:
   day: 256
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1n64y1s7zn/
   helloacm: https://helloacm.com/teaching-kids-programming-linked-list-jumps-via-recursion/
   practice: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+  related: [53, 325, 255]
 ---
 
 A number in a node can tell us how far its new link should jump.

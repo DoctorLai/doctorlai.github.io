@@ -3,7 +3,7 @@ slug: teaching-kids-day-400-clone-deep-copy-a-undirected-connected-graph-using-b
 title: "Clone (Deep Copy) a Undirected Connected Graph using Breadth First Search Algorithm"
 description: "A queue can separate creating a vertex from filling in its outgoing links."
 date: 2022-02-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Graph cloning, Breadth-first search, Queues]
 lesson:
   day: 400
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7061334663981171230
   helloacm: https://helloacm.com/teaching-kids-programming-clone-deep-copy-a-undirected-connected-graph-using-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/clone-graph/
+  related: [399]
 ---
 
 A queue can separate creating a vertex from filling in its outgoing links.

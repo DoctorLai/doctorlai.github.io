@@ -3,7 +3,7 @@ slug: teaching-kids-day-326-remove-duplicates-from-sorted-array-via-two-pointer-
 title: "Remove Duplicates from Sorted Array via Two Pointer Algorithm"
 description: "A sorted array places all copies of each value next to one another."
 date: 2021-11-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Sorted arrays, Duplicate removal, In-place algorithms]
 lesson:
   day: 326
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7027573358229193229
   helloacm: https://helloacm.com/teaching-kids-programming-remove-duplicates-from-sorted-array/
   leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+  related: [254, 659]
 ---
 
 A sorted array places all copies of each value next to one another.

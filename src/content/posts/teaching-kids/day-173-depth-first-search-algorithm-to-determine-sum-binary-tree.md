@@ -3,7 +3,7 @@ slug: teaching-kids-day-173-depth-first-search-algorithm-to-determine-sum-binary
 title: "Depth First Search Algorithm to Determine Sum Binary Tree"
 description: "Checking a sum tree recursively requires both a local equality and two valid branches."
 date: 2021-05-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Sum trees, Depth-first search, Recursion]
 lesson:
   day: 173
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1XN411o7CJ/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-determine-sum-binary-tree/
   practice: https://leetcode.com/problems/root-equals-sum-of-children/
+  related: [172, 160]
 ---
 
 Checking a sum tree recursively requires both a local equality and two valid branches.

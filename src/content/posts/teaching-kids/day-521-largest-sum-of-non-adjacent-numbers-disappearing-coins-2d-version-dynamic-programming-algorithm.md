@@ -3,7 +3,7 @@ slug: teaching-kids-day-521-largest-sum-of-non-adjacent-numbers-disappearing-coi
 title: "Largest Sum of Non-Adjacent Numbers, Disappearing Coins 2D Version (Dynamic Programming Algorithm)"
 description: "What if picking one coin makes both neighbouring rows disappear?"
 date: 2022-09-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Non-adjacent sums, Matrices, State reduction]
 lesson:
   day: 521
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7145971759903146529
   helloacm: https://helloacm.com/teaching-kids-programming-largest-sum-of-non-adjacent-numbers-2d-version-disappearing-coins-in-a-matrix/
   leetcode: https://leetcode.com/problems/house-robber/
+  related: [101, 219]
 ---
 
 What if picking one coin makes both neighbouring rows disappear?

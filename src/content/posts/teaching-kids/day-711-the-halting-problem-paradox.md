@@ -3,7 +3,7 @@ slug: teaching-kids-day-711-the-halting-problem-paradox
 title: "The Halting Problem - Paradox"
 description: "Could a program always tell us whether another program will eventually stop?"
 date: 2025-06-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Halting problem, Undecidability, Self-reference]
 lesson:
   day: 711
@@ -16,6 +16,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-the-halting-problem-paradoxes-self-reference-and-why-some-problems-are-impossible-to-solve/
   justyy: https://justyy.com/archives/73043
   practice: https://leetcode.com/problems/linked-list-cycle/
+  related: [41]
 ---
 
 Could a program always tell us whether another program will eventually stop?

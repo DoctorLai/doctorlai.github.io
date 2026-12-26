@@ -3,7 +3,7 @@ slug: teaching-kids-day-119-two-sum-algorithm
 title: "Two Sum Algorithm"
 description: "A complement turns a pair search into a single lookup."
 date: 2021-03-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Two Sum, Arrays, Complements]
 lesson:
   day: 119
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Yp4y1h7cT/
   helloacm: https://helloacm.com/teaching-kids-programming-two-sum-algorithm/
   practice: https://leetcode.com/problems/two-sum/
+  related: [9, 123, 124]
 ---
 
 A complement turns a pair search into a single lookup.

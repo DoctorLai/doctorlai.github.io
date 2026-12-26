@@ -3,7 +3,7 @@ slug: teaching-kids-day-650-count-unique-length-3-palindromic-subsequences-hash-
 title: "Count Unique Length-3 Palindromic Subsequences (Hash Table)"
 description: "A three-letter palindrome is determined by its outside letter and its centre."
 date: 2023-11-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Palindromes, Subsequences, Distinct characters]
 lesson:
   day: 650
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7313978193466098239
   helloacm: https://helloacm.com/teaching-kids-programming-count-unique-length-3-palindromic-subsequences/
   leetcode: https://leetcode.com/problems/unique-length-3-palindromic-subsequences/
+  related: [102, 110]
 ---
 
 A three-letter palindrome is determined by its outside letter and its centre.

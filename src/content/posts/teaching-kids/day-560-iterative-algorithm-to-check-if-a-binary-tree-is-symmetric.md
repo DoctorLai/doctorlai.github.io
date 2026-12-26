@@ -3,7 +3,7 @@ slug: teaching-kids-day-560-iterative-algorithm-to-check-if-a-binary-tree-is-sym
 title: "Iterative Algorithm to Check if a Binary Tree is Symmetric"
 description: "A queue can remember which two positions should mirror each other."
 date: 2023-01-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Mirror symmetry, Queues]
 lesson:
   day: 560
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7194545416057127485
   helloacm: https://helloacm.com/teaching-kids-programming-iterative-algorithm-to-check-if-a-binary-tree-is-symmetric/
   leetcode: https://leetcode.com/problems/symmetric-tree/
+  related: [63, 64, 217]
 ---
 
 A queue can remember which two positions should mirror each other.

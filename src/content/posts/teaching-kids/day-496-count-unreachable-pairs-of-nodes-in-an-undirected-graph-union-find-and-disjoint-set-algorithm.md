@@ -3,7 +3,7 @@ slug: teaching-kids-day-496-count-unreachable-pairs-of-nodes-in-an-undirected-gr
 title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Union Find and Disjoint Set Algorithm)"
 description: "What happens to the unreachable-pair count when an edge joins two components?"
 date: 2022-07-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Union-find, Pair counting]
 lesson:
   day: 496
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7117754894504690183
   helloacm: https://helloacm.com/teaching-kids-programming-count-unreachable-pairs-of-nodes-in-an-undirected-graph-union-find-and-disjoint-set-algorithm/
   leetcode: https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/
+  related: [494, 495, 269]
 ---
 
 What happens to the unreachable-pair count when an edge joins two components?

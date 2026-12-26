@@ -3,7 +3,7 @@ slug: teaching-kids-day-221-first-unique-character-in-a-string
 title: "First Unique Character in a String"
 description: "The first unique character is a question about both frequency and order."
 date: 2021-06-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Unique characters]
 lesson:
   day: 221
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1qy4y1M7hg/
   helloacm: https://helloacm.com/teaching-kids-programming-first-unique-character-in-a-string/
   leetcode: https://leetcode.com/problems/first-unique-character-in-a-string/
+  related: [355, 241]
 ---
 
 The first unique character is a question about both frequency and order.

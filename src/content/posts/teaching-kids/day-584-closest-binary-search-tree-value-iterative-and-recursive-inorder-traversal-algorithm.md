@@ -3,7 +3,7 @@ slug: teaching-kids-day-584-closest-binary-search-tree-value-iterative-and-recur
 title: "Closest Binary Search Tree Value (Iterative and Recursive Inorder Traversal Algorithm)"
 description: "A sorted stream lets us stop once we have passed the target."
 date: 2023-04-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Closest value]
 lesson:
   day: 584
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7223505604097081859
   helloacm: https://helloacm.com/teaching-kids-programming-closest-binary-search-tree-value-iterative-and-recursive-inorder-traversal-algorithm/
   leetcode: https://leetcode.com/problems/closest-binary-search-tree-value/
+  related: [583, 208]
 ---
 
 A sorted stream lets us stop once we have passed the target.

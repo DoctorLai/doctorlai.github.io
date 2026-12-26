@@ -3,7 +3,7 @@ slug: teaching-kids-day-547-finding-3-digit-even-numbers-permutations-brute-forc
 title: "Finding 3-Digit Even Numbers (Permutations, Brute Force)"
 description: "What makes a three-digit arrangement an even number?"
 date: 2022-12-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Permutations, Even numbers, Brute force]
 lesson:
   day: 547
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7179918021144773172
   helloacm: https://helloacm.com/teaching-kids-programming-finding-3-digit-even-numbers-permutations-brute-force/
   leetcode: https://leetcode.com/problems/finding-3-digit-even-numbers/
+  related: [548, 549, 111]
 ---
 
 What makes a three-digit arrangement an even number?

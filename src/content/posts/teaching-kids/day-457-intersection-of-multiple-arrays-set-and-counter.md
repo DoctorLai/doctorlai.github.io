@@ -3,7 +3,7 @@ slug: teaching-kids-day-457-intersection-of-multiple-arrays-set-and-counter
 title: "Intersection of Multiple Arrays (Set and Counter)"
 description: "How do we keep only values common to every array?"
 date: 2022-04-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Array intersection, Hash sets, Frequency counting]
 lesson:
   day: 457
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7091030612844216840
   helloacm: https://helloacm.com/teaching-kids-programming-intersection-of-multiple-arrays-set-and-counter/
   leetcode: https://leetcode.com/problems/intersection-of-multiple-arrays/
+  related: [115, 480, 585]
 ---
 
 How do we keep only values common to every array?

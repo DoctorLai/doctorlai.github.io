@@ -3,7 +3,7 @@ slug: teaching-kids-day-516-what-is-a-computer-database-a-quick-introduction
 title: "What is a Computer Database? A Quick Introduction"
 description: "What makes a database more useful than a page of unsorted notes?"
 date: 2022-09-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Relational databases, Tables, Primary keys]
 lesson:
   day: 516
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7138857702708478471
   helloacm: https://helloacm.com/teaching-kids-programming-what-is-a-computer-database-a-quick-introduction/
   practice: https://leetcode.com/problems/big-countries/
+  related: [517, 518]
 ---
 
 What makes a database more useful than a page of unsorted notes?

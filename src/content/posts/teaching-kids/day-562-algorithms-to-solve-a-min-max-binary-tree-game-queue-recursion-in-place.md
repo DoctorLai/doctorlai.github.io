@@ -3,7 +3,7 @@ slug: teaching-kids-day-562-algorithms-to-solve-a-min-max-binary-tree-game-queue
 title: "Algorithms to Solve a Min Max Binary Tree Game (Queue, Recursion, In-place)"
 description: "Each round of the min-max game halves the number of entries."
 date: 2023-01-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Min-max game, Recursion, In-place algorithms]
 lesson:
   day: 562
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7196636384403456572
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-solve-a-min-max-binary-tree-game/
   leetcode: https://leetcode.com/problems/min-max-game/
+  related: [563, 391]
 ---
 
 Each round of the min-max game halves the number of entries.

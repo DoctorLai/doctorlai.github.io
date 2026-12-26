@@ -3,7 +3,7 @@ slug: teaching-kids-day-554-maximum-count-of-positive-integer-and-negative-integ
 title: "Maximum Count of Positive Integer and Negative Integer in Sorted Array (Binary Search Algorithm)"
 description: "Zeroes in the middle of a sorted array belong to neither sign count."
 date: 2023-01-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Sorted arrays, Upper bound, Lower bound]
 lesson:
   day: 554
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7188854450239799847
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-count-of-positive-integer-and-negative-integer-in-sorted-array/
   leetcode: https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/
+  related: [196, 559]
 ---
 
 Zeroes in the middle of a sorted array belong to neither sign count.

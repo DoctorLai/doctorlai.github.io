@@ -3,7 +3,7 @@ slug: teaching-kids-day-699-butterfly-theorem-in-quadrilateral-math-geometry-con
 title: "Butterfly Theorem in Quadrilateral (Math, Geometry, Convex Polygon)"
 description: "A convex quadrilateral's diagonals divide it into four triangles with a surprising area relation."
 date: 2024-08-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Butterfly theorem, Quadrilaterals, Area ratios]
 lesson:
   day: 699
@@ -14,6 +14,7 @@ lesson:
   weibo: https://weibo.com/1858482220/P21g5yySg
   helloacm: https://helloacm.com/teaching-kids-programming-butterfly-theorem-in-quadrilateral-geometry/
   practice: https://leetcode.com/problems/largest-triangle-area/
+  related: [570, 572]
 ---
 
 A convex quadrilateral's diagonals divide it into four triangles with a surprising area relation.

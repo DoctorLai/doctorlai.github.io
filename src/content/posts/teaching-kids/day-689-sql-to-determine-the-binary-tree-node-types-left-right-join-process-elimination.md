@@ -3,7 +3,7 @@ slug: teaching-kids-day-689-sql-to-determine-the-binary-tree-node-types-left-rig
 title: "SQL to Determine the Binary Tree Node Types (Left/Right Join - Process Elimination)"
 description: "Can a tree node find its children by joining a table to itself?"
 date: 2024-06-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Binary trees, Self join, Left join]
 lesson:
   day: 689
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OpoSVbWU2
   helloacm: https://helloacm.com/teaching-kids-programming-sql-to-determine-the-binary-tree-node-types-left-right-join-process-elimination/
   leetcode: https://leetcode.com/problems/binary-tree-nodes/
+  related: [682, 684]
 ---
 
 Can a tree node find its children by joining a table to itself?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-613-minimum-operations-to-reduce-an-integer-to-0-greedy-
 title: "Minimum Operations to Reduce an Integer to 0 (Greedy/Iterative Algorithm)"
 description: "Which choice is useful when the low bits form a run of ones?"
 date: 2023-07-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Powers of two, Bit manipulation, Iteration]
 lesson:
   day: 613
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7259149055496978979
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-an-integer-to-0-greedy-iterative-algorithm/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/
+  related: [615, 612, 614]
 ---
 
 Which choice is useful when the low bits form a run of ones?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-267-all-paths-from-src-to-target-in-a-dag-via-dfs
 title: "All Paths from Src to Target in a DAG via DFS"
 description: "Listing every path needs different bookkeeping from checking reachability."
 date: 2021-08-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Depth-first search, Path enumeration]
 lesson:
   day: 267
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV12P4y1p7bL/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-paths-from-source-to-target-in-a-directed-acyclic-graph-dag-using-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/all-paths-from-source-to-target/
+  related: [268, 148]
 ---
 
 Listing every path needs different bookkeeping from checking reachability.

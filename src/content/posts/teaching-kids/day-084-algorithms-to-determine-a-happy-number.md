@@ -3,7 +3,7 @@ slug: teaching-kids-day-84-algorithms-to-determine-a-happy-number
 title: "Algorithms to Determine a Happy Number"
 description: "Repeated digit-square sums can end at 1 or get trapped in a loop."
 date: 2021-02-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Happy numbers, Digit sums, Cycle detection]
 lesson:
   day: 84
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1NV411q7YG/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-determine-a-happy-number/
   leetcode: https://leetcode.com/problems/happy-number
+  related: [222, 41, 11]
 ---
 
 Repeated digit-square sums can end at 1 or get trapped in a loop.

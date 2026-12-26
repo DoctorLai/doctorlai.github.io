@@ -3,7 +3,7 @@ slug: teaching-kids-day-357-find-subsequence-of-length-k-with-the-largest-sum-gr
 title: "Find Subsequence of Length K With the Largest Sum (Greedy, Sliding Window)"
 description: "The k largest values determine a maximum sum, but sorting them may destroy the subsequence."
 date: 2021-12-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Subsequences, Top K, Maximum sum]
 lesson:
   day: 357
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7040545505041973790
   helloacm: https://helloacm.com/teaching-kids-programming-find-subsequence-of-length-k-with-the-largest-sum/
   leetcode: https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/
+  related: [580, 492]
 ---
 
 The k largest values determine a maximum sum, but sorting them may destroy the subsequence.

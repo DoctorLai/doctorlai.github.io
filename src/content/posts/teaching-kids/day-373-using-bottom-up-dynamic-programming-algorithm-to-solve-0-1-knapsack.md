@@ -3,7 +3,7 @@ slug: teaching-kids-day-373-using-bottom-up-dynamic-programming-algorithm-to-sol
 title: "Using Bottom Up Dynamic Programming Algorithm to Solve 0/1 Knapsack"
 description: "Each row of a knapsack table answers questions about one more available item."
 date: 2021-12-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Tabulation, Capacity constraints]
 lesson:
   day: 373
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7046806890868638221
   helloacm: https://helloacm.com/teaching-kids-programming-0-1-knapsack-problem-via-bottom-up-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/partition-equal-subset-sum/
+  related: [372, 374, 360]
 ---
 
 Each row of a knapsack table answers questions about one more available item.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-397-top-down-and-bottom-up-recursive-algorithms-to-deter
 title: "Top Down and Bottom Up Recursive Algorithms to Determine a Balanced Binary Tree"
 description: "Checking balance can take much longer if we repeatedly measure the same branches."
 date: 2022-02-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Height balance, Recursion]
 lesson:
   day: 397
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7059876415855919630
   helloacm: https://helloacm.com/teaching-kids-programming-top-down-and-bottom-up-recursive-algorithms-to-determine-a-balanced-binary-tree/
   leetcode: https://leetcode.com/problems/balanced-binary-tree/
+  related: [86, 624]
 ---
 
 Checking balance can take much longer if we repeatedly measure the same branches.

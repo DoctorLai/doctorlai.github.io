@@ -3,7 +3,7 @@ slug: teaching-kids-day-523-concatenation-of-consecutive-binary-numbers
 title: "Concatenation of Consecutive Binary Numbers"
 description: "Appending a binary number shifts the existing digits by the width of the new one."
 date: 2022-09-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Concatenation, Bit shifts]
 lesson:
   day: 523
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7148594308906648103
   helloacm: https://helloacm.com/teaching-kids-programming-concatenation-of-consecutive-binary-numbers/
   leetcode: https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/
+  related: [35, 134]
 ---
 
 Appending a binary number shifts the existing digits by the width of the new one.

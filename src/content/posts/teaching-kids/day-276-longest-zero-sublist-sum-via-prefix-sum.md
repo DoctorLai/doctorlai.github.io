@@ -3,7 +3,7 @@ slug: teaching-kids-day-276-longest-zero-sublist-sum-via-prefix-sum
 title: "Longest Zero Sublist Sum via Prefix Sum"
 description: "A repeated running total marks a stretch whose sum is zero."
 date: 2021-09-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Zero sum, Subarrays, Hash tables]
 lesson:
   day: 276
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Wq4y1T7Fk/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-zero-sublist-sum-via-prefix-sum/
   practice: https://leetcode.com/problems/contiguous-array/
+  related: [38, 277]
 ---
 
 A repeated running total marks a stretch whose sum is zero.

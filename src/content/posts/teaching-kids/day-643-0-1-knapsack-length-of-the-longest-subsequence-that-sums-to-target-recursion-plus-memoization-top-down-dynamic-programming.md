@@ -3,7 +3,7 @@ slug: teaching-kids-day-643-0-1-knapsack-length-of-the-longest-subsequence-that-
 title: "0/1 Knapsack: Length of the Longest Subsequence That Sums to Target (Recursion+Memoization=Top Down Dynamic Programming)"
 description: "Different subsequences can reach the same sum with very different lengths."
 date: 2023-10-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Subset sum, Memoization]
 lesson:
   day: 643
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7301792392116437543
   helloacm: https://helloacm.com/teaching-kids-programming-length-of-the-longest-subsequence-that-sums-to-target-recursionmemoizationtop-down-dynamic-programming/
   leetcode: https://leetcode.com/problems/length-of-the-longest-subsequence-that-sums-to-target/
+  related: [372, 359]
 ---
 
 Different subsequences can reach the same sum with very different lengths.

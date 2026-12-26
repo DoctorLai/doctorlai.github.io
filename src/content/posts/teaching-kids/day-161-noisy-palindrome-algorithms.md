@@ -3,7 +3,7 @@ slug: teaching-kids-day-161-noisy-palindrome-algorithms
 title: "Noisy Palindrome Algorithms"
 description: "Noise can change the apparent shape of a palindrome."
 date: 2021-04-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Palindromes, Character filtering, Strings]
 lesson:
   day: 161
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1oV411J7T2/
   helloacm: https://helloacm.com/teaching-kids-programming-noisy-palindrome-algorithms/
   practice: https://leetcode.com/problems/valid-palindrome/
+  related: [8, 285]
 ---
 
 Noise can change the apparent shape of a palindrome.

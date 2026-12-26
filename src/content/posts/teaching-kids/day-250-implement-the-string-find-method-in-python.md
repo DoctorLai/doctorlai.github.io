@@ -3,7 +3,7 @@ slug: teaching-kids-day-250-implement-the-string-find-method-in-python
 title: "Implement the String Find Method in Python"
 description: "Where is the last possible starting point for a substring?"
 date: 2021-07-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Substring search, Linear search, Python]
 lesson:
   day: 250
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Eo4y1Q7DY/
   helloacm: https://helloacm.com/teaching-kids-programming-implement-the-string-find-method-in-python/
   practice: https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+  related: [415, 565]
 ---
 
 Where is the last possible starting point for a substring?

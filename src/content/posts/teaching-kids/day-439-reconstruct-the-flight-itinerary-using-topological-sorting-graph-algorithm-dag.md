@@ -3,7 +3,7 @@ slug: teaching-kids-day-439-reconstruct-the-flight-itinerary-using-topological-s
 title: "Reconstruct the Flight Itinerary using Topological Sorting Graph Algorithm (DAG)"
 description: "A shuffled itinerary can be reconstructed from the order constraints on its flights."
 date: 2022-04-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Topological sorting, Directed acyclic graphs, Itinerary reconstruction]
 lesson:
   day: 439
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7083251769861472804
   helloacm: https://helloacm.com/teaching-kids-programming-reconstruct-the-flight-itinerary-using-topological-sorting-graph-algorithm-dag/
   practice: https://leetcode.com/problems/reconstruct-itinerary/
+  related: [370, 369, 308]
 ---
 
 A shuffled itinerary can be reconstructed from the order constraints on its flights.

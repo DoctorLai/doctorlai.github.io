@@ -3,7 +3,7 @@ slug: teaching-kids-day-608-find-maximum-number-of-string-pairs-fixed-size-hash-
 title: "Find Maximum Number of String Pairs (Fixed-size Hash Set and Distinct Groups)"
 description: "Can we count reversed pairs by giving both spellings the same key?"
 date: 2023-06-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, String reversal, Grouping, Pair counting]
 lesson:
   day: 608
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7252019803345388069
   helloacm: https://helloacm.com/teaching-kids-programming-find-maximum-number-of-string-pairs-fixed-size-hash-set-and-distinct-groups/
   leetcode: https://leetcode.com/problems/find-maximum-number-of-string-pairs/
+  related: [607, 550]
 ---
 
 Can we count reversed pairs by giving both spellings the same key?

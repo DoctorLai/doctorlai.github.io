@@ -3,7 +3,7 @@ slug: teaching-kids-day-57-sorting-a-linked-list-using-merge-sort-divide-and-con
 title: "Sorting a Linked List using Merge Sort (Divide and Conquer)"
 description: "Merge sort suits a linked list because merging only needs the two front nodes."
 date: 2021-01-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Merge sort, Divide and conquer, Recursion]
 lesson:
   day: 57
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1wT4y1K7Wk/
   helloacm: https://helloacm.com/teaching-kids-programming-sorting-a-linked-list-using-merge-sort-divide-and-conquer/
   practice: https://leetcode.com/problems/sort-list/
+  related: [21, 66]
 ---
 
 Merge sort suits a linked list because merging only needs the two front nodes.

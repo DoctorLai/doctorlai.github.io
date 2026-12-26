@@ -3,7 +3,7 @@ slug: teaching-kids-day-539-minimum-sum-of-four-digit-number-after-splitting-dig
 title: "Minimum Sum of Four Digit Number After Splitting Digits"
 description: "Which digits should occupy the two tens places when we split a four-digit number?"
 date: 2022-11-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Digit rearrangement, Sorting, Place value]
 lesson:
   day: 539
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7169325438471242244
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-sum-of-four-digit-number-after-splitting-digits/
   leetcode: https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/
+  related: [576, 405]
 ---
 
 Which digits should occupy the two tens places when we split a four-digit number?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-155-implement-the-accumulate-function-in-python
 title: "Implement the Accumulate Function in Python"
 description: "What does an accumulating iterator remember between yields?"
 date: 2021-04-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Prefix sums, Generators, itertools.accumulate]
 lesson:
   day: 155
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1A64y1i7Sq/
   helloacm: https://helloacm.com/teaching-kids-programming-implement-the-accumulate-function-in-python/
   practice: https://leetcode.com/problems/running-sum-of-1d-array/
+  related: [38, 679, 290]
 ---
 
 What does an accumulating iterator remember between yields?

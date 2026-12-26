@@ -3,7 +3,7 @@ slug: teaching-kids-day-692-minimum-number-of-chairs-in-the-room-max-prefix-sum
 title: "Minimum Number of Chairs in the Room (Max Prefix Sum)"
 description: "How many chairs must be available if we know the order of entries and exits?"
 date: 2024-06-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Running totals, Peak occupancy, Event counting]
 lesson:
   day: 692
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OuPOTBvDU
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-number-of-chairs-in-the-room-prefix-sum/
   leetcode: https://leetcode.com/problems/minimum-number-of-chairs-in-a-waiting-room/
+  related: [38, 155]
 ---
 
 How many chairs must be available if we know the order of entries and exits?

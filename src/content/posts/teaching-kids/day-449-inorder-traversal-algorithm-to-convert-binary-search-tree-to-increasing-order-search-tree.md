@@ -3,7 +3,7 @@ slug: teaching-kids-day-449-inorder-traversal-algorithm-to-convert-binary-search
 title: "Inorder Traversal Algorithm to Convert Binary Search Tree to Increasing Order Search Tree"
 description: "An inorder traversal can turn a search tree into a chain of increasing values."
 date: 2022-04-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Tree transformation]
 lesson:
   day: 449
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7087738899300090398
   helloacm: https://helloacm.com/teaching-kids-programming-inorder-traversal-algorithm-to-convert-binary-search-tree-to-increasing-order-search-tree/
   leetcode: https://leetcode.com/problems/increasing-order-search-tree/
+  related: [208, 624]
 ---
 
 An inorder traversal can turn a search tree into a chain of increasing values.

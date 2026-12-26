@@ -3,7 +3,7 @@ slug: teaching-kids-day-82-recursive-algorithm-to-merge-two-binary-trees
 title: "Recursive Algorithm to Merge Two Binary Trees"
 description: "Merging two trees means lining up positions, not sorting their values."
 date: 2021-02-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree merging, Recursion]
 lesson:
   day: 82
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1KA411g77j/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-merge-two-binary-trees/
   practice: https://leetcode.com/problems/merge-two-binary-trees/
+  related: [216, 62]
 ---
 
 Merging two trees means lining up positions, not sorting their values.

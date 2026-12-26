@@ -3,7 +3,7 @@ slug: teaching-kids-day-630-count-the-intersection-points-given-intervals-line-s
 title: "Count the Intersection Points Given Intervals (Line Sweep Algorithm)"
 description: "How many integer positions are covered by at least one parked car?"
 date: 2023-09-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Line sweep, Intervals, Covered points]
 lesson:
   day: 630
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7282095139479093796
   helloacm: https://helloacm.com/teaching-kids-programming-count-the-intersection-points-given-intervals-line-sweep-algorithm/
   leetcode: https://leetcode.com/problems/points-that-intersect-with-cars/
+  related: [282, 524]
 ---
 
 How many integer positions are covered by at least one parked car?

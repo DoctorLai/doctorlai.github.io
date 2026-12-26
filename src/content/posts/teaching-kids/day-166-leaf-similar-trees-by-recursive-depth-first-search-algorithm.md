@@ -3,7 +3,7 @@ slug: teaching-kids-day-166-leaf-similar-trees-by-recursive-depth-first-search-a
 title: "Leaf Similar Trees by Recursive Depth First Search Algorithm"
 description: "We can compare two trees by listening only for leaves."
 date: 2021-05-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Leaf sequences, Depth-first search, Recursion]
 lesson:
   day: 166
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1uB4y1w75u/
   helloacm: https://helloacm.com/teaching-kids-programming-leaf-similar-trees-by-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/leaf-similar-trees/
+  related: [91, 438]
 ---
 
 We can compare two trees by listening only for leaves.

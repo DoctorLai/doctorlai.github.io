@@ -3,7 +3,7 @@ slug: teaching-kids-day-69-adding-two-linked-lists
 title: "Adding Two Linked Lists"
 description: "Reversed digit lists put the next carry exactly where we need it."
 date: 2021-01-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Addition, Decimal digits, Carry propagation]
 lesson:
   day: 69
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1hp4y1s7uS/
   helloacm: https://helloacm.com/teaching-kids-programming-adding-two-linked-list/
   practice: https://leetcode.com/problems/add-two-numbers/
+  related: [73, 257]
 ---
 
 Reversed digit lists put the next carry exactly where we need it.

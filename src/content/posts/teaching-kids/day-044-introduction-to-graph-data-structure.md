@@ -3,7 +3,7 @@ slug: teaching-kids-day-44-introduction-to-graph-data-structure
 title: "Introduction to Graph Data Structure"
 description: "How many entries should one edge create in a graph?"
 date: 2021-01-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Adjacency lists, Directed graphs, Undirected graphs]
 lesson:
   day: 44
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1z54y1x7FA/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-graph-data-structure/
   practice: https://leetcode.com/problems/find-if-path-exists-in-graph/
+  related: [261, 263, 148]
 ---
 
 How many entries should one edge create in a graph?

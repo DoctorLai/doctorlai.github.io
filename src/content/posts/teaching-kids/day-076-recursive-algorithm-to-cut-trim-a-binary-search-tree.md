@@ -3,7 +3,7 @@ slug: teaching-kids-day-76-recursive-algorithm-to-cut-trim-a-binary-search-tree
 title: "Recursive Algorithm to Cut/Trim a Binary Search Tree"
 description: "A search tree lets us trim an entire branch after one comparison."
 date: 2021-02-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Recursion, Tree pruning]
 lesson:
   day: 76
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Bf4y1r7Ae/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-cut-trim-a-binary-search-tree/
   practice: https://leetcode.com/problems/trim-a-binary-search-tree/
+  related: [28, 158, 509]
 ---
 
 A search tree lets us trim an entire branch after one comparison.

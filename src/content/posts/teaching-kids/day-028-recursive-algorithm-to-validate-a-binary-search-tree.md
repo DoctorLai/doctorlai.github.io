@@ -3,7 +3,7 @@ slug: teaching-kids-day-28-recursive-algorithm-to-validate-a-binary-search-tree
 title: "Recursive Algorithm to Validate a Binary Search Tree"
 description: "Checking only a node and its immediate children is not enough to validate a search tree."
 date: 2020-12-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Recursion, Range validation]
 lesson:
   day: 28
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ut4y1k7iS/
   helloacm: https://helloacm.com/teaching-kids-programmaing-recursive-algorithm-to-validate-a-binary-search-tree/
   leetcode: https://leetcode.com/problems/validate-binary-search-tree/
+  related: [511, 27]
 ---
 
 Checking only a node and its immediate children is not enough to validate a search tree.

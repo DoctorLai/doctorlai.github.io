@@ -3,7 +3,7 @@ slug: teaching-kids-day-573-second-highest-distinct-record-using-sql-and-python
 title: "Second Highest Distinct Record using SQL and Python"
 description: "What does “second highest” mean if the top salary occurs twice?"
 date: 2023-03-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, DISTINCT, Ranking, Python]
 lesson:
   day: 573
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7208607340424233530
   helloacm: https://helloacm.com/teaching-kids-programming-second-highest-distinct-record-using-sql/
   leetcode: https://leetcode.com/problems/second-highest-salary/
+  related: [517, 597, 288]
 ---
 
 What does “second highest” mean if the top salary occurs twice?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-685-introduction-to-sql-right-join-query-select
 title: "Introduction to SQL Right Join Query (SELECT)"
 description: "What does the word “right” change in a SQL join?"
 date: 2024-05-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Right join, Unmatched rows, NULL values]
 lesson:
   day: 685
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OjTYpmeQz
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/
+  related: [684, 686, 683]
 ---
 
 What does the word “right” change in a SQL join?

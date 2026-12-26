@@ -3,7 +3,7 @@ slug: teaching-kids-day-273-3-graph-algorithms-does-every-vertex-have-at-least-o
 title: "3 Graph Algorithms: Does Every Vertex Have at least One Edge?"
 description: "Does everyone having a neighbour imply that everyone is connected?"
 date: 2021-08-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Isolated vertices, Vertex degree, Connectivity]
 lesson:
   day: 273
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1My4y1G7ji/
   helloacm: https://helloacm.com/teaching-kids-programming-three-graph-algorithms-does-every-vertex-have-at-least-one-edge-in-graph/
   practice: https://leetcode.com/problems/find-the-town-judge/
+  related: [618, 128]
 ---
 
 Does everyone having a neighbour imply that everyone is connected?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-686-introduction-to-sql-full-outer-join-query-select
 title: "Introduction to SQL Full Outer Join Query (SELECT)"
 description: "How can we spot missing records on either side of a join?"
 date: 2024-05-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Full outer join, Unmatched rows, NULL values]
 lesson:
   day: 686
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/Olq863IkK
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/employees-with-missing-information/
+  related: [684, 685, 683]
 ---
 
 How can we spot missing records on either side of a join?

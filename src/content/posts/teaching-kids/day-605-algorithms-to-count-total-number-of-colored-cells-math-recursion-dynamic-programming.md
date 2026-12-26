@@ -3,7 +3,7 @@ slug: teaching-kids-day-605-algorithms-to-count-total-number-of-colored-cells-ma
 title: "Algorithms to Count Total Number of Colored Cells (Math/Recursion/Dynamic Programming)"
 description: "How quickly does a diamond of coloured grid cells grow?"
 date: 2023-06-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Grid counting, Recurrence relations, Dynamic programming]
 lesson:
   day: 605
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7248753145504137765
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-total-number-of-colored-cells-math-recursion-dynamic-programming/
   leetcode: https://leetcode.com/problems/count-total-number-of-colored-cells/
+  related: [32, 17]
 ---
 
 How quickly does a diamond of coloured grid cells grow?

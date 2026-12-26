@@ -3,7 +3,7 @@ slug: teaching-kids-day-139-find-the-inorder-successor-of-a-binary-search-tree
 title: "Find the Inorder Successor of a Binary Search Tree"
 description: "Which node comes immediately after a given value in sorted tree order?"
 date: 2021-04-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Successor queries]
 lesson:
   day: 139
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Rv411j7mG/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-inorder-successor-of-a-binary-search-tree/
   practice: https://leetcode.com/problems/inorder-successor-in-bst/
+  related: [583, 449]
 ---
 
 Which node comes immediately after a given value in sorted tree order?

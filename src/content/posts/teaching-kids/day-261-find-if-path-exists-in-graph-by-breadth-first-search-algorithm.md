@@ -3,7 +3,7 @@ slug: teaching-kids-day-261-find-if-path-exists-in-graph-by-breadth-first-search
 title: "Find if Path Exists in Graph by Breadth First Search Algorithm"
 description: "Breadth-first search discovers which vertices are reachable one edge at a time."
 date: 2021-08-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Breadth-first search, Reachability, Undirected graphs]
 lesson:
   day: 261
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1x341167DF/
   helloacm: https://helloacm.com/teaching-kids-programming-find-if-path-exists-in-graph-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/find-if-path-exists-in-graph/
+  related: [263, 269]
 ---
 
 Breadth-first search discovers which vertices are reachable one edge at a time.

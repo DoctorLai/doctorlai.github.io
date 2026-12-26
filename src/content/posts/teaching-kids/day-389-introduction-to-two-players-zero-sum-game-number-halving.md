@@ -3,7 +3,7 @@ slug: teaching-kids-day-389-introduction-to-two-players-zero-sum-game-number-hal
 title: "Introduction to Two Players Zero-Sum Game (Number Halving)"
 description: "A position that gives the opponent no winning reply is worth finding."
 date: 2022-01-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Zero-sum games, Winning positions, Number halving]
 lesson:
   day: 389
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7055420380801925662
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-two-players-zero-sum-game-number-halving/
   practice: https://leetcode.com/problems/nim-game/
+  related: [390, 391]
 ---
 
 A position that gives the opponent no winning reply is worth finding.

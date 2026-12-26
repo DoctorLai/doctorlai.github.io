@@ -3,7 +3,7 @@ slug: teaching-kids-day-204-max-product-of-two-numbers
 title: "Max Product of Two Numbers"
 description: "A pair of negative numbers can beat the two biggest positive values."
 date: 2021-06-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Maximum product, Sorting, Negative numbers]
 lesson:
   day: 204
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1SV41147Vj/
   helloacm: https://helloacm.com/teaching-kids-programming-max-product-of-two-numbers/
   practice: https://leetcode.com/problems/maximum-product-of-three-numbers/
+  related: [94, 597]
 ---
 
 A pair of negative numbers can beat the two biggest positive values.

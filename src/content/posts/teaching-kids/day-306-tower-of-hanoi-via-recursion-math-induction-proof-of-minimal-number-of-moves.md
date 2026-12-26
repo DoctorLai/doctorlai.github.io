@@ -3,7 +3,7 @@ slug: teaching-kids-day-306-tower-of-hanoi-via-recursion-math-induction-proof-of
 title: "Tower of Hanoi via Recursion (Math Induction Proof of Minimal Number of Moves)"
 description: "Why does one extra Hanoi disc more than double the work?"
 date: 2021-10-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Tower of Hanoi, Mathematical induction, Minimum moves]
 lesson:
   day: 306
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7019575496098710030
   helloacm: https://helloacm.com/teaching-kids-programming-tower-of-hanoi-via-recursion-math-induction-proof-of-minimal-number-of-moves/
   practice: https://leetcode.cn/problems/hanota-lcci/
+  related: [1, 17]
 ---
 
 Why does one extra Hanoi disc more than double the work?

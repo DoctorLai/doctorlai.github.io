@@ -3,7 +3,7 @@ slug: teaching-kids-day-512-algorithms-to-count-equal-row-and-column-pairs-in-a-
 title: "Algorithms to Count Equal Row and Column Pairs in a Square Matrix using Hash Map"
 description: "A matching row can contribute more than one row-column pair."
 date: 2022-08-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Matrices, Row-column matching, Frequency counting]
 lesson:
   day: 512
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7133706763555045925
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-equal-row-and-column-pairs-using-hash-map/
   leetcode: https://leetcode.com/problems/equal-row-and-column-pairs/
+  related: [625, 380, 262]
 ---
 
 A matching row can contribute more than one row-column pair.

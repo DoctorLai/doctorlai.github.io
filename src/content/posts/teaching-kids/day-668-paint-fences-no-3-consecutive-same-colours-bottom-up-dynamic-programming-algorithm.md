@@ -3,7 +3,7 @@ slug: teaching-kids-day-668-paint-fences-no-3-consecutive-same-colours-bottom-up
 title: "Paint Fences (No 3 Consecutive Same Colours) - Bottom Up Dynamic Programming Algorithm"
 description: "A valid fence can end with either one or two posts of its final colour."
 date: 2024-02-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Fence painting, Tabulation, Recurrence relations]
 lesson:
   day: 668
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7344362752611516968
   helloacm: https://helloacm.com/teaching-kids-programming-paint-fences-no-3-consecutive-same-colours-bottom-up-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/paint-fence/
+  related: [667, 100]
 ---
 
 A valid fence can end with either one or two posts of its final colour.

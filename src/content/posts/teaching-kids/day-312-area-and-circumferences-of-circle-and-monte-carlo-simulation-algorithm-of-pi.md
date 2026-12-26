@@ -3,7 +3,7 @@ slug: teaching-kids-day-312-area-and-circumferences-of-circle-and-monte-carlo-si
 title: "Area and Circumferences of Circle and Monte Carlo Simulation Algorithm of PI"
 description: "A square and a circle give us a way to estimate pi by counting dots."
 date: 2021-10-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Probability, Monte Carlo simulation, Pi, Random sampling]
 lesson:
   day: 312
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7022178069741830686
   helloacm: https://helloacm.com/teaching-kids-programming-area-and-circumferences-of-circle-and-monte-carlo-simulation-algorithm-of-pi/
   practice: https://leetcode.com/problems/generate-random-point-in-a-circle/
+  related: [665]
 ---
 
 A square and a circle give us a way to estimate pi by counting dots.

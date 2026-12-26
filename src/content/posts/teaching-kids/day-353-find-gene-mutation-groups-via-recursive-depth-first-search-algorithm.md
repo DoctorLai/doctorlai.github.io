@@ -3,7 +3,7 @@ slug: teaching-kids-day-353-find-gene-mutation-groups-via-recursive-depth-first-
 title: "Find Gene Mutation Groups via Recursive Depth First Search Algorithm"
 description: "How can a recursive search mark every member of a group of similar strings?"
 date: 2021-12-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Recursion]
 lesson:
   day: 353
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7039090435372876301
   helloacm: https://helloacm.com/teaching-kids-programming-find-gene-mutation-groups-via-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [352, 354, 536]
 ---
 
 How can a recursive search mark every member of a group of similar strings?

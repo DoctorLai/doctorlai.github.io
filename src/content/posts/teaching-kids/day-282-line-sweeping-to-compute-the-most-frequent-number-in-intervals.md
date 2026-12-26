@@ -3,7 +3,7 @@ slug: teaching-kids-day-282-line-sweeping-to-compute-the-most-frequent-number-in
 title: "Line Sweeping to Compute the Most Frequent Number in Intervals"
 description: "A sweep can count overlapping integer intervals without visiting every integer."
 date: 2021-09-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Line sweep, Intervals, Difference arrays]
 lesson:
   day: 282
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11q4y1N7HG/
   helloacm: https://helloacm.com/teaching-kids-programming-line-sweeping-algorithm-to-compute-the-most-frequent-number-in-intervals/
   practice: https://leetcode.com/problems/points-that-intersect-with-cars/
+  related: [630, 469, 692]
 ---
 
 A sweep can count overlapping integer intervals without visiting every integer.

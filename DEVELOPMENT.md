@@ -210,6 +210,11 @@ the 11-character `youtube` video ID, and the `bilibili` and `helloacm` URLs. Inc
 `weibo`, `facebook`, `justyy` and `leetcode` URLs when listed. If the archive has no LeetCode
 problem or links only to an article, use `practice` for a related LeetCode problem.
 
+Set `related` to the days of the one to three most relevant lessons, such as the same problem solved
+another way or an idea this one builds on. The post lists them below the notes. The build fails if a
+day is repeated, not published or the lesson's own. Add a new lesson to the `related` list of an
+older one too, so that readers can find it from there.
+
 The post player, links and `/teaching-kids` index all use this front matter. The build does
 not fetch the external archive. The index lists all days on one page and works without
 JavaScript; JavaScript adds search by day, title or topic tag and a topic filter.

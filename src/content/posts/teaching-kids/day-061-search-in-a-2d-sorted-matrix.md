@@ -3,7 +3,7 @@ slug: teaching-kids-day-61-search-in-a-2d-sorted-matrix
 title: "Search in a 2D Sorted Matrix"
 description: "When can a matrix be searched as if it were a single sorted list?"
 date: 2021-01-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Matrices, Sorted arrays, Index mapping]
 lesson:
   day: 61
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV16K4y1W7Rv/
   helloacm: https://helloacm.com/teaching-kids-programming-search-in-a-2d-sorted-matrix/
   practice: https://leetcode.com/problems/search-a-2d-matrix/
+  related: [2, 176, 297]
 ---
 
 When can a matrix be searched as if it were a single sorted list?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-634-compute-the-amount-of-water-of-a-glass-in-a-pyramid-
 title: "Compute the Amount of Water of a Glass in a Pyramid Stacked Glasses (Top Down Dynamic Programming Algorithm - Recursion with Memoization)"
 description: "A glass in a pyramid can receive overflow from two parents."
 date: 2023-10-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Champagne tower, Recursion, Memoization]
 lesson:
   day: 634
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7287568119353049640
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-amount-of-water-of-a-glass-in-a-pyramid-stacked-glasses-top-down-dynamic-programming-algorithm-recursion-with-memoization/
   leetcode: https://leetcode.com/problems/champagne-tower/
+  related: [52, 116]
 ---
 
 A glass in a pyramid can receive overflow from two parents.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-339-compute-the-number-of-sublists-by-combination-in-mat
 title: "Compute the Number of Sublists by Combination in Math"
 description: "How many nonempty contiguous slices can a list of length four have?"
 date: 2021-11-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Subarrays, Combinations, Triangular numbers]
 lesson:
   day: 339
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7034249873100636708
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-sublists-by-combination-in-math/
   practice: https://leetcode.com/problems/number-of-zero-filled-subarrays/
+  related: [514, 342]
 ---
 
 How many nonempty contiguous slices can a list of length four have?

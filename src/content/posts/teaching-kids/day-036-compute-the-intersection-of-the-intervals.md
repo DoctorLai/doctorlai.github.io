@@ -3,7 +3,7 @@ slug: teaching-kids-day-36-compute-the-intersection-of-the-intervals
 title: "Compute the Intersection of the Intervals"
 description: "An intersection starts at the later start and ends at the earlier end."
 date: 2020-12-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Intervals, Intersection, Sorted lists]
 lesson:
   day: 36
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1hT4y1K7hG/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-intersection-of-the-intervals/
   practice: https://leetcode.com/problems/interval-list-intersections/
+  related: [193, 533, 469]
 ---
 
 An intersection starts at the later start and ends at the earlier end.

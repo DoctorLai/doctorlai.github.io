@@ -3,7 +3,7 @@ slug: teaching-kids-day-19-merge-two-sorted-lists
 title: "Merge Two Sorted Lists"
 description: "Two sorted lists can be merged without searching for insertion points."
 date: 2020-12-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Merging, Two pointers, Sorted lists]
 lesson:
   day: 19
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1t64y1f7Gd/
   helloacm: https://helloacm.com/teaching-kids-programming-merging-two-sorted-list/
   leetcode: https://leetcode.com/problems/merge-two-sorted-lists
+  related: [66, 21]
 ---
 
 Two sorted lists can be merged without searching for insertion points.

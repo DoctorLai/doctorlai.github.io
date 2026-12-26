@@ -3,7 +3,7 @@ slug: teaching-kids-day-677-count-alternating-subarrays-dynamic-programming-algo
 title: "Count Alternating Subarrays (Dynamic Programming Algorithms)"
 description: "How many alternating subarrays end at the current position?"
 date: 2024-04-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Alternating subarrays, Counting, Recurrence relations]
 lesson:
   day: 677
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7368049934031684147
   helloacm: https://helloacm.com/teaching-kids-programming-count-alternating-subarrays-dynamic-programming-algorithms/
   leetcode: https://leetcode.com/problems/count-alternating-subarrays/
+  related: [514, 339]
 ---
 
 How many alternating subarrays end at the current position?

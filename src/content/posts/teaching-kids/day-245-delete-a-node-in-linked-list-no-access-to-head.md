@@ -3,7 +3,7 @@ slug: teaching-kids-day-245-delete-a-node-in-linked-list-no-access-to-head
 title: "Delete a Node in Linked List (No Access to HEAD)"
 description: "How do we remove a node if we cannot reach the link pointing to it?"
 date: 2021-07-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Node deletion, Successor nodes, Pointers]
 lesson:
   day: 245
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1cU4y1H7yV/
   helloacm: https://helloacm.com/teaching-kids-programming-delete-node-in-a-linked-list/
   leetcode: https://leetcode.com/problems/delete-node-in-a-linked-list/
+  related: [48, 421]
 ---
 
 How do we remove a node if we cannot reach the link pointing to it?

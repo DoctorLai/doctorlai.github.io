@@ -3,7 +3,7 @@ slug: teaching-kids-day-217-bfs-algorithm-to-check-if-two-binary-trees-are-same
 title: "BFS Algorithm to Check If Two Binary Trees are Same"
 description: "A queue of node pairs keeps two tree traversals in step."
 date: 2021-06-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Tree equality]
 lesson:
   day: 217
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1uV411x7Yr/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-check-if-two-binary-trees-are-same/
   leetcode: https://leetcode.com/problems/same-tree/
+  related: [216, 560]
 ---
 
 A queue of node pairs keeps two tree traversals in step.

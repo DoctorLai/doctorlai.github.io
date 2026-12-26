@@ -3,7 +3,7 @@ slug: teaching-kids-day-46-binary-search-to-compute-the-logarithm-base-two-funct
 title: "Binary Search to Compute the Logarithm Base Two Function"
 description: "The integer part of a base-two logarithm is a boundary between two powers."
 date: 2021-01-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Logarithms, Powers of two, Boundary search]
 lesson:
   day: 46
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Nh41127gW/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-compute-the-logarithm-base-two-function/
   practice: https://leetcode.com/problems/power-of-two/
+  related: [75, 442, 49]
 ---
 
 The integer part of a base-two logarithm is a boundary between two powers.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-234-count-square-sum-pythagorean-triples
 title: "Count Square Sum (Pythagorean) Triples"
 description: "How many ordered right-triangle triples fit below a given limit?"
 date: 2021-07-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Pythagorean triples, Perfect squares, Counting]
 lesson:
   day: 234
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Cb4y1r7dx/
   helloacm: https://helloacm.com/teaching-kids-programming-count-square-sum-pythagorean-triples/
   leetcode: https://leetcode.com/problems/count-square-sum-triples/
+  related: [50, 70]
 ---
 
 How many ordered right-triangle triples fit below a given limit?

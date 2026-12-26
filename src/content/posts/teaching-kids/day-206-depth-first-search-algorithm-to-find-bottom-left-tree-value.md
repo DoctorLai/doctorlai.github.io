@@ -3,7 +3,7 @@ slug: teaching-kids-day-206-depth-first-search-algorithm-to-find-bottom-left-tre
 title: "Depth First Search Algorithm to Find Bottom Left Tree Value"
 description: "A left-first walk can find the deepest leftmost node without keeping a queue."
 date: 2021-06-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Bottom-left node]
 lesson:
   day: 206
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1zb4y1d7Jv/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-find-bottom-left-tree-value/
   practice: https://leetcode.com/problems/find-bottom-left-tree-value/
+  related: [205, 428]
 ---
 
 A left-first walk can find the deepest leftmost node without keeping a queue.

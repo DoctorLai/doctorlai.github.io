@@ -3,7 +3,7 @@ slug: teaching-kids-day-303-introduction-to-knn-machine-learning-algorithm-knn-i
 title: "Introduction to KNN Machine Learning Algorithm (KNN In Python)"
 description: "How can nearby examples help us guess the label of a new point?"
 date: 2021-10-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Machine learning, K-nearest neighbours, Classification]
 lesson:
   day: 303
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7017715520304906765
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-knn-machine-learning-algorithm/
   practice: https://leetcode.com/problems/k-closest-points-to-origin/
+  related: [304, 410]
 ---
 
 How can nearby examples help us guess the label of a new point?

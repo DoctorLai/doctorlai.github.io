@@ -3,7 +3,7 @@ slug: teaching-kids-day-58-using-binary-search-to-find-k-th-largest-number-in-ar
 title: "Using Binary Search to Find K-th Largest Number in Array"
 description: "Can we search for a value even when the array is unsorted?"
 date: 2021-01-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Order statistics, Arrays, Threshold counting]
 lesson:
   day: 58
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Af4y1k7s6/
   helloacm: https://helloacm.com/teaching-kids-programming-using-binary-search-to-find-k-th-largest-number-in-array/
   leetcode: https://leetcode.com/problems/kth-largest-element-in-an-array/
+  related: [190, 491]
 ---
 
 Can we search for a value even when the array is unsorted?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-200-rotate-a-2d-matrix-image-90-degree-clockwise
 title: "Rotate a 2D Matrix/Image 90 Degree Clockwise"
 description: "A clockwise quarter turn sends the top row to the right edge."
 date: 2021-06-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Clockwise rotation, Transposition, Horizontal flip]
 lesson:
   day: 200
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1v44y167se/
   helloacm: https://helloacm.com/teaching-kids-programming-rotate-a-2d-matrix-image-90-degree-clockwise/
   leetcode: https://leetcode.com/problems/rotate-image/
+  related: [201, 55]
 ---
 
 A clockwise quarter turn sends the top row to the right edge.

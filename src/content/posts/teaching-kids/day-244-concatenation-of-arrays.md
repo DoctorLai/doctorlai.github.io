@@ -3,7 +3,7 @@ slug: teaching-kids-day-244-concatenation-of-arrays
 title: "Concatenation of Arrays"
 description: "Repeating an array twice gives every original position two destinations."
 date: 2021-07-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Concatenation, Index mapping, Repetition]
 lesson:
   day: 244
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1tg411M7Z1/
   helloacm: https://helloacm.com/teaching-kids-programming-concatenation-of-arrays/
   leetcode: https://leetcode.com/problems/concatenation-of-array/
+  related: [22, 233]
 ---
 
 Repeating an array twice gives every original position two destinations.

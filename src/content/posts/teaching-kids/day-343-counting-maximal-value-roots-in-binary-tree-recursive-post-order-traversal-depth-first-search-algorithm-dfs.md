@@ -3,7 +3,7 @@ slug: teaching-kids-day-343-counting-maximal-value-roots-in-binary-tree-recursiv
 title: "Counting Maximal Value Roots in Binary Tree (Recursive Post-Order Traversal - Depth First Search Algorithm - DFS)"
 description: "How do we know whether a tree node is at least as large as every descendant?"
 date: 2021-11-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Postorder traversal, Subtree maximum, Depth-first search]
 lesson:
   day: 343
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7035716362173743652
   helloacm: https://helloacm.com/teaching-kids-programming-counting-maximal-value-roots-in-binary-tree-recursive-post-order-traversal-dfs-algorithm/
   practice: https://leetcode.com/problems/count-good-nodes-in-binary-tree/
+  related: [149, 558]
 ---
 
 How do we know whether a tree node is at least as large as every descendant?

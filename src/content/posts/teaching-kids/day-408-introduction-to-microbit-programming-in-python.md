@@ -3,7 +3,7 @@ slug: teaching-kids-day-408-introduction-to-microbit-programming-in-python
 title: "Introduction to Microbit Programming in Python"
 description: "A five-by-five display is a small grid we can program one pixel at a time."
 date: 2022-02-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, micro:bit, Python, LED display, Pixel coordinates]
 lesson:
   day: 408
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-microbit-programming-in-python/
   justyy: https://justyy.com/archives/30863
   practice: https://leetcode.com/problems/flipping-an-image/
+  related: [418, 409]
 ---
 
 A five-by-five display is a small grid we can program one pixel at a time.

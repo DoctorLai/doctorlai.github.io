@@ -3,7 +3,7 @@ slug: teaching-kids-day-572-compute-the-area-of-square-in-square-similar-triangl
 title: "Compute the Area of Square in Square (Similar Triangles, Math, Geometry)"
 description: "How can we measure a tilted square without measuring its tilted sides directly?"
 date: 2023-02-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Squares, Similar triangles, Area]
 lesson:
   day: 572
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7207926193385898557
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-area-of-square-in-square-similar-triangle-math-geometry/
   practice: https://leetcode.com/problems/valid-square/
+  related: [503, 570, 50]
 ---
 
 How can we measure a tilted square without measuring its tilted sides directly?

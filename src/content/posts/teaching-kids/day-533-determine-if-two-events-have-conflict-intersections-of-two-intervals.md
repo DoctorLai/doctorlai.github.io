@@ -3,7 +3,7 @@ slug: teaching-kids-day-533-determine-if-two-events-have-conflict-intersections-
 title: "Determine if Two Events Have Conflict (Intersections of Two Intervals)"
 description: "Does a meeting ending at exactly the next meeting's start count as a conflict?"
 date: 2022-10-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Intervals, Overlap detection, Scheduling]
 lesson:
   day: 533
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7161146293039923716
   helloacm: https://helloacm.com/teaching-kids-programming-determine-if-two-events-have-conflict-intersections-of-two-intervals/
   leetcode: https://leetcode.com/problems/determine-if-two-events-have-conflict/description/
+  related: [469, 36]
 ---
 
 Does a meeting ending at exactly the next meeting's start count as a conflict?

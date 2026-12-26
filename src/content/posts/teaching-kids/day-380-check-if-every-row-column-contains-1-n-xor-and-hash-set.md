@@ -3,7 +3,7 @@ slug: teaching-kids-day-380-check-if-every-row-column-contains-1-n-xor-and-hash-
 title: "Check if Every Row/Column Contains 1-N (XOR and Hash Set)"
 description: "How can we check that every row and column contains exactly the numbers from 1 to n?"
 date: 2022-01-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Matrices, XOR, Hash sets]
 lesson:
   day: 380
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7051332369227186724
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-every-row-and-column-contains-all-numbers-xor-and-hash-set/
   leetcode: https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/
+  related: [150, 512]
 ---
 
 How can we check that every row and column contains exactly the numbers from 1 to n?

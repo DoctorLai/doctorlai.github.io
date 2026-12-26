@@ -3,7 +3,7 @@ slug: teaching-kids-day-671-reachable-nodes-with-restrictions-graph-theory-bread
 title: "Reachable Nodes With Restrictions (Graph Theory, Breadth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "What happens to the breadth-first layers when we close part of a network?"
 date: 2024-03-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Reachability, Breadth-first search, Restricted vertices]
 lesson:
   day: 671
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7349481317198725695
   helloacm: https://helloacm.com/teaching-kids-programming-reachable-nodes-with-restrictions-graph-theory-breadth-first-search-algorithm-undirected-unweighted-graph/
   leetcode: https://leetcode.com/problems/reachable-nodes-with-restrictions/
+  related: [672, 670, 673]
 ---
 
 What happens to the breadth-first layers when we close part of a network?

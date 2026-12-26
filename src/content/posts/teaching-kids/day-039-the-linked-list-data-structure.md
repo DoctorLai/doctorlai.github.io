@@ -3,7 +3,7 @@ slug: teaching-kids-day-39-the-linked-list-data-structure
 title: "The Linked List Data Structure"
 description: "A linked list records the order of its items in the links themselves."
 date: 2020-12-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Nodes, Pointers, Insertion]
 lesson:
   day: 39
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17i4y1w7iK/
   helloacm: https://helloacm.com/teaching-kids-programming-linked-list-data-structure/
   practice: https://leetcode.com/problems/design-linked-list/
+  related: [345, 47, 48]
 ---
 
 A linked list records the order of its items in the links themselves.

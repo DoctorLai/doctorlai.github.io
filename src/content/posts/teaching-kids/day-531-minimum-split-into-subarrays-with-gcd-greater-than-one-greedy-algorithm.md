@@ -3,7 +3,7 @@ slug: teaching-kids-day-531-minimum-split-into-subarrays-with-gcd-greater-than-o
 title: "Minimum Split Into Subarrays With GCD Greater Than One (Greedy Algorithm)"
 description: "A running greatest common divisor can stay the same or decrease, but never increase."
 date: 2022-10-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Greatest common divisor, Subarrays, Partitioning]
 lesson:
   day: 531
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7158195620803510796
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-split-into-subarrays-with-gcd-greater-than-one-greedy-algorithm/
   leetcode: https://leetcode.com/problems/minimum-split-into-subarrays-with-gcd-greater-than-one/
+  related: [13, 529]
 ---
 
 A running greatest common divisor can stay the same or decrease, but never increase.

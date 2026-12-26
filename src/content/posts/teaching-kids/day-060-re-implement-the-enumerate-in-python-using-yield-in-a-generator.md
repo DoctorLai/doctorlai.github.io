@@ -3,7 +3,7 @@ slug: teaching-kids-day-60-re-implement-the-enumerate-in-python-using-yield-in-a
 title: "Re-implement the enumerate in Python using yield in a Generator"
 description: "Can a loop number items without first building a list of numbered pairs?"
 date: 2021-01-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Generators, enumerate, yield]
 lesson:
   day: 60
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1By4y1m74R/
   helloacm: https://helloacm.com/teaching-kids-programming-re-implement-the-enumerate-in-python-using-yield-in-a-generator/
   practice: https://leetcode.com/problems/find-target-indices-after-sorting-array/
+  related: [59, 679]
 ---
 
 Can a loop number items without first building a list of numbered pairs?

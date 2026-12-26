@@ -3,7 +3,7 @@ slug: teaching-kids-day-670-reachable-nodes-with-restrictions-graph-theory-recur
 title: "Reachable Nodes With Restrictions (Graph Theory, Recursive Depth First Search Algorithm, Undirected/Unweighted Graph)"
 description: "A restricted vertex can hide a whole branch of a tree."
 date: 2024-03-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Recursion]
 lesson:
   day: 670
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7346249750284337705
   helloacm: https://helloacm.com/teaching-kids-programming-reachable-nodes-with-restrictions-graph-theory-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/reachable-nodes-with-restrictions/
+  related: [673, 671, 672]
 ---
 
 A restricted vertex can hide a whole branch of a tree.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-24-min-number-of-brackets-needed-to-make-a-valid-parenth
 title: "Min Number of Brackets Needed to Make a Valid Parenthese String"
 description: "An unmatched closing parenthesis tells us exactly when an insertion is unavoidable."
 date: 2020-12-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Balanced brackets, Greedy algorithms, Minimum insertions]
 lesson:
   day: 24
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1F5411V7M2/
   helloacm: https://helloacm.com/teaching-kids-programming-minimal-number-of-brackets-needed-to-make-a-valid-parenthese-string/
   practice: https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
+  related: [23, 25, 240]
 ---
 
 An unmatched closing parenthesis tells us exactly when an insertion is unavoidable.

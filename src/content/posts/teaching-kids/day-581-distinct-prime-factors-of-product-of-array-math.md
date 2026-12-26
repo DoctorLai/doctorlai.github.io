@@ -3,7 +3,7 @@ slug: teaching-kids-day-581-distinct-prime-factors-of-product-of-array-math
 title: "Distinct Prime Factors of Product of Array (Math)"
 description: "We can count the different prime factors of a product without ever forming the product."
 date: 2023-04-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Prime factors, Arrays, Hash sets]
 lesson:
   day: 581
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7219414590591861283
   helloacm: https://helloacm.com/teaching-kids-programming-distinct-prime-factors-of-product-of-array/
   leetcode: https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/
+  related: [146, 90, 320]
 ---
 
 We can count the different prime factors of a product without ever forming the product.

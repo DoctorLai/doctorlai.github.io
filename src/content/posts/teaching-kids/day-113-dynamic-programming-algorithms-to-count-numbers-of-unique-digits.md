@@ -3,7 +3,7 @@ slug: teaching-kids-day-113-dynamic-programming-algorithms-to-count-numbers-of-u
 title: "Dynamic Programming Algorithms to Count Numbers of Unique Digits"
 description: "How many numbers below 100 have no repeated decimal digit?"
 date: 2021-03-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Unique digits, Permutations, Dynamic programming]
 lesson:
   day: 113
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17i4y1K7KK/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-count-numbers-with-unique-digits/
   leetcode: https://leetcode.com/problems/count-numbers-with-unique-digits/
+  related: [93, 547]
 ---
 
 How many numbers below 100 have no repeated decimal digit?

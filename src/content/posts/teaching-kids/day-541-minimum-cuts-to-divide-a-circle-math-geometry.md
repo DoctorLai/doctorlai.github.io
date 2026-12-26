@@ -3,7 +3,7 @@ slug: teaching-kids-day-541-minimum-cuts-to-divide-a-circle-math-geometry
 title: "Minimum Cuts to Divide a Circle (Math, Geometry)"
 description: "Why can six equal slices take fewer cuts than five?"
 date: 2022-11-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Circles, Diameters, Parity]
 lesson:
   day: 541
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7171558981717099039
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-cuts-to-divide-a-circle/
   leetcode: https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/
+  related: [602]
 ---
 
 Why can six equal slices take fewer cuts than five?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-542-nearest-exit-from-entrance-in-maze-via-recursive-dep
 title: "Nearest Exit from Entrance in Maze via Recursive Depth First Search Algorithm (DFS)"
 description: "A depth-first maze search must keep looking after finding an exit."
 date: 2022-11-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Mazes, Depth-first search, Shortest paths]
 lesson:
   day: 542
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7172696384355697204
   helloacm: https://helloacm.com/teaching-kids-programming-nearest-exit-from-entrance-in-maze-via-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+  related: [540, 543, 159]
 ---
 
 A depth-first maze search must keep looking after finding an exit.

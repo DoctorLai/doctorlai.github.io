@@ -3,7 +3,7 @@ slug: teaching-kids-day-63-recursive-algorithm-to-determine-if-a-binary-tree-is-
 title: "Recursive Algorithm to Determine if a Binary Tree is Symmetric"
 description: "Two branches can have identical values and still fail the mirror test."
 date: 2021-01-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Mirror symmetry, Recursion]
 lesson:
   day: 63
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1TK4y1s7XD/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-determine-if-a-binary-tree-is-symmetric/
   leetcode: https://leetcode.com/problems/symmetric-tree/
+  related: [560, 64]
 ---
 
 Two branches can have identical values and still fail the mirror test.

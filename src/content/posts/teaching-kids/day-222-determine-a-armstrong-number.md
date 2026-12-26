@@ -3,7 +3,7 @@ slug: teaching-kids-day-222-determine-a-armstrong-number
 title: "Determine a Armstrong Number"
 description: "An Armstrong number can be reconstructed from powers of its own digits."
 date: 2021-06-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Armstrong numbers, Decimal digits, Exponentiation]
 lesson:
   day: 222
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Hf4y1b7vt/
   helloacm: https://helloacm.com/teaching-kids-programming-determine-a-armstrong-number/
   practice: https://leetcode.com/problems/armstrong-number/
+  related: [84, 11]
 ---
 
 An Armstrong number can be reconstructed from powers of its own digits.

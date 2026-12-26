@@ -3,7 +3,7 @@ slug: teaching-kids-day-479-dynamic-programming-algorithm-to-break-a-string-usin
 title: "Dynamic Programming Algorithm to Break a String using Given Words (Word Break)"
 description: "A prefix table can decide whether a string splits into dictionary words."
 date: 2022-05-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Word Break, Strings, Tabulation]
 lesson:
   day: 479
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7103936298078962213
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-break-a-string-using-given-words-word-break/
   leetcode: https://leetcode.com/problems/word-break/
+  related: [477, 478]
 ---
 
 A prefix table can decide whether a string splits into dictionary words.

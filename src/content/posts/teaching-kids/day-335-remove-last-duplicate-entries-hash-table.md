@@ -3,7 +3,7 @@ slug: teaching-kids-day-335-remove-last-duplicate-entries-hash-table
 title: "Remove Last Duplicate Entries (Hash Table)"
 description: "Deleting the last copy of a repeated value is different from removing every duplicate."
 date: 2021-11-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Duplicate removal, Last occurrence, Arrays]
 lesson:
   day: 335
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7032042495571657252
   helloacm: https://helloacm.com/teaching-kids-programming-remove-last-duplicate-entries-hash-table/
   practice: https://leetcode.com/problems/contains-duplicate/
+  related: [355, 660]
 ---
 
 Deleting the last copy of a repeated value is different from removing every duplicate.

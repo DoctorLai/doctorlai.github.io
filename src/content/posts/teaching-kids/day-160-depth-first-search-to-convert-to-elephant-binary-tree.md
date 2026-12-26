@@ -3,7 +3,7 @@ slug: teaching-kids-day-160-depth-first-search-to-convert-to-elephant-binary-tre
 title: "Depth First Search to Convert to Elephant Binary Tree"
 description: "How can each tree node remember the weight of everything below it?"
 date: 2021-04-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Subtree sums, Depth-first search, Tree transformation]
 lesson:
   day: 160
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1PV411n7dk/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-convert-to-elephant-binary-tree/
   practice: https://leetcode.com/problems/most-frequent-subtree-sum/
+  related: [173, 149]
 ---
 
 How can each tree node remember the weight of everything below it?

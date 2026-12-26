@@ -3,7 +3,7 @@ slug: teaching-kids-day-399-clone-deep-copy-a-undirected-connected-graph-using-r
 title: "Clone (Deep Copy) a Undirected Connected Graph using Recursive Depth First Search Algorithm"
 description: "Why must a graph clone be recorded before cloning its neighbours?"
 date: 2022-02-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Graph cloning, Depth-first search, Hash tables]
 lesson:
   day: 399
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7060624247026090527
   helloacm: https://helloacm.com/teaching-kids-programming-clone-deep-copy-a-undirected-connected-graph-using-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/clone-graph/
+  related: [400]
 ---
 
 Why must a graph clone be recorded before cloning its neighbours?

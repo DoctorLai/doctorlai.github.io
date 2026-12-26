@@ -3,7 +3,7 @@ slug: teaching-kids-day-657-largest-substring-between-two-equal-characters-brute
 title: "Largest Substring Between Two Equal Characters (Brute Force, Find/Index)"
 description: "What is the most useful partner for a character near the start of a string?"
 date: 2024-01-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Substrings, Last occurrence, Brute force]
 lesson:
   day: 657
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7324481518351417867
   helloacm: https://helloacm.com/teaching-kids-programming-largest-substring-between-two-equal-characters-brute-force-find-index/
   leetcode: https://leetcode.com/problems/largest-substring-between-two-equal-characters/
+  related: [656, 250]
 ---
 
 What is the most useful partner for a character near the start of a string?

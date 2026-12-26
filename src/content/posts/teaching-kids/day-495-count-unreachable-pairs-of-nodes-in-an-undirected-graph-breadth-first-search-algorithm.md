@@ -3,7 +3,7 @@ slug: teaching-kids-day-495-count-unreachable-pairs-of-nodes-in-an-undirected-gr
 title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Breadth First Search Algorithm)"
 description: "A queue can count unreachable pairs while it measures each connected component."
 date: 2022-07-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Breadth-first search, Pair counting]
 lesson:
   day: 495
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7116821366308864520
   helloacm: https://helloacm.com/teaching-kids-programming-count-unreachable-pairs-of-nodes-in-an-undirected-graph-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/
+  related: [494, 496]
 ---
 
 A queue can count unreachable pairs while it measures each connected component.

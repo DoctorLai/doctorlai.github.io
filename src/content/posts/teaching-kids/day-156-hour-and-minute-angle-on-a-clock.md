@@ -3,7 +3,7 @@ slug: teaching-kids-day-156-hour-and-minute-angle-on-a-clock
 title: "Hour and Minute Angle on a Clock"
 description: "The hour hand keeps moving between the numbered marks."
 date: 2021-04-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Clock angles, Geometry, Angular speed]
 lesson:
   day: 156
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1fh411U7VA/
   helloacm: https://helloacm.com/teaching-kids-programming-hour-and-minute-angle-on-a-clock/
   practice: https://leetcode.com/problems/angle-between-hands-of-a-clock/
+  related: [532]
 ---
 
 The hour hand keeps moving between the numbered marks.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-118-recursive-backtracking-algorithm-to-compute-the-comb
 title: "Recursive Backtracking Algorithm to Compute the Combinations"
 description: "How do we generate combinations without generating their rearrangements too?"
 date: 2021-03-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Combinations, Recursion, Pruning]
 lesson:
   day: 118
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV115411P7D5/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-backtracking-algorithm-to-compute-the-combinations/
   practice: https://leetcode.com/problems/combinations/
+  related: [93, 519, 466]
 ---
 
 How do we generate combinations without generating their rearrangements too?

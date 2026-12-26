@@ -3,7 +3,7 @@ slug: teaching-kids-day-369-minimum-starting-nodes-to-visit-graph-topological-so
 title: "Minimum Starting Nodes to Visit Graph (Topological Sort, Indegree)"
 description: "Which vertices in a directed acyclic graph must be starting points?"
 date: 2021-12-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Topological sorting, Indegree]
 lesson:
   day: 369
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7044976657282630152
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-starting-nodes-to-visit-graph-topological-sort-indegree/
   practice: https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/
+  related: [370, 649, 648]
 ---
 
 Which vertices in a directed acyclic graph must be starting points?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-34-count-the-number-of-nodes-in-binary-tree-using-dfs-an
 title: "Count the Number of Nodes in Binary Tree using DFS and BFS"
 description: "Counting tree nodes gives two different ways to organise the unfinished work."
 date: 2020-12-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Breadth-first search]
 lesson:
   day: 34
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Q64y1o7bL/
   helloacm: https://helloacm.com/teaching-kids-programming-count-the-number-of-nodes-in-binary-tree-using-dfs-and-bfs-algorithm/
   practice: https://leetcode.com/problems/count-complete-tree-nodes/
+  related: [86, 87]
 ---
 
 Counting tree nodes gives two different ways to organise the unfinished work.

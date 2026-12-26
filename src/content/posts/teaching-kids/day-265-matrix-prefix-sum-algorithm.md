@@ -3,7 +3,7 @@ slug: teaching-kids-day-265-matrix-prefix-sum-algorithm
 title: "Matrix Prefix Sum Algorithm"
 description: "A rectangular sum can be recovered from four corner values."
 date: 2021-08-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Matrices, Range sum queries, Inclusion-exclusion]
 lesson:
   day: 265
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Bb4y1S7dT/
   helloacm: https://helloacm.com/teaching-kids-programming-matrix-prefix-sum-algorithm/
   practice: https://leetcode.com/problems/range-sum-query-2d-immutable/
+  related: [38, 283, 703]
 ---
 
 A rectangular sum can be recovered from four corner values.

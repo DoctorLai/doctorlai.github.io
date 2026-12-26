@@ -3,7 +3,7 @@ slug: teaching-kids-day-177-beer-bottle-exchange-algorithm-via-simulation
 title: "Beer Bottle Exchange Algorithm via Simulation"
 description: "An exchanged bottle eventually becomes another empty bottle."
 date: 2021-05-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Bottle exchange, Integer division, Remainders]
 lesson:
   day: 177
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-beer-bottle-exchange-algorithm-via-simulation/
   justyy: https://justyy.com/archives/44607
   practice: https://leetcode.com/problems/water-bottles/
+  related: [302, 35]
 ---
 
 An exchanged bottle eventually becomes another empty bottle.

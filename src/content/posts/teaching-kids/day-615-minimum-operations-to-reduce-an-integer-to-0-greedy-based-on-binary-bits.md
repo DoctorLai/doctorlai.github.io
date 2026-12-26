@@ -3,7 +3,7 @@ slug: teaching-kids-day-615-minimum-operations-to-reduce-an-integer-to-0-greedy-
 title: "Minimum Operations to Reduce an Integer to 0 (Greedy Based on Binary Bits)"
 description: "A carry can run across a whole block of binary ones."
 date: 2023-07-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Powers of two, Greedy algorithms, Carry propagation]
 lesson:
   day: 615
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7261568222565302839
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-an-integer-to-0-greedy-based-on-binary-bits/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/
+  related: [613, 612, 616]
 ---
 
 A carry can run across a whole block of binary ones.

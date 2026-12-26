@@ -3,7 +3,7 @@ slug: teaching-kids-day-337-maximum-depth-of-n-ary-tree-via-recursive-depth-firs
 title: "Maximum Depth of N-ary Tree via Recursive Depth First Search (DFS, Recursion) or Breadth First Search (BFS) Algorithms"
 description: "A tree with many children uses the same depth rule as a binary tree."
 date: 2021-11-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, N-ary trees, Tree height, Depth-first search]
 lesson:
   day: 337
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7033068746113548807
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-depth-of-n-ary-tree-via-depth-first-search-or-breadth-first-search-algorithms/
   leetcode: https://leetcode.com/problems/maximum-depth-of-n-ary-tree/
+  related: [86, 87, 152]
 ---
 
 A tree with many children uses the same depth rule as a binary tree.

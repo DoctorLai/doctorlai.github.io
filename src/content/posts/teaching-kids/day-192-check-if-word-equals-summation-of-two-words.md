@@ -3,7 +3,7 @@ slug: teaching-kids-day-192-check-if-word-equals-summation-of-two-words
 title: "Check if Word Equals Summation of Two Words"
 description: "How can a word represent a decimal number?"
 date: 2021-05-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Character encoding, Decimal digits, Addition]
 lesson:
   day: 192
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1364y1o7wJ/
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-word-equals-summation-of-two-words/
   leetcode: https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/
+  related: [72, 145]
 ---
 
 How can a word represent a decimal number?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-286-minimum-difference-between-highest-and-lowest-of-k-s
 title: "Minimum Difference Between Highest and Lowest of K Scores"
 description: "To choose a close group of scores, sort before looking at differences."
 date: 2021-09-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Sorting, Fixed-size windows, Minimum difference]
 lesson:
   day: 286
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1MQ4y1k7st/
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-difference-between-highest-and-lowest-of-k-scores/
   leetcode: https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/
+  related: [368, 492]
 ---
 
 To choose a close group of scores, sort before looking at differences.

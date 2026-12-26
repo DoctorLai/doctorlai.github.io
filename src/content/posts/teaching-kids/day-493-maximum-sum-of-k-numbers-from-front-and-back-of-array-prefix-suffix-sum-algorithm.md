@@ -3,7 +3,7 @@ slug: teaching-kids-day-493-maximum-sum-of-k-numbers-from-front-and-back-of-arra
 title: "Maximum Sum of K Numbers from Front and Back of Array (Prefix/Suffix Sum Algorithm)"
 description: "How many end-picking choices matter when only the final score counts?"
 date: 2022-06-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Arrays, Suffix sums, Maximum sum]
 lesson:
   day: 493
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7114739159243162148
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-sum-of-k-numbers-from-front-and-back-of-array-prefix-suffix-sum-algorithm/
   leetcode: https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/
+  related: [492, 396]
 ---
 
 How many end-picking choices matter when only the final score counts?

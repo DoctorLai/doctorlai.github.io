@@ -3,7 +3,7 @@ slug: teaching-kids-day-124-three-sum-algorithm
 title: "Three Sum Algorithm"
 description: "Fixing one member of a triple turns Three Sum into a pair search."
 date: 2021-03-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Three Sum, Sorting, Pair sums]
 lesson:
   day: 124
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ii4y1P7FC/
   helloacm: https://helloacm.com/teaching-kids-programming-three-sum-algorithm/
   practice: https://leetcode.com/problems/3sum/
+  related: [123, 165, 164]
 ---
 
 Fixing one member of a triple turns Three Sum into a pair search.

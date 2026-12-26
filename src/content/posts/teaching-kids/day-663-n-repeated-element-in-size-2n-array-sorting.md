@@ -3,7 +3,7 @@ slug: teaching-kids-day-663-n-repeated-element-in-size-2n-array-sorting
 title: "N-Repeated Element in Size 2N Array (Sorting)"
 description: "Sorting gathers every copy of the repeated number into one block."
 date: 2024-02-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Arrays, Duplicate detection, Adjacent comparisons]
 lesson:
   day: 663
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7334022057669657129
   helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-sorting/
   leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+  related: [664, 662, 665]
 ---
 
 Sorting gathers every copy of the repeated number into one block.

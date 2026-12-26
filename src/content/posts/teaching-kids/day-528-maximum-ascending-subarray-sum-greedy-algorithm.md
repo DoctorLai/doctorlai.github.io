@@ -3,7 +3,7 @@ slug: teaching-kids-day-528-maximum-ascending-subarray-sum-greedy-algorithm
 title: "Maximum Ascending Subarray Sum (Greedy Algorithm)"
 description: "A strictly ascending subarray has to restart at a tie or a fall."
 date: 2022-10-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Ascending subarrays, Greedy algorithms, Running totals]
 lesson:
   day: 528
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7154900506538672673
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-ascending-subarray-sum-greedy-algorithm/
   leetcode: https://leetcode.com/problems/maximum-ascending-subarray-sum/
+  related: [140, 305, 441]
 ---
 
 A strictly ascending subarray has to restart at a tie or a fall.

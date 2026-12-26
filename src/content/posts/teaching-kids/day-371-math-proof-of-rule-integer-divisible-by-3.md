@@ -3,7 +3,7 @@ slug: teaching-kids-day-371-math-proof-of-rule-integer-divisible-by-3
 title: "Math Proof of Rule: Integer Divisible By 3"
 description: "Why do the digits of a multiple of three also sum to a multiple of three?"
 date: 2021-12-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Divisibility, Digit sums, Modular arithmetic]
 lesson:
   day: 371
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7045733651392233997
   helloacm: https://helloacm.com/teaching-kids-programming-proof-of-rule-integer-divisible-by-3/
   practice: https://leetcode.com/problems/add-digits/
+  related: [11, 475, 230]
 ---
 
 Why do the digits of a multiple of three also sum to a multiple of three?

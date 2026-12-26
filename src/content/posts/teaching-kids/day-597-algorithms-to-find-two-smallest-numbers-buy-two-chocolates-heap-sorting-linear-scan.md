@@ -3,7 +3,7 @@ slug: teaching-kids-day-597-algorithms-to-find-two-smallest-numbers-buy-two-choc
 title: "Algorithms to Find Two Smallest Numbers (Buy Two Chocolates - Heap - Sorting - Linear Scan)"
 description: "Buying the two cheapest chocolates requires two positions, not two distinct prices."
 date: 2023-05-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Linear scan, Sorting, Heaps]
 lesson:
   day: 597
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7239744249321751095
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-two-smallest-numbers-buy-two-chocolates/
   leetcode: https://leetcode.com/problems/buy-two-chocolates/
+  related: [204, 610, 30]
 ---
 
 Buying the two cheapest chocolates requires two positions, not two distinct prices.

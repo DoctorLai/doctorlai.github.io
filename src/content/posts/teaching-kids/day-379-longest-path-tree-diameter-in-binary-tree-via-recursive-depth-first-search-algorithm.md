@@ -3,7 +3,7 @@ slug: teaching-kids-day-379-longest-path-tree-diameter-in-binary-tree-via-recurs
 title: "Longest Path (Tree Diameter) in Binary Tree via Recursive Depth First Search Algorithm"
 description: "A tree's longest path might lie entirely inside one of its branches."
 date: 2022-01-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree diameter, Binary trees, Depth-first search]
 lesson:
   day: 379
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7050831390140531236
   helloacm: https://helloacm.com/teaching-kids-programming-longest-path-in-binary-tree-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/diameter-of-binary-tree/description/
+  related: [381, 377]
 ---
 
 A tree's longest path might lie entirely inside one of its branches.

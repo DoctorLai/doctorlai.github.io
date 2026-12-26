@@ -3,7 +3,7 @@ slug: teaching-kids-day-64-revisit-the-symmetric-binary-tree-by-using-clone-and-
 title: "Revisit the Symmetric Binary Tree by Using Clone and Invert"
 description: "What would happen if we compared a tree with its reflection?"
 date: 2021-01-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree cloning, Tree inversion, Mirror symmetry]
 lesson:
   day: 64
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1wA411u7ri/
   helloacm: https://helloacm.com/teaching-kids-programming-revisit-the-symmetric-binary-tree-by-using-clone-and-invert-algorithm/
   leetcode: https://leetcode.com/problems/symmetric-tree/
+  related: [62, 63, 560]
 ---
 
 What would happen if we compared a tree with its reflection?

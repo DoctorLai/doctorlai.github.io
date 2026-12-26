@@ -3,7 +3,7 @@ slug: teaching-kids-day-632-minimum-operations-to-reduce-x-to-zero-two-pointer-p
 title: "Minimum Operations to Reduce X to Zero (Two Pointer + Top Down Dynamic Programming Algorithm + Recursion with Memoization)"
 description: "Two different sequences of end removals can leave exactly the same middle interval."
 date: 2023-09-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Two pointers, Recursion, Memoization]
 lesson:
   day: 632
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7284331850871341583
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-x-to-zero-two-pointer-top-down-dynamic-programming-algorithm-recursion-with-memoization/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/
+  related: [633, 493]
 ---
 
 Two different sequences of end removals can leave exactly the same middle interval.

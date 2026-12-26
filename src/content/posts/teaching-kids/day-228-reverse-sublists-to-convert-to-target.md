@@ -3,7 +3,7 @@ slug: teaching-kids-day-228-reverse-sublists-to-convert-to-target
 title: "Reverse Sublists to Convert to Target"
 description: "What changes when we can reverse any contiguous part of a list as often as we like?"
 date: 2021-07-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Subarray reversal, Adjacent swaps, Multisets]
 lesson:
   day: 228
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1jU4y137mU/
   helloacm: https://helloacm.com/teaching-kids-programming-reverse-sublists-to-convert-to-target/
   practice: https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/
+  related: [237, 12]
 ---
 
 What changes when we can reverse any contiguous part of a list as often as we like?

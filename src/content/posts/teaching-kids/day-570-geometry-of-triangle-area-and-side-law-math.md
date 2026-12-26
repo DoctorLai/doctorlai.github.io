@@ -3,7 +3,7 @@ slug: teaching-kids-day-570-geometry-of-triangle-area-and-side-law-math
 title: "Geometry of Triangle Area and Side Law (Math)"
 description: "A triangle's height must be perpendicular to the chosen base."
 date: 2023-02-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Triangles, Area, Perpendicular height]
 lesson:
   day: 570
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7204909137921049146
   helloacm: https://helloacm.com/teaching-kids-programming-geometry-of-triangle-area-and-side-law/
   practice: https://leetcode.com/problems/largest-triangle-area/
+  related: [50, 572, 699]
 ---
 
 A triangle's height must be perpendicular to the chosen base.

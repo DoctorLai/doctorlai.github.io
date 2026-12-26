@@ -3,7 +3,7 @@ slug: teaching-kids-day-257-add-two-big-integers-in-strings
 title: "Add Two Big Integers in Strings"
 description: "Adding long decimal strings is the same column-by-column calculation we use on paper."
 date: 2021-08-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Big integers, Addition, Carry propagation]
 lesson:
   day: 257
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1rq4y1n7g9/
   helloacm: https://helloacm.com/teaching-kids-programming-add-two-big-integers-in-strings/
   leetcode: https://leetcode.com/problems/add-strings/
+  related: [327, 73, 69]
 ---
 
 Adding long decimal strings is the same column-by-column calculation we use on paper.

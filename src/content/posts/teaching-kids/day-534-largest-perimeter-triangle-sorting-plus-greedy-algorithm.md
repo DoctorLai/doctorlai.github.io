@@ -3,7 +3,7 @@ slug: teaching-kids-day-534-largest-perimeter-triangle-sorting-plus-greedy-algor
 title: "Largest Perimeter Triangle (Sorting + Greedy Algorithm)"
 description: "Which three side lengths make the largest valid triangle?"
 date: 2022-10-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Triangle inequality, Sorting, Perimeter]
 lesson:
   day: 534
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7162320737577992742
   helloacm: https://helloacm.com/teaching-kids-programming-largest-perimeter-triangle-sorting-greedy-algorithm/
   leetcode: https://leetcode.com/problems/largest-perimeter-triangle/
+  related: [570, 295]
 ---
 
 Which three side lengths make the largest valid triangle?

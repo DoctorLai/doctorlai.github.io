@@ -3,7 +3,7 @@ slug: teaching-kids-day-169-using-hash-set-to-find-out-almost-same-strings
 title: "Using Hash Set to Find Out Almost Same Strings"
 description: "Two words that differ at exactly one location share a useful pattern."
 date: 2021-05-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Wildcard matching, Hash sets]
 lesson:
   day: 169
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11Q4y1d7Wv/
   helloacm: https://helloacm.com/teaching-kids-programming-using-hash-set-to-find-out-almost-same-strings/
   practice: https://leetcode.com/problems/strings-differ-by-one-character/
+  related: [243, 189]
 ---
 
 Two words that differ at exactly one location share a useful pattern.

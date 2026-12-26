@@ -3,7 +3,7 @@ slug: teaching-kids-day-62-invert-a-binary-tree-in-5-minutes-google-interview-qu
 title: "Invert a Binary Tree in 5 Minutes (Google Interview Question)"
 description: "A tree mirror needs more than one swap at the root."
 date: 2021-01-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree inversion, Recursion]
 lesson:
   day: 62
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1at4y167vy/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-invert-a-binary-tree/
   practice: https://leetcode.com/problems/invert-binary-tree/
+  related: [64, 63]
 ---
 
 A tree mirror needs more than one swap at the root.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-455-longest-palindromic-substring-optimised-bruteforce-a
 title: "Longest Palindromic Substring (Optimised Bruteforce and Dynamic Programming Algorithm)"
 description: "Testing every substring for symmetry repeats the same interior comparisons."
 date: 2022-04-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Substrings, Interval DP]
 lesson:
   day: 455
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7090440510019797511
   helloacm: https://helloacm.com/teaching-kids-programming-longest-palindromic-substring-optimised-bruteforce-and-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/longest-palindromic-substring/
+  related: [456, 102, 110]
 ---
 
 Testing every substring for symmetry repeats the same interior comparisons.

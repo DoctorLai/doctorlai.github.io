@@ -3,7 +3,7 @@ slug: teaching-kids-day-103-dynamic-programming-algorithm-to-count-bits-for-n-in
 title: "Dynamic Programming Algorithm to Count Bits for N Integers"
 description: "The bit count for a number can reuse the result for a smaller one."
 date: 2021-03-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Bit manipulation, Hamming weight, Recurrence relations]
 lesson:
   day: 103
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1454y1h7pG/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-count-bits-for-n-integers/
   practice: https://leetcode.com/problems/counting-bits/
+  related: [79, 98]
 ---
 
 The bit count for a number can reuse the result for a smaller one.

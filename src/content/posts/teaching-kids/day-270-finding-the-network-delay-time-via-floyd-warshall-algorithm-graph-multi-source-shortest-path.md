@@ -3,7 +3,7 @@ slug: teaching-kids-day-270-finding-the-network-delay-time-via-floyd-warshall-al
 title: "Finding the Network Delay Time via Floyd-Warshall Algorithm (Graph: Multi-source Shortest Path)"
 description: "A slower direct connection can lose to two faster hops."
 date: 2021-08-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Floyd-Warshall, All-pairs shortest paths, Network delay]
 lesson:
   day: 270
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Eh411W79e/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-the-network-delay-time-via-floyd-warshall-shortest-path-algorithm/
   leetcode: https://leetcode.com/problems/network-delay-time/
+  related: [500, 505, 387]
 ---
 
 A slower direct connection can lose to two faster hops.

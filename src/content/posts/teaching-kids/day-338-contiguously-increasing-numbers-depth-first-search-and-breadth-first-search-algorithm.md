@@ -3,7 +3,7 @@ slug: teaching-kids-day-338-contiguously-increasing-numbers-depth-first-search-a
 title: "Contiguously Increasing Numbers (Depth First Search and Breadth First Search Algorithm)"
 description: "A number with consecutive increasing digits has at most one legal extension."
 date: 2021-11-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Sequential digits, Depth-first search, Breadth-first search]
 lesson:
   day: 338
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7033511715476079118
   helloacm: https://helloacm.com/teaching-kids-programming-contiguously-increasing-numbers-depth-first-search-breadth-first-search-and-math/
   practice: https://leetcode.com/problems/sequential-digits/
+  related: [549, 548]
 ---
 
 A number with consecutive increasing digits has at most one legal extension.

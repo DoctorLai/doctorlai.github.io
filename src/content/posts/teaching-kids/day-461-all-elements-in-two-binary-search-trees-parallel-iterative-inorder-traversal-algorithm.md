@@ -3,7 +3,7 @@ slug: teaching-kids-day-461-all-elements-in-two-binary-search-trees-parallel-ite
 title: "All Elements in Two Binary Search Trees (Parallel Iterative Inorder Traversal Algorithm)"
 description: "Two search trees can supply their numbers as two sorted streams."
 date: 2022-05-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Merging]
 lesson:
   day: 461
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7092850127097987615
   helloacm: https://helloacm.com/teaching-kids-programming-all-elements-in-two-binary-search-trees-parallel-iterative-inorder-traversal-algorithm/
   leetcode: https://leetcode.com/problems/all-elements-in-two-binary-search-trees/
+  related: [19, 266, 310]
 ---
 
 Two search trees can supply their numbers as two sorted streams.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-509-recursive-algorithm-to-prune-a-binary-tree
 title: "Recursive Algorithm to Prune a Binary Tree"
 description: "A zero-valued node may have to stay if it leads to a one."
 date: 2022-08-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree pruning, Recursion]
 lesson:
   day: 509
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7129242867364528671
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-prune-a-binary-tree/
   leetcode: https://leetcode.com/problems/binary-tree-pruning/
+  related: [179, 76]
 ---
 
 A zero-valued node may have to stay if it leads to a one.

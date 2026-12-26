@@ -3,7 +3,7 @@ slug: teaching-kids-day-145-converting-spreadsheet-column-titles-to-number
 title: "Converting Spreadsheet Column Titles to Number"
 description: "Spreadsheet column labels count from one, not zero."
 date: 2021-04-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Spreadsheet columns, Base conversion, Bijective numeration]
 lesson:
   day: 145
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17U4y1h7nH/
   helloacm: https://helloacm.com/teaching-kids-programming-converting-spreadsheet-column-titles-to-number/
   practice: https://leetcode.com/problems/excel-sheet-column-number/
+  related: [37, 192, 227]
 ---
 
 Spreadsheet column labels count from one, not zero.

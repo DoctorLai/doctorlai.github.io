@@ -3,7 +3,7 @@ slug: teaching-kids-day-537-minimum-genetic-mutation-via-iterative-deepening-sea
 title: "Minimum Genetic Mutation via Iterative Deepening Search Algorithm"
 description: "How can a depth-first search prove that a word-change route is minimal?"
 date: 2022-11-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Word transformations, Iterative deepening, Shortest paths]
 lesson:
   day: 537
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7166962324140458528
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-genetic-mutation-via-iterative-deepening-search-algorithm/
   leetcode: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [536, 535, 352]
 ---
 
 How can a depth-first search prove that a word-change route is minimal?

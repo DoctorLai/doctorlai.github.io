@@ -3,7 +3,7 @@ slug: teaching-kids-day-492-maximum-sum-of-k-numbers-from-front-and-back-of-arra
 title: "Maximum Sum of K Numbers from Front and Back of Array (Sliding Window Algorithm)"
 description: "Taking cards from the ends leaves one contiguous block behind."
 date: 2022-06-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Arrays, Maximum sum, Fixed-size windows]
 lesson:
   day: 492
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7114223239131464223
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-sum-of-k-numbers-from-front-and-back-of-array-sliding-window/
   leetcode: https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/
+  related: [493, 633]
 ---
 
 Taking cards from the ends leaves one contiguous block behind.

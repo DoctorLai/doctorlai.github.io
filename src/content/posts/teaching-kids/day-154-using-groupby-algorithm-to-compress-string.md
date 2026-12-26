@@ -3,7 +3,7 @@ slug: teaching-kids-day-154-using-groupby-algorithm-to-compress-string
 title: "Using GroupBy Algorithm to Compress String"
 description: "A run is a sequence of equal characters with no interruption."
 date: 2021-04-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Run-length encoding, itertools.groupby, Strings]
 lesson:
   day: 154
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV12i4y1A7qR/
   helloacm: https://helloacm.com/teaching-kids-programming-using-groupby-algorithm-to-compress-string/
   practice: https://leetcode.com/problems/string-compression/
+  related: [318, 136, 530]
 ---
 
 A run is a sequence of equal characters with no interruption.

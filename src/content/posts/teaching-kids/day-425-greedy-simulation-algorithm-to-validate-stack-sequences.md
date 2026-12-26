@@ -3,7 +3,7 @@ slug: teaching-kids-day-425-greedy-simulation-algorithm-to-validate-stack-sequen
 title: "Greedy/Simulation Algorithm to Validate Stack Sequences"
 description: "How can we tell whether a proposed pop order is possible?"
 date: 2022-03-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Stack sequences, Simulation, Greedy algorithms]
 lesson:
   day: 425
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7076923273086239263
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-simulation-algorithm-to-validate-stack-sequences/
   leetcode: https://leetcode.com/problems/validate-stack-sequences/
+  related: [709, 25]
 ---
 
 How can we tell whether a proposed pop order is possible?

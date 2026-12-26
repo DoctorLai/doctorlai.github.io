@@ -3,7 +3,7 @@ slug: teaching-kids-day-194-substrings-of-size-three-with-distinct-characters
 title: "Substrings of Size Three with Distinct Characters"
 description: "How many three-letter windows contain three different characters?"
 date: 2021-06-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Fixed-size windows]
 lesson:
   day: 194
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1XU4y1V7uB/
   helloacm: https://helloacm.com/teaching-kids-programming-substrings-of-size-three-with-distinct-characters/
   leetcode: https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/
+  related: [281, 485, 591]
 ---
 
 How many three-letter windows contain three different characters?

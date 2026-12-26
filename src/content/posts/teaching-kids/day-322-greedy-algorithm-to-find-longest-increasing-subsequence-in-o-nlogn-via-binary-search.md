@@ -3,7 +3,7 @@ slug: teaching-kids-day-322-greedy-algorithm-to-find-longest-increasing-subseque
 title: "Greedy Algorithm to Find Longest Increasing Subsequence in O(NLogN) via Binary Search"
 description: "A smaller tail leaves more room to extend an increasing subsequence."
 date: 2021-11-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Longest increasing subsequence, Greedy algorithms, Lower bound]
 lesson:
   day: 322
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7026066894738162212
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-algorithm-to-find-longest-increasing-subsequence-in-onlogn-via-binary-search/
   leetcode: https://leetcode.com/problems/longest-increasing-subsequence/
+  related: [108, 382]
 ---
 
 A smaller tail leaves more room to extend an increasing subsequence.

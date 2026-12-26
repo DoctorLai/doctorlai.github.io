@@ -3,7 +3,7 @@ slug: teaching-kids-day-690-using-stack-to-remove-digits-and-characters-on-the-l
 title: "Using Stack to Remove Digits and Characters on the Left"
 description: "A digit can cancel the nearest surviving letter to its left."
 date: 2024-06-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Stacks, Strings, Character removal]
 lesson:
   day: 690
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OqaEc8BEL
   helloacm: https://helloacm.com/teaching-kids-programming-using-stack-to-remove-digits-and-characters-on-the-left/
   leetcode: https://leetcode.com/problems/clear-digits/
+  related: [109, 604, 460]
 ---
 
 A digit can cancel the nearest surviving letter to its left.

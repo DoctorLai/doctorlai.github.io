@@ -3,7 +3,7 @@ slug: teaching-kids-day-504-distance-between-bus-stops-shortest-distance-in-simp
 title: "Distance Between Bus Stops (Shortest Distance in Simple Undirected Weighted Regular Graph)"
 description: "On a circular bus route there are only two simple directions between two stops."
 date: 2022-07-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Circular routes, Weighted graphs, Shortest paths]
 lesson:
   day: 504
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7126604695660921380
   helloacm: https://helloacm.com/teaching-kids-programming-distance-between-bus-stops-shortest-distance-in-simple-undirected-weighted-regular-graph/
   leetcode: https://leetcode.com/problems/distance-between-bus-stops/
+  related: [508]
 ---
 
 On a circular bus route there are only two simple directions between two stops.

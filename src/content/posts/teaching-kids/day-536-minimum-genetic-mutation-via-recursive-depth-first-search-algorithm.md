@@ -3,7 +3,7 @@ slug: teaching-kids-day-536-minimum-genetic-mutation-via-recursive-depth-first-s
 title: "Minimum Genetic Mutation via Recursive Depth First Search Algorithm"
 description: "A depth-first search can find a chain of allowed word changes, but the first chain need not be shortest."
 date: 2022-11-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Word transformations, Depth-first search, Shortest paths]
 lesson:
   day: 536
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7165216876493013519
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-genetic-mutation-via-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [535, 537, 352]
 ---
 
 A depth-first search can find a chain of allowed word changes, but the first chain need not be shortest.

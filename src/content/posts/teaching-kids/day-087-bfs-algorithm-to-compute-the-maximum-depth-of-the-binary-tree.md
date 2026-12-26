@@ -3,7 +3,7 @@ slug: teaching-kids-day-87-bfs-algorithm-to-compute-the-maximum-depth-of-the-bin
 title: "BFS Algorithm to Compute the Maximum Depth of the Binary Tree"
 description: "We can measure tree depth by counting batches of queue removals."
 date: 2021-02-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree height, Breadth-first search]
 lesson:
   day: 87
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1s5411E783/
   helloacm: https://helloacm.com/teaching-kids-programming-bfs-algorithm-to-compute-the-maximum-depth-of-the-binary-tree/
   practice: https://leetcode.com/problems/maximum-depth-of-binary-tree/
+  related: [86, 337]
 ---
 
 We can measure tree depth by counting batches of queue removals.

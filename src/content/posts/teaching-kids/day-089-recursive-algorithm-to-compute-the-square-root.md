@@ -3,7 +3,7 @@ slug: teaching-kids-day-89-recursive-algorithm-to-compute-the-square-root
 title: "Recursive Algorithm to Compute the Square Root"
 description: "How can a recursive call make the square-root problem smaller?"
 date: 2021-02-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Integer square root, Divide and conquer, Perfect squares]
 lesson:
   day: 89
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1PA411M7n2/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-compute-the-square-root/
   practice: https://leetcode.com/problems/sqrtx/
+  related: [49, 701, 706]
 ---
 
 How can a recursive call make the square-root problem smaller?

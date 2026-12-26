@@ -3,7 +3,7 @@ slug: teaching-kids-day-437-largest-unique-number-via-hash-table-bucket-sorting-
 title: "Largest Unique Number via Hash Table, Bucket Sorting & GroupBy"
 description: "What is the largest number that appears exactly once?"
 date: 2022-04-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Frequency counting, Bucket sort, Unique elements]
 lesson:
   day: 437
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7082511057063051812
   helloacm: https://helloacm.com/teaching-kids-programming-largest-unique-number-via-hash-table-bucket-sorting-and-groupby-algorithms/
   leetcode: https://leetcode.com/problems/largest-unique-number/
+  related: [241, 138]
 ---
 
 What is the largest number that appears exactly once?

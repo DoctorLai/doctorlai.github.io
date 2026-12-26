@@ -3,7 +3,7 @@ slug: teaching-kids-day-702-another-bfs-to-generate-binary-strings-without-adjac
 title: "Another BFS to Generate Binary Strings Without Adjacent Zeros"
 description: "Do we need to carry a full string in every queue entry?"
 date: 2024-09-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Binary strings, Breadth-first search, Bit manipulation]
 lesson:
   day: 702
@@ -14,6 +14,7 @@ lesson:
   weibo: https://weibo.com/1858482220/PffvN7mTt
   helloacm: https://helloacm.com/teaching-kids-programming-another-bfs-to-generate-binary-strings-without-adjacent-zeros/
   leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+  related: [700, 695, 704]
 ---
 
 Do we need to carry a full string in every queue entry?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-207-depth-first-search-algorithm-to-count-the-number-of-
 title: "Depth First Search Algorithm to Count the Number of Islands"
 description: "How can we count islands without counting every beach separately?"
 date: 2021-06-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Islands, Depth-first search, Flood fill]
 lesson:
   day: 207
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1C54y1G7fx/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-count-the-number-of-islands/
   leetcode: https://leetcode.com/problems/number-of-islands/
+  related: [275, 224, 445]
 ---
 
 How can we count islands without counting every beach separately?

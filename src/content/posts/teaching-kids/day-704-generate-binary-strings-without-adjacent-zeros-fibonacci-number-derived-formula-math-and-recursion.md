@@ -3,7 +3,7 @@ slug: teaching-kids-day-704-generate-binary-strings-without-adjacent-zeros-fibon
 title: "Generate Binary Strings Without Adjacent Zeros (Fibonacci Number Derived Formula, Math and Recursion)"
 description: "Why does Fibonacci arithmetic appear when zeroes may not be adjacent?"
 date: 2025-04-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Binary strings, Fibonacci numbers, Recurrence relations]
 lesson:
   day: 704
@@ -15,6 +15,7 @@ lesson:
   facebook: https://www.facebook.com/justyyuk/videos/1951887688941760
   helloacm: https://helloacm.com/teaching-kids-programming-fibonacci-numbers-in-generate-binary-strings-without-adjacent-zeros/
   leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+  related: [3, 695, 700]
 ---
 
 Why does Fibonacci arithmetic appear when zeroes may not be adjacent?

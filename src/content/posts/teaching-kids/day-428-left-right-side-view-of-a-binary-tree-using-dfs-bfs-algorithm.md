@@ -3,7 +3,7 @@ slug: teaching-kids-day-428-left-right-side-view-of-a-binary-tree-using-dfs-bfs-
 title: "Left/Right Side View of a Binary Tree using DFS/BFS Algorithm"
 description: "The two side views of a tree are the ends of its occupied levels."
 date: 2022-03-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Side views, Breadth-first search]
 lesson:
   day: 428
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7078058356165837326
   helloacm: https://helloacm.com/teaching-kids-programming-left-right-side-view-of-a-binary-tree-using-depth-breadth-first-search-algorithms/
   leetcode: https://leetcode.com/problems/binary-tree-right-side-view/
+  related: [92, 205]
 ---
 
 The two side views of a tree are the ends of its occupied levels.

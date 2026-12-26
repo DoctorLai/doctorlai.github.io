@@ -3,7 +3,7 @@ slug: teaching-kids-day-226-max-number-of-points-on-a-line
 title: "Max Number of Points on a Line"
 description: "Which other points lie on the same line through a chosen anchor?"
 date: 2021-07-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Collinearity, Slopes, Greatest common divisor]
 lesson:
   day: 226
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ZV411p7o9/
   helloacm: https://helloacm.com/teaching-kids-programming-max-number-of-points-on-a-line/
   practice: https://leetcode.com/problems/max-points-on-a-line/
+  related: [503, 13]
 ---
 
 Which other points lie on the same line through a chosen anchor?

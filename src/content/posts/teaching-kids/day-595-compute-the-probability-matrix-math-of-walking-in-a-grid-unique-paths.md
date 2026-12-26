@@ -3,7 +3,7 @@ slug: teaching-kids-day-595-compute-the-probability-matrix-math-of-walking-in-a-
 title: "Compute the Probability Matrix (Math) of Walking in a Grid (Unique Paths)"
 description: "Counting routes and measuring the probability of visiting a square are different questions."
 date: 2023-05-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Probability, Grid paths, Random walks, Probability distributions]
 lesson:
   day: 595
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7237141229954630182
   helloacm: https://helloacm.com/teaching-kids-programming-probability-matrix-of-walking-in-a-grid-unique-paths/
   leetcode: https://leetcode.com/problems/unique-paths/
+  related: [99, 365]
 ---
 
 Counting routes and measuring the probability of visiting a square are different questions.

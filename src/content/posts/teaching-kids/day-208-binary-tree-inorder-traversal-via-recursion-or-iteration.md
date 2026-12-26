@@ -3,7 +3,7 @@ slug: teaching-kids-day-208-binary-tree-inorder-traversal-via-recursion-or-itera
 title: "Binary Tree Inorder Traversal via Recursion or Iteration"
 description: "An inorder traversal postpones a parent until its left branch is finished."
 date: 2021-06-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Inorder traversal, Recursion, Stacks]
 lesson:
   day: 208
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1aq4y1L7df/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-tree-inorder-traversal-via-recursion-or-iteration/
   leetcode: https://leetcode.com/problems/binary-tree-inorder-traversal/
+  related: [29, 310, 450]
 ---
 
 An inorder traversal postpones a parent until its left branch is finished.

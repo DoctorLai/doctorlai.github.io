@@ -3,7 +3,7 @@ slug: teaching-kids-day-168-average-level-of-binary-tree-via-depth-first-search-
 title: "Average Level of Binary Tree via Depth First Search Algorithm"
 description: "How can we average a level when a traversal visits its nodes far apart?"
 date: 2021-05-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Level averages]
 lesson:
   day: 168
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1x64y127g2/
   helloacm: https://helloacm.com/teaching-kids-programming-average-level-of-binary-tree-via-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/average-of-levels-in-binary-tree/
+  related: [167, 126]
 ---
 
 How can we average a level when a traversal visits its nodes far apart?

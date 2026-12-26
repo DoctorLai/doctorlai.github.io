@@ -3,7 +3,7 @@ slug: teaching-kids-day-363-max-profit-of-rod-cutting-unbounded-knapsack-via-bot
 title: "Max Profit of Rod Cutting (Unbounded Knapsack) via Bottom Up Dynamic Programming Algorithm"
 description: "A price table can be extended one unit of rod at a time."
 date: 2021-12-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Rod cutting, Unbounded knapsack, Tabulation]
 lesson:
   day: 363
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7042792556077253151
   helloacm: https://helloacm.com/teaching-kids-programming-max-profit-of-rod-cutting-unbounded-knapsack-via-bottom-up-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/coin-change/
+  related: [362, 184]
 ---
 
 A price table can be extended one unit of rod at a time.

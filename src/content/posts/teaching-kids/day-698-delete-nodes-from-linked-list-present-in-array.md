@@ -3,7 +3,7 @@ slug: teaching-kids-day-698-delete-nodes-from-linked-list-present-in-array
 title: "Delete Nodes From Linked List Present in Array"
 description: "How do we delete every listed value, including a whole run at the head?"
 date: 2024-08-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Hash sets, Node deletion, Sentinel nodes]
 lesson:
   day: 698
@@ -14,6 +14,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OF2sFl2jy
   helloacm: https://helloacm.com/teaching-kids-programming-delete-nodes-from-linked-list-present-in-array/
   leetcode: https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/
+  related: [48, 245]
 ---
 
 How do we delete every listed value, including a whole run at the head?

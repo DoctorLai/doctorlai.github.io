@@ -3,7 +3,7 @@ slug: teaching-kids-day-475-partition-list-to-pairs-that-are-divisible-by-k-hash
 title: "Partition List to Pairs that Are Divisible by K (Hash Map)"
 description: "Which remainders can be paired to make a sum divisible by k?"
 date: 2022-05-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Divisibility, Modular arithmetic, Pair matching]
 lesson:
   day: 475
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7101621468449997319
   helloacm: https://helloacm.com/teaching-kids-programming-partition-list-to-pairs-that-are-divisible-by-k-hash-map/
   practice: https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/
+  related: [119, 371, 567]
 ---
 
 Which remainders can be paired to make a sum divisible by k?

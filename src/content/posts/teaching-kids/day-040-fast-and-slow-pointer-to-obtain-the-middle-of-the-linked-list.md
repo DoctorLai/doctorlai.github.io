@@ -3,7 +3,7 @@ slug: teaching-kids-day-40-fast-and-slow-pointer-to-obtain-the-middle-of-the-lin
 title: "Fast and Slow Pointer to Obtain the Middle of the Linked List"
 description: "Two walkers moving at different speeds can find the middle in one pass."
 date: 2020-12-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Fast and slow pointers, Middle node, Single pass]
 lesson:
   day: 40
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1nX4y1T77z/
   helloacm: https://helloacm.com/teaching-kids-programming-fast-and-slow-pointer-to-obtain-the-middle-of-the-linked-list/
   leetcode: https://leetcode.com/problems/middle-of-the-linked-list/
+  related: [421, 41, 53]
 ---
 
 Two walkers moving at different speeds can find the middle in one pass.

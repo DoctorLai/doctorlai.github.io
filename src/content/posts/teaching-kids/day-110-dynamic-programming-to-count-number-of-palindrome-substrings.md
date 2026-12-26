@@ -3,7 +3,7 @@ slug: teaching-kids-day-110-dynamic-programming-to-count-number-of-palindrome-su
 title: "Dynamic Programming to Count Number of Palindrome Substrings"
 description: "How many palindromes are in aaa if different positions count separately?"
 date: 2021-03-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Substrings, Interval DP]
 lesson:
   day: 110
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV15h411Q74g/
   helloacm: https://helloacm.com/teaching-kids-programming-using-dynamic-programming-to-count-the-number-of-palindrome-substrings/
   leetcode: https://leetcode.com/problems/palindromic-substrings/
+  related: [291, 455, 102]
 ---
 
 How many palindromes are in `aaa` if different positions count separately?

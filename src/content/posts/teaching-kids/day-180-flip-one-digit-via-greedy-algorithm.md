@@ -3,7 +3,7 @@ slug: teaching-kids-day-180-flip-one-digit-via-greedy-algorithm
 title: "Flip One Digit via Greedy Algorithm"
 description: "The position of a digit can matter more than the size of the improvement."
 date: 2021-05-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Digit replacement, Place value, Maximization]
 lesson:
   day: 180
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Yq4y1E7c3/
   helloacm: https://helloacm.com/teaching-kids-programming-flip-one-digit-via-greedy-algorithm/
   practice: https://leetcode.com/problems/maximum-69-number/
+  related: [462, 203]
 ---
 
 The position of a digit can matter more than the size of the improvement.

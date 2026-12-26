@@ -3,7 +3,7 @@ slug: teaching-kids-day-468-populating-next-right-pointers-in-each-node-breadth-
 title: "Populating Next Right Pointers in Each Node (Breadth First Search Algorithm)"
 description: "A next-right link connects neighbours at the same depth, even across different parents."
 date: 2022-05-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Next-right pointers]
 lesson:
   day: 468
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7097539552042353160
   helloacm: https://helloacm.com/teaching-kids-programming-populating-next-right-pointers-in-each-node-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/
+  related: [92, 569]
 ---
 
 A next-right link connects neighbours at the same depth, even across different parents.

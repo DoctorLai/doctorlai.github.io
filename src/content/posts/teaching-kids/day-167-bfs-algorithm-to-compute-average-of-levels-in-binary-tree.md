@@ -3,7 +3,7 @@ slug: teaching-kids-day-167-bfs-algorithm-to-compute-average-of-levels-in-binary
 title: "BFS Algorithm to Compute Average of Levels in Binary Tree"
 description: "The denominator of a level average must be fixed before processing the level."
 date: 2021-05-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Level averages]
 lesson:
   day: 167
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eK4y1d7Gq/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-compute-average-of-levels-in-binary-tree/
   leetcode: https://leetcode.com/problems/average-of-levels-in-binary-tree/
+  related: [168, 125]
 ---
 
 The denominator of a level average must be fixed before processing the level.

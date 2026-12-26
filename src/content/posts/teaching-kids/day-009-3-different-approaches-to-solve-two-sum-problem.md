@@ -3,7 +3,7 @@ slug: teaching-kids-day-9-3-different-approaches-to-solve-two-sum-problem
 title: "3 Different Approaches to Solve Two-Sum Problem"
 description: "Two Sum asks for two different positions, even if their values are equal."
 date: 2020-11-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Two Sum, Arrays, Two pointers]
 lesson:
   day: 9
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV12V411a7xm/
   helloacm: https://helloacm.com/teaching-kids-programming-3-different-approaches-to-solve-two-sum-problem/
   practice: https://leetcode.com/problems/two-sum/
+  related: [119, 123]
 ---
 
 Two Sum asks for two different positions, even if their values are equal.

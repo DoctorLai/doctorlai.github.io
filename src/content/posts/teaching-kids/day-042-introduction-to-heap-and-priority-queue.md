@@ -3,7 +3,7 @@ slug: teaching-kids-day-42-introduction-to-heap-and-priority-queue
 title: "Introduction to Heap and Priority Queue"
 description: "A priority queue answers a smaller question than a fully sorted list."
 date: 2020-12-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Priority queues, Binary heaps, Heap property]
 lesson:
   day: 42
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Gt4y1r7kK/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-heap-and-priority-queue/
   practice: https://leetcode.com/problems/last-stone-weight/
+  related: [43, 143, 259]
 ---
 
 A priority queue answers a smaller question than a fully sorted list.

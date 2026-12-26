@@ -3,7 +3,7 @@ slug: teaching-kids-day-614-minimum-operations-to-reduce-an-integer-to-0-recursi
 title: "Minimum Operations to Reduce an Integer to 0 (Recursion with Math Proof)"
 description: "Why can we ignore a trailing binary zero in this operation-count problem?"
 date: 2023-07-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Powers of two, Recursion, Mathematical proof]
 lesson:
   day: 614
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7259896991549751860
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-an-integer-to-0-math-analysis-another-recursion/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/
+  related: [612, 613, 616]
 ---
 
 Why can we ignore a trailing binary zero in this operation-count problem?

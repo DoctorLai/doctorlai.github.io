@@ -3,7 +3,7 @@ slug: teaching-kids-day-360-find-partition-equal-subset-sum-bottom-up-dynamic-pr
 title: "Find Partition Equal Subset Sum (Bottom Up Dynamic Programming Algorithm)"
 description: "Can a table of reachable sums show us an equal partition?"
 date: 2021-12-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Subset sum, Equal partition, Tabulation]
 lesson:
   day: 360
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7041852797746151944
   helloacm: https://helloacm.com/teaching-kids-programming-find-partition-equal-subset-sum-bottom-up-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/partition-equal-subset-sum/
+  related: [359, 373]
 ---
 
 Can a table of reachable sums show us an equal partition?

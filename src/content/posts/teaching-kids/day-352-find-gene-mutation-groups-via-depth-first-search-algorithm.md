@@ -3,7 +3,7 @@ slug: teaching-kids-day-352-find-gene-mutation-groups-via-depth-first-search-alg
 title: "Find Gene Mutation Groups via Depth First Search Algorithm"
 description: "A chain of one-letter changes can connect two strings that differ in several places."
 date: 2021-12-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Word transformations]
 lesson:
   day: 352
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7038707150490698248
   helloacm: https://helloacm.com/teaching-kids-programming-find-gene-mutation-groups-via-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [353, 354, 536]
 ---
 
 A chain of one-letter changes can connect two strings that differ in several places.

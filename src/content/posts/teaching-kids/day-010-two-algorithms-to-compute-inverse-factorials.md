@@ -3,7 +3,7 @@ slug: teaching-kids-day-10-two-algorithms-to-compute-inverse-factorials
 title: "Two Algorithms to Compute Inverse Factorials"
 description: "Given a factorial, can we recover the number that produced it?"
 date: 2020-11-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Factorials, Inverse functions, Divisibility]
 lesson:
   day: 10
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ci4y157RN/
   helloacm: https://helloacm.com/teaching-kids-programming-two-algorithms-to-compute-inverse-factorials/
   practice: https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function/
+  related: [71, 212]
 ---
 
 Given a factorial, can we recover the number that produced it?

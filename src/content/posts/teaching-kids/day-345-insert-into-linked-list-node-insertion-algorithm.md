@@ -3,7 +3,7 @@ slug: teaching-kids-day-345-insert-into-linked-list-node-insertion-algorithm
 title: "Insert Into Linked List (Node Insertion Algorithm)"
 description: "Where should the new node point before we insert it?"
 date: 2021-11-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Insertion, Pointers, Sentinel nodes]
 lesson:
   day: 345
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7036489085564748301
   helloacm: https://helloacm.com/teaching-kids-programming-insert-into-linked-list-node-insertion-algorithm/
   practice: https://leetcode.com/problems/design-linked-list/
+  related: [39, 48]
 ---
 
 Where should the new node point before we insert it?

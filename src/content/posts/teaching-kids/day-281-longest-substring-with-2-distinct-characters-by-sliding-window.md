@@ -3,7 +3,7 @@ slug: teaching-kids-day-281-longest-substring-with-2-distinct-characters-by-slid
 title: "Longest Substring with 2 Distinct Characters by Sliding Window"
 description: "How far can a window grow if it may contain only two different letters?"
 date: 2021-09-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Frequency counting]
 lesson:
   day: 281
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Gf4y1P7fF/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-substring-with-2-distinct-characters-by-sliding-window-algorithm/
   practice: https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/
+  related: [485, 194, 375]
 ---
 
 How far can a window grow if it may contain only two different letters?

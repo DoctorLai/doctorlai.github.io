@@ -3,7 +3,7 @@ slug: teaching-kids-day-149-subtree-with-maximum-value-via-recursive-dfs-algorit
 title: "Subtree with Maximum Value via Recursive DFS Algorithm"
 description: "The sum returned to a parent is different from the best subtree sum seen so far."
 date: 2021-04-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Subtree sums, Depth-first search, Postorder traversal]
 lesson:
   day: 149
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Bo4y1f7Pk/
   helloacm: https://helloacm.com/teaching-kids-programming-subtree-with-maximum-value-via-recursive-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/maximum-average-subtree/
+  related: [274, 343]
 ---
 
 The sum returned to a parent is different from the best subtree sum seen so far.

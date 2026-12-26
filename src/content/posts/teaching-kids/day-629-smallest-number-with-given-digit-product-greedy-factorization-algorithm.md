@@ -3,7 +3,7 @@ slug: teaching-kids-day-629-smallest-number-with-given-digit-product-greedy-fact
 title: "Smallest Number With Given Digit Product (Greedy Factorization Algorithm)"
 description: "How small a decimal number can we make if its digits must multiply to 36?"
 date: 2023-09-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Factorization, Digit products, Place value]
 lesson:
   day: 629
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7280251161536365071
   helloacm: https://helloacm.com/teaching-kids-programming-smallest-number-with-given-digit-product-greedy-factorization-algorithm/
   leetcode: https://leetcode.com/problems/smallest-number-with-given-digit-product/
+  related: [405, 576]
 ---
 
 How small a decimal number can we make if its digits must multiply to 36?

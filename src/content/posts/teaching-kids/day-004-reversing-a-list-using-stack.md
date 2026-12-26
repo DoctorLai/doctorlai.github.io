@@ -3,7 +3,7 @@ slug: teaching-kids-day-4-reversing-a-list-using-stack
 title: "Reversing a List using Stack"
 description: "A stack can turn arrival order into its exact opposite."
 date: 2020-11-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, List reversal, Stacks, LIFO]
 lesson:
   day: 4
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ua4y1W7mr/
   helloacm: https://helloacm.com/teaching-kids-programming-reversing-a-list-using-stack/
   practice: https://leetcode.com/problems/reverse-string/
+  related: [5, 23, 47]
 ---
 
 A stack can turn arrival order into its exact opposite.

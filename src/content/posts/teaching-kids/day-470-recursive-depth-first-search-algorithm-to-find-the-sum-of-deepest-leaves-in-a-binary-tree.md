@@ -3,7 +3,7 @@ slug: teaching-kids-day-470-recursive-depth-first-search-algorithm-to-find-the-s
 title: "Recursive Depth First Search Algorithm to Find the Sum of Deepest Leaves in a Binary Tree"
 description: "A depth-first traversal may discover a deeper leaf after adding several shallower ones."
 date: 2022-05-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Deepest leaves]
 lesson:
   day: 470
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7098313963322114568
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-depth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree/
   leetcode: https://leetcode.com/problems/deepest-leaves-sum/
+  related: [471, 438]
 ---
 
 A depth-first traversal may discover a deeper leaf after adding several shallower ones.

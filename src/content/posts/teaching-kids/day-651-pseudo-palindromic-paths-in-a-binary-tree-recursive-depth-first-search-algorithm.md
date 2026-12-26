@@ -3,7 +3,7 @@ slug: teaching-kids-day-651-pseudo-palindromic-paths-in-a-binary-tree-recursive-
 title: "Pseudo-Palindromic Paths in a Binary Tree (Recursive Depth First Search Algorithm)"
 description: "A tree path can be rearranged into a palindrome when at most one digit count is odd."
 date: 2023-11-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary trees, Palindromes, Depth-first search]
 lesson:
   day: 651
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7315081666727412234
   helloacm: https://helloacm.com/teaching-kids-programming-pseudo-palindromic-paths-in-a-binary-tree-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/
+  related: [654, 45, 526]
 ---
 
 A tree path can be rearranged into a palindrome when at most one digit count is odd.

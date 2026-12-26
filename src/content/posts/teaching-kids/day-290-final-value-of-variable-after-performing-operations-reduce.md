@@ -3,7 +3,7 @@ slug: teaching-kids-day-290-final-value-of-variable-after-performing-operations-
 title: "Final Value of Variable After Performing Operations (Reduce)"
 description: "A sequence of increments and decrements can be reduced to a single sum."
 date: 2021-09-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, reduce, Strings, Running totals]
 lesson:
   day: 290
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11f4y1w7qk/
   helloacm: https://helloacm.com/teaching-kids-programming-final-value-of-variable-after-performing-operations-via-reduce-function/
   leetcode: https://leetcode.com/problems/final-value-of-variable-after-performing-operations/
+  related: [155]
 ---
 
 A sequence of increments and decrements can be reduced to a single sum.

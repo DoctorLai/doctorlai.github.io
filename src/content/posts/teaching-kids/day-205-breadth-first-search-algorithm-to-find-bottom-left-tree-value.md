@@ -3,7 +3,7 @@ slug: teaching-kids-day-205-breadth-first-search-algorithm-to-find-bottom-left-t
 title: "Breadth First Search Algorithm to Find Bottom Left Tree Value"
 description: "The bottom-left value is the first value on the deepest occupied level."
 date: 2021-06-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Bottom-left node]
 lesson:
   day: 205
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1fU4y1V7L1/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-find-bottom-left-tree-value/
   leetcode: https://leetcode.com/problems/find-bottom-left-tree-value/
+  related: [206, 92, 468]
 ---
 
 The bottom-left value is the first value on the deepest occupied level.

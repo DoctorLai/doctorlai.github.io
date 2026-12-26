@@ -3,7 +3,7 @@ slug: teaching-kids-day-502-minmax-dynamic-programming-algorithm-game-of-picking
 title: "Minmax Dynamic Programming Algorithm (Game of Picking Numbers at Two Ends)"
 description: "The larger end of a row of sweets can hide an even better move for the other player."
 date: 2022-07-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Minimax, Dynamic programming, Interval games]
 lesson:
   day: 502
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7124831064660378149
   helloacm: https://helloacm.com/teaching-kids-programming-minmax-dynamic-programming-algorithm-game-of-picking-numbers-at-two-ends/
   practice: https://leetcode.com/problems/predict-the-winner/
+  related: [391, 392, 393]
 ---
 
 The larger end of a row of sweets can hide an even better move for the other player.

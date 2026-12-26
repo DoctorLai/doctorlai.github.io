@@ -3,7 +3,7 @@ slug: teaching-kids-day-336-multi-source-breadth-first-search-algorithm-bfs-mini
 title: "Multi-source Breadth First Search Algorithm (BFS: Minimum Number of Moves to Capture the King)"
 description: "Which knight can reach a target square in the fewest moves?"
 date: 2021-11-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Multi-source BFS, Knight moves, Shortest paths]
 lesson:
   day: 336
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7032794569183855118
   helloacm: https://helloacm.com/teaching-kids-programming-multi-source-breadth-first-search-algorithm-minimum-number-of-moves-to-capture-the-king/
   practice: https://leetcode.com/problems/minimum-knight-moves/
+  related: [202, 540]
 ---
 
 Which knight can reach a target square in the fewest moves?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-251-implement-the-counter-method-in-python
 title: "Implement the Counter method in Python"
 description: "A counter turns a stream of items into a table of frequencies."
 date: 2021-07-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Frequency counting, Dictionaries, collections.Counter]
 lesson:
   day: 251
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1MM4y1N7tZ/
   helloacm: https://helloacm.com/teaching-kids-programming-implement-the-counter-method-in-python/
   practice: https://leetcode.com/problems/sum-of-unique-elements/
+  related: [241, 443]
 ---
 
 A counter turns a stream of items into a table of frequencies.

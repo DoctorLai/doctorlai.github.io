@@ -3,7 +3,7 @@ slug: teaching-kids-day-141-set-split-algorithm
 title: "Set Split Algorithm"
 description: "An ordering rule can turn a subset problem into a single cut."
 date: 2021-04-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Set partitioning, Sorting, Equal sums]
 lesson:
   day: 141
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Kf4y1s74v/
   helloacm: https://helloacm.com/teaching-kids-programming-set-split-algorithm/
   practice: https://leetcode.com/problems/partition-equal-subset-sum/
+  related: [359, 277]
 ---
 
 An ordering rule can turn a subset problem into a single cut.

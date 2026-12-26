@@ -3,7 +3,7 @@ slug: teaching-kids-day-66-divide-and-conquer-algorithm-to-merge-k-sorted-linked
 title: "Divide and Conquer Algorithm to Merge K Sorted Linked List"
 description: "Why merge sorted lists in pairs instead of adding them to one growing list?"
 date: 2021-01-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Divide and conquer, K-way merge, Sorted lists]
 lesson:
   day: 66
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1h54y1p7pU/
   helloacm: https://helloacm.com/teaching-kids-programming-divide-and-conquer-algorithm-to-merge-k-sorted-linked-list/
   leetcode: https://leetcode.com/problems/merge-k-sorted-lists
+  related: [57, 19, 659]
 ---
 
 Why merge sorted lists in pairs instead of adding them to one growing list?

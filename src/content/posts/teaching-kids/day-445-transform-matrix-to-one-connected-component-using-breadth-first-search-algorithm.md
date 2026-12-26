@@ -3,7 +3,7 @@ slug: teaching-kids-day-445-transform-matrix-to-one-connected-component-using-br
 title: "Transform Matrix to One Connected Component using Breadth First Search Algorithm"
 description: "A queue can count colour regions without changing their original colours."
 date: 2022-04-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Breadth-first search, Flood fill]
 lesson:
   day: 445
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7085734678241477151
   helloacm: https://helloacm.com/teaching-kids-programming-transform-matrix-to-one-connected-component-using-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/number-of-islands/
+  related: [444, 207, 315]
 ---
 
 A queue can count colour regions without changing their original colours.

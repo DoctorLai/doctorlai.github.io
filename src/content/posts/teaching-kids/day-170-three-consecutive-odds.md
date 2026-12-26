@@ -3,7 +3,7 @@ slug: teaching-kids-day-170-three-consecutive-odds
 title: "Three Consecutive Odds"
 description: "A streak of odd numbers needs just one running counter."
 date: 2021-05-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Odd numbers, Run lengths, Parity]
 lesson:
   day: 170
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1NU4y1t7br/
   helloacm: https://helloacm.com/teaching-kids-programming-three-consecutive-odds/
   leetcode: https://leetcode.com/problems/three-consecutive-odds/
+  related: [132, 514, 476]
 ---
 
 A streak of odd numbers needs just one running counter.

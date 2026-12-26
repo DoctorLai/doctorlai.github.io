@@ -3,7 +3,7 @@ slug: teaching-kids-day-550-count-pairs-of-similar-strings-bruterforce-hash-map-
 title: "Count Pairs Of Similar Strings (Bruterforce, Hash Map / Counter and Bit masking)"
 description: "Two words are similar here when they use the same set of letters."
 date: 2022-12-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Bitmasks, Hash tables, Pair counting]
 lesson:
   day: 550
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7182590797768819203
   helloacm: https://helloacm.com/teaching-kids-programming-count-pairs-of-similar-strings-bruterforce-hash-map-counter-and-bit-masking/
   leetcode: https://leetcode.com/problems/count-pairs-of-similar-strings/
+  related: [607, 12]
 ---
 
 Two words are similar here when they use the same set of letters.

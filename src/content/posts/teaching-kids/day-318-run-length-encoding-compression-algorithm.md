@@ -3,7 +3,7 @@ slug: teaching-kids-day-318-run-length-encoding-compression-algorithm
 title: "Run-Length Encoding/Compression Algorithm"
 description: "Run-length encoding records changes instead of writing every repeated character."
 date: 2021-10-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Run-length encoding, Compression, Character counting]
 lesson:
   day: 318
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7024483044316840456
   helloacm: https://helloacm.com/teaching-kids-programming-run-length-encoding-compression-algorithm/
   practice: https://leetcode.com/problems/string-compression/
+  related: [317, 154]
 ---
 
 Run-length encoding records changes instead of writing every repeated character.

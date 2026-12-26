@@ -3,7 +3,7 @@ slug: teaching-kids-day-317-run-length-decoding-decompression-algorithm
 title: "Run-Length Decoding/Decompression Algorithm"
 description: "A run length can contain more than one digit."
 date: 2021-10-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Run-length decoding, Decompression, Parsing]
 lesson:
   day: 317
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7024214454866805255
   helloacm: https://helloacm.com/teaching-kids-programming-run-length-decoding-decompression-algorithm/
   practice: https://leetcode.com/problems/decompress-run-length-encoded-list/
+  related: [318]
 ---
 
 A run length can contain more than one digit.

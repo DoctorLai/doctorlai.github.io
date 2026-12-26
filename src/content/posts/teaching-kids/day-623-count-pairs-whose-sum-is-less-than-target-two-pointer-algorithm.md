@@ -3,7 +3,7 @@ slug: teaching-kids-day-623-count-pairs-whose-sum-is-less-than-target-two-pointe
 title: "Count Pairs Whose Sum is Less than Target (Two Pointer Algorithm)"
 description: "A sorted pair below the threshold tells us about many smaller pairs too."
 date: 2023-08-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Pair counting, Sorting, Pair sums]
 lesson:
   day: 623
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7270475957357445687
   helloacm: https://helloacm.com/teaching-kids-programming-count-pairs-whose-sum-is-less-than-target-two-pointer-algorithm/
   leetcode: https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+  related: [171, 182, 165]
 ---
 
 A sorted pair below the threshold tells us about many smaller pairs too.

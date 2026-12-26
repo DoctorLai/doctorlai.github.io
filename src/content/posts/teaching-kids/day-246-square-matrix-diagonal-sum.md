@@ -3,7 +3,7 @@ slug: teaching-kids-day-246-square-matrix-diagonal-sum
 title: "Square Matrix Diagonal Sum"
 description: "The two diagonals of a square sometimes visit the same cell."
 date: 2021-07-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Diagonals, Square matrices, Double counting]
 lesson:
   day: 246
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17q4y1X7HS/
   helloacm: https://helloacm.com/teaching-kids-programming-square-matrix-diagonal-sum/
   leetcode: https://leetcode.com/problems/matrix-diagonal-sum/
+  related: [55, 265]
 ---
 
 The two diagonals of a square sometimes visit the same cell.

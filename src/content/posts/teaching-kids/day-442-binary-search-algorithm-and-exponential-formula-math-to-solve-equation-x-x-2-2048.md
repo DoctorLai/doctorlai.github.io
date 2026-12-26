@@ -3,7 +3,7 @@ slug: teaching-kids-day-442-binary-search-algorithm-and-exponential-formula-math
 title: "Binary Search Algorithm and Exponential Formula (MATH) to Solve Equation x^x=2^2048"
 description: "How do we solve x^x = 2^2048 without building enormous trial powers?"
 date: 2022-04-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Logarithms, Exponential equations, Powers of two]
 lesson:
   day: 442
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7084354203270775303
   helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-and-exponential-formula-math-to-solve-equation-xx22048/
   practice: https://leetcode.com/problems/powx-n/
+  related: [404, 46, 54]
 ---
 
 How do we solve `x^x = 2^2048` without building enormous trial powers?

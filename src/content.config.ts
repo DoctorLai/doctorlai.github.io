@@ -117,6 +117,8 @@ const lesson = z.strictObject({
   justyy: z.url().optional(),
   leetcode: z.url().optional(),
   practice: z.url().optional(),
+  /** Days of the most relevant lessons, linked below the notes. */
+  related: z.array(z.number().int().positive()).min(1).max(3),
 });
 
 /** Blog posts: `src/content/posts/<slug>.md` is published at `/posts/<slug>`. */
@@ -129,7 +131,12 @@ const posts = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
-    lesson: lesson.optional(),
+    lesson: lesson
+      .refine(({ day, related }) => new Set([day, ...related]).size === related.length + 1, {
+        path: ['related'],
+        message: 'Name each related lesson once, and not the lesson itself',
+      })
+      .optional(),
     /** Drafts are visible in `npm run dev` only. */
     draft: z.boolean().default(false),
   }),

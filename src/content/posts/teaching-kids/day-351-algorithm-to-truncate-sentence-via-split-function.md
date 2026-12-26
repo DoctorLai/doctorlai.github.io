@@ -3,7 +3,7 @@ slug: teaching-kids-day-351-algorithm-to-truncate-sentence-via-split-function
 title: "Algorithm to Truncate Sentence via Split Function"
 description: "Counting words is not the same as counting spaces."
 date: 2021-12-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Tokenization, Slicing, Word counting]
 lesson:
   day: 351
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7038318037740552711
   helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-truncate-sentence-via-split-function/
   leetcode: https://leetcode.com/problems/truncate-sentence/
+  related: [85, 545, 383]
 ---
 
 Counting words is not the same as counting spaces.

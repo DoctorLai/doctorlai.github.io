@@ -3,7 +3,7 @@ slug: teaching-kids-day-122-sibling-node-in-a-binary-search-tree
 title: "Sibling Node in a Binary Search Tree"
 description: "A sibling is defined by a shared parent, not by a nearby value."
 date: 2021-03-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Sibling nodes, Parent links]
 lesson:
   day: 122
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eb4y1Q7tY/
   helloacm: https://helloacm.com/teaching-kids-programming-sibling-node-in-a-binary-search-tree/
   practice: https://leetcode.com/problems/cousins-in-binary-tree/
+  related: [309, 27]
 ---
 
 A sibling is defined by a shared parent, not by a nearby value.

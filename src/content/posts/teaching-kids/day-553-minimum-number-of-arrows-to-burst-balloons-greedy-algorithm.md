@@ -3,7 +3,7 @@ slug: teaching-kids-day-553-minimum-number-of-arrows-to-burst-balloons-greedy-al
 title: "Minimum Number of Arrows to Burst Balloons (Greedy Algorithm)"
 description: "A single point can cover several overlapping closed intervals."
 date: 2023-01-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Intervals, Sorting, Minimum coverage]
 lesson:
   day: 553
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7187100825230148154
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-number-of-arrows-to-burst-balloons-greedy-algorithm/
   leetcode: https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+  related: [193, 469, 282]
 ---
 
 A single point can cover several overlapping closed intervals.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-568-minimum-distance-between-binary-search-tree-bst-node
 title: "Minimum Distance Between Binary Search Tree (BST) Nodes (Recursive Depth First Search + In-Order Traversal Algorithm)"
 description: "The smallest gap in a search tree appears between neighbouring inorder visits."
 date: 2023-02-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Minimum difference]
 lesson:
   day: 568
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7203477067994759680
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-distance-between-bst-nodes-recursive-depth-first-search-in-order-traversal-algorithm/
   leetcode: https://leetcode.com/problems/minimum-distance-between-bst-nodes/
+  related: [368, 583]
 ---
 
 The smallest gap in a search tree appears between neighbouring inorder visits.

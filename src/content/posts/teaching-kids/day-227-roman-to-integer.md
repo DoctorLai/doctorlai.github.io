@@ -3,7 +3,7 @@ slug: teaching-kids-day-227-roman-to-integer
 title: "Roman to Integer"
 description: "Why does a smaller Roman numeral sometimes subtract instead of add?"
 date: 2021-07-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Roman numerals, Parsing, Subtractive notation]
 lesson:
   day: 227
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ro4y1Q78Y/
   helloacm: https://helloacm.com/teaching-kids-programming-convert-romans-to-integers/
   practice: https://leetcode.com/problems/roman-to-integer/
+  related: [145, 35]
 ---
 
 Why does a smaller Roman numeral sometimes subtract instead of add?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-625-count-servers-that-communicate-hash-map-counter
 title: "Count Servers that Communicate (Hash Map - Counter)"
 description: "A server communicates if another server shares its row or column."
 date: 2023-08-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Matrices, Rows and columns, Frequency counting]
 lesson:
   day: 625
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7275043133857989183
   helloacm: https://helloacm.com/teaching-kids-programming-count-servers-that-communicate-hash-map-counter/
   leetcode: https://leetcode.com/problems/count-servers-that-communicate/
+  related: [512, 681]
 ---
 
 A server communicates if another server shares its row or column.

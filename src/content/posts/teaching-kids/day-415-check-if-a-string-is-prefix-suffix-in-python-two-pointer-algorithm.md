@@ -3,7 +3,7 @@ slug: teaching-kids-day-415-check-if-a-string-is-prefix-suffix-in-python-two-poi
 title: "Check if a String is Prefix/Suffix in Python (Two Pointer Algorithm)"
 description: "A prefix comparison ends as soon as a character differs or the whole prefix has matched."
 date: 2022-02-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Strings, Prefixes and suffixes, Python]
 lesson:
   day: 415
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7069500120164893215
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-a-string-is-prefix-suffix-in-python-two-pointer-algorithm/
   leetcode: https://leetcode.com/problems/counting-words-with-a-given-prefix/
+  related: [187, 250]
 ---
 
 A prefix comparison ends as soon as a character differs or the whole prefix has matched.

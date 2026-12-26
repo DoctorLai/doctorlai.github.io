@@ -3,7 +3,7 @@ slug: teaching-kids-day-628-count-number-of-even-and-odd-bits-binary
 title: "Count Number of Even and Odd Bits (Binary)"
 description: "An even bit position is different from an even bit value."
 date: 2023-09-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Bit positions, Parity, Set bits]
 lesson:
   day: 628
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7278710464618431017
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-even-and-odd-bits/
   leetcode: https://leetcode.com/problems/number-of-even-and-odd-bits/
+  related: [79, 658]
 ---
 
 An even bit position is different from an even bit value.

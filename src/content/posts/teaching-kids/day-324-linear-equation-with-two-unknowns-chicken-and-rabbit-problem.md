@@ -3,7 +3,7 @@ slug: teaching-kids-day-324-linear-equation-with-two-unknowns-chicken-and-rabbit
 title: "Linear Equation with Two Unknowns (Chicken and Rabbit Problem)"
 description: "Can head and leg counts tell chickens and rabbits apart?"
 date: 2021-11-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Linear equations, Elimination, Word problems]
 lesson:
   day: 324
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7026862069878096398
   helloacm: https://helloacm.com/teaching-kids-programming-linear-equation-with-two-unknowns-chicken-and-rabbit-problem/
   practice: https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/
+  related: [655]
 ---
 
 Can head and leg counts tell chickens and rabbits apart?

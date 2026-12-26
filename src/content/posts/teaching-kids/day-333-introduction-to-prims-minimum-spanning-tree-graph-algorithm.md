@@ -3,7 +3,7 @@ slug: teaching-kids-day-333-introduction-to-prims-minimum-spanning-tree-graph-al
 title: "Introduction to Prim's Minimum Spanning Tree (Graph Algorithm)"
 description: "Prim's algorithm grows one connected tree from a starting vertex."
 date: 2021-11-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Prim's algorithm, Minimum spanning trees, Greedy algorithms]
 lesson:
   day: 333
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7030906742120645151
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-prims-minimum-spanning-tree-graph-algorithm/
   practice: https://leetcode.com/problems/min-cost-to-connect-all-points/
+  related: [332, 42]
 ---
 
 Prim's algorithm grows one connected tree from a starting vertex.

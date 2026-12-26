@@ -3,7 +3,7 @@ slug: teaching-kids-day-361-split-tree-to-maximize-product-recursive-depth-first
 title: "Split Tree to Maximize Product (Recursive Depth First Search Algorithm)"
 description: "One cut turns a tree into two pieces whose sums always add to the same total."
 date: 2021-12-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree partitioning, Subtree sums, Maximum product]
 lesson:
   day: 361
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7042037481591538206
   helloacm: https://helloacm.com/teaching-kids-programming-split-tree-to-maximize-product-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/maximum-product-of-splitted-binary-tree
+  related: [272, 149]
 ---
 
 One cut turns a tree into two pieces whose sums always add to the same total.

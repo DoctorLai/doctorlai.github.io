@@ -3,7 +3,7 @@ slug: teaching-kids-day-600-maximum-number-of-connected-components-in-a-directed
 title: "Maximum Number of Connected Components in a Directed Graph (Detonate the Maximum Bombs) - Recursive Depth First Search Algorithm"
 description: "A directed chain reaction is a reachability question, not a count of undirected components."
 date: 2023-06-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed graphs, Reachability, Depth-first search]
 lesson:
   day: 600
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7242807661681443343
   helloacm: https://helloacm.com/teaching-kids-programming-max-number-of-connected-components-in-a-directed-graph-detonate-the-maximum-bombs/
   leetcode: https://leetcode.com/problems/detonate-the-maximum-bombs/
+  related: [601, 488]
 ---
 
 A directed chain reaction is a reachability question, not a count of undirected components.

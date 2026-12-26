@@ -3,7 +3,7 @@ slug: teaching-kids-day-372-0-1-knapsack-problem-via-top-down-dynamic-programmin
 title: "0/1 Knapsack Problem via Top Down Dynamic Programming Algorithm"
 description: "A 0/1 knapsack decision uses each item at most once."
 date: 2021-12-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Recursion, Memoization]
 lesson:
   day: 372
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7046458026055696926
   helloacm: https://helloacm.com/teaching-kids-programming-0-1-knapsack-problem-via-top-down-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/ones-and-zeroes/
+  related: [373, 374, 643]
 ---
 
 A 0/1 knapsack decision uses each item at most once.

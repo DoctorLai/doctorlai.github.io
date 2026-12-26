@@ -3,7 +3,7 @@ slug: teaching-kids-day-611-algorithms-to-count-houses-in-a-circular-street-with
 title: "Algorithms to Count Houses in a Circular Street (with Restrictions - At Least One Door Open)"
 description: "How can we mark a circular street if we can close doors but cannot open them?"
 date: 2023-07-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Circular traversal, State marking, Restricted operations]
 lesson:
   day: 611
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7255777344596476451
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-count-houses-in-a-circular-street-with-restrictions-at-least-one-door-open/
   leetcode: https://leetcode.com/problems/count-houses-in-a-circular-street-ii/
+  related: [606]
 ---
 
 How can we mark a circular street if we can close doors but cannot open them?

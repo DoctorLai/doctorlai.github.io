@@ -3,7 +3,7 @@ slug: teaching-kids-day-233-build-array-from-permutation
 title: "Build Array from Permutation"
 description: "A permutation can act as instructions for a second lookup."
 date: 2021-07-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Permutations, Index mapping, Function composition]
 lesson:
   day: 233
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1gb4y1k7My/
   helloacm: https://helloacm.com/teaching-kids-programming-build-array-from-permutation/
   leetcode: https://leetcode.com/problems/build-array-from-permutation/
+  related: [244, 111]
 ---
 
 A permutation can act as instructions for a second lookup.

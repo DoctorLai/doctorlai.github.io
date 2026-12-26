@@ -3,7 +3,7 @@ slug: teaching-kids-day-138-finding-the-largest-lucky-number-in-the-array
 title: "Finding the Largest Lucky Number in the Array"
 description: "A lucky integer is a value that describes its own frequency."
 date: 2021-04-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Lucky integers, Frequency counting, Arrays]
 lesson:
   day: 138
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1HK411w73w/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-the-largest-lucky-number-in-the-array/
   practice: https://leetcode.com/problems/find-lucky-integer-in-an-array/
+  related: [437, 340, 356]
 ---
 
 A lucky integer is a value that describes its own frequency.

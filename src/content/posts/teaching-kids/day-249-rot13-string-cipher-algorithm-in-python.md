@@ -3,7 +3,7 @@ slug: teaching-kids-day-249-rot13-string-cipher-algorithm-in-python
 title: "ROT13 String Cipher Algorithm in Python"
 description: "A rotating alphabet is a useful exercise in wraparound arithmetic."
 date: 2021-07-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, ROT13, Modular arithmetic, Python]
 lesson:
   day: 249
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV16q4y1X7NR/
   helloacm: https://helloacm.com/teaching-kids-programming-rot13-string-cipher-algorithm-in-python/
   practice: https://leetcode.com/problems/shifting-letters/
+  related: [72, 145]
 ---
 
 A rotating alphabet is a useful exercise in wraparound arithmetic.

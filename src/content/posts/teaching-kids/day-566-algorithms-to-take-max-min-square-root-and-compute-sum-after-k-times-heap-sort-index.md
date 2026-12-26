@@ -3,7 +3,7 @@ slug: teaching-kids-day-566-algorithms-to-take-max-min-square-root-and-compute-s
 title: "Algorithms to Take Max/Min, Square Root, and Compute Sum after K times (Heap, Sort, Index)"
 description: "Repeatedly changing the largest pile is a good reason to use a heap."
 date: 2023-02-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Max-heaps, Integer square root, Priority queues]
 lesson:
   day: 566
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7201244039369196072
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-take-max-min-from-numbers-array-and-push-square-root-back/
   leetcode: https://leetcode.com/problems/take-gifts-from-the-richest-pile/
+  related: [42, 587]
 ---
 
 Repeatedly changing the largest pile is a good reason to use a heap.

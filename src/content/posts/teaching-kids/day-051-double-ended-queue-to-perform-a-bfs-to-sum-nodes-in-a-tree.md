@@ -3,7 +3,7 @@ slug: teaching-kids-day-51-double-ended-queue-to-perform-a-bfs-to-sum-nodes-in-a
 title: "Double-Ended Queue to Perform a BFS to Sum Nodes in a Tree"
 description: "A queue lets us add tree values in exactly the order we see them."
 date: 2021-01-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Breadth-first search, Trees, Deque]
 lesson:
   day: 51
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iX4y1M7Es/
   helloacm: https://helloacm.com/deque-bfs-sum-of-tree-nodes/
   practice: https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/
+  related: [125, 5]
 ---
 
 A queue lets us add tree values in exactly the order we see them.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-12-how-to-check-if-two-strings-anagrams
 title: "How to Check if Two Strings Anagrams?"
 description: "Two words can use the same letters without being anagrams."
 date: 2020-12-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Anagrams, Strings, Frequency counting]
 lesson:
   day: 12
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xp4y1r71c/
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-check-if-two-strings-anagrams/
   leetcode: https://leetcode.com/problems/valid-anagram/
+  related: [464, 186, 243]
 ---
 
 Two words can use the same letters without being anagrams.

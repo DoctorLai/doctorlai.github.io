@@ -3,7 +3,7 @@ slug: teaching-kids-day-293-number-of-unique-email-addresses
 title: "Number of Unique Email Addresses"
 description: "Two differently written email addresses can belong to the same mailbox under the puzzle's rules."
 date: 2021-09-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Email addresses, Normalization, Hash sets]
 lesson:
   day: 293
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1rQ4y1Q7C7/
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-unique-email-addresses/
   leetcode: https://leetcode.com/problems/unique-email-addresses/
+  related: [6, 609]
 ---
 
 Two differently written email addresses can belong to the same mailbox under the puzzle's rules.

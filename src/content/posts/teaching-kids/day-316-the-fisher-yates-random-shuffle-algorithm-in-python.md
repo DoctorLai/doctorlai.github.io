@@ -3,7 +3,7 @@ slug: teaching-kids-day-316-the-fisher-yates-random-shuffle-algorithm-in-python
 title: "The Fisher–Yates Random Shuffle Algorithm in Python"
 description: "Choosing a random swap partner from the whole array at every step can bias a shuffle."
 date: 2021-10-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Fisher-Yates shuffle, Random permutations, Python]
 lesson:
   day: 316
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7023881688295932430
   helloacm: https://helloacm.com/teaching-kids-programming-the-fisher-yates-random-shuffle-algorithm-in-python/
   leetcode: https://leetcode.com/problems/shuffle-an-array/
+  related: [665, 93]
 ---
 
 Choosing a random swap partner from the whole array at every step can bias a shuffle.

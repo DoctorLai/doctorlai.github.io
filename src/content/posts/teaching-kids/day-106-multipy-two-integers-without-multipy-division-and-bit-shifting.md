@@ -3,7 +3,7 @@ slug: teaching-kids-day-106-multipy-two-integers-without-multipy-division-and-bi
 title: "Multipy Two Integers Without Multipy - Division & Bit Shifting"
 description: "Can we multiply using addition and subtraction alone?"
 date: 2021-03-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Multiplication, Bit shifts, Doubling]
 lesson:
   day: 106
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1My4y1a7yA/
   helloacm: https://helloacm.com/teaching-kids-programming-multipy-two-integers-without-multiplication-division-and-bit-shifting/
   practice: https://leetcode.com/problems/divide-two-integers/
+  related: [54, 327]
 ---
 
 Can we multiply using addition and subtraction alone?

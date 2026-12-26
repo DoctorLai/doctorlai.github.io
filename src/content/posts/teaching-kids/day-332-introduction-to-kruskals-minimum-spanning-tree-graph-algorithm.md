@@ -3,7 +3,7 @@ slug: teaching-kids-day-332-introduction-to-kruskals-minimum-spanning-tree-graph
 title: "Introduction to Kruskal's Minimum Spanning Tree (Graph Algorithm)"
 description: "Kruskal's algorithm chooses inexpensive edges without letting them close a cycle."
 date: 2021-11-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Kruskal's algorithm, Minimum spanning trees, Union-find]
 lesson:
   day: 332
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7030380563320177160
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-kruskals-minimum-spanning-tree-graph-algorithm/
   practice: https://leetcode.com/problems/min-cost-to-connect-all-points/
+  related: [333, 269]
 ---
 
 Kruskal's algorithm chooses inexpensive edges without letting them close a cycle.

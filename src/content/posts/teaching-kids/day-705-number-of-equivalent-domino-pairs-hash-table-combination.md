@@ -3,7 +3,7 @@ slug: teaching-kids-day-705-number-of-equivalent-domino-pairs-hash-table-combina
 title: "Number of Equivalent Domino Pairs (Hash Table / Combination)"
 description: "Turning a domino around does not make a new type of tile."
 date: 2025-05-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Dominoes, Pair counting, Combinations]
 lesson:
   day: 705
@@ -15,6 +15,7 @@ lesson:
   facebook: https://www.facebook.com/justyyuk/videos/1057411543184459
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-equivalent-domino-pairs-hash-table-combination/
   leetcode: https://leetcode.com/problems/number-of-equivalent-domino-pairs/
+  related: [289, 607]
 ---
 
 Turning a domino around does not make a new type of tile.

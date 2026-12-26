@@ -3,7 +3,7 @@ slug: teaching-kids-day-268-all-paths-from-source-to-target-in-dag-via-bfs-algor
 title: "All Paths from Source to Target in DAG via BFS Algorithm"
 description: "What goes into the queue when we want all paths, not just the next vertex?"
 date: 2021-08-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Breadth-first search, Path enumeration]
 lesson:
   day: 268
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1T3411B7eL/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-paths-from-source-to-target-in-a-directed-acyclic-graph-dag-using-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/all-paths-from-source-to-target/
+  related: [267, 261]
 ---
 
 What goes into the queue when we want all paths, not just the next vertex?

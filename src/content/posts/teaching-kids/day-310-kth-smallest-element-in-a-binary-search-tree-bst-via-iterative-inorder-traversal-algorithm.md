@@ -3,7 +3,7 @@ slug: teaching-kids-day-310-kth-smallest-element-in-a-binary-search-tree-bst-via
 title: "Kth Smallest Element in a Binary Search Tree (BST) via Iterative Inorder Traversal Algorithm"
 description: "Which node does an inorder traversal visit in position k?"
 date: 2021-10-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Order statistics]
 lesson:
   day: 310
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7020904749721616932
   helloacm: https://helloacm.com/teaching-kids-programming-kth-smallest-element-in-a-bst-via-iterative-inorder-traversal-algorithm/
   leetcode: https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+  related: [450, 451, 461]
 ---
 
 Which node does an inorder traversal visit in position k?

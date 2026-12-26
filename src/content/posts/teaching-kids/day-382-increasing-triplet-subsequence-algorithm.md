@@ -3,7 +3,7 @@ slug: teaching-kids-day-382-increasing-triplet-subsequence-algorithm
 title: "Increasing Triplet Subsequence Algorithm"
 description: "Do we need the full longest increasing subsequence to detect three increasing values?"
 date: 2022-01-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Increasing triplet, Subsequences, Linear scan]
 lesson:
   day: 382
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7052060612716659207
   helloacm: https://helloacm.com/teaching-kids-programming-increasing-triplet-subsequence-algorithm/
   leetcode: https://leetcode.com/problems/increasing-triplet-subsequence/
+  related: [322, 108]
 ---
 
 Do we need the full longest increasing subsequence to detect three increasing values?

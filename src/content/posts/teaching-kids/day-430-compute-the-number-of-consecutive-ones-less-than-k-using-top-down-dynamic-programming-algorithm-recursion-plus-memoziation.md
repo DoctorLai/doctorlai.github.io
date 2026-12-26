@@ -3,7 +3,7 @@ slug: teaching-kids-day-430-compute-the-number-of-consecutive-ones-less-than-k-u
 title: "Compute the Number of Consecutive Ones Less than K using Top Down Dynamic Programming Algorithm (Recursion + Memoziation)"
 description: "Counting possible win records requires remembering only the current streak."
 date: 2022-03-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Consecutive ones, Memoization, Recursion]
 lesson:
   day: 430
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7079333909418377765
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-consecutive-ones-less-than-k-using-top-down-dynamic-programming-algorithm-recursion-memoziation/
   practice: https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/
+  related: [667, 695]
 ---
 
 Counting possible win records requires remembering only the current streak.

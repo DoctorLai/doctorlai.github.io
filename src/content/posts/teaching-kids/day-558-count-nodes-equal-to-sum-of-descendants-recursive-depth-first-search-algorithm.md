@@ -3,7 +3,7 @@ slug: teaching-kids-day-558-count-nodes-equal-to-sum-of-descendants-recursive-de
 title: "Count Nodes Equal to Sum of Descendants (Recursive Depth First Search Algorithm)"
 description: "A descendant sum leaves out the node being tested."
 date: 2023-01-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Descendant sums, Depth-first search, Postorder traversal]
 lesson:
   day: 558
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7192295169574568482
   helloacm: https://helloacm.com/teaching-kids-programming-count-nodes-equal-to-sum-of-descendants-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/
+  related: [490, 343]
 ---
 
 A descendant sum leaves out the node being tested.

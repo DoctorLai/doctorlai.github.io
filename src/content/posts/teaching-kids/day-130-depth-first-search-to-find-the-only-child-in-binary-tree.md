@@ -3,7 +3,7 @@ slug: teaching-kids-day-130-depth-first-search-to-find-the-only-child-in-binary-
 title: "Depth First Search to Find the Only Child in Binary Tree"
 description: "Each parent can contribute either zero or one to the only-child count."
 date: 2021-03-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Only children]
 lesson:
   day: 130
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1YA411N7ki/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-find-the-only-child-in-binary-tree/
   practice: https://leetcode.com/problems/maximum-depth-of-binary-tree/
+  related: [129]
 ---
 
 Each parent can contribute either zero or one to the only-child count.

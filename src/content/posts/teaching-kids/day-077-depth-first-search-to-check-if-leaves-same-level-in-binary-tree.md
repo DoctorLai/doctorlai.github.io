@@ -3,7 +3,7 @@ slug: teaching-kids-day-77-depth-first-search-to-check-if-leaves-same-level-in-b
 title: "Depth First Search to Check If Leaves Same Level in Binary Tree"
 description: "The first leaf we meet gives every later leaf a depth to match."
 date: 2021-02-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Leaf depth]
 lesson:
   day: 77
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19t4y1B7ea/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-check-if-leaves-are-same-level-in-binary-tree/
   practice: https://leetcode.com/problems/minimum-depth-of-binary-tree/
+  related: [78, 86]
 ---
 
 The first leaf we meet gives every later leaf a depth to match.

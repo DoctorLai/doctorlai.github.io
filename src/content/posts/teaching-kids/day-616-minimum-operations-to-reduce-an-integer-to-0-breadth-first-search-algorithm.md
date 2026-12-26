@@ -3,7 +3,7 @@ slug: teaching-kids-day-616-minimum-operations-to-reduce-an-integer-to-0-breadth
 title: "Minimum Operations to Reduce an Integer to 0 (Breadth First Search Algorithm)"
 description: "An operation-count problem becomes a shortest-path problem when every move has equal cost."
 date: 2023-07-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Powers of two, Breadth-first search, Shortest paths]
 lesson:
   day: 616
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7263174380643942968
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-an-integer-to-0-using-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/
+  related: [614, 612, 613]
 ---
 
 An operation-count problem becomes a shortest-path problem when every move has equal cost.

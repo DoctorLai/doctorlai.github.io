@@ -3,26 +3,28 @@ import { render, type CollectionEntry } from 'astro:content';
 import LessonLinks from '../../components/LessonLinks.astro';
 import Pager from '../../components/Pager.astro';
 import PostComments from '../../components/PostComments.astro';
+import RelatedLessons from '../../components/RelatedLessons.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPosts } from '../../lib/content';
 import { formatDate, formatDuration, toIsoDate } from '../../lib/dates';
-import { adjacentEntries, readingTimeMinutes, tagSlug } from '../../lib/posts';
+import { adjacentEntries, readingTimeMinutes, relatedLessons, tagSlug } from '../../lib/posts';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
   return posts.map((post) => ({
     params: { slug: post.id },
-    props: { post, ...adjacentEntries(posts, post.id) },
+    props: { post, related: relatedLessons(posts, post), ...adjacentEntries(posts, post.id) },
   }));
 }
 
 interface Props {
   post: CollectionEntry<'posts'>;
+  related: CollectionEntry<'posts'>[];
   newer?: CollectionEntry<'posts'>;
   older?: CollectionEntry<'posts'>;
 }
 
-const { post, newer, older } = Astro.props;
+const { post, related, newer, older } = Astro.props;
 const { lesson } = post.data;
 const title = lesson ? `Day ${lesson.day}: ${post.data.title}` : post.data.title;
 const description = lesson ? `${post.data.description} ${lesson.titleZh}` : post.data.description;
@@ -109,6 +111,7 @@ const minutes = readingTimeMinutes(post.body ?? '');
     <div class="prose">
       <Content />
     </div>
+    {related.length > 0 && <RelatedLessons lessons={related} />}
     {lesson && (
       <footer>
         <LessonLinks lesson={lesson} />

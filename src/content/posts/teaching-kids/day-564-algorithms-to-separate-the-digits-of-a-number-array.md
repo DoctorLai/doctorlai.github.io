@@ -3,7 +3,7 @@ slug: teaching-kids-day-564-algorithms-to-separate-the-digits-of-a-number-array
 title: "Algorithms to Separate the Digits of a Number Array"
 description: "Separating digits should preserve both the order of the numbers and the order inside each number."
 date: 2023-02-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Decimal digits, Strings, Order preservation]
 lesson:
   day: 564
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7198785139059622456
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-separate-the-digits-of-a-number-array/
   leetcode: https://leetcode.com/problems/separate-the-digits-in-an-array/
+  related: [641, 11]
 ---
 
 Separating digits should preserve both the order of the numbers and the order inside each number.

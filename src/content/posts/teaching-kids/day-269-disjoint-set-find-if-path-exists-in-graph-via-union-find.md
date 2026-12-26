@@ -3,7 +3,7 @@ slug: teaching-kids-day-269-disjoint-set-find-if-path-exists-in-graph-via-union-
 title: "Disjoint Set: Find if Path Exists in Graph via Union Find"
 description: "When many reachability questions share the same undirected graph, we can group connected vertices once."
 date: 2021-08-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Union-find, Connected components, Reachability]
 lesson:
   day: 269
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV13L411b7jC/
   helloacm: https://helloacm.com/teaching-kids-programming-disjoint-set-find-if-path-exists-in-graph-via-union-find-algorithm/
   practice: https://leetcode.com/problems/find-if-path-exists-in-graph/
+  related: [261, 263, 672]
 ---
 
 When many reachability questions share the same undirected graph, we can group connected vertices once.

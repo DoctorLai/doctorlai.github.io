@@ -3,7 +3,7 @@ slug: teaching-kids-day-346-bubble-sort-implementation-in-python-simple-sorting-
 title: "Bubble Sort Implementation in Python (Simple Sorting Algorithm)"
 description: "What does one complete bubble-sort pass guarantee?"
 date: 2021-12-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Bubble sort, Adjacent swaps, Python]
 lesson:
   day: 346
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7037021135887827486
   helloacm: https://helloacm.com/teaching-kids-programming-bubble-sorting-simple-sorting-algorithm/
   leetcode: https://leetcode.com/problems/sort-an-array/
+  related: [347, 348, 603]
 ---
 
 What does one complete bubble-sort pass guarantee?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-334-graph-traversal-algorithms-in-dfs-depth-first-search
 title: "Graph Traversal Algorithms in DFS (Depth First Search) or Breadth First Search BFS (Unlock Rooms with Keys)"
 description: "A key can make a previously locked room reachable."
 date: 2021-11-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Reachability, Depth-first search, Breadth-first search]
 lesson:
   day: 334
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7031665403902296584
   helloacm: https://helloacm.com/teaching-kids-programming-dfs-and-bfs-algorithm-in-a-graph-unlock-rooms-with-keys/
   practice: https://leetcode.com/problems/keys-and-rooms/
+  related: [261, 673, 263]
 ---
 
 A key can make a previously locked room reachable.

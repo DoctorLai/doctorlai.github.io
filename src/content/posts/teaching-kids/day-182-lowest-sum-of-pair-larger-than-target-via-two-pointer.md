@@ -3,7 +3,7 @@ slug: teaching-kids-day-182-lowest-sum-of-pair-larger-than-target-via-two-pointe
 title: "Lowest Sum of Pair Larger than Target via Two Pointer"
 description: "A sum just above the target needs the opposite comparison from a sum just below it."
 date: 2021-05-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Pair sums, Sorting, Lower bound]
 lesson:
   day: 182
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1yK4y197kL/
   helloacm: https://helloacm.com/teaching-kids-programming-lowest-sum-of-pair-larger-than-target-via-two-pointer/
   practice: https://leetcode.com/problems/two-sum-less-than-k/
+  related: [171, 623]
 ---
 
 A sum just above the target needs the opposite comparison from a sum just below it.

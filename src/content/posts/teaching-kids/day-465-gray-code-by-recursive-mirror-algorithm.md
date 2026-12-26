@@ -3,7 +3,7 @@ slug: teaching-kids-day-465-gray-code-by-recursive-mirror-algorithm
 title: "Gray Code by Recursive Mirror Algorithm"
 description: "How can we double a Gray code while changing just one bit at each step?"
 date: 2022-05-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Gray code, Binary numbers, Reflection]
 lesson:
   day: 465
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7095307858438259208
   helloacm: https://helloacm.com/teaching-kids-programming-gray-code-by-recursive-mirror-algorithm/
   leetcode: https://leetcode.com/problems/gray-code/
+  related: [81, 642]
 ---
 
 How can we double a Gray code while changing just one bit at each step?

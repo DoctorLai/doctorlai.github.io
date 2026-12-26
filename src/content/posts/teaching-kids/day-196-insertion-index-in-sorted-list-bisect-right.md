@@ -3,7 +3,7 @@ slug: teaching-kids-day-196-insertion-index-in-sorted-list-bisect-right
 title: "Insertion Index in Sorted List (bisect_right)"
 description: "Where should a new value go if equal values must stay ahead of it?"
 date: 2021-06-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Sorted lists, Upper bound, bisect_right]
 lesson:
   day: 196
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Qg41137tE/
   helloacm: https://helloacm.com/teaching-kids-programming-insertion-index-in-sorted-list-bisect_right/
   practice: https://leetcode.com/problems/search-insert-position/
+  related: [321, 301, 56]
 ---
 
 Where should a new value go if equal values must stay ahead of it?

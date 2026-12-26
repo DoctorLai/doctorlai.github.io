@@ -3,7 +3,7 @@ slug: teaching-kids-day-209-back-tracking-algorithm-to-generate-parentheses
 title: "Back Tracking Algorithm to Generate Parentheses"
 description: "How can we generate balanced parentheses without first generating all possible strings?"
 date: 2021-06-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Balanced brackets, Pruning, Recursion]
 lesson:
   day: 209
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Sv411p7Dz/
   helloacm: https://helloacm.com/teaching-kids-programming-back-tracking-algorithm-to-generate-parentheses/
   leetcode: https://leetcode.com/problems/generate-parentheses/
+  related: [23, 431, 695]
 ---
 
 How can we generate balanced parentheses without first generating all possible strings?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-223-number-of-quadruplets-that-sum-target-via-hash-table
 title: "Number of Quadruplets That Sum Target via Hash Table"
 description: "We can count four-list combinations by joining two tables of pair sums."
 date: 2021-06-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Four Sum, Pair sums, Meet in the middle]
 lesson:
   day: 223
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ah411h75i/
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-quadruplets-that-sum-target-via-hash-table/
   practice: https://leetcode.com/problems/4sum-ii/
+  related: [164, 119]
 ---
 
 We can count four-list combinations by joining two tables of pair sums.

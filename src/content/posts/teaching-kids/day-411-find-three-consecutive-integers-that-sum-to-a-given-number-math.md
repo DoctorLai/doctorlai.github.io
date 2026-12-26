@@ -3,7 +3,7 @@ slug: teaching-kids-day-411-find-three-consecutive-integers-that-sum-to-a-given-
 title: "Find Three Consecutive Integers That Sum to a Given Number (Math)"
 description: "Three consecutive integers have an especially convenient average."
 date: 2022-02-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Consecutive integers, Arithmetic mean, Divisibility]
 lesson:
   day: 411
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7066520152761860621
   helloacm: https://helloacm.com/teaching-kids-programming-find-three-consecutive-integers-that-sum-to-a-given-number/
   leetcode: https://leetcode.com/problems/find-three-consecutive-integers-that-sum-to-a-given-number/
+  related: [544, 133]
 ---
 
 Three consecutive integers have an especially convenient average.

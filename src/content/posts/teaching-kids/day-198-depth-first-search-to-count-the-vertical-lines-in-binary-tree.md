@@ -3,7 +3,7 @@ slug: teaching-kids-day-198-depth-first-search-to-count-the-vertical-lines-in-bi
 title: "Depth First Search to Count the Vertical Lines in Binary Tree"
 description: "We can measure the horizontal span of a tree with two running extremes."
 date: 2021-06-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Horizontal distance]
 lesson:
   day: 198
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1By4y137kk/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-count-the-vertical-lines-in-binary-tree/
   practice: https://leetcode.com/problems/binary-tree-vertical-order-traversal/
+  related: [197, 211]
 ---
 
 We can measure the horizontal span of a tree with two running extremes.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-20-quicksort-algorithm-simply-explained-python
 title: "QuickSort Algorithm Simply Explained (Python)"
 description: "Quicksort makes progress by putting values on the correct side of a pivot."
 date: 2020-12-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Quicksort, Partitioning, Divide and conquer]
 lesson:
   day: 20
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV15f4y1i7Vt/
   helloacm: https://helloacm.com/teaching-kids-programming-quicksort-algorithm-simply-explained/
   leetcode: https://leetcode.com/problems/sort-an-array/
+  related: [21, 346]
 ---
 
 Quicksort makes progress by putting values on the correct side of a pivot.

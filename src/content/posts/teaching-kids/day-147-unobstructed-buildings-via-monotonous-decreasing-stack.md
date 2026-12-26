@@ -3,7 +3,7 @@ slug: teaching-kids-day-147-unobstructed-buildings-via-monotonous-decreasing-sta
 title: "Unobstructed Buildings via Monotonous Decreasing Stack"
 description: "A building loses its sea view as soon as a taller or equally tall building appears to its right."
 date: 2021-04-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Monotonic stack, Visibility, Arrays]
 lesson:
   day: 147
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1QK411w7Ag/
   helloacm: https://helloacm.com/teaching-kids-programming-unobstructed-buildings-algorithm-via-monotonous-decreasing-stack/
   practice: https://leetcode.com/problems/buildings-with-an-ocean-view/
+  related: [709, 436]
 ---
 
 A building loses its sea view as soon as a taller or equally tall building appears to its right.

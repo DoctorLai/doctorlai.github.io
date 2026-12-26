@@ -3,7 +3,7 @@ slug: teaching-kids-day-467-find-combination-sum-via-breadth-first-search-algori
 title: "Find Combination Sum via Breadth First Search Algorithm"
 description: "A queue can organise sum combinations by how many digits have been chosen."
 date: 2022-05-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Combination Sum, Breadth-first search, Distinct digits]
 lesson:
   day: 467
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7097130044522398216
   helloacm: https://helloacm.com/teaching-kids-programming-find-combination-sum-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/combination-sum-iii/
+  related: [466, 483]
 ---
 
 A queue can organise sum combinations by how many digits have been chosen.

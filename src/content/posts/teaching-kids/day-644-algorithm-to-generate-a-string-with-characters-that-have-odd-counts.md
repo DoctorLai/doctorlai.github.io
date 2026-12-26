@@ -3,7 +3,7 @@ slug: teaching-kids-day-644-algorithm-to-generate-a-string-with-characters-that-
 title: "Algorithm to Generate a String With Characters That Have Odd Counts"
 description: "An odd length and an even length need slightly different string constructions."
 date: 2023-11-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Strings, Frequency counting, Parity]
 lesson:
   day: 644
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7302118239968952851
   helloacm: https://helloacm.com/teaching-kids-programming-generate-a-string-with-characters-that-have-odd-counts/
   leetcode: https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/
+  related: [45, 214]
 ---
 
 An odd length and an even length need slightly different string constructions.

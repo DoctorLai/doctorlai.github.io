@@ -3,7 +3,7 @@ slug: teaching-kids-day-649-algorithms-to-find-the-unique-vertex-of-zero-indegre
 title: "Algorithms to Find the Unique Vertex of Zero Indegree in a Directed Acyclic Graph"
 description: "What changes when the result table does not compare every pair of teams?"
 date: 2023-11-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Indegree, Unique source]
 lesson:
   day: 649
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7310699121042522624
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-unique-vertex-of-zero-indegree-in-a-directed-acyclic-graph/
   leetcode: https://leetcode.com/problems/find-champion-ii/
+  related: [648, 369]
 ---
 
 What changes when the result table does not compare every pair of teams?

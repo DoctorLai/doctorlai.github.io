@@ -3,7 +3,7 @@ slug: teaching-kids-day-179-depth-first-search-to-delete-even-leaves-from-binary
 title: "Depth First Search to Delete Even Leaves From Binary Tree"
 description: "Removing one leaf can turn its parent into another removable leaf."
 date: 2021-05-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree pruning, Depth-first search]
 lesson:
   day: 179
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iA411g7JQ/
   helloacm: https://helloacm.com/teaching-kids-programmign-depth-first-search-algorithm-to-delete-even-leaves-recursively-from-binary-tree/
   leetcode: https://leetcode.com/problems/binary-tree-pruning/
+  related: [509, 438]
 ---
 
 Removing one leaf can turn its parent into another removable leaf.

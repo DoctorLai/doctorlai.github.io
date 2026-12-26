@@ -3,7 +3,7 @@ slug: teaching-kids-day-288-leaderboard-algorithm-compute-the-ranking-of-numbers
 title: "Leaderboard Algorithm: Compute the Ranking of Numbers"
 description: "Players with the same score should share a rank."
 date: 2021-09-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Dense ranking, Hash tables, Tie handling]
 lesson:
   day: 288
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1p64y1a7cr/
   helloacm: https://helloacm.com/teaching-kids-programming-leaderboard-algorithm-compute-the-ranking-of-numbers/
   practice: https://leetcode.com/problems/rank-scores/
+  related: [573]
 ---
 
 Players with the same score should share a rank.

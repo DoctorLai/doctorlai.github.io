@@ -3,7 +3,7 @@ slug: teaching-kids-day-146-generate-prime-numbers-using-sieve-of-eratosthenes-a
 title: "Generate Prime Numbers using Sieve of Eratosthenes Algorithms"
 description: "Why does the sieve start crossing off multiples of a prime at its square?"
 date: 2021-04-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Prime numbers, Sieve of Eratosthenes, Multiples]
 lesson:
   day: 146
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programmaing-generate-prime-numbers-using-sieve-of-eratosthenes-algorithms/
   justyy: https://justyy.com/archives/73184
   practice: https://leetcode.com/problems/count-primes/
+  related: [253, 581]
 ---
 
 Why does the sieve start crossing off multiples of a prime at its square?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-384-search-engine-algorithm-word-matching-using-trie-pre
 title: "Search Engine Algorithm (Word Matching) using Trie (Prefix Tree) and Depth First Search"
 description: "A dot in a search pattern gives a trie several possible next steps."
 date: 2022-01-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Tries, Wildcard matching, Depth-first search, Strings]
 lesson:
   day: 384
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7053206707605864967
   helloacm: https://helloacm.com/teaching-kids-programming-search-engine-algorithm-using-trie-prefix-tree-and-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/design-add-and-search-words-data-structure/
+  related: [112, 463]
 ---
 
 A dot in a search pattern gives a trie several possible next steps.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-635-maximum-odd-binary-number
 title: "Maximum Odd Binary Number"
 description: "A binary number is odd precisely when its last bit is one."
 date: 2023-10-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Parity, Greedy algorithms]
 lesson:
   day: 635
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7288324528063808037
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-odd-binary-number/
   leetcode: https://leetcode.com/problems/maximum-odd-binary-number/
+  related: [225, 628]
 ---
 
 A binary number is odd precisely when its last bit is one.

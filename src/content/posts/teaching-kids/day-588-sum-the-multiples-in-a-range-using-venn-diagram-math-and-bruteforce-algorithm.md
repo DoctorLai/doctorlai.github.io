@@ -3,7 +3,7 @@ slug: teaching-kids-day-588-sum-the-multiples-in-a-range-using-venn-diagram-math
 title: "Sum the Multiples in a Range using Venn Diagram (Math and Bruteforce Algorithm)"
 description: "Adding the multiples of 3, 5 and 7 separately can count the same number several times."
 date: 2023-04-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Multiples, Venn diagrams, Inclusion-exclusion]
 lesson:
   day: 588
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7227587070137631293
   helloacm: https://helloacm.com/teaching-kids-programming-sum-the-multiples-in-a-range-using-venn-diagram-math-and-bruteforce-algorithm/
   leetcode: https://leetcode.com/problems/sum-multiples/
+  related: [230, 637, 6]
 ---
 
 Adding the multiples of 3, 5 and 7 separately can count the same number several times.

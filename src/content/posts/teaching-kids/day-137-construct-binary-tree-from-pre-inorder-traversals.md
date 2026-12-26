@@ -3,7 +3,7 @@ slug: teaching-kids-day-137-construct-binary-tree-from-pre-inorder-traversals
 title: "Construct Binary Tree From Pre/Inorder Traversals"
 description: "Preorder tells us the next root, while inorder tells us the size of each branch."
 date: 2021-04-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree reconstruction, Preorder traversal, Inorder traversal]
 lesson:
   day: 137
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19K4y127s3/
   helloacm: https://helloacm.com/teaching-kids-programming-construct-binary-tree-from-pre-inorder-traversals/
   practice: https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+  related: [29, 208, 709]
 ---
 
 Preorder tells us the next root, while inorder tells us the size of each branch.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-655-linear-algebra-using-matrix-to-solve-equations-of-x-
 title: "Linear Algebra: Using Matrix to Solve Equations of X and Y (Math)"
 description: "When do two linear equations determine one pair of unknowns?"
 date: 2023-12-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Linear algebra, Matrices, Linear equations]
 lesson:
   day: 655
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7321428600211636748
   helloacm: https://helloacm.com/teaching-kids-programming-linear-algebra-using-matrix-to-solve-equations-of-x-and-y/
   practice: https://leetcode.com/problems/solve-the-equation/
+  related: [324, 279]
 ---
 
 When do two linear equations determine one pair of unknowns?

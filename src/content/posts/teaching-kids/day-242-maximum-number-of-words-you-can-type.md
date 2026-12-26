@@ -3,7 +3,7 @@ slug: teaching-kids-day-242-maximum-number-of-words-you-can-type
 title: "Maximum Number of Words You Can Type"
 description: "One broken key is enough to make a whole word impossible to type."
 date: 2021-07-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Broken keyboard, Strings, Hash sets]
 lesson:
   day: 242
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1kg411M7hz/
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-number-of-words-you-can-type/
   leetcode: https://leetcode.com/problems/maximum-number-of-words-you-can-type/
+  related: [423, 323]
 ---
 
 One broken key is enough to make a whole word impossible to type.

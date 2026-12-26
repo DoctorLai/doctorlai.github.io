@@ -3,7 +3,7 @@ slug: teaching-kids-day-74-algorithms-to-check-integer-power-of-three
 title: "Algorithms to Check Integer Power of Three"
 description: "Repeated exact division reveals whether a number is a power of three."
 date: 2021-02-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Powers of three, Divisibility, Integer division]
 lesson:
   day: 74
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1hf4y1675h/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-integer-power-of-three/
   leetcode: https://leetcode.com/problems/power-of-three/
+  related: [75, 46]
 ---
 
 Repeated exact division reveals whether a number is a power of three.

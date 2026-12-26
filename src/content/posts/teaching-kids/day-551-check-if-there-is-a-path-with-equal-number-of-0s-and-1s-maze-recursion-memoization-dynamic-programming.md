@@ -3,7 +3,7 @@ slug: teaching-kids-day-551-check-if-there-is-a-path-with-equal-number-of-0s-and
 title: "Check if There is a Path With Equal Number of 0's And 1's (Maze, Recursion, Memoization, Dynamic Programming)"
 description: "An equal number of zeroes and ones requires a path with an even number of cells."
 date: 2022-12-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Grid paths, Recursion, Memoization]
 lesson:
   day: 551
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7184014330902512188
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-there-is-a-path-with-equal-number-of-0s-and-1s-maze-recursion-dynamic-programming/
   leetcode: https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/
+  related: [552, 661]
 ---
 
 An equal number of zeroes and ones requires a path with an even number of cells.

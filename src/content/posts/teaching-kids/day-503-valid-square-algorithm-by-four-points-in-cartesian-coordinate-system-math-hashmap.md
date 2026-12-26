@@ -3,7 +3,7 @@ slug: teaching-kids-day-503-valid-square-algorithm-by-four-points-in-cartesian-c
 title: "Valid Square Algorithm by Four Points in Cartesian Coordinate System (Math, Hashmap)"
 description: "Can we recognise a square without knowing the order of its four corners?"
 date: 2022-07-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Squares, Pairwise distances, Hash tables]
 lesson:
   day: 503
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7125752861589406245
   helloacm: https://helloacm.com/teaching-kids-programming-valid-square-algorithm-by-four-points-in-cartesian-coordinate-system/
   leetcode: https://leetcode.com/problems/valid-square/
+  related: [572, 226]
 ---
 
 Can we recognise a square without knowing the order of its four corners?

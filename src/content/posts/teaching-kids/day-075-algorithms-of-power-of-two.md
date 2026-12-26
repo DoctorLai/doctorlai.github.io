@@ -3,7 +3,7 @@ slug: teaching-kids-day-75-algorithms-of-power-of-two
 title: "Algorithms of Power of Two"
 description: "A positive power of two has exactly one set bit."
 date: 2021-02-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Powers of two, Set bits, Bitwise AND]
 lesson:
   day: 75
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1kA411u7xD/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-of-power-of-two/
   leetcode: https://leetcode.com/problems/power-of-two/
+  related: [74, 79, 515]
 ---
 
 A positive power of two has exactly one set bit.

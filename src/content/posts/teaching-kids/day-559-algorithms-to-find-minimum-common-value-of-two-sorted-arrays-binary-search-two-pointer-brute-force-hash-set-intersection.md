@@ -3,7 +3,7 @@ slug: teaching-kids-day-559-algorithms-to-find-minimum-common-value-of-two-sorte
 title: "Algorithms to Find Minimum Common Value of Two Sorted Arrays (Binary Search, Two Pointer, Brute Force, Hash Set Intersection)"
 description: "Two sorted arrays let us stop at the first match."
 date: 2023-01-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Array intersection, Sorted arrays, Binary search]
 lesson:
   day: 559
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7193114596884873731
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-minimum-common-value-of-two-sorted-arrays-binary-search-two-pointer/
   leetcode: https://leetcode.com/problems/minimum-common-value/
+  related: [115, 457]
 ---
 
 Two sorted arrays let us stop at the first match.

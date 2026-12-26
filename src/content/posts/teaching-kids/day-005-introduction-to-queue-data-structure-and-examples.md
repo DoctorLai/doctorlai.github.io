@@ -3,7 +3,7 @@ slug: teaching-kids-day-5-introduction-to-queue-data-structure-and-examples
 title: "Introduction to Queue Data Structure and Examples"
 description: "A queue keeps the oldest unfinished job at the front."
 date: 2020-11-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Queues, FIFO, Deque]
 lesson:
   day: 5
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1PK41137Hu/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-queue-data-structure-and-examples/
   practice: https://leetcode.com/problems/number-of-recent-calls/
+  related: [4, 7, 51]
 ---
 
 A queue keeps the oldest unfinished job at the front.

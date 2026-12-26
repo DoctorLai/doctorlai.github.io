@@ -3,7 +3,7 @@ slug: teaching-kids-day-248-count-of-sublists-with-same-first-and-last-values
 title: "Count of Sublists with Same First and Last Values"
 description: "Each new occurrence can close several sublists with matching ends."
 date: 2021-07-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Subarrays, Pair counting, Frequency counting]
 lesson:
   day: 248
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1pU4y1H73F/
   helloacm: https://helloacm.com/teaching-kids-programming-count-of-sublists-with-same-first-and-last-values/
   practice: https://leetcode.com/problems/number-of-good-pairs/
+  related: [289, 342]
 ---
 
 Each new occurrence can close several sublists with matching ends.

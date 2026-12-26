@@ -3,7 +3,7 @@ slug: teaching-kids-day-238-sort-list-by-hamming-weight
 title: "Sort List by Hamming Weight"
 description: "What happens when the number of one-bits matters more than numeric size?"
 date: 2021-07-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Hamming weight, Sorting, Set bits]
 lesson:
   day: 238
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19w411d7iC/
   helloacm: https://helloacm.com/teaching-kids-programming-sort-list-by-hamming-weight/
   practice: https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/
+  related: [79, 81]
 ---
 
 What happens when the number of one-bits matters more than numeric size?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-299-design-a-hash-table
 title: "Design a Hash Table"
 description: "A useful hash table needs different behaviour for inserting and replacing."
 date: 2021-10-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Collision handling, Separate chaining, Key-value pairs]
 lesson:
   day: 299
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1r34y1U7dE/
   helloacm: https://helloacm.com/teaching-kids-programming-design-a-hash-table/
   leetcode: https://leetcode.com/problems/design-hashmap/
+  related: [298]
 ---
 
 A useful hash table needs different behaviour for inserting and replacing.

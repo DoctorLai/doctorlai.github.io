@@ -3,7 +3,7 @@ slug: teaching-kids-day-13-algos-of-greatest-common-divisor-and-least-common-mul
 title: "Algos of Greatest Common Divisor and Least Common Multiples"
 description: "Why does Euclid's algorithm keep the remainder?"
 date: 2020-12-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Greatest common divisor, Least common multiple, Euclidean algorithm]
 lesson:
   day: 13
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-of-greatest-common-divisor-and-least-common-multiples/
   justyy: https://justyy.com/archives/69100
   practice: https://leetcode.com/problems/find-greatest-common-divisor-of-array/
+  related: [529, 252, 531]
 ---
 
 Why does Euclid's algorithm keep the remainder?

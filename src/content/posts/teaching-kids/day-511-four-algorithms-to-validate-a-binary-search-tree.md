@@ -3,7 +3,7 @@ slug: teaching-kids-day-511-four-algorithms-to-validate-a-binary-search-tree
 title: "Four Algorithms to Validate a Binary Search Tree"
 description: "Different search-tree validators must enforce the same global order."
 date: 2022-08-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Range validation, Inorder traversal]
 lesson:
   day: 511
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7133318134076801550
   helloacm: https://helloacm.com/teaching-kids-programming-four-algorithms-to-validate-a-binary-search-tree/
   leetcode: https://leetcode.com/problems/validate-binary-search-tree/
+  related: [28, 208]
 ---
 
 Different search-tree validators must enforce the same global order.

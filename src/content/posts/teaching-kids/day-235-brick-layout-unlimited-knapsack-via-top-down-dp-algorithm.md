@@ -3,7 +3,7 @@ slug: teaching-kids-day-235-brick-layout-unlimited-knapsack-via-top-down-dp-algo
 title: "Brick Layout (Unlimited Knapsack) via Top Down DP Algorithm"
 description: "What smaller question remains after placing the first brick in a row?"
 date: 2021-07-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Unbounded knapsack, Tiling, Memoization]
 lesson:
   day: 235
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1gU4y1G7di/
   helloacm: https://helloacm.com/teaching-kids-programming-brick-layout-unlimited-knapsack-via-top-down-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/combination-sum-iv/
+  related: [236, 362]
 ---
 
 What smaller question remains after placing the first brick in a row?

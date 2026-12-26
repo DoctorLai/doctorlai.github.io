@@ -3,7 +3,7 @@ slug: teaching-kids-day-620-find-the-k-th-lucky-number-binary-mapping-pattern
 title: "Find The K-th Lucky Number (Binary Mapping Pattern)"
 description: "How do the digits 7 and 8 encode a position in the list of lucky numbers?"
 date: 2023-08-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Lucky numbers, Binary numbers, Index mapping]
 lesson:
   day: 620
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7268626655873073664
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-k-th-lucky-number-binary-mapping-pattern/
   leetcode: https://leetcode.com/problems/find-the-k-th-lucky-number/
+  related: [621, 622]
 ---
 
 How do the digits 7 and 8 encode a position in the list of lucky numbers?

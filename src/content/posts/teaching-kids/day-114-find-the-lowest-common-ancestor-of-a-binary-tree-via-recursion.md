@@ -3,7 +3,7 @@ slug: teaching-kids-day-114-find-the-lowest-common-ancestor-of-a-binary-tree-via
 title: "Find the Lowest Common Ancestor of a Binary Tree via Recursion"
 description: "Where do the paths from two nodes first meet on the way to the root?"
 date: 2021-03-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Lowest common ancestor, Binary trees, Recursion]
 lesson:
   day: 114
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-find-the-lowest-common-ancestor-of-a-binary-search-tree/
   leetcode: https://leetcode.com/articles/lowest-common-ancestor-of-a-binary-tree/
   practice: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+  related: [510]
 ---
 
 Where do the paths from two nodes first meet on the way to the root?

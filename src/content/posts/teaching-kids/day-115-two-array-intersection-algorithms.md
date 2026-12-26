@@ -3,7 +3,7 @@ slug: teaching-kids-day-115-two-array-intersection-algorithms
 title: "Two Array Intersection Algorithms"
 description: "How should duplicates affect an array intersection?"
 date: 2021-03-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Array intersection, Sets, Multisets]
 lesson:
   day: 115
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1EX4y137k8/
   helloacm: https://helloacm.com/teaching-kids-programming-two-array-intersection-algorithms/
   practice: https://leetcode.com/problems/intersection-of-two-arrays/
+  related: [457, 6, 480]
 ---
 
 How should duplicates affect an array intersection?

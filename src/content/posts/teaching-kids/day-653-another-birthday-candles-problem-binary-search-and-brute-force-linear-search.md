@@ -3,7 +3,7 @@ slug: teaching-kids-day-653-another-birthday-candles-problem-binary-search-and-b
 title: "Another Birthday Candles Problem (Binary Search and Brute Force / Linear Search)"
 description: "What if a birthday cake has one candle for each digit of the age?"
 date: 2023-12-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Digit counting, Linear search, Running totals]
 lesson:
   day: 653
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7319211423953846818
   helloacm: https://helloacm.com/teaching-kids-programming-another-birthday-candles-problem/
   practice: https://leetcode.com/problems/nth-digit/
+  related: [652, 2]
 ---
 
 What if a birthday cake has one candle for each digit of the age?

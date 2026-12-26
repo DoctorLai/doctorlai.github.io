@@ -3,7 +3,7 @@ slug: teaching-kids-day-452-longest-increasing-path-in-a-matrix-via-top-down-dyn
 title: "Longest Increasing Path in a Matrix via Top Down Dynamic Programming Algorithm"
 description: "Strictly increasing moves give a matrix a useful hidden graph structure."
 date: 2022-04-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Matrices, Longest increasing path, Memoization]
 lesson:
   day: 452
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7088795396247552526
   helloacm: https://helloacm.com/teaching-kids-programming-longest-increasing-path-in-a-matrix-via-top-down-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+  related: [108, 661]
 ---
 
 Strictly increasing moves give a matrix a useful hidden graph structure.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-565-the-find-function-algorithm-for-a-list-tuple-in-pyth
 title: "The Find Function/Algorithm for a List/Tuple in Python (Find vs Index)"
 description: "How should a Python search report an item that is not there?"
 date: 2023-02-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Linear search, Lists, Tuples]
 lesson:
   day: 565
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7199599922092606007
   helloacm: https://helloacm.com/teaching-kids-programming-the-find-function-algorithm-for-a-list-tuple-in-python-find-vs-index/
   practice: https://leetcode.com/problems/remove-element/
+  related: [301, 250]
 ---
 
 How should a Python search report an item that is not there?

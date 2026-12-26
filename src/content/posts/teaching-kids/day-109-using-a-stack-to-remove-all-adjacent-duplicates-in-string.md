@@ -3,7 +3,7 @@ slug: teaching-kids-day-109-using-a-stack-to-remove-all-adjacent-duplicates-in-s
 title: "Using a Stack to Remove All Adjacent Duplicates In String"
 description: "Deleting one adjacent pair can expose a second pair."
 date: 2021-03-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Strings, Stacks, Adjacent duplicates]
 lesson:
   day: 109
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iV411Y7zf/
   helloacm: https://helloacm.com/teaching-kids-programming-using-a-stack-to-remove-all-adjacent-duplicates-in-string/
   practice: https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
+  related: [690, 604, 292]
 ---
 
 Deleting one adjacent pair can expose a second pair.

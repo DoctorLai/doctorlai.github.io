@@ -3,7 +3,7 @@ slug: teaching-kids-day-183-two-pointer-algorithm-to-rescue-people-in-rocketship
 title: "Two Pointer Algorithm to Rescue People in Rocketship"
 description: "A two-seat rescue boat has to carry the heaviest remaining passenger eventually."
 date: 2021-05-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Two pointers, Sorting, Capacity constraints]
 lesson:
   day: 183
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ov411579s/
   helloacm: https://helloacm.com/teaching-kids-programming-two-pointer-algorithm-to-rescue-people-in-rocketship/
   leetcode: https://leetcode.com/problems/boats-to-save-people/
+  related: [142, 182, 171]
 ---
 
 A two-seat rescue boat has to carry the heaviest remaining passenger eventually.

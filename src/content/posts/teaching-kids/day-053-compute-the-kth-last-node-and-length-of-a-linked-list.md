@@ -3,7 +3,7 @@ slug: teaching-kids-day-53-compute-the-kth-last-node-and-length-of-a-linked-list
 title: "Compute the Kth Last Node and Length of a Linked List"
 description: "A fixed gap between two pointers measures distance from the end."
 date: 2021-01-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Two pointers, List length, Kth node from end]
 lesson:
   day: 53
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ry4y127vF/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-kth-last-node-of-a-linked-list-and-length-of-a-linked-list/
   practice: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+  related: [40, 325, 67]
 ---
 
 A fixed gap between two pointers measures distance from the end.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-647-algorithms-to-find-the-lexicographically-smallest-pa
 title: "Algorithms to Find the Lexicographically Smallest Palindrome"
 description: "How do we choose the smallest palindrome among all minimum-change repairs?"
 date: 2023-11-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Palindromes, Lexicographic order, Greedy algorithms]
 lesson:
   day: 647
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7308032786085413414
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-lexicographically-smallest-palindrome/
   leetcode: https://leetcode.com/problems/lexicographically-smallest-palindrome/
+  related: [8, 45]
 ---
 
 How do we choose the smallest palindrome among all minimum-change repairs?

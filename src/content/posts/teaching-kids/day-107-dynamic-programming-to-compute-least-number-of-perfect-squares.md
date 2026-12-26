@@ -3,7 +3,7 @@ slug: teaching-kids-day-107-dynamic-programming-to-compute-least-number-of-perfe
 title: "Dynamic Programming to Compute Least Number of Perfect Squares"
 description: "Which square should be the last term in a shortest sum of squares?"
 date: 2021-03-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Perfect squares, Unbounded knapsack, Tabulation]
 lesson:
   day: 107
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eV411Y7ev/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-least-number-of-perfect-squares/
   leetcode: https://leetcode.com/problems/perfect-squares/
+  related: [710, 184]
 ---
 
 Which square should be the last term in a shortest sum of squares?

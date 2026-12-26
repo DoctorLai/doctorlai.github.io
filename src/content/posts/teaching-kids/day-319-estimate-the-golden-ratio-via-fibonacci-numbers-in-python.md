@@ -3,7 +3,7 @@ slug: teaching-kids-day-319-estimate-the-golden-ratio-via-fibonacci-numbers-in-p
 title: "Estimate the Golden Ratio via Fibonacci Numbers in Python"
 description: "Successive Fibonacci ratios give increasingly good guesses for the golden ratio."
 date: 2021-10-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Golden ratio, Fibonacci numbers, Convergence]
 lesson:
   day: 319
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7024841592208884255
   helloacm: https://helloacm.com/golden-ratio/
   leetcode: https://leetcode.com/problems/fibonacci-number/
+  related: [331, 3, 398]
 ---
 
 Successive Fibonacci ratios give increasingly good guesses for the golden ratio.

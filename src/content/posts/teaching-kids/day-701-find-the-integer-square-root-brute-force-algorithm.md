@@ -3,7 +3,7 @@ slug: teaching-kids-day-701-find-the-integer-square-root-brute-force-algorithm
 title: "Find the Integer Square Root (Brute Force Algorithm)"
 description: "When searching for an integer square root, which side of a failed guess is the answer on?"
 date: 2024-09-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Integer square root, Perfect squares, Brute force]
 lesson:
   day: 701
@@ -14,6 +14,7 @@ lesson:
   weibo: https://weibo.com/1858482220/Pb9ntuV45
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-integer-square-root-brute-force-algorithm/
   leetcode: https://leetcode.com/problems/sqrtx/
+  related: [49, 89, 694]
 ---
 
 When searching for an integer square root, which side of a failed guess is the answer on?

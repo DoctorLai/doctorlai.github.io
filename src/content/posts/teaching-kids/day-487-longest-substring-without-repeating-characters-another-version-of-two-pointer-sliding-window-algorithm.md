@@ -3,7 +3,7 @@ slug: teaching-kids-day-487-longest-substring-without-repeating-characters-anoth
 title: "Longest Substring Without Repeating Characters – Another Version of Two Pointer / Sliding Window Algorithm"
 description: "A last-seen table lets the left edge of a window jump over a duplicate."
 date: 2022-06-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Hash tables]
 lesson:
   day: 487
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7110559037976281614
   helloacm: https://helloacm.com/teaching-kids-programming-longest-substring-without-repeating-characters-another-version-of-two-pointer-sliding-window-algorithm/
   leetcode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+  related: [485, 281]
 ---
 
 A last-seen table lets the left edge of a window jump over a duplicate.

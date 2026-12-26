@@ -3,7 +3,7 @@ slug: teaching-kids-day-285-reverse-only-letters-via-two-pointer-algorithm
 title: "Reverse Only Letters via Two Pointer Algorithm"
 description: "How can we reverse letters without moving the punctuation?"
 date: 2021-09-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Strings, String reversal, Character filtering]
 lesson:
   day: 285
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV15A411F7mK/
   helloacm: https://helloacm.com/teaching-kids-programming-reverse-only-letters-via-two-pointer-algorithm/
   practice: https://leetcode.com/problems/reverse-only-letters/
+  related: [161, 619]
 ---
 
 How can we reverse letters without moving the punctuation?

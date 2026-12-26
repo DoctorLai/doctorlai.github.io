@@ -3,7 +3,7 @@ slug: teaching-kids-day-392-alpha-beta-pruning-algorithm-game-theory
 title: "Alpha-Beta Pruning Algorithm (Game Theory)"
 description: "When can we stop inspecting replies without changing a minimax decision?"
 date: 2022-01-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Alpha-beta pruning, Minimax, Game trees]
 lesson:
   day: 392
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7056906743263166990
   helloacm: https://helloacm.com/teaching-kids-programming-alpha-beta-pruning-algorithm-game-theory/
   practice: https://leetcode.com/problems/predict-the-winner/
+  related: [394, 391, 393]
 ---
 
 When can we stop inspecting replies without changing a minimax decision?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-540-nearest-exit-from-entrance-in-maze-via-breadth-first
 title: "Nearest Exit from Entrance in Maze via Breadth First Search Algorithm (BFS)"
 description: "The entrance to a maze may be on the boundary, but it is not an exit for this search."
 date: 2022-11-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Mazes, Breadth-first search, Shortest paths]
 lesson:
   day: 540
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7170087898337772043
   helloacm: https://helloacm.com/teaching-kids-programming-nearest-exit-from-entrance-in-maze-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+  related: [542, 159, 543]
 ---
 
 The entrance to a maze may be on the boundary, but it is not an exit for this search.

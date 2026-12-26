@@ -3,7 +3,7 @@ slug: teaching-kids-day-186-largest-anagram-group
 title: "Largest Anagram Group"
 description: "An anagram group needs a name that ignores letter order but remembers multiplicity."
 date: 2021-05-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Anagrams, Sorting, Frequency counting]
 lesson:
   day: 186
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19o4y117Jj/
   helloacm: https://helloacm.com/teaching-kids-programming-largest-anagram-group/
   practice: https://leetcode.com/problems/group-anagrams/
+  related: [464, 12]
 ---
 
 An anagram group needs a name that ignores letter order but remembers multiplicity.

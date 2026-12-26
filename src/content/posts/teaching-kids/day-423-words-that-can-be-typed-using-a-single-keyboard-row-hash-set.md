@@ -3,7 +3,7 @@ slug: teaching-kids-day-423-words-that-can-be-typed-using-a-single-keyboard-row-
 title: "Words That Can Be Typed using a Single Keyboard Row (Hash Set)"
 description: "Can a whole word be typed without leaving one keyboard row?"
 date: 2022-03-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Keyboard rows, Hash sets, Strings]
 lesson:
   day: 423
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7074626771911442957
   helloacm: https://helloacm.com/teaching-kids-programming-words-that-can-be-typed-using-a-single-keyboard-row-hash-set/
   leetcode: https://leetcode.com/problems/keyboard-row/
+  related: [242, 323]
 ---
 
 Can a whole word be typed without leaving one keyboard row?

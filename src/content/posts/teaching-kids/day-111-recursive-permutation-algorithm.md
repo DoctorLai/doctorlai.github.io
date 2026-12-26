@@ -3,7 +3,7 @@ slug: teaching-kids-day-111-recursive-permutation-algorithm
 title: "Recursive Permutation Algorithm"
 description: "A permutation is a sequence of choices without replacement."
 date: 2021-03-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Permutations, Recursion, Depth-first search]
 lesson:
   day: 111
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1654y1a7s6/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-permutation-algorithm/
   practice: https://leetcode.com/problems/permutations/
+  related: [118, 93, 547]
 ---
 
 A permutation is a sequence of choices without replacement.

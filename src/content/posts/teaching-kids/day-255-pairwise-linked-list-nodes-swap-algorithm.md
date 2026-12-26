@@ -3,7 +3,7 @@ slug: teaching-kids-day-255-pairwise-linked-list-nodes-swap-algorithm
 title: "Pairwise Linked List Nodes Swap Algorithm"
 description: "Swapping adjacent nodes means rewiring three links around each pair."
 date: 2021-08-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Pairwise swaps, Pointers, In-place algorithms]
 lesson:
   day: 255
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1jQ4y127LY/
   helloacm: https://helloacm.com/teaching-kids-programming-pairwise-linked-list-swap/
   leetcode: https://leetcode.com/problems/swap-nodes-in-pairs/
+  related: [47, 256]
 ---
 
 Swapping adjacent nodes means rewiring three links around each pair.

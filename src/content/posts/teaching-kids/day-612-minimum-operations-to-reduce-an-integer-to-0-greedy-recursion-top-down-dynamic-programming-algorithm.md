@@ -3,7 +3,7 @@ slug: teaching-kids-day-612-minimum-operations-to-reduce-an-integer-to-0-greedy-
 title: "Minimum Operations to Reduce an Integer to 0 (Greedy Recursion/Top Down Dynamic Programming Algorithm)"
 description: "Adding a power of two can be faster than subtracting all the set bits."
 date: 2023-07-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Powers of two, Recursion, Memoization]
 lesson:
   day: 612
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7258646122715939340
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-an-integer-to-0-greedy-recursion-top-down-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/
+  related: [613, 614, 616]
 ---
 
 Adding a power of two can be faster than subtracting all the set bits.

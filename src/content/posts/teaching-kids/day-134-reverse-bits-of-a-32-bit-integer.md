@@ -3,7 +3,7 @@ slug: teaching-kids-day-134-reverse-bits-of-a-32-bit-integer
 title: "Reverse Bits of a 32-bit Integer"
 description: "Reversing bits depends on the width of the representation."
 date: 2021-04-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Bit reversal, Bit shifts, Fixed-width integers]
 lesson:
   day: 134
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1jU4y1h7M4/
   helloacm: https://helloacm.com/teaching-kids-programming-reverse-bits-of-a-32-bit-integer/
   leetcode: https://leetcode.com/problems/reverse-bits/
+  related: [35, 79]
 ---
 
 Reversing bits depends on the width of the representation.

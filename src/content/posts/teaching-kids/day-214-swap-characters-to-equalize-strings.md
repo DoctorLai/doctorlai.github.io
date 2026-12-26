@@ -3,7 +3,7 @@ slug: teaching-kids-day-214-swap-characters-to-equalize-strings
 title: "Swap Characters to Equalize Strings"
 description: "What stays constant when letters are exchanged between two strings?"
 date: 2021-06-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Parity]
 lesson:
   day: 214
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Dq4y1L7o5/
   helloacm: https://helloacm.com/teaching-kids-programming-swap-characters-to-equalize-strings/
   practice: https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/
+  related: [239, 644]
 ---
 
 What stays constant when letters are exchanged between two strings?

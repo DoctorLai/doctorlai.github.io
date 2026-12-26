@@ -3,7 +3,7 @@ slug: teaching-kids-day-429-pass-by-values-references-or-object-references-in-py
 title: "Pass by Values, References or Object-References in Python"
 description: "Why can a function change a caller's list but fail to replace it?"
 date: 2022-03-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Argument passing, References, Mutability]
 lesson:
   day: 429
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7078574301171057159
   helloacm: https://helloacm.com/teaching-kids-programming-pass-by-values-references-or-object-references-in-python/
   practice: https://leetcode.com/problems/move-zeroes/
+  related: [22, 26]
 ---
 
 Why can a function change a caller's list but fail to replace it?

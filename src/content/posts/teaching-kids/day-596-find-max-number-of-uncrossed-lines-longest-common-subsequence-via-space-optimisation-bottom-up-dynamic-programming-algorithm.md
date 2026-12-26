@@ -3,7 +3,7 @@ slug: teaching-kids-day-596-find-max-number-of-uncrossed-lines-longest-common-su
 title: "Find Max Number of Uncrossed Lines (Longest Common Subsequence) via Space Optimisation Bottom Up Dynamic Programming Algorithm"
 description: "How much of an uncrossed-lines table is needed to compute its next row?"
 date: 2023-05-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Longest common subsequence, Tabulation, Space optimization]
 lesson:
   day: 596
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7237969629316907555
   helloacm: https://helloacm.com/teaching-kids-programming-find-max-number-of-uncrossed-lines-longest-common-subsequence-via-space-optimisation-bottom-up-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/uncrossed-lines/
+  related: [594, 593]
 ---
 
 How much of an uncrossed-lines table is needed to compute its next row?

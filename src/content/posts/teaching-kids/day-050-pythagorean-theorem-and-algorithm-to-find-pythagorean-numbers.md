@@ -3,7 +3,7 @@ slug: teaching-kids-day-50-pythagorean-theorem-and-algorithm-to-find-pythagorean
 title: "Pythagorean Theorem and Algorithm to Find Pythagorean Numbers"
 description: "We can recognise right triangles using only integer arithmetic."
 date: 2021-01-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Pythagorean theorem, Right triangles, Perfect squares]
 lesson:
   day: 50
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1FX4y1K7ZQ/
   helloacm: https://helloacm.com/teaching-kids-programming-pythagorean-theorem-and-algorithm-to-find-pythagorean-numbers/
   practice: https://leetcode.com/problems/count-square-sum-triples/
+  related: [234, 70]
 ---
 
 We can recognise right triangles using only integer arithmetic.

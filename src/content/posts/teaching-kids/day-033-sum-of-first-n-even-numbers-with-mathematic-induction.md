@@ -3,7 +3,7 @@ slug: teaching-kids-day-33-sum-of-first-n-even-numbers-with-mathematic-induction
 title: "Sum of First N Even Numbers (with Mathematic Induction)"
 description: "The sum of the first few even numbers has a simple rectangular picture."
 date: 2020-12-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Even numbers, Arithmetic series, Mathematical induction]
 lesson:
   day: 33
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1RK411u7j6/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-first-n-even-numbers-with-mathematic-induction/
   practice: https://leetcode.com/problems/sum-multiples/
+  related: [17, 32]
 ---
 
 The sum of the first few even numbers has a simple rectangular picture.

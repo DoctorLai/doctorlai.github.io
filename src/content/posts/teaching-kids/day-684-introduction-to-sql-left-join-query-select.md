@@ -3,7 +3,7 @@ slug: teaching-kids-day-684-introduction-to-sql-left-join-query-select
 title: "Introduction to SQL Left Join Query (SELECT)"
 description: "How do we keep pupils who have not submitted anything?"
 date: 2024-05-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Left join, Unmatched rows, NULL values]
 lesson:
   day: 684
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OjkWWbkbF
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/combine-two-tables/
+  related: [685, 686, 683]
 ---
 
 How do we keep pupils who have not submitted anything?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-81-compute-the-hamming-distance-of-two-integers-math
 title: "Compute the Hamming Distance of Two Integers (Math)"
 description: "Each differing bit contributes exactly one to the Hamming distance."
 date: 2021-02-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Hamming distance, XOR, Set bits]
 lesson:
   day: 81
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Dr4y1P7w7/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-hamming-distance-of-two-integers/
   leetcode: https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+  related: [589, 79]
 ---
 
 Each differing bit contributes exactly one to the Hamming distance.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-52-pascal-triangle-algorithms-and-applications
 title: "Pascal Triangle Algorithms and Applications"
 description: "Each interior number in Pascal's triangle has two parents."
 date: 2021-01-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Pascal's triangle, Binomial coefficients, Recurrence relations]
 lesson:
   day: 52
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-pascal-triangle-algorithms-and-applications/
   justyy: https://justyy.com/archives/70410
   practice: https://leetcode.com/problems/pascals-triangle/
+  related: [707, 519, 634]
 ---
 
 Each interior number in Pascal's triangle has two parents.

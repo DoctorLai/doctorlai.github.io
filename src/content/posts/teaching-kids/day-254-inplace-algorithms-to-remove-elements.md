@@ -3,7 +3,7 @@ slug: teaching-kids-day-254-inplace-algorithms-to-remove-elements
 title: "Inplace Algorithms to Remove Elements"
 description: "Removing a value in place does not require shifting the tail after every match."
 date: 2021-08-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Arrays, In-place algorithms, Element removal]
 lesson:
   day: 254
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1dQ4y1f7k4/
   helloacm: https://helloacm.com/teaching-kids-programming-inplace-algorithms-to-remove-elements/
   leetcode: https://leetcode.com/problems/remove-element/
+  related: [326]
 ---
 
 Removing a value in place does not require shifting the tail after every match.

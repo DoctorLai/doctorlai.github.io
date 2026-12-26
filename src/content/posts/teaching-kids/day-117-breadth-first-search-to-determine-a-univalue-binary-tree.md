@@ -3,7 +3,7 @@ slug: teaching-kids-day-117-breadth-first-search-to-determine-a-univalue-binary-
 title: "Breadth First Search to Determine a Univalue Binary Tree"
 description: "A univalue tree needs only one reference value for the whole traversal."
 date: 2021-03-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Univalue trees]
 lesson:
   day: 117
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1SU4y1p7Wb/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-determine-a-univalue-binary-tree/
   practice: https://leetcode.com/problems/univalued-binary-tree/
+  related: [135]
 ---
 
 A univalue tree needs only one reference value for the whole traversal.

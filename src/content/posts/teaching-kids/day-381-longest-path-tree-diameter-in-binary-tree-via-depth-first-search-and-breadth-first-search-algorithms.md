@@ -3,7 +3,7 @@ slug: teaching-kids-day-381-longest-path-tree-diameter-in-binary-tree-via-depth-
 title: "Longest Path (Tree Diameter) in Binary Tree via Depth First Search and Breadth First Search Algorithms"
 description: "Why run two traversals to measure the diameter of a tree?"
 date: 2022-01-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Tree diameter, Breadth-first search, Depth-first search]
 lesson:
   day: 381
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7051708787740115487
   helloacm: https://helloacm.com/teaching-kids-programming-longest-path-in-binary-tree-via-diameter-algorithm-dfs-bfs/
   leetcode: https://leetcode.com/problems/diameter-of-binary-tree/description/
+  related: [379, 378]
 ---
 
 Why run two traversals to measure the diameter of a tree?

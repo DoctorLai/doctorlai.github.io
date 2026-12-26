@@ -5,7 +5,7 @@
 
 export interface DatedEntry {
   id: string;
-  data: { date: Date; draft?: boolean; tags?: string[]; lesson?: { day: number } };
+  data: { date: Date; draft?: boolean; tags?: string[]; lesson?: { day: number; related?: number[] } };
 }
 
 /** Drafts are only rendered by `npm run dev`; production builds leave them out. */
@@ -40,6 +40,15 @@ export function adjacentEntries<T extends { id: string }>(sorted: readonly T[], 
   const index = sorted.findIndex((entry) => entry.id === id);
   if (index === -1) return {};
   return { newer: sorted[index - 1], older: sorted[index + 1] };
+}
+
+/** The lessons an entry names in `related`, in that order. Fails the build rather than publish a broken link. */
+export function relatedLessons<T extends DatedEntry>(entries: readonly T[], { id, data }: T): T[] {
+  return (data.lesson?.related ?? []).map((day) => {
+    const match = entries.find((entry) => entry.data.lesson?.day === day);
+    if (!match) throw new Error(`/posts/${id}: related lesson ${day} is not published`);
+    return match;
+  });
 }
 
 /**

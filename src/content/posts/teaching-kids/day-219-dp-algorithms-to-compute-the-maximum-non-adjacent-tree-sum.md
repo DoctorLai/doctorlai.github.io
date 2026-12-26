@@ -3,7 +3,7 @@ slug: teaching-kids-day-219-dp-algorithms-to-compute-the-maximum-non-adjacent-tr
 title: "DP Algorithms to Compute the Maximum Non-Adjacent Tree Sum"
 description: "Choosing a tree node prevents us from choosing its children, but not its grandchildren."
 date: 2021-06-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Tree DP, Independent sets, Subtree sums]
 lesson:
   day: 219
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1sq4y1s7ZT/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-maximum-non-adjacent-tree-sum/
   practice: https://leetcode.com/problems/house-robber-iii/
+  related: [101, 521, 149]
 ---
 
 Choosing a tree node prevents us from choosing its children, but not its grandchildren.

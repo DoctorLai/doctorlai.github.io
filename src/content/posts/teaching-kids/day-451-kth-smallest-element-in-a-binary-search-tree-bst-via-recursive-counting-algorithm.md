@@ -3,7 +3,7 @@ slug: teaching-kids-day-451-kth-smallest-element-in-a-binary-search-tree-bst-via
 title: "Kth Smallest Element in a Binary Search Tree (BST) via Recursive Counting Algorithm"
 description: "The size of the left subtree tells us the root's rank."
 date: 2022-04-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Subtree sizes, Order statistics]
 lesson:
   day: 451
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7088475175934493198
   helloacm: https://helloacm.com/teaching-kids-programming-kth-smallest-element-in-a-bst-via-recursive-counting-algorithm/
   leetcode: https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+  related: [450, 310, 34]
 ---
 
 The size of the left subtree tells us the root's rank.

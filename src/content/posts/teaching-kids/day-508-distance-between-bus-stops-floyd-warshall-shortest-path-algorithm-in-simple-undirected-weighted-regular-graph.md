@@ -3,7 +3,7 @@ slug: teaching-kids-day-508-distance-between-bus-stops-floyd-warshall-shortest-p
 title: "Distance Between Bus Stops (Floyd Warshall Shortest Path Algorithm in Simple Undirected Weighted Regular Graph)"
 description: "What would an all-pairs algorithm do on a bus loop?"
 date: 2022-08-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Floyd-Warshall, All-pairs shortest paths, Circular routes]
 lesson:
   day: 508
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7129072078061306404
   helloacm: https://helloacm.com/teaching-kids-programming-distance-between-bus-stops-floyd-warshal-shortest-path-in-simple-undirected-weighted-regular-graph/
   leetcode: https://leetcode.com/problems/distance-between-bus-stops/
+  related: [504, 500, 270]
 ---
 
 What would an all-pairs algorithm do on a bus loop?

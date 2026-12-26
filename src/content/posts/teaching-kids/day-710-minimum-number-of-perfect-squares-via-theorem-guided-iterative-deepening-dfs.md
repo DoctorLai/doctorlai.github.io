@@ -3,7 +3,7 @@ slug: teaching-kids-day-710-minimum-number-of-perfect-squares-via-theorem-guided
 title: "Minimum Number of Perfect Squares via Theorem-guided iterative deepening DFS"
 description: "Why does searching for a sum of squares need at most four depth limits?"
 date: 2025-06-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Perfect squares, Iterative deepening, Depth-first search]
 lesson:
   day: 710
@@ -16,6 +16,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-number-of-perfect-squares-via-theorem-guided-iterative-deepening-dfs/
   leetcode: https://leetcode.com/problems/perfect-squares/
   justyy: https://justyy.com/archives/72715
+  related: [107, 537]
 ---
 
 Why does searching for a sum of squares need at most four depth limits?

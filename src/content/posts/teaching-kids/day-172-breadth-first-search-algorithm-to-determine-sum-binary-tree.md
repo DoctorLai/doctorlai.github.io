@@ -3,7 +3,7 @@ slug: teaching-kids-day-172-breadth-first-search-algorithm-to-determine-sum-bina
 title: "Breadth First Search Algorithm to Determine Sum Binary Tree"
 description: "A sum tree can be checked one family at a time."
 date: 2021-05-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Sum trees, Breadth-first search, Binary trees]
 lesson:
   day: 172
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ZN411f7MV/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-determine-sum-binary-tree/
   practice: https://leetcode.com/problems/root-equals-sum-of-children/
+  related: [173, 160]
 ---
 
 A sum tree can be checked one family at a time.

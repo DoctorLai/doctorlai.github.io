@@ -3,7 +3,7 @@ slug: teaching-kids-day-688-redistribute-items-to-boxes-knapsack-problem-binary-
 title: "Redistribute Items to Boxes (Knapsack Problem, Binary Search Algorithm, Prefix Sum)"
 description: "How many of the largest boxes are needed to hold a given total?"
 date: 2024-05-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Binary search, Capacity constraints, Sorting]
 lesson:
   day: 688
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OoarilN4Z
   helloacm: https://helloacm.com/teaching-kids-programming-redistribute-items-to-boxes-knapsack-problem-binary-search-algorithm/
   leetcode: https://leetcode.com/problems/apple-redistribution-into-boxes/
+  related: [678]
 ---
 
 How many of the largest boxes are needed to hold a given total?

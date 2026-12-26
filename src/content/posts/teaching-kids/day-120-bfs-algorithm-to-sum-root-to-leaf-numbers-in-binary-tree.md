@@ -3,7 +3,7 @@ slug: teaching-kids-day-120-bfs-algorithm-to-sum-root-to-leaf-numbers-in-binary-
 title: "BFS Algorithm to Sum Root to Leaf Numbers in Binary Tree"
 description: "A path of digits can travel through a queue as one running number."
 date: 2021-03-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Root-to-leaf paths]
 lesson:
   day: 120
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1z64y1D79N/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-sum-root-to-leaf-numbers-in-binary-tree/
   leetcode: https://leetcode.com/problems/sum-root-to-leaf-numbers/
+  related: [121, 527]
 ---
 
 A path of digits can travel through a queue as one running number.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-17-math-induction-tool-sum-of-integers-and-sum-of-square
 title: "Math Induction Tool (Sum of Integers & Sum of Squares)"
 description: "A formula for a sum needs both a starting point and a way to grow."
 date: 2020-12-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Mathematical induction, Arithmetic series, Sum of squares]
 lesson:
   day: 17
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Py4y1B7bj/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-math-induction/
   practice: https://leetcode.com/problems/find-the-pivot-integer/
+  related: [32, 544, 33]
 ---
 
 A formula for a sum needs both a starting point and a way to grow.

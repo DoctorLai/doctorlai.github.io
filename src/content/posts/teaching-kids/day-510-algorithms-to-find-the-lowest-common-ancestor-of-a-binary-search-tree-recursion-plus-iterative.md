@@ -3,7 +3,7 @@ slug: teaching-kids-day-510-algorithms-to-find-the-lowest-common-ancestor-of-a-b
 title: "Algorithms to Find the Lowest Common Ancestor of a Binary Search Tree (Recursion+Iterative)"
 description: "A search tree tells us which way to look for a pair's lowest common ancestor."
 date: 2022-08-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Lowest common ancestor, Recursion]
 lesson:
   day: 510
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7132012516707664414
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-lowest-common-ancestor-of-a-binary-search-tree/
   leetcode: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+  related: [114, 27]
 ---
 
 A search tree tells us which way to look for a pair's lowest common ancestor.

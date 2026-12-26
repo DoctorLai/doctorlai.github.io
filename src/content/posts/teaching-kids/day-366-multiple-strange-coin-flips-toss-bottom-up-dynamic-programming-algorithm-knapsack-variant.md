@@ -3,7 +3,7 @@ slug: teaching-kids-day-366-multiple-strange-coin-flips-toss-bottom-up-dynamic-p
 title: "Multiple Strange Coin Flips/Toss Bottom Up Dynamic Programming Algorithm (Knapsack Variant)"
 description: "A row of probabilities can describe every possible head count after a coin toss."
 date: 2021-12-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Coin tosses, Probability, Tabulation]
 lesson:
   day: 366
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7043895377208017416
   helloacm: https://helloacm.com/teaching-kids-programming-multiple-strange-coin-flips-toss-bottom-up-dynamic-programming-algorithm-knapsack-variant/
   leetcode: https://leetcode.com/problems/toss-strange-coins/
+  related: [365, 373]
 ---
 
 A row of probabilities can describe every possible head count after a coin toss.

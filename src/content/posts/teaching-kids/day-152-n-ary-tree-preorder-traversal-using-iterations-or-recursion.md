@@ -3,7 +3,7 @@ slug: teaching-kids-day-152-n-ary-tree-preorder-traversal-using-iterations-or-re
 title: "N-ary Tree Preorder Traversal using Iterations or Recursion"
 description: "Preorder visits a parent before any of its children."
 date: 2021-04-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, N-ary trees, Preorder traversal, Recursion]
 lesson:
   day: 152
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1aV411J7KF/
   helloacm: https://helloacm.com/teaching-kids-programming-n-ary-tree-preorder-traversal-algorithms-using-iterations-or-recursion/
   leetcode: https://leetcode.com/problems/n-ary-tree-preorder-traversal/
+  related: [29, 337, 153]
 ---
 
 Preorder visits a parent before any of its children.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-151-combination-sum-up-to-target-unique-numbers-by-dp-al
 title: "Combination Sum Up to Target (Unique Numbers) by DP Algorithms"
 description: "Does 1 + 2 count separately from 2 + 1?"
 date: 2021-04-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Combination Sum, Ordered sums, Recurrence relations]
 lesson:
   day: 151
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1eK4y1o7J7/
   helloacm: https://helloacm.com/teaching-kids-programming-combination-sum-up-to-target-unique-numbers-by-dynamic-programming-algorithms/
   leetcode: https://leetcode.com/problems/combination-sum-iv/
+  related: [466, 467, 236]
 ---
 
 Does `1 + 2` count separately from `2 + 1`?

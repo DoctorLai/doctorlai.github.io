@@ -3,7 +3,7 @@ slug: teaching-kids-day-549-finding-3-digit-even-numbers-breadth-first-search-al
 title: "Finding 3-Digit Even Numbers (Breadth First Search Algorithm)"
 description: "A queue groups partial numbers by how many digits they already contain."
 date: 2022-12-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Digit permutations, Even numbers, Breadth-first search]
 lesson:
   day: 549
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7182173510842876468
   helloacm: https://helloacm.com/teaching-kids-programming-finding-3-digit-even-numbers-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/finding-3-digit-even-numbers/
+  related: [548, 547, 338]
 ---
 
 A queue groups partial numbers by how many digits they already contain.

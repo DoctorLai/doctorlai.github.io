@@ -3,7 +3,7 @@ slug: teaching-kids-day-144-maximum-split-product-using-dynamic-programming-or-g
 title: "Maximum Split Product using Dynamic Programming or Greedy"
 description: "Which split of a positive integer gives the largest product?"
 date: 2021-04-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Integer break, Maximum product, Greedy algorithms]
 lesson:
   day: 144
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1JV411H7cB/
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-product-by-splitting-integer-using-dynamic-programming-or-greedy-algorithm/
   practice: https://leetcode.com/problems/integer-break/
+  related: [362, 107]
 ---
 
 Which split of a positive integer gives the largest product?

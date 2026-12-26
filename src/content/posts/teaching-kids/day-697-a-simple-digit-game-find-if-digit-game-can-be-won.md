@@ -3,7 +3,7 @@ slug: teaching-kids-day-697-a-simple-digit-game-find-if-digit-game-can-be-won
 title: "A Simple Digit Game: Find if Digit Game Can Be Won"
 description: "Which pile should we choose when the rule separates one-digit numbers from two-digit numbers?"
 date: 2024-07-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Decimal digits, Partitioning, Sum comparison]
 lesson:
   day: 697
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OCUn5gzBs
   helloacm: https://helloacm.com/teaching-kids-programming-find-if-digit-game-can-be-won/
   leetcode: https://leetcode.com/problems/find-if-digit-game-can-be-won/
+  related: [637, 389]
 ---
 
 Which pile should we choose when the rule separates one-digit numbers from two-digit numbers?

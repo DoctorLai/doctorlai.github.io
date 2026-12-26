@@ -3,7 +3,7 @@ slug: teaching-kids-day-514-number-of-zero-filled-subarrays-groupby-algorithm-pl
 title: "Number of Zero-Filled Subarrays (GroupBy Algorithm + Math Counting)"
 description: "A run of three zeroes contains more than three zero-filled subarrays."
 date: 2022-08-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Zero-filled subarrays, Run lengths, Triangular numbers]
 lesson:
   day: 514
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7136142634724098574
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-zero-filled-subarrays-groupby-algorithm-math-counting/
   leetcode: https://leetcode.com/problems/number-of-zero-filled-subarrays/
+  related: [339, 677]
 ---
 
 A run of three zeroes contains more than three zero-filled subarrays.

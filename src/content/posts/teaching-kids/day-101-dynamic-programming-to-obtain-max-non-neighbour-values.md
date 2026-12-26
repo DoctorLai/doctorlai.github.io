@@ -3,7 +3,7 @@ slug: teaching-kids-day-101-dynamic-programming-to-obtain-max-non-neighbour-valu
 title: "Dynamic Programming to Obtain Max Non-Neighbour Values"
 description: "Choosing a large number now can block two better neighbours."
 date: 2021-02-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Non-adjacent sums, Arrays, House Robber]
 lesson:
   day: 101
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iZ4y1A79V/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-obtain-max-non-neighbour-values/
   practice: https://leetcode.com/problems/house-robber/
+  related: [521, 219]
 ---
 
 Choosing a large number now can block two better neighbours.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-68-algorithm-to-check-if-array-is-monotonic
 title: "Algorithm to Check If Array is Monotonic"
 description: "Equal neighbours tell us nothing about the direction of a sequence."
 date: 2021-01-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Monotonicity, Adjacent comparisons, Linear scan]
 lesson:
   day: 68
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1AK4y1s7VT/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-check-if-array-is-monotonic/
   practice: https://leetcode.com/problems/monotonic-array/
+  related: [349, 402, 440]
 ---
 
 Equal neighbours tell us nothing about the direction of a sequence.

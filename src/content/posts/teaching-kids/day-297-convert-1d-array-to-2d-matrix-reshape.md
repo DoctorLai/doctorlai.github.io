@@ -3,7 +3,7 @@ slug: teaching-kids-day-297-convert-1d-array-to-2d-matrix-reshape
 title: "Convert 1D Array to 2D Matrix (Reshape)"
 description: "Can a single row of numbers fill a requested rectangle exactly?"
 date: 2021-10-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Arrays, Reshaping, Index mapping]
 lesson:
   day: 297
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1qT4y1Z7hv/
   helloacm: https://helloacm.com/teaching-kids-programming-convert-1-d-array-to-2d-matrix-reshape-algorithm/
   leetcode: https://leetcode.com/problems/convert-1d-array-into-2d-array/
+  related: [61, 55]
 ---
 
 Can a single row of numbers fill a requested rectangle exactly?

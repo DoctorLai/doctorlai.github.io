@@ -3,7 +3,7 @@ slug: teaching-kids-day-104-dynamic-programming-to-compute-the-derangement-permu
 title: "Dynamic Programming to Compute the Derangement Permutations"
 description: "A derangement puts every item somewhere other than its starting place."
 date: 2021-03-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Derangements, Permutations, Dynamic programming]
 lesson:
   day: 104
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11N41197U1/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithms-to-compute-the-number-of-derangement-permutations/
   leetcode: https://leetcode.com/problems/find-the-derangement-of-an-array/
+  related: [497, 93]
 ---
 
 A derangement puts every item somewhere other than its starting place.

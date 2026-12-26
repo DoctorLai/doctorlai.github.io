@@ -3,7 +3,7 @@ slug: teaching-kids-day-43-minimum-cost-to-connect-sticks-priority-queue-min-hea
 title: "Minimum Cost to Connect Sticks (Priority Queue/Min Heap)"
 description: "Why connect the two shortest sticks first?"
 date: 2021-01-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Min-heaps, Greedy algorithms, Optimal merging]
 lesson:
   day: 43
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1C64y1Z71t/
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-cost-to-connect-sticks-priority-queue-min-heap/
   leetcode: https://leetcode.com/problems/minimum-cost-to-connect-sticks/
+  related: [42, 566]
 ---
 
 Why connect the two shortest sticks first?

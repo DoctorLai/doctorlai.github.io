@@ -3,7 +3,7 @@ slug: teaching-kids-day-7-trees-binary-trees-perfect-binary-trees-and-bfs
 title: "Trees-Binary Trees-Perfect Binary Trees and BFS"
 description: "How many nodes fit on each floor of a perfect binary tree?"
 date: 2020-11-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Perfect binary trees, Breadth-first search, Powers of two]
 lesson:
   day: 7
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV17t4y1Y7Mg/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-trees-binary-trees-perfect-binary-trees-and-bfs/
   practice: https://leetcode.com/problems/binary-tree-level-order-traversal/
+  related: [29, 87, 131]
 ---
 
 How many nodes fit on each floor of a perfect binary tree?

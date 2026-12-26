@@ -3,7 +3,7 @@ slug: teaching-kids-day-6-introduction-to-set-in-python-and-the-venn-graph
 title: "Introduction to Set in Python and the Venn Graph"
 description: "What information disappears when we draw a Venn diagram?"
 date: 2020-11-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Sets, Venn diagrams, Python]
 lesson:
   day: 6
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1NA41147fT/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-venn-graph-and-set-in-python-check-unique-string/
   practice: https://leetcode.com/problems/intersection-of-two-arrays/
+  related: [115, 432, 588]
 ---
 
 What information disappears when we draw a Venn diagram?

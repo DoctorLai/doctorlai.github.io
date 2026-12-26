@@ -3,7 +3,7 @@ slug: teaching-kids-day-289-count-number-of-pairs-with-absolute-difference-k
 title: "Count Number of Pairs With Absolute Difference K"
 description: "How many earlier numbers can pair with the current number at distance k?"
 date: 2021-09-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Pair counting, Absolute difference, Frequency counting]
 lesson:
   day: 289
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Xf4y1c7cA/
   helloacm: https://helloacm.com/teaching-kids-programming-count-number-of-pairs-with-absolute-difference-k/
   leetcode: https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/
+  related: [368, 248, 705]
 ---
 
 How many earlier numbers can pair with the current number at distance k?

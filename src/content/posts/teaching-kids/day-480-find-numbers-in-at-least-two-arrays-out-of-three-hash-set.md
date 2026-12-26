@@ -3,7 +3,7 @@ slug: teaching-kids-day-480-find-numbers-in-at-least-two-arrays-out-of-three-has
 title: "Find Numbers in At Least Two Arrays Out of Three (Hash Set)"
 description: "How can we distinguish two occurrences from membership in two arrays?"
 date: 2022-06-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Array intersection, Hash sets, Membership tests]
 lesson:
   day: 480
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7104377917693821471
   helloacm: https://helloacm.com/teaching-kids-programming-find-numbers-in-at-least-two-arrays-out-of-three-hash-set/
   leetcode: https://leetcode.com/problems/two-out-of-three/
+  related: [432, 457]
 ---
 
 How can we distinguish two occurrences from membership in two arrays?

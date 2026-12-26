@@ -3,7 +3,7 @@ slug: teaching-kids-day-70-pythagorean-triplets-in-array-using-two-pointer-or-ha
 title: "Pythagorean Triplets in Array using Two Pointer or Hash Set"
 description: "The largest side of a right triangle gives us a target sum of squares."
 date: 2021-01-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Pythagorean triples, Arrays, Hash sets]
 lesson:
   day: 70
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1FX4y1N7GZ/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-pythagorean-triplets-in-array-using-two-pointer-or-hash-set/
   practice: https://leetcode.com/problems/sum-of-square-numbers/
+  related: [50, 234, 123]
 ---
 
 The largest side of a right triangle gives us a target sum of squares.

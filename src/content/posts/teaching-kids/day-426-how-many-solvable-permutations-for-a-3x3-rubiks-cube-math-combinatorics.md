@@ -3,7 +3,7 @@ slug: teaching-kids-day-426-how-many-solvable-permutations-for-a-3x3-rubiks-cube
 title: "How Many Solvable Permutations for a 3×3 Rubik's Cube? (Math, Combinatorics)"
 description: "Why are some arrangements of a three-by-three cube impossible to reach by turns?"
 date: 2022-03-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Rubik's Cube, Permutations, Parity]
 lesson:
   day: 426
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7077289223585268238
   helloacm: https://helloacm.com/teaching-kids-programming-how-many-permutations-for-a-3x3-rubiks-cube-math-combinatorics/
   practice: https://leetcode.com/problems/sliding-puzzle/
+  related: [427, 93, 546]
 ---
 
 Why are some arrangements of a three-by-three cube impossible to reach by turns?

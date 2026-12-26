@@ -3,7 +3,7 @@ slug: teaching-kids-day-589-minimum-bit-flips-to-convert-number-hamming-distance
 title: "Minimum Bit Flips to Convert Number (Hamming Distance, Math)"
 description: "Which bit positions need to change to turn 10 into 7?"
 date: 2023-04-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Hamming distance, XOR, Set bits]
 lesson:
   day: 589
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7229087985877123636
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-bit-flips-to-convert-number-hamming-distance/
   leetcode: https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+  related: [81, 79]
 ---
 
 Which bit positions need to change to turn 10 into 7?

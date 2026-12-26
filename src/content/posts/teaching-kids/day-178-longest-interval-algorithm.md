@@ -3,7 +3,7 @@ slug: teaching-kids-day-178-longest-interval-algorithm
 title: "Longest Interval Algorithm"
 description: "One long interval can hide several shorter ones."
 date: 2021-05-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Intervals, Merging, Overlaps]
 lesson:
   day: 178
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1py4y1W7tZ/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-interval-algorithm/
   practice: https://leetcode.com/problems/merge-intervals/
+  related: [193, 36]
 ---
 
 One long interval can hide several shorter ones.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-577-split-with-minimum-sum-bucket-sorting-algorithm
 title: "Split With Minimum Sum (Bucket Sorting Algorithm)"
 description: "A digit sort needs only ten buckets."
 date: 2023-03-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Bucket sort, Decimal digits, Minimum sum]
 lesson:
   day: 577
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7213843467833704997
   helloacm: https://helloacm.com/teaching-kids-programming-split-with-minimum-sum-bucket-sorting-algorithm/
   leetcode: https://leetcode.com/problems/split-with-minimum-sum/
+  related: [576, 578, 350]
 ---
 
 A digit sort needs only ten buckets.

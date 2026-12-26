@@ -3,7 +3,7 @@ slug: teaching-kids-day-446-tree-detection-algorithm-via-breadth-first-search-de
 title: "Tree Detection Algorithm via Breadth First Search (Determine a Binary Tree)"
 description: "How do we recognise an undirected tree with breadth-first search?"
 date: 2022-04-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Tree detection, Breadth-first search, Cycle detection]
 lesson:
   day: 446
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7086157013826142756
   helloacm: https://helloacm.com/teaching-kids-programming-tree-detection-algorithm-via-breadth-first-search-determine-a-binary-tree/
   leetcode: https://leetcode.com/problems/graph-valid-tree/
+  related: [447, 448]
 ---
 
 How do we recognise an undirected tree with breadth-first search?

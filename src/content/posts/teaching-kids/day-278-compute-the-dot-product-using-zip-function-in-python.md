@@ -3,7 +3,7 @@ slug: teaching-kids-day-278-compute-the-dot-product-using-zip-function-in-python
 title: "Compute the Dot Product using Zip Function in Python"
 description: "A dot product multiplies corresponding entries before adding the products."
 date: 2021-09-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Dot product, Vectors, zip]
 lesson:
   day: 278
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1QM4y137eX/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-dot-product-using-zip-function-in-python/
   practice: https://leetcode.com/problems/dot-product-of-two-sparse-vectors/
+  related: [59, 279]
 ---
 
 A dot product multiplies corresponding entries before adding the products.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-459-square-of-a-list-using-two-pointer-algorithm
 title: "Square of a List using Two Pointer Algorithm"
 description: "Squaring a sorted list can put a large value at either end."
 date: 2022-04-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Sorted arrays, Perfect squares, Merging]
 lesson:
   day: 459
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7091764595362267684
   helloacm: https://helloacm.com/teaching-kids-programming-square-of-a-list-using-two-pointer-algorithm/
   leetcode: https://leetcode.com/problems/squares-of-a-sorted-array/
+  related: [19, 395]
 ---
 
 Squaring a sorted list can put a large value at either end.

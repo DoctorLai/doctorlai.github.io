@@ -3,7 +3,7 @@ slug: teaching-kids-day-609-algorithms-to-minimize-string-length-hash-set
 title: "Algorithms to Minimize String Length (Hash Set)"
 description: "Why is the shortest possible result just the number of different letters?"
 date: 2023-07-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Distinct characters, Hash sets]
 lesson:
   day: 609
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7252470657538064899
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-minimize-string-length-hash-set/
   leetcode: https://leetcode.com/problems/minimize-string-length/
+  related: [6, 293]
 ---
 
 Why is the shortest possible result just the number of different letters?

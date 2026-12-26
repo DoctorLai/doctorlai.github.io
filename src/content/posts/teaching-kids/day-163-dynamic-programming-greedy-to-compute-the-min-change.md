@@ -3,7 +3,7 @@ slug: teaching-kids-day-163-dynamic-programming-greedy-to-compute-the-min-change
 title: "Dynamic Programming / Greedy to Compute the Min Change"
 description: "Does taking the largest available coin always minimise the count?"
 date: 2021-05-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Coin change, Dynamic programming, Optimality]
 lesson:
   day: 163
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1oK4y1o7BH/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-or-greedy-algorithm-to-compute-the-min-change/
   practice: https://leetcode.com/problems/coin-change/
+  related: [184, 363]
 ---
 
 Does taking the largest available coin always minimise the count?

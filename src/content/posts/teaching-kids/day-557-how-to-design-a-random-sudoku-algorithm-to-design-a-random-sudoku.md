@@ -3,7 +3,7 @@ slug: teaching-kids-day-557-how-to-design-a-random-sudoku-algorithm-to-design-a-
 title: "How to Design a Random Sudoku? Algorithm to Design a Random Sudoku"
 description: "Making a Sudoku puzzle involves two different questions: can it be solved, and is the solution unique?"
 date: 2023-01-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Sudoku, Puzzle generation, Unique solutions]
 lesson:
   day: 557
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7190730195052003872
   helloacm: https://helloacm.com/teaching-kids-programming-algorithm-to-design-a-random-sudoku/
   leetcode: https://leetcode.com/problems/sudoku-solver/
+  related: [556, 150]
 ---
 
 Making a Sudoku puzzle involves two different questions: can it be solved, and is the solution unique?

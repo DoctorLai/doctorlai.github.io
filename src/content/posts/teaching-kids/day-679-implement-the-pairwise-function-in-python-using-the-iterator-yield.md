@@ -3,7 +3,7 @@ slug: teaching-kids-day-679-implement-the-pairwise-function-in-python-using-the-
 title: "Implement the Pairwise Function in Python using the Iterator/Yield"
 description: "How do we produce overlapping pairs from an iterator that we can read only once?"
 date: 2024-04-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Iterators, Generators, itertools.pairwise]
 lesson:
   day: 679
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7371444604023636520
   helloacm: https://helloacm.com/teaching-kids-programming-implement-the-pairwise-function-in-python-using-the-iterator-yield/
   practice: https://leetcode.com/problems/count-hills-and-valleys-in-an-array/
+  related: [60, 232, 218]
 ---
 
 How do we produce overlapping pairs from an iterator that we can read only once?

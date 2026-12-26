@@ -3,7 +3,7 @@ slug: teaching-kids-day-329-converting-binary-trees-to-undirectional-graphs-via-
 title: "Converting (Binary) Trees to Undirectional Graphs via DFS and BFS Algorithms"
 description: "A parent link can turn a one-way tree walk into a distance search."
 date: 2021-11-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Binary trees, Undirected graphs, Adjacency lists]
 lesson:
   day: 329
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7029581743443149343
   helloacm: https://helloacm.com/teaching-kids-programming-converting-binary-trees-to-undirectional-graphs-via-dfs-and-bfs-algorithms/
   practice: https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
+  related: [44, 484, 378]
 ---
 
 A parent link can turn a one-way tree walk into a distance search.

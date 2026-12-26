@@ -3,7 +3,7 @@ slug: teaching-kids-day-708-introduction-to-combinatorial-mathematics-2-catalan-
 title: "Introduction to Combinatorial Mathematics 2 (Catalan Number)"
 description: "What do balanced brackets and binary search trees have in common?"
 date: 2025-06-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Catalan numbers, Balanced brackets, Binary search trees]
 lesson:
   day: 708
@@ -16,6 +16,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-combinatorial-mathematics-2-catalan-number/
   justyy: https://justyy.com/archives/71225
   practice: https://leetcode.com/problems/unique-binary-search-trees/
+  related: [271, 707]
 ---
 
 What do balanced brackets and binary search trees have in common?

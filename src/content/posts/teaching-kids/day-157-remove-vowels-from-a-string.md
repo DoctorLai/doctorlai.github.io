@@ -3,7 +3,7 @@ slug: teaching-kids-day-157-remove-vowels-from-a-string
 title: "Remove Vowels from a String"
 description: "Deleting letters is easier if we collect the characters we want to keep."
 date: 2021-04-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Vowels, Character filtering, Sets]
 lesson:
   day: 157
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1fK4y1o74u/
   helloacm: https://helloacm.com/teaching-kids-programming-remove-vowels-from-a-string/
   practice: https://leetcode.com/problems/remove-vowels-from-a-string/
+  related: [591, 161, 598]
 ---
 
 Deleting letters is easier if we collect the characters we want to keep.

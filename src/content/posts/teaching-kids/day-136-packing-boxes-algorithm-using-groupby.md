@@ -3,7 +3,7 @@ slug: teaching-kids-day-136-packing-boxes-algorithm-using-groupby
 title: "Packing Boxes Algorithm using GroupBy"
 description: "Packing equal neighbours into boxes is different from grouping every copy of a value."
 date: 2021-04-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, itertools.groupby, Run lengths, Lists]
 lesson:
   day: 136
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1JK411w7r8/
   helloacm: https://helloacm.com/teaching-kids-programming-packing-boxes-algorithm-using-groupby/
   practice: https://leetcode.com/problems/consecutive-characters/
+  related: [154, 376]
 ---
 
 Packing equal neighbours into boxes is different from grouping every copy of a value.

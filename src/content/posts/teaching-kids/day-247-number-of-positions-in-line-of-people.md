@@ -3,7 +3,7 @@ slug: teaching-kids-day-247-number-of-positions-in-line-of-people
 title: "Number of Positions in Line of People"
 description: "How much can we learn about a position from counts in front and behind?"
 date: 2021-07-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Position counting, Intervals, Inequalities]
 lesson:
   day: 247
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1dy4y1j77W/
   helloacm: https://helloacm.com/teaching-kids-programming-line-of-people/
   practice: https://leetcode.com/problems/queue-reconstruction-by-height/
+  related: [215]
 ---
 
 How much can we learn about a position from counts in front and behind?

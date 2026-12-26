@@ -3,7 +3,7 @@ slug: teaching-kids-day-189-remove-one-letter-to-transform-to-another
 title: "Remove One Letter to Transform to Another"
 description: "One deletion can put two strings back in step."
 date: 2021-05-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Strings, Subsequences, Single deletion]
 lesson:
   day: 189
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1iB4y1u7w4/
   helloacm: https://helloacm.com/teaching-kids-programming-remove-one-letter/
   practice: https://leetcode.com/problems/one-edit-distance/
+  related: [105, 169]
 ---
 
 One deletion can put two strings back in step.

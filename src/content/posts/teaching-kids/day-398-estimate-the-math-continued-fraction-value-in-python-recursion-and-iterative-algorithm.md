@@ -3,7 +3,7 @@ slug: teaching-kids-day-398-estimate-the-math-continued-fraction-value-in-python
 title: "Estimate the Math Continued Fraction Value in Python (Recursion and Iterative Algorithm)"
 description: "A continued fraction can be evaluated from the deepest denominator upwards."
 date: 2022-02-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Continued fractions, Iteration, Python]
 lesson:
   day: 398
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7060238081521254925
   helloacm: https://helloacm.com/teaching-kids-programming-estimate-the-continued-fraction-value-in-python-recursion-and-iterative-algorithm/
   practice: https://leetcode.cn/problems/deep-dark-fraction/
+  related: [319, 331]
 ---
 
 A continued fraction can be evaluated from the deepest denominator upwards.

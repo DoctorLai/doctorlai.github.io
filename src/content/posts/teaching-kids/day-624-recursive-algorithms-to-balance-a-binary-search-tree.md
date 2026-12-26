@@ -3,7 +3,7 @@ slug: teaching-kids-day-624-recursive-algorithms-to-balance-a-binary-search-tree
 title: "Recursive Algorithms to Balance a Binary Search Tree"
 description: "A badly skewed search tree already contains the information needed to balance it."
 date: 2023-08-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Tree balancing, Inorder traversal]
 lesson:
   day: 624
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7273422215964852792
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithms-to-balance-a-binary-search-tree/
   leetcode: https://leetcode.com/problems/balance-a-binary-search-tree/
+  related: [65, 449, 397]
 ---
 
 A badly skewed search tree already contains the information needed to balance it.

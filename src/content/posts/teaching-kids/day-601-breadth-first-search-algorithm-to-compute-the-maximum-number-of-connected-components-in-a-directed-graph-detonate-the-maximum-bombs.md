@@ -3,7 +3,7 @@ slug: teaching-kids-day-601-breadth-first-search-algorithm-to-compute-the-maximu
 title: "Breadth First Search Algorithm to Compute the Maximum Number of Connected Components in a Directed Graph (Detonate the Maximum Bombs)"
 description: "How many vertices can one starting point reach if connections have a direction?"
 date: 2023-06-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed graphs, Reachability, Breadth-first search]
 lesson:
   day: 601
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7243501645277954575
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-compute-the-maximum-number-of-connected-components-in-a-directed-graph-detonate-the-maximum-bombs/
   leetcode: https://leetcode.com/problems/detonate-the-maximum-bombs/
+  related: [600]
 ---
 
 How many vertices can one starting point reach if connections have a direction?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-482-backtracking-algorithm-to-find-factor-combinations-m
 title: "Backtracking Algorithm to Find Factor Combinations (Math, Recursive Depth First Search)"
 description: "How can we list the factor combinations of 12 without counting rearrangements?"
 date: 2022-06-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Factor combinations, Depth-first search, Divisibility]
 lesson:
   day: 482
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7106305620319404551
   helloacm: https://helloacm.com/teaching-kids-programming-backtracking-algorithm-to-find-factor-combinations-math-recursive-depth-first-search/
   leetcode: https://leetcode.com/problems/factor-combinations/
+  related: [483, 466]
 ---
 
 How can we list the factor combinations of 12 without counting rearrangements?

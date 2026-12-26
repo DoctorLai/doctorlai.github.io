@@ -3,7 +3,7 @@ slug: teaching-kids-day-519-three-algorithms-to-compute-the-combination-number-r
 title: "Three Algorithms to Compute the Combination Number (Recursion, Dynamic Programming, Math)"
 description: "How many ways can we choose two people from a group of five?"
 date: 2022-09-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Binomial coefficients, Recursion, Dynamic programming]
 lesson:
   day: 519
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7142813770488906252
   helloacm: https://helloacm.com/teaching-kids-programming-three-algorithms-to-compute-the-combination-number/
   leetcode: https://leetcode.com/problems/combinations/
+  related: [93, 118, 707]
 ---
 
 How many ways can we choose two people from a group of five?

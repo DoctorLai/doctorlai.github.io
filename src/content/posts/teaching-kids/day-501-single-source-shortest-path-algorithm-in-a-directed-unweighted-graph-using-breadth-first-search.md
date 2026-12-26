@@ -3,7 +3,7 @@ slug: teaching-kids-day-501-single-source-shortest-path-algorithm-in-a-directed-
 title: "Single Source Shortest Path Algorithm in a Directed Unweighted Graph using Breadth First Search"
 description: "Shipments from the same port can share a single breadth-first search."
 date: 2022-07-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Breadth-first search, Single-source shortest paths, Directed graphs]
 lesson:
   day: 501
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7123978282294313508
   helloacm: https://helloacm.com/teaching-kids-programming-single-source-shortest-path-algorithm-in-a-directed-unweighted-graph-using-breadth-first-search/
   practice: https://leetcode.com/problems/word-ladder/
+  related: [364, 500, 507]
 ---
 
 Shipments from the same port can share a single breadth-first search.

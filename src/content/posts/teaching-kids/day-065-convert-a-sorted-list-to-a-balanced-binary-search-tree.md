@@ -3,7 +3,7 @@ slug: teaching-kids-day-65-convert-a-sorted-list-to-a-balanced-binary-search-tre
 title: "Convert a Sorted List to a Balanced Binary Search Tree"
 description: "Which value should become the root of a balanced search tree?"
 date: 2021-01-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Tree balancing, Divide and conquer]
 lesson:
   day: 65
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1w54y1x7RR/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-convert-a-sorted-list-to-a-balanced-binary-search-tree/
   practice: https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+  related: [624, 397]
 ---
 
 Which value should become the root of a balanced search tree?

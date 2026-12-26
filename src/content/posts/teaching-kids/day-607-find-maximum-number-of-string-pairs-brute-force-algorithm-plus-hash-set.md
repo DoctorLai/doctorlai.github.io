@@ -3,7 +3,7 @@ slug: teaching-kids-day-607-find-maximum-number-of-string-pairs-brute-force-algo
 title: "Find Maximum Number of String Pairs (Brute Force Algorithm + Hash Set)"
 description: "A reversed word tells us exactly which earlier partner to seek."
 date: 2023-06-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, String reversal, Hash sets, Pair counting]
 lesson:
   day: 607
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7251170381409878531
   helloacm: https://helloacm.com/teaching-kids-programming-find-maximum-number-of-string-pairs-brute-force-algorithm-hash-set/
   leetcode: https://leetcode.com/problems/find-maximum-number-of-string-pairs/
+  related: [608, 675]
 ---
 
 A reversed word tells us exactly which earlier partner to seek.

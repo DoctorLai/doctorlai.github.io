@@ -3,7 +3,7 @@ slug: teaching-kids-day-642-recursive-algorithms-to-compute-the-k-th-symbol-in-g
 title: "Recursive Algorithms to Compute the K-th Symbol in Grammar"
 description: "A symbol in the grammar can be found by following its ancestors instead of building a whole row."
 date: 2023-10-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Binary grammar, Parent-child relations, Parity]
 lesson:
   day: 642
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7300256491494179391
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithms-to-compute-the-k-th-symbol-in-grammar/
   leetcode: https://leetcode.com/problems/k-th-symbol-in-grammar/
+  related: [465, 621]
 ---
 
 A symbol in the grammar can be found by following its ancestors instead of building a whole row.

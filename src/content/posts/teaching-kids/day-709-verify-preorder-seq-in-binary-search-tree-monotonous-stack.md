@@ -3,7 +3,7 @@ slug: teaching-kids-day-709-verify-preorder-seq-in-binary-search-tree-monotonous
 title: "Verify Preorder Seq in Binary Search Tree (Monotonous Stack)"
 description: "How can a stack expose an impossible preorder traversal without rebuilding the tree?"
 date: 2025-06-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Binary search trees, Preorder traversal, Monotonic stack]
 lesson:
   day: 709
@@ -15,6 +15,7 @@ lesson:
   facebook: https://www.facebook.com/reel/945908175096147
   helloacm: https://helloacm.com/teaching-kids-programming-verify-preorder-sequence-in-binary-search-tree-monotonous-stack/
   leetcode: https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/
+  related: [147, 28, 425]
 ---
 
 How can a stack expose an impossible preorder traversal without rebuilding the tree?

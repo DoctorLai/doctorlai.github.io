@@ -3,7 +3,7 @@ slug: teaching-kids-day-590-compute-average-of-an-array-excluding-max-and-min-ma
 title: "Compute Average of an Array Excluding Max and Min (Math)"
 description: "How can we average the middle salaries without sorting them?"
 date: 2023-05-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Arithmetic mean, Extrema, Linear scan]
 lesson:
   day: 590
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7229785771534877240
   helloacm: https://helloacm.com/teaching-kids-programming-compute-average-of-an-array-excluding-max-and-min/
   leetcode: https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/
+  related: [14, 610]
 ---
 
 How can we average the middle salaries without sorting them?

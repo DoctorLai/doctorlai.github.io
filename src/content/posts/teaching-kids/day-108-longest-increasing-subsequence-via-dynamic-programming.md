@@ -3,7 +3,7 @@ slug: teaching-kids-day-108-longest-increasing-subsequence-via-dynamic-programmi
 title: "Longest Increasing Subsequence via Dynamic Programming"
 description: "An increasing subsequence can keep its best length at each possible ending position."
 date: 2021-03-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Longest increasing subsequence, Arrays, Sequence reconstruction]
 lesson:
   day: 108
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xh411Q7cE/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-increasing-subsequence-via-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/longest-increasing-subsequence/
+  related: [322, 382, 452]
 ---
 
 An increasing subsequence can keep its best length at each possible ending position.

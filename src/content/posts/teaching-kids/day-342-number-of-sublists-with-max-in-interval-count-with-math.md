@@ -3,7 +3,7 @@ slug: teaching-kids-day-342-number-of-sublists-with-max-in-interval-count-with-m
 title: "Number of Sublists with Max in Interval (Count with Math)"
 description: "A lower and upper bound on a maximum can be handled by two simpler counts."
 date: 2021-11-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Subarrays, Bounded maximum, Counting]
 lesson:
   day: 342
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7035668224142213639
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-sublists-with-max-in-interval/
   practice: https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/
+  related: [339, 248]
 ---
 
 A lower and upper bound on a maximum can be handled by two simpler counts.

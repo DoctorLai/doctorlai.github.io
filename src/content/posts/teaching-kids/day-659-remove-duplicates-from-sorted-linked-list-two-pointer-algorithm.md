@@ -3,7 +3,7 @@ slug: teaching-kids-day-659-remove-duplicates-from-sorted-linked-list-two-pointe
 title: "Remove Duplicates from Sorted Linked List (Two Pointer Algorithm)"
 description: "Sorting makes equal values form a single run in a linked list."
 date: 2024-01-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Two pointers, Duplicate removal, Sorted lists]
 lesson:
   day: 659
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7327630765897417250
   helloacm: https://helloacm.com/teaching-kids-programming-remove-duplicates-from-sorted-linked-list-two-pointer-algorithm/
   leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
+  related: [660, 326]
 ---
 
 Sorting makes equal values form a single run in a linked list.

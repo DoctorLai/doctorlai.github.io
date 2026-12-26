@@ -3,7 +3,7 @@ slug: teaching-kids-day-216-recursive-dfs-algorithm-to-check-if-two-binary-trees
 title: "Recursive DFS Algorithm to Check If Two Binary Trees are Same"
 description: "Two trees are equal only when both shape and values agree."
 date: 2021-06-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Tree equality]
 lesson:
   day: 216
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Uy4y1T7CJ/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-depth-first-search-algorithm-to-check-if-two-binary-trees-are-same/
   leetcode: https://leetcode.com/problems/same-tree/
+  related: [217, 82]
 ---
 
 Two trees are equal only when both shape and values agree.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-302-progressive-stairs-via-simulation-binary-search-or-m
 title: "Progressive Stairs via Simulation - Binary Search or Math"
 description: "How many complete staircase rows can eight coins fill?"
 date: 2021-10-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Triangular numbers, Simulation, Boundary search]
 lesson:
   day: 302
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7017210703975023141
   helloacm: https://helloacm.com/teaching-kids-programming-build-progressive-stairs-row-by-row-via-simulation-binary-search-or-math-algorithm/
   leetcode: https://leetcode.com/problems/arranging-coins/
+  related: [17, 544, 177]
 ---
 
 How many complete staircase rows can eight coins fill?

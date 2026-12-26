@@ -3,7 +3,7 @@ slug: teaching-kids-day-448-tree-detection-algorithm-via-union-find-plus-disjoin
 title: "Tree Detection Algorithm via Union Find + Disjoint Set (Determine a Binary Tree)"
 description: "Adding one edge at a time gives a different test for a tree."
 date: 2022-04-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Tree detection, Union-find, Cycle detection]
 lesson:
   day: 448
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7087637119144821278
   helloacm: https://helloacm.com/teaching-kids-programming-tree-detection-via-union-find-disjoint-set-determine-a-binary-tree/
   leetcode: https://leetcode.com/problems/graph-valid-tree/
+  related: [446, 447]
 ---
 
 Adding one edge at a time gives a different test for a tree.

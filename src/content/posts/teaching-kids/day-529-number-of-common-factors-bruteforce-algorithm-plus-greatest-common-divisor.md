@@ -3,7 +3,7 @@ slug: teaching-kids-day-529-number-of-common-factors-bruteforce-algorithm-plus-g
 title: "Number of Common Factors (Bruteforce Algorithm + Greatest Common Divisor)"
 description: "Every common factor of two positive integers divides their greatest common divisor."
 date: 2022-10-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Divisors, Greatest common divisor, Brute force]
 lesson:
   day: 529
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-common-factors-bruteforce-algorithm-greatest-common-divisor/
   leetcode: https://leetcode.com/problems/number-of-common-factors/
   justyy: https://justyy.com/archives/69100
+  related: [13, 252, 231]
 ---
 
 Every common factor of two positive integers divides their greatest common divisor.

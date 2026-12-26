@@ -3,7 +3,7 @@ slug: teaching-kids-day-54-logarithm-algorithm-to-compute-the-power-x-n-function
 title: "Logarithm Algorithm to Compute the Power x^n Function"
 description: "How many multiplications does it take to raise a number to the thirteenth power?"
 date: 2021-01-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Exponentiation by squaring, Divide and conquer, Time complexity]
 lesson:
   day: 54
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1QX4y1K7Lr/
   helloacm: https://helloacm.com/teaching-kids-programming-logarithm-algorithm-to-compute-the-power-xn-function/
   practice: https://leetcode.com/problems/powx-n/
+  related: [280, 404]
 ---
 
 How many multiplications does it take to raise a number to the thirteenth power?

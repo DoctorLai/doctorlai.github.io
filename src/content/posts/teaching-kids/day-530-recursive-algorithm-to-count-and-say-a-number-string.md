@@ -3,7 +3,7 @@ slug: teaching-kids-day-530-recursive-algorithm-to-count-and-say-a-number-string
 title: "Recursive Algorithm to Count and Say a Number String"
 description: "Count and Say describes consecutive runs, not overall character frequencies."
 date: 2022-10-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Count and Say, Run-length encoding, Recursion]
 lesson:
   day: 530
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7157775622343754278
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-count-and-say-a-number-string/
   leetcode: https://leetcode.com/problems/count-and-say/
+  related: [154, 318]
 ---
 
 Count and Say describes consecutive runs, not overall character frequencies.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-569-binary-tree-zigzag-level-order-traversal-via-breadth
 title: "Binary Tree Zigzag Level Order Traversal (via Breadth First Search Algorithm)"
 description: "A zigzag traversal changes how we report a level, not which children belong to the next level."
 date: 2023-02-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Zigzag traversal]
 lesson:
   day: 569
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7203728235807375887
   helloacm: https://helloacm.com/teaching-kids-programming-binary-tree-zigzag-level-order-traversal-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+  related: [468, 210]
 ---
 
 A zigzag traversal changes how we report a level, not which children belong to the next level.

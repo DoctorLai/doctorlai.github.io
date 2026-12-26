@@ -3,7 +3,7 @@ slug: teaching-kids-day-667-paint-fences-no-3-consecutive-same-colours-top-down-
 title: "Paint Fences (No 3 Consecutive Same Colours) - Top Down Dynamic Programming Algorithm (Recursion + Memoization)"
 description: "Counting fence colourings requires knowing whether the last colour was already repeated."
 date: 2024-02-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Fence painting, Recursion, Memoization]
 lesson:
   day: 667
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7343232828102541839
   helloacm: https://helloacm.com/teaching-kids-programming-paint-fences-no-3-consecutive-same-colours-top-down-dynamic-programming-algorithm-recursion-memoization/
   leetcode: https://leetcode.com/problems/paint-fence/
+  related: [668, 430]
 ---
 
 Counting fence colourings requires knowing whether the last colour was already repeated.

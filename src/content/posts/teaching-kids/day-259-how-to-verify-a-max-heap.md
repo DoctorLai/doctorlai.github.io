@@ -3,7 +3,7 @@ slug: teaching-kids-day-259-how-to-verify-a-max-heap
 title: "How to Verify a Max Heap?"
 description: "Which comparisons are enough to check an array representation of a max-heap?"
 date: 2021-08-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Max-heaps, Arrays, Heap property]
 lesson:
   day: 259
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19q4y1Q75Z/
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-verify-a-max-heap/
   practice: https://leetcode.com/problems/kth-largest-element-in-an-array/
+  related: [42, 566]
 ---
 
 Which comparisons are enough to check an array representation of a max-heap?

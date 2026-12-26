@@ -3,7 +3,7 @@ slug: teaching-kids-day-599-introduction-to-units-of-information-byte-kb-mb-gb-t
 title: "Introduction to Units of Information (Byte, KB, MB, GB, TB, PB)"
 description: "Why can two programs report different sizes for the same file?"
 date: 2023-05-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Data formats, Bits and bytes, Storage units, Binary prefixes]
 lesson:
   day: 599
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7240900779622531596
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-units-of-information-byte-kb-mb-gb-tb-pb/
   practice: https://leetcode.com/problems/utf-8-validation/
+  related: [35, 72]
 ---
 
 Why can two programs report different sizes for the same file?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-543-nearest-exit-from-entrance-in-maze-via-iterative-dee
 title: "Nearest Exit from Entrance in Maze via Iterative Deepening Search Algorithm (IDS)"
 description: "How can we find the nearest exit while exploring only a limited depth at a time?"
 date: 2022-12-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Mazes, Iterative deepening, Shortest paths]
 lesson:
   day: 543
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7174788238082015802
   helloacm: https://helloacm.com/teaching-kids-programming-nearest-exit-from-entrance-in-maze-via-iterative-deepening-search-algorithm-ids/
   leetcode: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+  related: [542, 540, 159]
 ---
 
 How can we find the nearest exit while exploring only a limited depth at a time?

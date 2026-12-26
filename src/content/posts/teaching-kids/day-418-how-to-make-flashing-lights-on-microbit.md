@@ -3,7 +3,7 @@ slug: teaching-kids-day-418-how-to-make-flashing-lights-on-microbit
 title: "How to Make Flashing Lights on Microbit?"
 description: "A flashing display is a sequence of still pictures."
 date: 2022-03-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, micro:bit, LED display, Nested loops, Animation]
 lesson:
   day: 418
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-make-flashing-lights-on-microbit/
   justyy: https://justyy.com/archives/31308
   practice: https://leetcode.com/problems/game-of-life/
+  related: [408, 409]
 ---
 
 A flashing display is a sequence of still pictures.

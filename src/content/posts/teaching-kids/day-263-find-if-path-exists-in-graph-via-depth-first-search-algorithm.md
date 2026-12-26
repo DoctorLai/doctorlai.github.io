@@ -3,7 +3,7 @@ slug: teaching-kids-day-263-find-if-path-exists-in-graph-via-depth-first-search-
 title: "Find if Path Exists in Graph via Depth First Search Algorithm"
 description: "A depth-first path search can abandon a branch without losing the rest of the graph."
 date: 2021-08-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Depth-first search, Reachability, Undirected graphs]
 lesson:
   day: 263
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xh411i7uH/
   helloacm: https://helloacm.com/teaching-kids-programming-find-if-path-exists-in-graph-via-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/find-if-path-exists-in-graph/
+  related: [261, 269]
 ---
 
 A depth-first path search can abandon a branch without losing the rest of the graph.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-447-tree-detection-via-depth-first-search-algorithm-dete
 title: "Tree Detection via Depth First Search Algorithm (Determine a Binary Tree via Recursion)"
 description: "A depth-first tree check must distinguish a return edge from a cycle."
 date: 2022-04-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Tree detection, Depth-first search, Cycle detection]
 lesson:
   day: 447
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7086573883981038117
   helloacm: https://helloacm.com/teaching-kids-programming-tree-detection-via-depth-first-search-algorithm-determine-a-binary-tree-via-recursion/
   leetcode: https://leetcode.com/problems/graph-valid-tree/
+  related: [446, 448]
 ---
 
 A depth-first tree check must distinguish a return edge from a cycle.

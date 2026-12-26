@@ -3,7 +3,7 @@ slug: teaching-kids-day-696-convert-array-to-linked-list-and-vice-versa
 title: "Convert Array to Linked List and Vice Versa"
 description: "How can we move from an array to a linked list without losing the order?"
 date: 2024-07-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Arrays, List conversion, Tail pointers]
 lesson:
   day: 696
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OBhbk1BCF
   helloacm: https://helloacm.com/teaching-kids-programming-convert-array-to-linked-list-and-vice-versa/
   practice: https://leetcode.com/problems/middle-of-the-linked-list/
+  related: [39, 325]
 ---
 
 How can we move from an array to a linked list without losing the order?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-532-number-of-valid-clock-times
 title: "Number of Valid Clock Times"
 description: "Sometimes checking every possible answer is simpler than listing all the cases."
 date: 2022-10-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Clock times, Wildcards, Brute force]
 lesson:
   day: 532
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7159702562818654723
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-valid-clock-times/
   leetcode: https://leetcode.com/problems/number-of-valid-clock-times/
+  related: [676, 156]
 ---
 
 Sometimes checking every possible answer is simpler than listing all the cases.

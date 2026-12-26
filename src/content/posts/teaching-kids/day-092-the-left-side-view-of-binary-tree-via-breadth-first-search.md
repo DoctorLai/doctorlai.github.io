@@ -3,7 +3,7 @@ slug: teaching-kids-day-92-the-left-side-view-of-binary-tree-via-breadth-first-s
 title: "The Left Side View of Binary Tree via Breadth First Search"
 description: "The left view of a tree contains one visible node per level."
 date: 2021-02-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Left side view, Breadth-first search]
 lesson:
   day: 92
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1qK4y1S7Ab/
   helloacm: https://helloacm.com/teaching-kids-programming-the-left-side-view-of-binary-tree-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/binary-tree-right-side-view/
+  related: [428, 205]
 ---
 
 The left view of a tree contains one visible node per level.

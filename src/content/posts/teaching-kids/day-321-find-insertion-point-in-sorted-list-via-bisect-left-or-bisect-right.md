@@ -3,7 +3,7 @@ slug: teaching-kids-day-321-find-insertion-point-in-sorted-list-via-bisect-left-
 title: "Find Insertion Point in Sorted List via bisect_left or bisect_right"
 description: "What can two insertion positions tell us about duplicate values?"
 date: 2021-11-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Sorted lists, bisect_left, bisect_right]
 lesson:
   day: 321
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7025645457728602632
   helloacm: https://helloacm.com/teaching-kids-programming-find-insertion-point-in-sorted-list-via-bisect_left-or-bisect_right/
   practice: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+  related: [196, 301, 554]
 ---
 
 What can two insertion positions tell us about duplicate values?

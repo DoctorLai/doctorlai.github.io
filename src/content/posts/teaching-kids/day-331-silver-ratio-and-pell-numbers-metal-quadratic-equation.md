@@ -3,7 +3,7 @@ slug: teaching-kids-day-331-silver-ratio-and-pell-numbers-metal-quadratic-equati
 title: "Silver Ratio and Pell Numbers (Metal Quadratic Equation)"
 description: "What changes when we double the most recent term in a Fibonacci-style rule?"
 date: 2021-11-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Silver ratio, Pell numbers, Quadratic equations]
 lesson:
   day: 331
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7030322286276117029
   helloacm: https://helloacm.com/teaching-kids-programming-silver-ratio-and-pell-numbers-metal-quadratic-equation/
   practice: https://leetcode.com/problems/fibonacci-number/
+  related: [319, 296]
 ---
 
 What changes when we double the most recent term in a Fibonacci-style rule?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-526-finding-path-sum-in-binary-tree-via-recursive-depth-
 title: "Finding Path Sum in Binary Tree via Recursive Depth First Search Algorithm"
 description: "A root-to-leaf sum is complete only when we actually reach a leaf."
 date: 2022-10-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Path sums, Depth-first search]
 lesson:
   day: 526
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7152128121028903457
   helloacm: https://helloacm.com/teaching-kids-programming-finding-path-sum-in-binary-tree-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/path-sum/
+  related: [527, 121]
 ---
 
 A root-to-leaf sum is complete only when we actually reach a leaf.

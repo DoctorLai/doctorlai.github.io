@@ -3,7 +3,7 @@ slug: teaching-kids-day-272-equal-tree-partition-via-recursive-depth-first-searc
 title: "Equal Tree Partition via Recursive Depth First Search"
 description: "Cutting a single tree edge separates one complete subtree from everything else."
 date: 2021-08-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree partitioning, Subtree sums, Depth-first search]
 lesson:
   day: 272
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1y3411B73z/
   helloacm: https://helloacm.com/teaching-kids-programming-equal-tree-partition-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/equal-tree-partition/
+  related: [361, 149]
 ---
 
 Cutting a single tree edge separates one complete subtree from everything else.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-522-what-is-json-simply-explained
 title: "What is JSON? Simply Explained"
 description: "JSON gives programs a common way to describe structured data."
 date: 2022-09-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Data formats, JSON, Objects, Arrays]
 lesson:
   day: 522
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7147255376436527649
   helloacm: https://helloacm.com/teaching-kids-programming-what-is-json-simply-explained/
   practice: https://leetcode.com/problems/convert-object-to-json-string/
+  related: [525, 579]
 ---
 
 JSON gives programs a common way to describe structured data.

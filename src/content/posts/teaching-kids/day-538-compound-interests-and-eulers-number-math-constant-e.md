@@ -3,7 +3,7 @@ slug: teaching-kids-day-538-compound-interests-and-eulers-number-math-constant-e
 title: "Compound Interests and Euler's number (Math Constant E)"
 description: "How much difference does the compounding interval make when the nominal annual rate stays fixed?"
 date: 2022-11-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Compound interest, Euler's number, Exponential growth]
 lesson:
   day: 538
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7167669972225753603
   helloacm: https://helloacm.com/teaching-kids-programming-compound-interests-and-eulers-number-math-constant-e/
   practice: https://leetcode.com/problems/powx-n/
+  related: [404, 422]
 ---
 
 How much difference does the compounding interval make when the nominal annual rate stays fixed?

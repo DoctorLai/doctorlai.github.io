@@ -3,7 +3,7 @@ slug: teaching-kids-day-121-depth-first-search-to-sum-root-to-leaf-numbers-in-bi
 title: "Depth First Search to Sum Root to Leaf Numbers in Binary Tree"
 description: "A depth-first traversal can build a number without assembling a string."
 date: 2021-03-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Depth-first search, Root-to-leaf paths]
 lesson:
   day: 121
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV15A411N78u/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-sum-the-root-to-leaf-numbers-in-binary-tree/
   leetcode: https://leetcode.com/problems/sum-root-to-leaf-numbers/
+  related: [120, 526]
 ---
 
 A depth-first traversal can build a number without assembling a string.

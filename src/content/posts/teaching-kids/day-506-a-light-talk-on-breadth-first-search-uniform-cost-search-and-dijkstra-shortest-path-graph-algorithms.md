@@ -3,7 +3,7 @@ slug: teaching-kids-day-506-a-light-talk-on-breadth-first-search-uniform-cost-se
 title: "A Light Talk on Breadth First Search, Uniform Cost Search and Dijkstra Shortest Path Graph Algorithms"
 description: "Choosing the next vertex depends on what a step costs."
 date: 2022-08-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Breadth-first search, Uniform-cost search, Dijkstra's algorithm]
 lesson:
   day: 506
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7128022928129851911
   helloacm: https://helloacm.com/teaching-kids-programming-a-light-talk-on-breadth-first-search-uniform-cost-search-and-dijkstra-shortest-path-graph-algorithms/
   practice: https://leetcode.com/problems/network-delay-time/
+  related: [387, 505, 270]
 ---
 
 Choosing the next vertex depends on what a step costs.

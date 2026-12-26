@@ -3,7 +3,7 @@ slug: teaching-kids-day-175-cartesian-product-in-python-via-depth-first-search-a
 title: "Cartesian Product in Python via Depth First Search Algorithm"
 description: "A Cartesian product makes one independent choice from each group."
 date: 2021-05-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Cartesian product, Depth-first search, Python]
 lesson:
   day: 175
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1f54y1577S/
   helloacm: https://helloacm.com/teaching-kids-programming-implementation-of-cartesian-product-in-python-via-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+  related: [499, 433]
 ---
 
 A Cartesian product makes one independent choice from each group.

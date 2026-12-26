@@ -3,7 +3,7 @@ slug: teaching-kids-day-315-image-flood-fill-via-depth-first-search-dfs-and-brea
 title: "Image Flood Fill via Depth First Search (DFS) and Breadth First Search (BFS) Algorithm"
 description: "A paint bucket changes a connected patch, not every matching pixel in the picture."
 date: 2021-10-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Flood fill, Depth-first search, Breadth-first search]
 lesson:
   day: 315
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7023143711848694302
   helloacm: https://helloacm.com/teaching-kids-programming-image-flood-fill-via-dfs-and-bfs-algorithm/
   practice: https://leetcode.com/problems/flood-fill/
+  related: [444, 445, 207]
 ---
 
 A paint bucket changes a connected patch, not every matching pixel in the picture.

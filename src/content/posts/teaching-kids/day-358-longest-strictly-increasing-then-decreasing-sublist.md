@@ -3,7 +3,7 @@ slug: teaching-kids-day-358-longest-strictly-increasing-then-decreasing-sublist
 title: "Longest Strictly Increasing Then Decreasing Sublist"
 description: "A mountain needs both an uphill run and a downhill run."
 date: 2021-12-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Mountain arrays, Subarrays, Monotonicity]
 lesson:
   day: 358
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7040884326002590238
   helloacm: https://helloacm.com/teaching-kids-programming-longest-strictly-increasing-then-decreasing-sublist/
   practice: https://leetcode.com/problems/longest-mountain-in-array/
+  related: [218, 528]
 ---
 
 A mountain needs both an uphill run and a downhill run.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-45-palindrome-permutation-algorithm
 title: "Palindrome Permutation Algorithm"
 description: "Can we decide whether some rearrangement is a palindrome without trying the permutations?"
 date: 2021-01-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Palindromes, Permutations, Frequency counting]
 lesson:
   day: 45
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Yv411x7tf/
   helloacm: https://helloacm.com/teaching-kids-programming-palindrome-permutation-algorithm/
   practice: https://leetcode.com/problems/palindrome-permutation/
+  related: [127, 454, 647]
 ---
 
 Can we decide whether some rearrangement is a palindrome without trying the permutations?

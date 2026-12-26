@@ -3,7 +3,7 @@ slug: teaching-kids-day-236-brick-layout-unlimited-knapsack-via-bottom-up-dp-alg
 title: "Brick Layout (Unlimited Knapsack) via Bottom Up DP Algorithm"
 description: "We can count brick layouts by building up from the empty row."
 date: 2021-07-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Unbounded knapsack, Tiling, Tabulation]
 lesson:
   day: 236
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1KX4y1A7ER/
   helloacm: https://helloacm.com/teaching-kids-programming-brick-layout-unlimited-knapsack-via-bottom-up-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/combination-sum-iv/
+  related: [235, 363]
 ---
 
 We can count brick layouts by building up from the empty row.

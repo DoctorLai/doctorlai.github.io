@@ -3,7 +3,7 @@ slug: teaching-kids-day-274-recursive-dfs-to-compute-the-max-average-of-a-binary
 title: "Recursive DFS to Compute the Max Average of a Binary SubTree"
 description: "A subtree average needs two pieces of information from each child."
 date: 2021-09-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Subtree averages, Depth-first search, Node counting]
 lesson:
   day: 274
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1pf4y1J76Y/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-depth-first-search-algorithm-to-compute-the-max-average-of-a-binary-subtree/
   leetcode: https://leetcode.com/problems/maximum-average-subtree/
+  related: [490, 149]
 ---
 
 A subtree average needs two pieces of information from each child.

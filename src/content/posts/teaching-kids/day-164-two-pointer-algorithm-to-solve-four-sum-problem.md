@@ -3,7 +3,7 @@ slug: teaching-kids-day-164-two-pointer-algorithm-to-solve-four-sum-problem
 title: "Two Pointer Algorithm to Solve Four Sum Problem"
 description: "Sorting replaces the last two loops of a Four Sum search with a single walk."
 date: 2021-05-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Four Sum, Sorting, Pair sums]
 lesson:
   day: 164
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ao4y127Pr/
   helloacm: https://helloacm.com/teaching-kids-programming-two-pointer-algorithm-to-solve-four-sum-problem/
   practice: https://leetcode.com/problems/4sum/
+  related: [162, 124, 223]
 ---
 
 Sorting replaces the last two loops of a Four Sum search with a single walk.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-78-bfs-to-check-if-all-leaves-in-same-level-of-binary-tr
 title: "BFS to Check if All Leaves in Same Level of Binary Tree"
 description: "Breadth-first search can test leaf depths without storing a depth on each node."
 date: 2021-02-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Leaf depth]
 lesson:
   day: 78
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Qt4y1B7Pv/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-check-if-all-leaves-in-same-level-of-binary-tree/
   practice: https://leetcode.com/problems/binary-tree-level-order-traversal/
+  related: [77, 87]
 ---
 
 Breadth-first search can test leaf depths without storing a depth on each node.

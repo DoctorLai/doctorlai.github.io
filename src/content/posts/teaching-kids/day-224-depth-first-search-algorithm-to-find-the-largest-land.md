@@ -3,7 +3,7 @@ slug: teaching-kids-day-224-depth-first-search-algorithm-to-find-the-largest-lan
 title: "Depth First Search Algorithm to Find the Largest Land"
 description: "What should a flood fill return if we want the largest island instead of the number of islands?"
 date: 2021-07-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Islands, Flood fill, Depth-first search]
 lesson:
   day: 224
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1rL411p75H/
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-search-algorithm-to-find-the-largest-land/
   practice: https://leetcode.com/problems/max-area-of-island/
+  related: [207, 275, 315]
 ---
 
 What should a flood fill return if we want the largest island instead of the number of islands?

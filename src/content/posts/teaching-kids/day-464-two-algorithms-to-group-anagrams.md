@@ -3,7 +3,7 @@ slug: teaching-kids-day-464-two-algorithms-to-group-anagrams
 title: "Two Algorithms to Group Anagrams"
 description: "Anagram grouping starts by choosing a key that is independent of character order."
 date: 2022-05-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Anagrams, Sorting, Frequency counting]
 lesson:
   day: 464
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7094391170578514445
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-group-anagrams/
   leetcode: https://leetcode.com/problems/group-anagrams/
+  related: [186, 12]
 ---
 
 Anagram grouping starts by choosing a key that is independent of character order.

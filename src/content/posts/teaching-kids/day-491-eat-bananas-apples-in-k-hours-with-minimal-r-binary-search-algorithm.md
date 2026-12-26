@@ -3,7 +3,7 @@ slug: teaching-kids-day-491-eat-bananas-apples-in-k-hours-with-minimal-r-binary-
 title: "Eat Bananas/Apples in K Hours with Minimal R (Binary Search Algorithm)"
 description: "Why does the required time decrease as the eating speed increases?"
 date: 2022-06-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Minimum speed, Monotone predicates, Ceiling division]
 lesson:
   day: 491
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7113151841449607688
   helloacm: https://helloacm.com/teaching-kids-programming-binary-search-algorithm-to-eat-bananas-apples-in-k-hours/
   leetcode: https://leetcode.com/problems/koko-eating-bananas/
+  related: [56]
 ---
 
 Why does the required time decrease as the eating speed increases?

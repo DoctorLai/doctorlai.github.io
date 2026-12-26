@@ -3,7 +3,7 @@ slug: teaching-kids-day-683-introduction-to-sql-inner-join-query-select
 title: "Introduction to SQL Inner Join Query (SELECT)"
 description: "Which rows survive an inner join?"
 date: 2024-05-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Inner join, Join conditions, Matching rows]
 lesson:
   day: 683
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OiQFx5gLO
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/employees-earning-more-than-their-managers/
+  related: [684, 685, 686]
 ---
 
 Which rows survive an inner join?

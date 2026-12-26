@@ -3,7 +3,7 @@ slug: teaching-kids-day-241-sum-of-unique-elements
 title: "Sum of Unique Elements"
 description: "A unique element contributes its value, not its frequency."
 date: 2021-07-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Unique elements, Frequency counting, Arrays]
 lesson:
   day: 241
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV16w41197dh/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-unique-elements/
   practice: https://leetcode.com/problems/sum-of-unique-elements/
+  related: [251, 437]
 ---
 
 A unique element contributes its value, not its frequency.

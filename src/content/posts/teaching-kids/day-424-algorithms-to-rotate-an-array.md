@@ -3,7 +3,7 @@ slug: teaching-kids-day-424-algorithms-to-rotate-an-array
 title: "Algorithms to Rotate an Array"
 description: "Rotating a list is a change of starting position, not a sort."
 date: 2022-03-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Array rotation, Slicing, Modular arithmetic]
 lesson:
   day: 424
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7076202667973804558
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-rotate-an-array/
   leetcode: https://leetcode.com/problems/rotate-array/
+  related: [631, 181]
 ---
 
 Rotating a list is a change of starting position, not a sort.

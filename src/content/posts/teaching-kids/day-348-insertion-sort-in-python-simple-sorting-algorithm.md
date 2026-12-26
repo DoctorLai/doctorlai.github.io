@@ -3,7 +3,7 @@ slug: teaching-kids-day-348-insertion-sort-in-python-simple-sorting-algorithm
 title: "Insertion Sort in Python (Simple Sorting Algorithm)"
 description: "Insertion sort keeps a sorted prefix while reading new values one at a time."
 date: 2021-12-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Insertion sort, Sorted prefixes, Python]
 lesson:
   day: 348
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7037622973640999460
   helloacm: https://helloacm.com/teaching-kids-programming-insertion-sort-in-python-simple-sorting-algorithm/
   leetcode: https://leetcode.com/problems/sort-an-array/
+  related: [346, 347]
 ---
 
 Insertion sort keeps a sorted prefix while reading new values one at a time.

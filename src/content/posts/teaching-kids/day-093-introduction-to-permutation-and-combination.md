@@ -3,7 +3,7 @@ slug: teaching-kids-day-93-introduction-to-permutation-and-combination
 title: "Introduction to Permutation and Combination"
 description: "Does swapping two chosen items make a different answer?"
 date: 2021-02-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Permutations, Combinations, Factorials]
 lesson:
   day: 93
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1bZ4y1A7Zq/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-permutation-and-combination/
   practice: https://leetcode.com/problems/combinations/
+  related: [519, 111, 118]
 ---
 
 Does swapping two chosen items make a different answer?

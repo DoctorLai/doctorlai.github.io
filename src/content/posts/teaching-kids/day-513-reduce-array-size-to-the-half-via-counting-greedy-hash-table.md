@@ -3,7 +3,7 @@ slug: teaching-kids-day-513-reduce-array-size-to-the-half-via-counting-greedy-ha
 title: "Reduce Array Size to The Half via Counting (Greedy, Hash Table)"
 description: "If removing one value deletes all its copies, which value should go first?"
 date: 2022-08-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Arrays, Frequency counting, Hash tables]
 lesson:
   day: 513
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7134428053148533284
   helloacm: https://helloacm.com/teaching-kids-programming-reduce-array-size-to-the-half-via-counting-hash-table/
   leetcode: https://leetcode.com/problems/reduce-array-size-to-the-half/
+  related: [669, 443, 674]
 ---
 
 If removing one value deletes all its copies, which value should go first?

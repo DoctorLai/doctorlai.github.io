@@ -3,7 +3,7 @@ slug: teaching-kids-day-654-pseudo-palindromic-paths-in-a-binary-tree-breadth-fi
 title: "Pseudo-Palindromic Paths in a Binary Tree (Breadth First Search Algorithm, Iterative Preorder/Reversed Preorder)"
 description: "A queue entry can carry the parity history of one tree path."
 date: 2023-12-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Palindromes, Breadth-first search, Bitmasks]
 lesson:
   day: 654
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7320944195777561124
   helloacm: https://helloacm.com/teaching-kids-programming-pseudo-palindromic-paths-in-a-binary-tree-breadth-first-search-algorithm-iterative-preorder-reversed-preorder/
   leetcode: https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/
+  related: [651, 575]
 ---
 
 A queue entry can carry the parity history of one tree path.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-555-sum-of-number-and-its-reverse-bruteforce-algorithm
 title: "Sum of Number and Its Reverse (Bruteforce Algorithm)"
 description: "Can a number be written as an integer plus its digit reversal?"
 date: 2023-01-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Digit reversal, Addition, Brute force]
 lesson:
   day: 555
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7188947023058436612
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-number-and-its-reverse-bruteforce-algorithm/
   leetcode: https://leetcode.com/problems/sum-of-number-and-its-reverse/
+  related: [675, 95]
 ---
 
 Can a number be written as an integer plus its digit reversal?

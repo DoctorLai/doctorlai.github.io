@@ -3,7 +3,7 @@ slug: teaching-kids-day-375-split-string-with-same-distinct-counts-sliding-windo
 title: "Split String with Same Distinct Counts (Sliding Window)"
 description: "How many cuts leave the same number of distinct letters on both sides?"
 date: 2022-01-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Strings, Distinct characters, Frequency counting]
 lesson:
   day: 375
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7048349968045703717
   helloacm: https://helloacm.com/teaching-kids-programming-split-string-with-same-distinct-counts-sliding-window/
   practice: https://leetcode.com/problems/number-of-good-ways-to-split-a-string/
+  related: [281, 485]
 ---
 
 How many cuts leave the same number of distinct letters on both sides?

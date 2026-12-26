@@ -3,7 +3,7 @@ slug: teaching-kids-day-143-using-heap-priority-queue-to-generate-nth-ugly-numbe
 title: "Using Heap (Priority Queue) to Generate Nth Ugly Number"
 description: "Repeated multiplication produces ugly numbers in the wrong order and often more than once."
 date: 2021-04-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Ugly numbers, Priority queues, Duplicate removal]
 lesson:
   day: 143
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Mv41177tm/
   helloacm: https://helloacm.com/teaching-kids-programming-using-heap-priority-queue-to-generate-nth-ugly-number/
   leetcode: https://leetcode.com/problems/ugly-number-ii/
+  related: [90, 42]
 ---
 
 Repeated multiplication produces ugly numbers in the wrong order and often more than once.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-2-from-linear-search-to-binary-search-algorithm
 title: "From Linear Search to Binary Search Algorithm"
 description: "How much of a list can we rule out with one comparison?"
 date: 2020-11-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Linear search, Sorted arrays, Time complexity]
 lesson:
   day: 2
@@ -14,6 +14,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-from-linear-search-to-binary-search-algorithm/
   justyy: https://justyy.com/archives/69940
   practice: https://leetcode.com/problems/binary-search/
+  related: [18, 27, 56]
 ---
 
 How much of a list can we rule out with one comparison?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-253-algorithm-to-determine-three-divisors-numbers
 title: "Algorithm to Determine Three Divisors Numbers"
 description: "A number with three positive divisors has a very particular shape."
 date: 2021-08-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Divisors, Prime numbers, Perfect squares]
 lesson:
   day: 253
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1qP4y1x7ja/
   helloacm: https://helloacm.com/teaching-kids-programming-three-divisors/
   leetcode: https://leetcode.com/problems/three-divisors/
+  related: [146, 96]
 ---
 
 A number with three positive divisors has a very particular shape.

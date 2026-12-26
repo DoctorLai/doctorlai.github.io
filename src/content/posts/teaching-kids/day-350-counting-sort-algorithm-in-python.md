@@ -3,7 +3,7 @@ slug: teaching-kids-day-350-counting-sort-algorithm-in-python
 title: "Counting Sort Algorithm in Python"
 description: "When the range is small, counting can replace comparisons."
 date: 2021-12-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Counting sort, Frequency counting, Python]
 lesson:
   day: 350
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7038305711876473352
   helloacm: https://helloacm.com/teaching-kids-programming-counting-sort-algorithm-in-python/
   practice: https://leetcode.com/problems/sort-an-array/
+  related: [577, 346]
 ---
 
 When the range is small, counting can replace comparisons.

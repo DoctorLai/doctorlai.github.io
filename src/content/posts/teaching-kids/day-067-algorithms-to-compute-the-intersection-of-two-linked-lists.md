@@ -3,7 +3,7 @@ slug: teaching-kids-day-67-algorithms-to-compute-the-intersection-of-two-linked-
 title: "Algorithms to Compute the Intersection of Two Linked Lists"
 description: "Two linked lists intersect only if they share an actual node."
 date: 2021-01-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Intersection, Two pointers, Node identity]
 lesson:
   day: 67
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1mf4y1k7w8/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-compute-the-intersection-of-two-linked-lists/
   practice: https://leetcode.com/problems/intersection-of-two-linked-lists/
+  related: [41, 53]
 ---
 
 Two linked lists intersect only if they share an actual node.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-330-solving-math-equation-n-n-plus-19-n-n-0-factorial-fu
 title: "Solving Math Equation n*n+19*n-n!=0 (Factorial Function and Unbounded Bruteforce Algorithm)"
 description: "How long should a search for a factorial equation continue?"
 date: 2021-11-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Factorials, Brute force, Growth rates]
 lesson:
   day: 330
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7029828144496542238
   helloacm: https://helloacm.com/teaching-kids-programming-solving-math-equation-nn19n-n0/
   practice: https://leetcode.com/problems/factorial-trailing-zeroes/
+  related: [71, 10]
 ---
 
 How long should a search for a factorial equation continue?

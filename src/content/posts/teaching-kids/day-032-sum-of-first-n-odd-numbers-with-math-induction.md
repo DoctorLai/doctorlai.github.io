@@ -3,7 +3,7 @@ slug: teaching-kids-day-32-sum-of-first-n-odd-numbers-with-math-induction
 title: "Sum of First N Odd Numbers (with Math Induction)"
 description: "Why do the first few odd numbers add to perfect squares?"
 date: 2020-12-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Odd numbers, Perfect squares, Mathematical induction]
 lesson:
   day: 32
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Ri4y157qT/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-first-n-odd-numbers-with-math-induction/
   practice: https://leetcode.com/problems/find-the-pivot-integer/
+  related: [17, 33, 605]
 ---
 
 Why do the first few odd numbers add to perfect squares?

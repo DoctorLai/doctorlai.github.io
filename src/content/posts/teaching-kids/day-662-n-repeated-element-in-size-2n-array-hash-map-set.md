@@ -3,7 +3,7 @@ slug: teaching-kids-day-662-n-repeated-element-in-size-2n-array-hash-map-set
 title: "N-Repeated Element in Size 2N Array (Hash Map/Set)"
 description: "One value fills half the array and every other value appears just once."
 date: 2024-01-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Arrays, Duplicate detection, Hash sets]
 lesson:
   day: 662
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7331741463984177664
   helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-hash-map-set/
   leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+  related: [664, 663, 665]
 ---
 
 One value fills half the array and every other value appears just once.

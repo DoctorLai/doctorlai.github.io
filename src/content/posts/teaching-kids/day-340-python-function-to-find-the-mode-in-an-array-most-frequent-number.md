@@ -3,7 +3,7 @@ slug: teaching-kids-day-340-python-function-to-find-the-mode-in-an-array-most-fr
 title: "Python Function to Find the Mode in an Array (Most Frequent Number)"
 description: "The mode is a value with the largest count, not the largest value."
 date: 2021-11-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Mode, Frequency counting, Python]
 lesson:
   day: 340
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7034614572531057189
   helloacm: https://helloacm.com/teaching-kids-programming-python-function-to-find-the-mode-in-an-array-most-frequent-number/
   practice: https://leetcode.com/problems/top-k-frequent-elements/
+  related: [443, 138]
 ---
 
 The mode is a value with the largest count, not the largest value.

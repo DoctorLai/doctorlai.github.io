@@ -3,7 +3,7 @@ slug: teaching-kids-day-1-recursion-in-five-minutes
 title: "Recursion in Five Minutes"
 description: "What does a recursive call leave unfinished?"
 date: 2020-11-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Call stack, Base cases, Python]
 lesson:
   day: 1
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Va411F7qT/
   helloacm: https://helloacm.com/teaching-kids-programming-recursion-in-five-minutes/
   practice: https://leetcode.com/problems/reverse-linked-list/
+  related: [3, 47, 306]
 ---
 
 What does a recursive call leave unfinished?

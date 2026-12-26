@@ -3,7 +3,7 @@ slug: teaching-kids-day-325-length-of-a-linked-list-recursion-iterative-algorith
 title: "Length of a Linked List (Recursion / Iterative Algorithm)"
 description: "A linked list does not provide a final index from which to read its length."
 date: 2021-11-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, List length, Recursion, Iteration]
 lesson:
   day: 325
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7027376642783871501
   helloacm: https://helloacm.com/teaching-kisd-programming-finding-the-length-of-a-linked-list-recursion-and-iterative-algorithm/
   practice: https://leetcode.com/problems/middle-of-the-linked-list/
+  related: [39, 53, 696]
 ---
 
 A linked list does not provide a final index from which to read its length.

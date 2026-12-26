@@ -3,7 +3,7 @@ slug: teaching-kids-day-438-find-leaves-of-binary-tree-via-recursive-depth-first
 title: "Find Leaves of Binary Tree via Recursive Depth First Search Algorithm"
 description: "Which leaves appear after the original leaves are removed?"
 date: 2022-04-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Leaf removal, Tree height, Depth-first search]
 lesson:
   day: 438
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7082847692056953352
   helloacm: https://helloacm.com/teaching-kids-programming-find-leaves-of-binary-tree-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/find-leaves-of-binary-tree/
+  related: [179, 470]
 ---
 
 Which leaves appear after the original leaves are removed?

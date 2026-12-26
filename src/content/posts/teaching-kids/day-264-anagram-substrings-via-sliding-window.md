@@ -3,7 +3,7 @@ slug: teaching-kids-day-264-anagram-substrings-via-sliding-window
 title: "Anagram Substrings via Sliding Window"
 description: "Anagrams can overlap, so each possible window start matters."
 date: 2021-08-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Anagrams, Substrings, Frequency counting]
 lesson:
   day: 264
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1F64y1v7VB/
   helloacm: https://helloacm.com/teaching-kids-programming-anagram-substrings-via-sliding-window/
   practice: https://leetcode.com/problems/find-all-anagrams-in-a-string/
+  related: [12, 341, 485]
 ---
 
 Anagrams can overlap, so each possible window start matters.

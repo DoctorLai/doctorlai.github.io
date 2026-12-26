@@ -3,7 +3,7 @@ slug: teaching-kids-day-14-compute-the-average-and-median
 title: "Compute the Average and Median"
 description: "One unusually large value can pull the mean far away from the median."
 date: 2020-12-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Statistics, Arithmetic mean, Median]
 lesson:
   day: 14
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Tz4y1C7ii/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-average-and-median/
   practice: https://leetcode.com/problems/find-median-from-data-stream/
+  related: [174, 590]
 ---
 
 One unusually large value can pull the mean far away from the median.

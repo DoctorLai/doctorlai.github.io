@@ -3,7 +3,7 @@ slug: teaching-kids-day-405-algorithm-to-compute-the-smallest-value-of-the-rearr
 title: "Algorithm to Compute the Smallest Value of the Rearranged Number (Math)"
 description: "How do we make the smallest possible integer from a fixed set of digits?"
 date: 2022-02-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Digit rearrangement, Sorting, Leading zeros]
 lesson:
   day: 405
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7063926712068735525
   helloacm: https://helloacm.com/teaching-kids-programming-smallest-value-of-the-rearranged-number/
   leetcode: https://leetcode.com/problems/smallest-value-of-the-rearranged-number/
+  related: [576, 539, 629]
 ---
 
 How do we make the smallest possible integer from a fixed set of digits?

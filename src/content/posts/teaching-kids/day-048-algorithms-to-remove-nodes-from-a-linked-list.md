@@ -3,7 +3,7 @@ slug: teaching-kids-day-48-algorithms-to-remove-nodes-from-a-linked-list
 title: "Algorithms to Remove Nodes from a Linked List"
 description: "Removing the head should not require a completely different deletion algorithm."
 date: 2021-01-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Node deletion, Sentinel nodes, Pointers]
 lesson:
   day: 48
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1p54y147WN/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-remove-nodes-from-a-linked-list/
   practice: https://leetcode.com/problems/remove-linked-list-elements/
+  related: [698, 245]
 ---
 
 Removing the head should not require a completely different deletion algorithm.

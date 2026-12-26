@@ -3,7 +3,7 @@ slug: teaching-kids-day-431-back-tracking-depth-first-search-algorithm-to-restor
 title: "Back-tracking Depth First Search Algorithm to Restore IP Addresses"
 description: "Where can we place three dots to turn a digit string into an IPv4 address?"
 date: 2022-03-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, IPv4, Depth-first search, Pruning]
 lesson:
   day: 431
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7079561070586626590
   helloacm: https://helloacm.com/teaching-kids-programming-back-tracking-depth-first-search-algorithm-to-restore-ip-addresses/
   leetcode: https://leetcode.com/problems/restore-ip-addresses/
+  related: [80, 209]
 ---
 
 Where can we place three dots to turn a digit string into an IPv4 address?

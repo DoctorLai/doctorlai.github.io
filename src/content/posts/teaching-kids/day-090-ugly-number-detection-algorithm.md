@@ -3,7 +3,7 @@ slug: teaching-kids-day-90-ugly-number-detection-algorithm
 title: "Ugly Number Detection Algorithm"
 description: "An ugly number allows only 2, 3 and 5 as prime factors."
 date: 2021-02-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Ugly numbers, Prime factors, Divisibility]
 lesson:
   day: 90
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Sy4y1E7PA/
   helloacm: https://helloacm.com/teaching-kids-programming-ugly-number-detection-algorithm/
   leetcode: https://leetcode.com/problems/ugly-number
+  related: [143, 581]
 ---
 
 An ugly number allows only 2, 3 and 5 as prime factors.

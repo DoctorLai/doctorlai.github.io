@@ -3,7 +3,7 @@ slug: teaching-kids-day-376-check-if-all-as-appears-before-all-bs-itertools-grou
 title: "Check if All A's Appears Before All B's (itertools.groupby)"
 description: "A run of a's is allowed before a run of b's, but can we ever go back?"
 date: 2022-01-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Strings, itertools.groupby, Run lengths]
 lesson:
   day: 376
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7049014370461827621
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-all-as-appears-before-all-bs-itertools-groupby/
   leetcode: https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/
+  related: [154, 136]
 ---
 
 A run of a's is allowed before a run of b's, but can we ever go back?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-527-finding-path-sum-in-binary-tree-via-breadth-first-se
 title: "Finding Path Sum in Binary Tree via Breadth First Search Algorithm (and Iterative DFS)"
 description: "An iterative path search needs to carry the sum along with each pending node."
 date: 2022-10-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Path sums, Breadth-first search]
 lesson:
   day: 527
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7153732240856318476
   helloacm: https://helloacm.com/teaching-kids-programming-finding-path-sum-in-binary-tree-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/path-sum/
+  related: [526, 120]
 ---
 
 An iterative path search needs to carry the sum along with each pending node.

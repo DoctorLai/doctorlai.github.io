@@ -3,7 +3,7 @@ slug: teaching-kids-day-292-remove-consecutive-duplicates
 title: "Remove Consecutive Duplicates"
 description: "How many characters must go before every pair of neighbours is different?"
 date: 2021-09-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Adjacent duplicates, Run lengths, Greedy algorithms]
 lesson:
   day: 292
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xU4y1A7JS/
   helloacm: https://helloacm.com/teaching-kids-programming-remove-consecutive-duplicates/
   practice: https://leetcode.com/problems/delete-characters-to-make-fancy-string/
+  related: [109, 326]
 ---
 
 How many characters must go before every pair of neighbours is different?

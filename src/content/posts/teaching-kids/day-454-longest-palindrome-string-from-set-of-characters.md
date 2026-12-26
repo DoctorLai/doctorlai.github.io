@@ -3,7 +3,7 @@ slug: teaching-kids-day-454-longest-palindrome-string-from-set-of-characters
 title: "Longest Palindrome String From Set of Characters"
 description: "A palindrome can use every available pair of identical letters."
 date: 2022-04-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Palindromes, Frequency counting, Character pairs]
 lesson:
   day: 454
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7089907432381481485
   helloacm: https://helloacm.com/teaching-kids-programming-longest-palindrome-string-from-set-of-characters/
   leetcode: https://leetcode.com/problems/longest-palindrome/
+  related: [45, 127]
 ---
 
 A palindrome can use every available pair of identical letters.

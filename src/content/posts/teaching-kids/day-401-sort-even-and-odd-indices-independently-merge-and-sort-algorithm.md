@@ -3,7 +3,7 @@ slug: teaching-kids-day-401-sort-even-and-odd-indices-independently-merge-and-so
 title: "Sort Even and Odd Indices Independently (Merge and Sort Algorithm)"
 description: "Here the parity of the position matters more than the parity of the value."
 date: 2022-02-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Arrays, Index parity, Interleaving]
 lesson:
   day: 401
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7061721085250634270
   helloacm: https://helloacm.com/teaching-kids-programming-sort-even-and-odd-indices-independently-merge-and-sort-algorithm/
   leetcode: https://leetcode.com/problems/sort-even-and-odd-indices-independently/
+  related: [395, 21]
 ---
 
 Here the parity of the position matters more than the parity of the value.

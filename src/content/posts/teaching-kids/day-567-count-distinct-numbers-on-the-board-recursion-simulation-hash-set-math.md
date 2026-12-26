@@ -3,7 +3,7 @@ slug: teaching-kids-day-567-count-distinct-numbers-on-the-board-recursion-simula
 title: "Count Distinct Numbers on the Board (Recursion, Simulation, Hash Set, Math)"
 description: "A simple remainder identity explains why the board eventually fills up."
 date: 2023-02-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Modular arithmetic, Simulation, Hash sets]
 lesson:
   day: 567
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7202341630269981199
   helloacm: https://helloacm.com/teaching-kids-programming-count-distinct-numbers-on-board/
   leetcode: https://leetcode.com/problems/count-distinct-numbers-on-board/
+  related: [371, 475]
 ---
 
 A simple remainder identity explains why the board eventually fills up.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-579-url-simply-explained
 title: "URL Simply Explained"
 description: "Which piece of a web address tells the browser where to jump on the page?"
 date: 2023-03-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Data formats, URLs, Query parameters, Fragments]
 lesson:
   day: 579
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7216036997981274676
   helloacm: https://helloacm.com/teaching-kids-programming-url-simply-explained/
   practice: https://leetcode.com/problems/encode-and-decode-tinyurl/
+  related: [522, 80]
 ---
 
 Which piece of a web address tells the browser where to jump on the page?

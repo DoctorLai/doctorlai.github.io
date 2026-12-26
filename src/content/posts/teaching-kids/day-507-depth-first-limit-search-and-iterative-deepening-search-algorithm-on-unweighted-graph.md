@@ -3,7 +3,7 @@ slug: teaching-kids-day-507-depth-first-limit-search-and-iterative-deepening-sea
 title: "Depth First/Limit Search and Iterative Deepening Search Algorithm on Unweighted Graph"
 description: "A depth limit can make a depth-first search answer a shortest-path question."
 date: 2022-08-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Depth-limited search, Iterative deepening, Shortest paths]
 lesson:
   day: 507
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7128833269507817998
   helloacm: https://helloacm.com/teaching-kids-programming-depth-first-limit-search-and-iterative-deepening-search-algorithm-on-unweighted-graph/
   practice: https://leetcode.com/problems/word-ladder/
+  related: [364, 537, 543]
 ---
 
 A depth limit can make a depth-first search answer a shortest-path question.

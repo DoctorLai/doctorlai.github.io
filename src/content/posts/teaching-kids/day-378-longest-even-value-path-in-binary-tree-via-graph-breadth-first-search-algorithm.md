@@ -3,7 +3,7 @@ slug: teaching-kids-day-378-longest-even-value-path-in-binary-tree-via-graph-bre
 title: "Longest Even Value Path in Binary Tree via Graph Breadth First Search Algorithm"
 description: "Removing odd-valued nodes turns a tree into a collection of smaller even trees."
 date: 2022-01-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Binary trees, Longest path, Breadth-first search]
 lesson:
   day: 378
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7050248404525384229
   helloacm: https://helloacm.com/teaching-kids-programming-longest-even-value-path-in-binary-tree-via-graph-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/tree-diameter/
+  related: [377, 329, 381]
 ---
 
 Removing odd-valued nodes turns a tree into a collection of smaller even trees.

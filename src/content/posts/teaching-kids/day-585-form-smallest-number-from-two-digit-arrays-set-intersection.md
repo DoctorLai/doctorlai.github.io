@@ -3,7 +3,7 @@ slug: teaching-kids-day-585-form-smallest-number-from-two-digit-arrays-set-inter
 title: "Form Smallest Number From Two Digit Arrays (Set Intersection)"
 description: "A shared digit beats every possible two-digit answer."
 date: 2023-04-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Set intersection, Decimal digits, Minimum value]
 lesson:
   day: 585
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7224261870490747426
   helloacm: https://helloacm.com/teaching-kids-programming-form-smallest-number-from-two-digit-arrays/
   leetcode: https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/
+  related: [457, 539]
 ---
 
 A shared digit beats every possible two-digit answer.

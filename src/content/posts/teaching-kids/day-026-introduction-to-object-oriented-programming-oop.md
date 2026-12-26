@@ -3,7 +3,7 @@ slug: teaching-kids-day-26-introduction-to-object-oriented-programming-oop
 title: "Introduction to Object Oriented Programming (OOP)"
 description: "What belongs inside an object, and what should a caller be allowed to change?"
 date: 2020-12-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Object-oriented programming, Classes, Encapsulation]
 lesson:
   day: 26
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1jV411h7Ed/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-object-oriented-programming/
   practice: https://leetcode.com/problems/design-parking-system/
+  related: [429, 299]
 ---
 
 What belongs inside an object, and what should a caller be allowed to change?

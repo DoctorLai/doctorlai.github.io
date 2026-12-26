@@ -3,7 +3,7 @@ slug: teaching-kids-day-73-add-one-to-list
 title: "Add One to List"
 description: "How far can a carry travel when we add just one?"
 date: 2021-01-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Addition, Decimal digits, Carry propagation]
 lesson:
   day: 73
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1gy4y1276P/
   helloacm: https://helloacm.com/teaching-kids-programming-add-one-to-list/
   practice: https://leetcode.com/problems/plus-one/
+  related: [69, 257]
 ---
 
 How far can a carry travel when we add just one?

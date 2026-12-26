@@ -3,7 +3,7 @@ slug: teaching-kids-day-578-split-with-minimum-sum-heap-priority-queue
 title: "Split With Minimum Sum (Heap, Priority Queue)"
 description: "Can a priority queue supply the next digit for a minimum-sum split?"
 date: 2023-03-20
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Priority queues, Decimal digits, Minimum sum]
 lesson:
   day: 578
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7214474445400834597
   helloacm: https://helloacm.com/teaching-kids-programming-split-with-minimum-sum-heap-priority-queue/
   leetcode: https://leetcode.com/problems/split-with-minimum-sum/
+  related: [577, 576, 42]
 ---
 
 Can a priority queue supply the next digit for a minimum-sum split?

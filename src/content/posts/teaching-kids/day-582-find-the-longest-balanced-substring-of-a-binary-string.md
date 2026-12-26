@@ -3,7 +3,7 @@ slug: teaching-kids-day-582-find-the-longest-balanced-substring-of-a-binary-stri
 title: "Find the Longest Balanced Substring of a Binary String"
 description: "A balanced binary substring here must have all its zeroes before all its ones."
 date: 2023-04-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Binary strings, Balanced substrings, Run lengths]
 lesson:
   day: 582
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7221203099061649960
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-longest-balanced-substring-of-a-binary-string/
   leetcode: https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/
+  related: [640, 240]
 ---
 
 A balanced binary substring here must have all its zeroes before all its ones.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-490-count-nodes-equal-to-average-of-subtree-via-recursiv
 title: "Count Nodes Equal to Average of Subtree via Recursive Depth First Search Algorithm"
 description: "A node belongs to its own subtree when we compute the average."
 date: 2022-06-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Subtree averages, Depth-first search, Node counting]
 lesson:
   day: 490
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7112393692807168525
   helloacm: https://helloacm.com/teaching-kids-programming-count-nodes-equal-to-average-of-subtree-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/
+  related: [274, 558]
 ---
 
 A node belongs to its own subtree when we compute the average.

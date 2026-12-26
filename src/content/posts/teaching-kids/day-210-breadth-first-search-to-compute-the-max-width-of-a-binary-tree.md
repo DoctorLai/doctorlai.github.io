@@ -3,7 +3,7 @@ slug: teaching-kids-day-210-breadth-first-search-to-compute-the-max-width-of-a-b
 title: "Breadth First Search to Compute the Max Width of a Binary Tree"
 description: "A tree level can be wider than the number of nodes it contains."
 date: 2021-06-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Tree width]
 lesson:
   day: 210
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1bw411f7BX/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-compute-the-max-width-of-a-binary-tree/
   leetcode: https://leetcode.com/problems/maximum-width-of-binary-tree/
+  related: [211, 569]
 ---
 
 A tree level can be wider than the number of nodes it contains.

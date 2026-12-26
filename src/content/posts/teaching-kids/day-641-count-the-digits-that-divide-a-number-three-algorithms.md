@@ -3,7 +3,7 @@ slug: teaching-kids-day-641-count-the-digits-that-divide-a-number-three-algorith
 title: "Count the Digits That Divide a Number (Three Algorithms)"
 description: "When a digit occurs twice, should it contribute twice to the divisor count?"
 date: 2023-10-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Decimal digits, Divisibility, Remainders]
 lesson:
   day: 641
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7298445433452528180
   helloacm: https://helloacm.com/teaching-kids-programming-count-the-digits-that-divide-a-number-three-algorithms/
   leetcode: https://leetcode.com/problems/count-the-digits-that-divide-a-number/
+  related: [564, 11]
 ---
 
 When a digit occurs twice, should it contribute twice to the divisor count?

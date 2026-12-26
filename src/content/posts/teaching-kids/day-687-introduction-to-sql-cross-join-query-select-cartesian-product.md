@@ -3,7 +3,7 @@ slug: teaching-kids-day-687-introduction-to-sql-cross-join-query-select-cartesia
 title: "Introduction to SQL Cross Join Query (SELECT/Cartesian Product)"
 description: "A cross join creates possibilities, even when no event has happened yet."
 date: 2024-05-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Cross join, Cartesian product, Row counting]
 lesson:
   day: 687
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OmOFuCSHH
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-sql-join-queries-inner-left-right-full-and-cross-joins/
   practice: https://leetcode.com/problems/students-and-examinations/
+  related: [499, 683]
 ---
 
 A cross join creates possibilities, even when no event has happened yet.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-131-bfs-algorithm-to-check-the-completeness-of-a-binary-
 title: "BFS Algorithm to Check the Completeness of a Binary Tree"
 description: "A complete binary tree has no occupied position after its first gap in level order."
 date: 2021-03-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Complete binary trees, Breadth-first search, Level order]
 lesson:
   day: 131
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1N64y1Q7JG/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-check-the-completeness-of-a-binary-tree/
   practice: https://leetcode.com/problems/check-completeness-of-a-binary-tree/
+  related: [7, 622]
 ---
 
 A complete binary tree has no occupied position after its first gap in level order.

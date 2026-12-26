@@ -3,7 +3,7 @@ slug: teaching-kids-day-283-dynamic-programming-to-calculate-largest-square-subm
 title: "Dynamic Programming to Calculate Largest Square Submatrix"
 description: "A large all-one square needs support from three neighbouring squares."
 date: 2021-09-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Maximal square, Binary matrices, Tabulation]
 lesson:
   day: 283
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1vq4y1N7wz/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-calculate-largest-square-submatrix/
   practice: https://leetcode.com/problems/maximal-square/
+  related: [265, 116]
 ---
 
 A large all-one square needs support from three neighbouring squares.

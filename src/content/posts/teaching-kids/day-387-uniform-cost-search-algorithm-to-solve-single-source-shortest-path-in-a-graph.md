@@ -3,7 +3,7 @@ slug: teaching-kids-day-387-uniform-cost-search-algorithm-to-solve-single-source
 title: "Uniform Cost Search Algorithm to Solve Single-Source Shortest Path in a Graph"
 description: "The shortest route by cost need not have the fewest stops."
 date: 2022-01-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Heaps, Uniform-cost search, Priority queues, Shortest paths]
 lesson:
   day: 387
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7054677461459534350
   helloacm: https://helloacm.com/teaching-kids-programming-uniform-cost-search-algorithm-to-solve-shortest-path-in-a-graph/
   practice: https://leetcode.com/problems/network-delay-time/
+  related: [505, 506, 270]
 ---
 
 The shortest route by cost need not have the fewest stops.

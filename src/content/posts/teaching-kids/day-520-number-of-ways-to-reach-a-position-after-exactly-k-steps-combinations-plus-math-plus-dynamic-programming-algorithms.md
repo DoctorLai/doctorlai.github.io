@@ -3,7 +3,7 @@ slug: teaching-kids-day-520-number-of-ways-to-reach-a-position-after-exactly-k-s
 title: "Number of Ways to Reach a Position After Exactly k Steps (Combinations + Math + Dynamic Programming Algorithms)"
 description: "Each walk of a fixed length can be described by the positions of its rightward steps."
 date: 2022-09-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Path counting, Combinations, Dynamic programming]
 lesson:
   day: 520
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7144486903625024003
   helloacm: https://helloacm.com/teaching-kids-programming-number-of-ways-to-reach-a-position-after-exactly-k-steps-combinations-math-dynamic-programming-algorithms/
   leetcode: https://leetcode.com/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/
+  related: [638, 99, 661]
 ---
 
 Each walk of a fixed length can be described by the positions of its rightward steps.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-515-reordered-power-of-two-rearranging-the-digits-permut
 title: "Reordered Power of Two (Rearranging the Digits, Permutation + Math Counting)"
 description: "Can the digits of 821 be rearranged into a power of two?"
 date: 2022-08-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Powers of two, Digit permutations, Frequency counting]
 lesson:
   day: 515
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7137609727101698574
   helloacm: https://helloacm.com/teaching-kids-programming-reordered-power-of-two-rearranging-the-digits/
   leetcode: https://leetcode.com/problems/reordered-power-of-2/
+  related: [75, 12]
 ---
 
 Can the digits of 821 be rearranged into a power of two?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-355-find-first-recurring-character-using-hash-table-set
 title: "Find First Recurring Character using Hash Table/Set"
 description: "The first character to repeat need not be the first character in the string."
 date: 2021-12-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Repeated characters, Hash sets]
 lesson:
   day: 355
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7039812594432999966
   helloacm: https://helloacm.com/teaching-kids-programming-find-first-recurring-character-using-hash-table-set/
   practice: https://leetcode.com/problems/contains-duplicate/
+  related: [335, 221]
 ---
 
 The first character to repeat need not be the first character in the string.

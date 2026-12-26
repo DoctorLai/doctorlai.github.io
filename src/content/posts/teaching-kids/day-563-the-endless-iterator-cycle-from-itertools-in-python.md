@@ -3,7 +3,7 @@ slug: teaching-kids-day-563-the-endless-iterator-cycle-from-itertools-in-python
 title: "The Endless Iterator Cycle (from itertools) in Python"
 description: "How can a finite collection supply an endless sequence of operations?"
 date: 2023-02-02
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, itertools.cycle, Iterators, Infinite sequences]
 lesson:
   day: 563
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7197140649173320196
   helloacm: https://helloacm.com/teaching-kids-programming-the-endless-iterator-cycle-from-itertools-in-python/
   leetcode: https://leetcode.com/problems/min-max-game/
+  related: [562, 232, 458]
 ---
 
 How can a finite collection supply an endless sequence of operations?

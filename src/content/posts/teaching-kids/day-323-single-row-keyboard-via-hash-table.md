@@ -3,7 +3,7 @@ slug: teaching-kids-day-323-single-row-keyboard-via-hash-table
 title: "Single-Row Keyboard via Hash Table"
 description: "How far does a finger travel when every key is on one row?"
 date: 2021-11-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Keyboard layout, Index mapping, Absolute difference]
 lesson:
   day: 323
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7026459790029095455
   helloacm: https://helloacm.com/teaching-kids-programming-single-row-keyboard-via-hash-table/
   leetcode: https://leetcode.com/problems/single-row-keyboard/
+  related: [423, 242]
 ---
 
 How far does a finger travel when every key is on one row?

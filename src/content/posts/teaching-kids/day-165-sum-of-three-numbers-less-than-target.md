@@ -3,7 +3,7 @@ slug: teaching-kids-day-165-sum-of-three-numbers-less-than-target
 title: "Sum of Three Numbers Less than Target"
 description: "A successful two-pointer comparison can count several triples at once."
 date: 2021-05-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Three Sum, Sorting, Triple counting]
 lesson:
   day: 165
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Qy4y1s7XZ/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-three-numbers-less-than-target/
   practice: https://leetcode.com/problems/3sum-smaller/
+  related: [171, 124, 623]
 ---
 
 A successful two-pointer comparison can count several triples at once.

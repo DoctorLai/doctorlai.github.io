@@ -3,7 +3,7 @@ slug: teaching-kids-day-695-generate-binary-strings-without-adjacent-zeros-recur
 title: "Generate Binary Strings Without Adjacent Zeros (Recursive Depth First Search Algorithm)"
 description: "When can we append a zero without creating two neighbouring zeroes?"
 date: 2024-07-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Binary strings, Depth-first search, Pruning]
 lesson:
   day: 695
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OyvUa78XC
   helloacm: https://helloacm.com/teaching-kids-programming-generate-binary-strings-without-adjacent-zeros-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/
+  related: [702, 700, 704]
 ---
 
 When can we append a zero without creating two neighbouring zeroes?

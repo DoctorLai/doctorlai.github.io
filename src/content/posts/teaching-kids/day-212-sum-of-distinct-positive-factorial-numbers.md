@@ -3,7 +3,7 @@ slug: teaching-kids-day-212-sum-of-distinct-positive-factorial-numbers
 title: "Sum of Distinct Positive Factorial Numbers"
 description: "Which factorial should we try first when each positive factorial may be used only once?"
 date: 2021-06-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Factorials, Subset sum, Distinct terms]
 lesson:
   day: 212
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV14B4y1M7kG/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-distinct-positive-factorial-numbers/
   practice: https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/
+  related: [213, 10]
 ---
 
 Which factorial should we try first when each positive factorial may be used only once?

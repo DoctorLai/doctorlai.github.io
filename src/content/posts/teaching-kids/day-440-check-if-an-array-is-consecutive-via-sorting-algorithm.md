@@ -3,7 +3,7 @@ slug: teaching-kids-day-440-check-if-an-array-is-consecutive-via-sorting-algorit
 title: "Check if an Array Is Consecutive via Sorting Algorithm"
 description: "What makes a set of numbers consecutive after rearrangement?"
 date: 2022-04-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Consecutive integers, Arrays, Duplicate detection]
 lesson:
   day: 440
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7083614789385060877
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-an-array-is-consecutive-via-sorting-algorithm/
   leetcode: https://leetcode.com/problems/check-if-an-array-is-consecutive/
+  related: [258, 68]
 ---
 
 What makes a set of numbers consecutive after rearrangement?

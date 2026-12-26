@@ -3,7 +3,7 @@ slug: teaching-kids-day-150-sudoku-validator-algorithm-using-27-hash-sets
 title: "Sudoku Validator/Algorithm using 27 Hash Sets"
 description: "A Sudoku placement must satisfy three independent uniqueness tests."
 date: 2021-04-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Sudoku, Hash sets, Constraint validation]
 lesson:
   day: 150
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Dp4y1t7aj/
   helloacm: https://helloacm.com/teaching-kids-programming-sudoku-validator/
   practice: https://leetcode.com/problems/valid-sudoku/
+  related: [557, 380]
 ---
 
 A Sudoku placement must satisfy three independent uniqueness tests.

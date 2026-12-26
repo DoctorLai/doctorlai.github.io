@@ -3,7 +3,7 @@ slug: teaching-kids-day-434-finding-all-subsets-by-bitmasking-algorithm
 title: "Finding All Subsets by Bitmasking Algorithm"
 description: "What does a binary counter have to do with subsets?"
 date: 2022-03-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Subsets, Bitmasks, Binary counting]
 lesson:
   day: 434
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7080640974908555789
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-subsets-by-bitmasking-algorithm/
   leetcode: https://leetcode.com/problems/subsets/
+  related: [433, 435]
 ---
 
 What does a binary counter have to do with subsets?

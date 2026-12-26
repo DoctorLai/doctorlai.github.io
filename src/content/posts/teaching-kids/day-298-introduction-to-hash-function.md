@@ -3,7 +3,7 @@ slug: teaching-kids-day-298-introduction-to-hash-function
 title: "Introduction to Hash Function"
 description: "How does a dictionary decide where to look for a key?"
 date: 2021-10-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Hash functions, Collisions, Modular arithmetic]
 lesson:
   day: 298
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1fq4y1o7aP/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-hashing-function/
   practice: https://leetcode.com/problems/design-hashmap/
+  related: [299]
 ---
 
 How does a dictionary decide where to look for a key?

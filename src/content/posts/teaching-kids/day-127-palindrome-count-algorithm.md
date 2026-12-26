@@ -3,7 +3,7 @@ slug: teaching-kids-day-127-palindrome-count-algorithm
 title: "Palindrome Count Algorithm"
 description: "How many length-five palindromes can we build from just a and b if letters may repeat?"
 date: 2021-03-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Palindromes, Strings, Product rule]
 lesson:
   day: 127
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ry4y1t7Pv/
   helloacm: https://helloacm.com/teaching-kids-programming-palindrome-count-algorithm/
   practice: https://leetcode.com/problems/palindrome-permutation/
+  related: [45, 110]
 ---
 
 How many length-five palindromes can we build from just a and b if letters may repeat?

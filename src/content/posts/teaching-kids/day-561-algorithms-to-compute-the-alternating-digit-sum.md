@@ -3,7 +3,7 @@ slug: teaching-kids-day-561-algorithms-to-compute-the-alternating-digit-sum
 title: "Algorithms to Compute the Alternating Digit Sum"
 description: "An alternating digit sum assigns the first plus sign to the most significant digit."
 date: 2023-01-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Decimal digits, Alternating sums, Sign changes]
 lesson:
   day: 561
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7196014955395875328
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-compute-the-alternating-digit-sum/
   leetcode: https://leetcode.com/problems/alternating-digit-sum/
+  related: [11, 564]
 ---
 
 An alternating digit sum assigns the first plus sign to the most significant digit.

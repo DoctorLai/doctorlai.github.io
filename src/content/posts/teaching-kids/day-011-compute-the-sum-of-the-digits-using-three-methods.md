@@ -3,7 +3,7 @@ slug: teaching-kids-day-11-compute-the-sum-of-the-digits-using-three-methods
 title: "Compute the Sum of the Digits using Three Methods"
 description: "Three ways to sum digits all need to visit the same decimal places."
 date: 2020-12-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Digit sums, Integer division, Remainders]
 lesson:
   day: 11
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Ra4y1p7Si/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-sum-of-the-digits-using-three-methods/
   practice: https://leetcode.com/problems/add-digits/
+  related: [371, 641, 561]
 ---
 
 Three ways to sum digits all need to visit the same decimal places.

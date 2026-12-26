@@ -3,7 +3,7 @@ slug: teaching-kids-day-99-count-number-of-ways-to-walk-in-a-grid-by-dynamic-pro
 title: "Count Number of Ways to Walk in a Grid by Dynamic Programming (Unique Paths)"
 description: "Every path into a grid cell has one last step."
 date: 2021-02-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Grid paths, Path counting, Recurrence relations]
 lesson:
   day: 99
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xz4y1m7XW/
   helloacm: https://helloacm.com/teaching-kids-programming-count-number-of-ways-to-walk-in-a-grid-using-dynamic-programming-or-combination/
   leetcode: https://leetcode.com/problems/unique-paths/
+  related: [116, 661, 595]
 ---
 
 Every path into a grid cell has one last step.

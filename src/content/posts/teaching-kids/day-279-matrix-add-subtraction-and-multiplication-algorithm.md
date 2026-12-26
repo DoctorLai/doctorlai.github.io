@@ -3,7 +3,7 @@ slug: teaching-kids-day-279-matrix-add-subtraction-and-multiplication-algorithm
 title: "Matrix Add - Subtraction and Multiplication Algorithm"
 description: "Matrix addition and multiplication use different compatibility tests."
 date: 2021-09-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Linear algebra, Matrix multiplication, Dot product]
 lesson:
   day: 279
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1U64y1Y7q8/
   helloacm: https://helloacm.com/teaching-kids-programming-matrix-add-subtraction-and-multiplication-algorithm/
   practice: https://leetcode.com/problems/sparse-matrix-multiplication/
+  related: [278, 280, 655]
 ---
 
 Matrix addition and multiplication use different compatibility tests.

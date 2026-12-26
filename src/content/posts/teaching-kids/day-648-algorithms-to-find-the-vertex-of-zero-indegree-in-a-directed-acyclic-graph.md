@@ -3,7 +3,7 @@ slug: teaching-kids-day-648-algorithms-to-find-the-vertex-of-zero-indegree-in-a-
 title: "Algorithms to Find the Vertex of Zero Indegree in a Directed Acyclic Graph"
 description: "In a complete set of match results, which team has no incoming defeat?"
 date: 2023-11-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed acyclic graphs, Indegree, Adjacency matrices]
 lesson:
   day: 648
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7309632206757069348
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-vertex-of-zero-indegree-in-a-directed-acyclic-graph/
   leetcode: https://leetcode.com/problems/find-champion-i/
+  related: [649, 369]
 ---
 
 In a complete set of match results, which team has no incoming defeat?

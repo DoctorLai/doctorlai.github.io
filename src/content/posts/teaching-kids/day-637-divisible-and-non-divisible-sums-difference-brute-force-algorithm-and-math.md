@@ -3,7 +3,7 @@ slug: teaching-kids-day-637-divisible-and-non-divisible-sums-difference-brute-fo
 title: "Divisible and Non-divisible Sums Difference (Brute Force Algorithm and Math)"
 description: "Why can we subtract the sum of the multiples twice?"
 date: 2023-10-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Divisibility, Arithmetic series, Multiples]
 lesson:
   day: 637
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7292130612427620904
   helloacm: https://helloacm.com/teaching-kids-programming-divisible-and-non-divisible-sums-difference-brute-force-algorithm-and-math/
   leetcode: https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/
+  related: [588, 371, 697]
 ---
 
 Why can we subtract the sum of the multiples twice?

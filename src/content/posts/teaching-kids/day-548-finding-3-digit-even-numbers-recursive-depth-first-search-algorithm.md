@@ -3,7 +3,7 @@ slug: teaching-kids-day-548-finding-3-digit-even-numbers-recursive-depth-first-s
 title: "Finding 3-Digit Even Numbers (Recursive Depth First Search Algorithm)"
 description: "A search for three-digit even numbers can discard invalid prefixes immediately."
 date: 2022-12-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Digit permutations, Even numbers, Depth-first search]
 lesson:
   day: 548
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7180341741671842360
   helloacm: https://helloacm.com/teaching-kids-programming-finding-3-digit-even-numbers-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/finding-3-digit-even-numbers/
+  related: [549, 547]
 ---
 
 A search for three-digit even numbers can discard invalid prefixes immediately.

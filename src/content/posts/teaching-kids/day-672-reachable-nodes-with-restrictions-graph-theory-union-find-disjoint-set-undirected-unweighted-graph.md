@@ -3,7 +3,7 @@ slug: teaching-kids-day-672-reachable-nodes-with-restrictions-graph-theory-union
 title: "Reachable Nodes With Restrictions (Graph Theory, Union Find, Disjoint Set, Undirected/Unweighted Graph)"
 description: "We can answer a reachability question by joining only the permitted edges."
 date: 2024-03-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Reachability, Union-find, Restricted vertices]
 lesson:
   day: 672
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7350337791789630004
   helloacm: https://helloacm.com/teaching-kids-programming-reachable-nodes-with-restrictions-graph-theory-union-find-disjoint-set-undirected-unweighted-graph/
   leetcode: https://leetcode.com/problems/reachable-nodes-with-restrictions/
+  related: [671, 670, 673]
 ---
 
 We can answer a reachability question by joining only the permitted edges.

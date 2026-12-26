@@ -3,7 +3,7 @@ slug: teaching-kids-day-633-minimum-operations-to-reduce-x-to-zero-two-pointer-p
 title: "Minimum Operations to Reduce X to Zero (Two Pointer + Sliding Window Algorithm)"
 description: "Can we replace a choice between two ends with one sliding window?"
 date: 2023-09-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Two pointers, Subarray sums, Minimum operations]
 lesson:
   day: 633
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7285069316503011881
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-operations-to-reduce-x-to-zero-two-pointer-sliding-window-algorithm/
   leetcode: https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/
+  related: [632, 492]
 ---
 
 Can we replace a choice between two ends with one sliding window?

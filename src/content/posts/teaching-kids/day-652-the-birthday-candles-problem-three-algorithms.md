@@ -3,7 +3,7 @@ slug: teaching-kids-day-652-the-birthday-candles-problem-three-algorithms
 title: "The Birthday Candles Problem (Three Algorithms)"
 description: "Which birthday brings the total number of candles to 231?"
 date: 2023-12-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Triangular numbers, Arithmetic series, Inverse functions]
 lesson:
   day: 652
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7317254130777784884
   helloacm: https://helloacm.com/teaching-kids-programming-the-birthday-candles-problem-three-algorithms/
   practice: https://leetcode.com/problems/arranging-coins/
+  related: [653, 302]
 ---
 
 Which birthday brings the total number of candles to 231?

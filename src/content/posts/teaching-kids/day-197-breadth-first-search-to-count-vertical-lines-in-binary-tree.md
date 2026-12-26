@@ -3,7 +3,7 @@ slug: teaching-kids-day-197-breadth-first-search-to-count-vertical-lines-in-bina
 title: "Breadth First Search to Count Vertical Lines in Binary Tree"
 description: "How many different vertical lines pass through a drawn binary tree?"
 date: 2021-06-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Horizontal distance]
 lesson:
   day: 197
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1544y167na/
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-count-the-vertical-lines-in-binary-tree/
   practice: https://leetcode.com/problems/binary-tree-vertical-order-traversal/
+  related: [198, 210]
 ---
 
 How many different vertical lines pass through a drawn binary tree?

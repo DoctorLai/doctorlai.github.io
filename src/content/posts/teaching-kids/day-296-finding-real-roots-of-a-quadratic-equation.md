@@ -3,7 +3,7 @@ slug: teaching-kids-day-296-finding-real-roots-of-a-quadratic-equation
 title: "Finding Real Roots of a Quadratic Equation"
 description: "How many times does a quadratic curve cross the horizontal axis?"
 date: 2021-09-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Quadratic equations, Discriminant, Real roots]
 lesson:
   day: 296
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1i44y147pG/
   helloacm: https://helloacm.com/teaching-kids-programming-finding-real-roots-of-a-quadratic-equation/
   practice: https://leetcode.com/problems/sort-transformed-array/
+  related: [294, 331]
 ---
 
 How many times does a quadratic curve cross the horizontal axis?

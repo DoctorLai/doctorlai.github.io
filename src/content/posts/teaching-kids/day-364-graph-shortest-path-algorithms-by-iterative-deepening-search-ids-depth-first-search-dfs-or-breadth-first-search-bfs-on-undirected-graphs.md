@@ -3,7 +3,7 @@ slug: teaching-kids-day-364-graph-shortest-path-algorithms-by-iterative-deepenin
 title: "Graph Shortest Path Algorithms by Iterative Deepening Search (IDS), Depth First Search (DFS) or Breadth First Search (BFS) on Undirected Graphs"
 description: "The first path found by depth-first search need not be the shortest."
 date: 2021-12-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Shortest paths, Iterative deepening, Breadth-first search]
 lesson:
   day: 364
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7043160660171031054
   helloacm: https://helloacm.com/teaching-kids-programming-shortest-path-algorithms-by-iterative-deepening-search-ids-depth-first-search-dfs-or-breadth-first-search-bfs-on-undirected-graphs/
   practice: https://leetcode.com/problems/word-ladder/
+  related: [507, 501, 543]
 ---
 
 The first path found by depth-first search need not be the shortest.

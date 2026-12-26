@@ -3,7 +3,7 @@ slug: teaching-kids-day-404-math-proof-of-logarithm-rules-log-ab-log-a-plus-log-
 title: "Math Proof of Logarithm Rules: log(ab)=log(a)+log(b) and log(a/b)=log(a)-log(b)"
 description: "Why does multiplying two numbers turn into adding their logarithms?"
 date: 2022-02-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Logarithms, Exponent rules, Mathematical proof]
 lesson:
   day: 404
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7063199534435795464
   helloacm: https://helloacm.com/teaching-kids-programming-proof-of-logarithm-rules-logablogalogb-and-loga-bloga-logb/
   practice: https://leetcode.com/problems/powx-n/
+  related: [442, 46, 538]
 ---
 
 Why does multiplying two numbers turn into adding their logarithms?

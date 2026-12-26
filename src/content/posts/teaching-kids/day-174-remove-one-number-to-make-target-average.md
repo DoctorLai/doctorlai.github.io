@@ -3,7 +3,7 @@ slug: teaching-kids-day-174-remove-one-number-to-make-target-average
 title: "Remove One Number to Make Target Average"
 description: "Which single value would have to disappear to leave a chosen average?"
 date: 2021-05-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Arithmetic mean, Target sums, Element removal]
 lesson:
   day: 174
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ff4y1a7Np/
   helloacm: https://helloacm.com/teaching-kids-programming-remove-one-number-to-make-average/
   practice: https://leetcode.com/problems/minimum-average-difference/
+  related: [14, 590]
 ---
 
 Which single value would have to disappear to leave a chosen average?

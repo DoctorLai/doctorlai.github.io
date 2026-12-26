@@ -3,7 +3,7 @@ slug: teaching-kids-day-356-finding-largest-k-value-with-its-negative-in-array-u
 title: "Finding Largest K Value with its Negative in Array using Hash Table/Set (K and -K)"
 description: "Which largest magnitude occurs with both signs?"
 date: 2021-12-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Opposite pairs, Hash sets, Arrays]
 lesson:
   day: 356
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7040086369418674719
   helloacm: https://helloacm.com/teaching-kids-programming-finding-largest-k-value-with-its-negative-in-array-using-hash-table-set-k-and-k/
   practice: https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/
+  related: [138, 119, 133]
 ---
 
 Which largest magnitude occurs with both signs?

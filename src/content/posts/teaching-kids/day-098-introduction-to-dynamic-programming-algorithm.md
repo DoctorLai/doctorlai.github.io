@@ -3,7 +3,7 @@ slug: teaching-kids-day-98-introduction-to-dynamic-programming-algorithm
 title: "Introduction to Dynamic Programming Algorithm"
 description: "Why does remembering a Fibonacci answer change the running time so much?"
 date: 2021-02-25
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Fibonacci numbers, Memoization, Overlapping subproblems]
 lesson:
   day: 98
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1XU4y1W7XZ/
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/fibonacci-number/
+  related: [3, 100, 680]
 ---
 
 Why does remembering a Fibonacci answer change the running time so much?

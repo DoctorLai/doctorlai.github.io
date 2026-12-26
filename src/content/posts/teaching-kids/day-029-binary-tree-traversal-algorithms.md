@@ -3,7 +3,7 @@ slug: teaching-kids-day-29-binary-tree-traversal-algorithms
 title: "Binary Tree Traversal Algorithms"
 description: "When should we visit a parent relative to its two children?"
 date: 2020-12-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Preorder traversal, Inorder traversal, Postorder traversal]
 lesson:
   day: 29
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1QK411u7V1/
   helloacm: https://helloacm.com/teaching-kids-programming-binary-tree-traversal-algorithms/
   practice: https://leetcode.com/problems/binary-tree-inorder-traversal/
+  related: [208, 137, 152]
 ---
 
 When should we visit a parent relative to its two children?

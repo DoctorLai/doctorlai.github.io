@@ -3,7 +3,7 @@ slug: teaching-kids-day-450-kth-smallest-element-in-a-binary-search-tree-bst-via
 title: "Kth Smallest Element in a Binary Search Tree (BST) via Recursive Inorder Traversal Algorithm"
 description: "A recursive inorder walk can stop as soon as it visits the kth value."
 date: 2022-04-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Inorder traversal, Recursion]
 lesson:
   day: 450
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7088040003216867877
   helloacm: https://helloacm.com/teaching-kids-programming-kth-smallest-element-in-a-bst-via-recursive-inorder-traversal-algorithm/
   leetcode: https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+  related: [310, 451]
 ---
 
 A recursive inorder walk can stop as soon as it visits the kth value.

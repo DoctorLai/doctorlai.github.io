@@ -3,7 +3,7 @@ slug: teaching-kids-day-22-list-in-python
 title: "List in Python"
 description: "A Python list variable holds a reference, not a fresh copy of the items."
 date: 2020-12-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Lists, References, Shallow copies]
 lesson:
   day: 22
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1NA411s79m/
   helloacm: https://helloacm.com/teaching-kids-programming-list-in-python/
   practice: https://leetcode.com/problems/concatenation-of-array/
+  related: [429, 244]
 ---
 
 A Python list variable holds a reference, not a fresh copy of the items.

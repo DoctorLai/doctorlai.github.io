@@ -3,7 +3,7 @@ slug: teaching-kids-day-237-sort-list-by-reversing-once
 title: "Sort List by Reversing Once"
 description: "Can a single reversal put an array in sorted order?"
 date: 2021-07-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Subarray reversal, Sorting, Order validation]
 lesson:
   day: 237
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1h44y127uG/
   helloacm: https://helloacm.com/teaching-kids-programming-sort-list-by-reversing-once/
   practice: https://leetcode.com/problems/shortest-unsorted-continuous-subarray/
+  related: [228, 4]
 ---
 
 Can a single reversal put an array in sorted order?

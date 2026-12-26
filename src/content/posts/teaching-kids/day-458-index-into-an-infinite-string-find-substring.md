@@ -3,7 +3,7 @@ slug: teaching-kids-day-458-index-into-an-infinite-string-find-substring
 title: "Index Into an Infinite String (Find Substring)"
 description: "An infinite repeated word needs only a finite index calculation."
 date: 2022-04-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Repeating patterns, Modular arithmetic, Index mapping]
 lesson:
   day: 458
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7091395350694625805
   helloacm: https://helloacm.com/teaching-kids-programming-index-into-an-infinite-string-find-substring/
   practice: https://leetcode.com/problems/repeated-string-match/
+  related: [563, 181]
 ---
 
 An infinite repeated word needs only a finite index calculation.

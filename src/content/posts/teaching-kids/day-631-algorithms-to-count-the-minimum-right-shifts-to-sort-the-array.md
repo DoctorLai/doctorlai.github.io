@@ -3,7 +3,7 @@ slug: teaching-kids-day-631-algorithms-to-count-the-minimum-right-shifts-to-sort
 title: "Algorithms to Count the Minimum Right Shifts to Sort the Array"
 description: "A rotation can repair a sorted sequence only if the circular order is already right."
 date: 2023-09-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Array rotation, Sorted arrays, Minimum shifts]
 lesson:
   day: 631
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7282486497972847139
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-right-shifts-to-sort-the-array/
   leetcode: https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/
+  related: [424, 237]
 ---
 
 A rotation can repair a sorted sequence only if the circular order is already right.

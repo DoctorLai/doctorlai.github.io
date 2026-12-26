@@ -3,7 +3,7 @@ slug: teaching-kids-day-367-day-of-the-year-leap-year-algorithm
 title: "Day of the Year (Leap Year Algorithm)"
 description: "Why can the same calendar date have different day numbers in different years?"
 date: 2021-12-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Calendars, Leap years, Day of year]
 lesson:
   day: 367
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7044201950069391903
   helloacm: https://helloacm.com/teaching-kids-programming-day-of-the-year-leap-year-algorithm/
   leetcode: https://leetcode.com/problems/day-of-the-year/
+  related: [524]
 ---
 
 Why can the same calendar date have different day numbers in different years?

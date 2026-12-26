@@ -3,7 +3,7 @@ slug: teaching-kids-day-199-sign-of-the-product-of-an-array
 title: "Sign of the Product of an Array"
 description: "Can we tell whether a product is negative without multiplying anything?"
 date: 2021-06-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Product sign, Parity, Negative numbers]
 lesson:
   day: 199
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ug411G7tq/
   helloacm: https://helloacm.com/teaching-kids-programming-sign-of-the-product-of-an-array/
   practice: https://leetcode.com/problems/sign-of-the-product-of-an-array/
+  related: [94, 204]
 ---
 
 Can we tell whether a product is negative without multiplying anything?

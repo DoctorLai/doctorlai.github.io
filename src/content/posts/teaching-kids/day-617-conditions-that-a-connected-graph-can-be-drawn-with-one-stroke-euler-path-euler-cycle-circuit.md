@@ -3,7 +3,7 @@ slug: teaching-kids-day-617-conditions-that-a-connected-graph-can-be-drawn-with-
 title: "Conditions That A Connected Graph Can Be Drawn With One Stroke (Euler Path/Euler Cycle/Circuit)"
 description: "When can we draw a connected network without lifting the pencil or repeating an edge?"
 date: 2023-07-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Eulerian paths, Eulerian circuits, Vertex degree]
 lesson:
   day: 617
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7263885904714924544
   helloacm: https://helloacm.com/teaching-kids-programming-conditions-that-a-connected-graph-can-be-drawn-with-one-stroke-euler-path-euler-cycle-circuit/
   practice: https://leetcode.com/problems/valid-arrangement-of-pairs/
+  related: [618, 273]
 ---
 
 When can we draw a connected network without lifting the pencil or repeating an edge?

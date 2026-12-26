@@ -3,7 +3,7 @@ slug: teaching-kids-day-18-introduction-to-algorithmic-complexity
 title: "Introduction to Algorithmic Complexity"
 description: "Counting comparisons makes growth rates visible without a stopwatch."
 date: 2020-12-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Time complexity, Big O notation, Linear search]
 lesson:
   day: 18
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1zV41187VC/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithmic-runtime-and-space-complexity/
   practice: https://leetcode.com/problems/search-insert-position/
+  related: [2, 3, 314]
 ---
 
 Counting comparisons makes growth rates visible without a stopwatch.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-669-least-number-of-unique-integers-after-k-removals
 title: "Least Number of Unique Integers after K Removals"
 description: "Which deletions actually reduce the number of distinct values?"
 date: 2024-03-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Frequency counting, Sorting, Distinct integers]
 lesson:
   day: 669
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7344820642782872105
   helloacm: https://helloacm.com/teaching-kids-programming-least-number-of-unique-integers-after-k-removals/
   leetcode: https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/
+  related: [513, 443, 691]
 ---
 
 Which deletions actually reduce the number of distinct values?

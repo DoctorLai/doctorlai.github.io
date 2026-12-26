@@ -3,7 +3,7 @@ slug: teaching-kids-day-396-index-with-equal-left-and-right-sums-prefix-and-suff
 title: "Index with Equal Left and Right Sums (Prefix and Suffix Sum Algorithm)"
 description: "An equilibrium index balances everything strictly to its left and right."
 date: 2022-01-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Equilibrium index, Suffix sums, Arrays]
 lesson:
   day: 396
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7059114808783667742
   helloacm: https://helloacm.com/teaching-kids-programming-index-with-equal-left-and-right-sums-prefix-and-suffix-sum-algorithm/
   practice: https://leetcode.com/problems/find-pivot-index/
+  related: [277, 493]
 ---
 
 An equilibrium index balances everything strictly to its left and right.

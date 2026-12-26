@@ -3,7 +3,7 @@ slug: teaching-kids-day-125-maximum-level-sum-of-a-binary-tree-using-bfs-algorit
 title: "Maximum Level Sum of a Binary Tree using BFS Algorithm"
 description: "The busiest level of a tree need not have the greatest sum."
 date: 2021-03-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Level sums]
 lesson:
   day: 125
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1X64y1U7iZ/
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-level-sum-of-a-binary-tree-using-bfs-algorithm/
   leetcode: https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/
+  related: [126, 167, 51]
 ---
 
 The busiest level of a tree need not have the greatest sum.

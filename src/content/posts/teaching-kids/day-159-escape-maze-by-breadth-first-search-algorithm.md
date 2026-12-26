@@ -3,7 +3,7 @@ slug: teaching-kids-day-159-escape-maze-by-breadth-first-search-algorithm
 title: "Escape Maze by Breadth First Search Algorithm"
 description: "In an unweighted maze, the first visit to a square can settle its shortest distance."
 date: 2021-04-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Mazes, Breadth-first search, Shortest paths]
 lesson:
   day: 159
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1np4y1b7d6/
   helloacm: https://helloacm.com/teaching-kids-programming-escape-maze-by-breadth-first-search-algorithm/
   practice: https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
+  related: [540, 542, 556]
 ---
 
 In an unweighted maze, the first visit to a square can settle its shortest distance.

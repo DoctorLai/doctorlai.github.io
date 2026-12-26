@@ -3,7 +3,7 @@ slug: teaching-kids-day-97-recursive-algorithm-to-find-the-sum-of-two-numbers-in
 title: "Recursive Algorithm to Find the Sum of Two Numbers in BSTs"
 description: "Two search trees give us two separate places to look for a pair."
 date: 2021-02-24
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary search trees, Two Sum, Recursion]
 lesson:
   day: 97
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1SV411e7si/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-find-the-sum-of-two-numbers-in-bsts/
   practice: https://leetcode.com/problems/two-sum-bsts/
+  related: [266, 119]
 ---
 
 Two search trees give us two separate places to look for a pair.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-414-how-to-draw-a-star-using-turtle-graphics-math-shapes
 title: "How to Draw a Star using Turtle Graphics? (Math, Shapes, Geometry)"
 description: "Why does a five-pointed star need a larger turn than a pentagon?"
 date: 2022-02-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Turtle graphics, Star polygons, Turning angles, Geometry]
 lesson:
   day: 414
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7069143301185602085
   helloacm: https://helloacm.com/teaching-kids-programming-how-to-draw-a-star-using-turtle-graphics-math-shapes-geometry/
   practice: https://leetcode.com/problems/walking-robot-simulation/
+  related: [406, 417]
 ---
 
 Why does a five-pointed star need a larger turn than a pentagon?

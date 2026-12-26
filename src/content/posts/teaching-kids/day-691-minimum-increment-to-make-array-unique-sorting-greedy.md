@@ -3,7 +3,7 @@ slug: teaching-kids-day-691-minimum-increment-to-make-array-unique-sorting-greed
 title: "Minimum Increment to Make Array Unique (Sorting/Greedy)"
 description: "How little can we increase a sorted list to make all its entries different?"
 date: 2024-06-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Sorting, Distinct integers, Minimum increments]
 lesson:
   day: 691
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OsVkV4arr
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-increment-to-make-array-unique-sorting-greedy/
   leetcode: https://leetcode.com/problems/minimum-increment-to-make-array-unique/
+  related: [669, 326]
 ---
 
 How little can we increase a sorted list to make all its entries different?

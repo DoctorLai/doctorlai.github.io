@@ -3,7 +3,7 @@ slug: teaching-kids-day-432-find-the-difference-of-two-arrays-via-hash-set
 title: "Find the Difference of Two Arrays (via Hash Set)"
 description: "An array difference asks about membership, not how many copies appear."
 date: 2022-03-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Arrays, Set difference, Hash sets]
 lesson:
   day: 432
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7079869235723239949
   helloacm: https://helloacm.com/teaching-kids-programming-find-the-difference-of-two-arrays-via-hash-set/
   leetcode: https://leetcode.com/problems/find-the-difference-of-two-arrays/
+  related: [115, 480, 626]
 ---
 
 An array difference asks about membership, not how many copies appear.

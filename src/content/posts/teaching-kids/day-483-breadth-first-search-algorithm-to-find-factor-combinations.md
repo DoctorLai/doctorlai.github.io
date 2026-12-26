@@ -3,7 +3,7 @@ slug: teaching-kids-day-483-breadth-first-search-algorithm-to-find-factor-combin
 title: "Breadth First Search Algorithm to Find Factor Combinations"
 description: "A queue can reveal factor combinations in order of how many factors they contain."
 date: 2022-06-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, Factor combinations, Breadth-first search, Divisibility]
 lesson:
   day: 483
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7106896081727783431
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-find-factor-combinations/
   leetcode: https://leetcode.com/problems/factor-combinations/
+  related: [482, 467]
 ---
 
 A queue can reveal factor combinations in order of how many factors they contain.

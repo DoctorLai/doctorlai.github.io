@@ -3,7 +3,7 @@ slug: teaching-kids-day-499-introduction-to-cartesian-product-math
 title: "Introduction to Cartesian Product (Math)"
 description: "A Cartesian product contains one entry for each possible pairing."
 date: 2022-07-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Cartesian product, Ordered pairs, Sets]
 lesson:
   day: 499
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7121457726105846279
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-cartesian-product-math/
   practice: https://leetcode.com/problems/students-and-examinations/
+  related: [687, 175]
 ---
 
 A Cartesian product contains one entry for each possible pairing.

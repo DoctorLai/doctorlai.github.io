@@ -3,7 +3,7 @@ slug: teaching-kids-day-694-find-cubic-root-of-an-integer-brute-force-binary-sea
 title: "Find Cubic Root of an Integer (Brute Force, Binary Search Algorithm) - a^3=54872"
 description: "Which integer has a cube of 54,872?"
 date: 2024-07-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Binary search, Integer cube root, Perfect cubes, Brute force]
 lesson:
   day: 694
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OxzCrssGK
   helloacm: https://helloacm.com/teaching-kids-programming-find-cubic-root-of-an-integer-brute-force-binary-search-algorithm-a354872/
   practice: https://leetcode.com/problems/sqrtx/
+  related: [701, 49, 89]
 ---
 
 Which integer has a cube of 54,872?

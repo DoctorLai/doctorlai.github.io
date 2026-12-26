@@ -3,7 +3,7 @@ slug: teaching-kids-day-497-3-plus-3-3-10-derangement-permutation-algorithms-via
 title: "(!3+3)*!3=10 – Derangement Permutation Algorithms via Dynamic Programming and Recursion with Memoziation"
 description: "What does the exclamation mark mean when it appears before a number?"
 date: 2022-07-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Combinatorics, Derangements, Dynamic programming, Memoization]
 lesson:
   day: 497
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7120282410037871111
   helloacm: https://helloacm.com/teaching-kids-programming-33310-derangement-algorithms-via-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/find-the-derangement-of-an-array/
+  related: [104, 98]
 ---
 
 What does the exclamation mark mean when it appears before a number?

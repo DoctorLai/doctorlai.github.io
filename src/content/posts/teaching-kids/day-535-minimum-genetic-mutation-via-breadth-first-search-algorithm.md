@@ -3,7 +3,7 @@ slug: teaching-kids-day-535-minimum-genetic-mutation-via-breadth-first-search-al
 title: "Minimum Genetic Mutation via Breadth First Search Algorithm"
 description: "Changing one letter at a time gives an unweighted shortest-path puzzle."
 date: 2022-11-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Word transformations, Breadth-first search, Shortest paths]
 lesson:
   day: 535
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7164492969389916679
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-genetic-mutation-via-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/minimum-genetic-mutation/
+  related: [536, 537, 352]
 ---
 
 Changing one letter at a time gives an unweighted shortest-path puzzle.

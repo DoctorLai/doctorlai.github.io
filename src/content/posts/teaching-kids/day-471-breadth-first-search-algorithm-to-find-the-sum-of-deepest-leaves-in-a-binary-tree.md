@@ -3,7 +3,7 @@ slug: teaching-kids-day-471-breadth-first-search-algorithm-to-find-the-sum-of-de
 title: "Breadth First Search Algorithm to Find the Sum of Deepest Leaves in a Binary Tree"
 description: "Why does the last nonempty queue batch contain exactly the deepest leaves?"
 date: 2022-05-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Breadth-first search, Deepest leaves]
 lesson:
   day: 471
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7098448216135303716
   helloacm: https://helloacm.com/teaching-kids-programming-breadth-first-search-algorithm-to-find-the-sum-of-deepest-leaves-in-a-binary-tree/
   leetcode: https://leetcode.com/problems/deepest-leaves-sum/
+  related: [470, 125]
 ---
 
 Why does the last nonempty queue batch contain exactly the deepest leaves?

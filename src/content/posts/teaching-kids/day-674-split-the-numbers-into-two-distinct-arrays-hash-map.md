@@ -3,7 +3,7 @@ slug: teaching-kids-day-674-split-the-numbers-into-two-distinct-arrays-hash-map
 title: "Split the Numbers into Two Distinct Arrays (Hash Map)"
 description: "Can we split an even-length array into two equal halves with no duplicate inside either half?"
 date: 2024-03-17
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Arrays, Frequency counting, Partitioning]
 lesson:
   day: 674
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7359896198066471459
   helloacm: https://helloacm.com/teaching-kids-programming-split-the-numbers-into-two-distinct-arrays/
   leetcode: https://leetcode.com/problems/split-the-array/
+  related: [513, 239]
 ---
 
 Can we split an even-length array into two equal halves with no duplicate inside either half?

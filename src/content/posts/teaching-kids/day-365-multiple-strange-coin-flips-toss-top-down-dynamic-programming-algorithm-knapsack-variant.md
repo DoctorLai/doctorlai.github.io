@@ -3,7 +3,7 @@ slug: teaching-kids-day-365-multiple-strange-coin-flips-toss-top-down-dynamic-pr
 title: "Multiple Strange Coin Flips/Toss Top Down Dynamic Programming Algorithm (Knapsack Variant)"
 description: "How likely are we to see exactly one head from two differently weighted coins?"
 date: 2021-12-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Probability, Coin tosses, Dynamic programming, Memoization]
 lesson:
   day: 365
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7043524127134581278
   helloacm: https://helloacm.com/teaching-kids-programming-multiple-strange-coin-flips-toss-top-down-dynamic-programming-algorithm-knapsack-variant/
   leetcode: https://leetcode.com/problems/toss-strange-coins/
+  related: [366, 595]
 ---
 
 How likely are we to see exactly one head from two differently weighted coins?

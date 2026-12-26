@@ -3,7 +3,7 @@ slug: teaching-kids-day-486-minimum-distance-of-two-words-in-a-sentence-string
 title: "Minimum Distance of Two Words in a Sentence/String"
 description: "The most recent occurrence of the other word is the only one that can give the closest match so far."
 date: 2022-06-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Word distance, Strings, Index tracking]
 lesson:
   day: 486
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7109220412810068516
   helloacm: https://helloacm.com/teaching-kids-programming-minimum-distance-of-two-words-in-a-sentence-string/
   practice: https://leetcode.com/problems/shortest-word-distance/
+  related: [388, 85]
 ---
 
 The most recent occurrence of the other word is the only one that can give the closest match so far.

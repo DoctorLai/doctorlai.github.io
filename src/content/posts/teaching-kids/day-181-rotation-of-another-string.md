@@ -3,7 +3,7 @@ slug: teaching-kids-day-181-rotation-of-another-string
 title: "Rotation of Another String"
 description: "Where does the cut go when we rotate a string?"
 date: 2021-05-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, String rotation, Concatenation, Substring search]
 lesson:
   day: 181
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xy4y1g7pa/
   helloacm: https://helloacm.com/teaching-kids-programming-rotation-of-another-string/
   practice: https://leetcode.com/problems/rotate-string/
+  related: [424, 250]
 ---
 
 Where does the cut go when we rotate a string?

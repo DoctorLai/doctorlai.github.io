@@ -3,7 +3,7 @@ slug: teaching-kids-day-280-matrix-power-algorithm
 title: "Matrix Power Algorithm"
 description: "A matrix power applies the same transformation repeatedly."
 date: 2021-09-09
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Matrix exponentiation, Linear transformations, Fibonacci numbers]
 lesson:
   day: 280
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV11Q4y1y737/
   helloacm: https://helloacm.com/teaching-kids-programming-matrix-power-algorithm/
   practice: https://leetcode.com/problems/fibonacci-number/
+  related: [279, 54, 3]
 ---
 
 A matrix power applies the same transformation repeatedly.

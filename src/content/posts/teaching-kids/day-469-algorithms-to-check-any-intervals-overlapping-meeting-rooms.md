@@ -3,7 +3,7 @@ slug: teaching-kids-day-469-algorithms-to-check-any-intervals-overlapping-meetin
 title: "Algorithms to Check Any Intervals Overlapping (Meeting Rooms)"
 description: "Can one person attend every meeting in a schedule?"
 date: 2022-05-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sorting, Intervals, Meeting rooms, Overlap detection]
 lesson:
   day: 469
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7097905072918495781
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-if-any-intervals-overlapping-meeting-rooms/
   leetcode: https://leetcode.com/problems/meeting-rooms/
+  related: [533, 36, 178]
 ---
 
 Can one person attend every meeting in a schedule?

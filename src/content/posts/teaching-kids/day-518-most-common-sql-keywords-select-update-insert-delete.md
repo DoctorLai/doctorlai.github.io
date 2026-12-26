@@ -3,7 +3,7 @@ slug: teaching-kids-day-518-most-common-sql-keywords-select-update-insert-delete
 title: "Most Common SQL keywords (Select, Update, Insert, Delete)"
 description: "Reading a row, creating one and changing one are different database operations."
 date: 2022-09-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, CRUD, Data manipulation, Relational databases]
 lesson:
   day: 518
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7141328927846302246
   helloacm: https://helloacm.com/teaching-kids-programming-most-common-sql-keywords-select-update-insert-delete/
   practice: https://leetcode.com/problems/delete-duplicate-emails/
+  related: [517, 516]
 ---
 
 Reading a row, creating one and changing one are different database operations.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-441-max-subarray-sum-by-kadanes-algorithm
 title: "Max Subarray Sum by Kadane's Algorithm"
 description: "How can Kadane's algorithm remember the winning subarray as well as its sum?"
 date: 2022-04-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Kadane's algorithm, Maximum subarray, Index tracking]
 lesson:
   day: 441
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7084169051123286535
   helloacm: https://helloacm.com/teaching-kids-programming-maximum-absolute-value-of-sublist-via-kadanes-algorithm/
   practice: https://leetcode.com/problems/maximum-subarray/
+  related: [305, 140]
 ---
 
 How can Kadane's algorithm remember the winning subarray as well as its sum?

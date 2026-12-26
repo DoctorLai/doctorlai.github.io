@@ -3,7 +3,7 @@ slug: teaching-kids-day-301-first-number-equal-or-larger-than-target-using-next-
 title: "First Number Equal or Larger Than Target using Next Function"
 description: "“First large enough” is not necessarily “smallest large enough”."
 date: 2021-10-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Linear search, Generator expressions, next]
 lesson:
   day: 301
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7016813978093519367
   helloacm: https://helloacm.com/teaching-kids-programming-first-number-equal-or-larger-than-target-using-next-function/
   practice: https://leetcode.com/problems/search-insert-position/
+  related: [565, 196]
 ---
 
 “First large enough” is not necessarily “smallest large enough”.

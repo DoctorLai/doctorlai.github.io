@@ -3,7 +3,7 @@ slug: teaching-kids-day-300-one-way-jump-game-via-backtracking-dp-and-greedy-alg
 title: "One-way Jump Game via Backtracking - DP and Greedy Algorithm"
 description: "How much of a jump game do we need to remember to decide whether the end is reachable?"
 date: 2021-10-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Jump Game, Dynamic programming, Backtracking]
 lesson:
   day: 300
@@ -15,6 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-one-way-jump-game-via-backtracking-dp-and-greedy-algorithm/
   justyy: https://justyy.com/archives/45834
   practice: https://leetcode.com/problems/jump-game/
+  related: [15, 16]
 ---
 
 How much of a jump game do we need to remember to decide whether the end is reachable?

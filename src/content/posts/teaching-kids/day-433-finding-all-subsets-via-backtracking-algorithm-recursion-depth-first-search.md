@@ -3,7 +3,7 @@ slug: teaching-kids-day-433-finding-all-subsets-via-backtracking-algorithm-recur
 title: "Finding All Subsets via Backtracking Algorithm (Recursion / Depth First Search)"
 description: "A subset can be built by deciding the fate of one element at a time."
 date: 2022-03-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Subsets, Recursion, Depth-first search]
 lesson:
   day: 433
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7080264045994967589
   helloacm: https://helloacm.com/teaching-kids-programming-finding-all-subsets-via-backtracking-algorithm-recursion-depth-first-search/
   leetcode: https://leetcode.com/problems/subsets/
+  related: [434, 435]
 ---
 
 A subset can be built by deciding the fate of one element at a time.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-193-interval-overlaps-via-two-pointer-algorithm
 title: "Interval Overlaps via Two Pointer Algorithm"
 description: "Two lists of disjoint intervals can be intersected without comparing every pair."
 date: 2021-05-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Intervals, Intersection, Sorted lists]
 lesson:
   day: 193
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Xf4y1b7o7/
   helloacm: https://helloacm.com/teaching-kids-programming-interval-overlaps-via-two-pointer-algorithm/
   practice: https://leetcode.com/problems/interval-list-intersections/
+  related: [36, 553]
 ---
 
 Two lists of disjoint intervals can be intersected without comparing every pair.

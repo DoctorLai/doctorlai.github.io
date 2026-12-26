@@ -3,7 +3,7 @@ slug: teaching-kids-day-132-longest-consecutive-run-of-1s-in-binary
 title: "Longest Consecutive Run of 1s in Binary"
 description: "The longest run of ones can be measured one bit at a time."
 date: 2021-03-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Consecutive ones, Run lengths]
 lesson:
   day: 132
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1ip4y187Ry/
   helloacm: https://helloacm.com/teaching-kids-programming-longest-consecutive-run-of-1s-in-binary/
   practice: https://leetcode.com/problems/max-consecutive-ones/
+  related: [640, 170]
 ---
 
 The longest run of ones can be measured one bit at a time.

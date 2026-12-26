@@ -3,7 +3,7 @@ slug: teaching-kids-day-544-algorithms-to-find-the-pivot-integer-of-the-first-n-
 title: "Algorithms to Find the Pivot Integer of the First N Natural Numbers (Bruteforce Algorithm, Prefix Sum, Binary Search and Math Proof/Solver)"
 description: "A pivot integer turns two triangular sums into one square."
 date: 2022-12-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Triangular numbers, Prefix sums, Binary search]
 lesson:
   day: 544
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7175548281886507552
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-find-the-pivot-integer-of-the-first-n-natural-numbers/
   leetcode: https://leetcode.com/problems/find-the-pivot-integer/
+  related: [17, 302]
 ---
 
 A pivot integer turns two triangular sums into one square.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-666-n-repeated-element-in-size-2n-array-pigeonhole-princ
 title: "N-Repeated Element in Size 2N Array (Pigeonhole Principle)"
 description: "How far apart can all copies of a value be if it fills half the array?"
 date: 2024-02-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Arrays, Duplicate detection, Pigeonhole principle, Index distance]
 lesson:
   day: 666
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7340034971253506612
   helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-pigeonhole-principle/
   leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+  related: [664, 663, 662]
 ---
 
 How far apart can all copies of a value be if it fills half the array?

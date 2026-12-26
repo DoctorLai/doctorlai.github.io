@@ -3,7 +3,7 @@ slug: teaching-kids-day-545-algorithms-to-check-a-circular-sentence
 title: "Algorithms to Check a Circular Sentence"
 description: "A circular sentence has one more boundary than a straight scan might check."
 date: 2022-12-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Circular sentences, Words, Character matching]
 lesson:
   day: 545
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7176789023447482917
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-a-circular-sentence/
   leetcode: https://leetcode.com/problems/circular-sentence/
+  related: [351, 85]
 ---
 
 A circular sentence has one more boundary than a straight scan might check.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-201-rotate-a-2d-matrix-image-90-degree-anticlockwise
 title: "Rotate a 2D Matrix/Image 90 Degree AntiClockwise"
 description: "Which reversal changes a clockwise matrix rotation into an anticlockwise one?"
 date: 2021-06-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Matrices, Anticlockwise rotation, Transposition, Vertical flip]
 lesson:
   day: 201
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1i64y167eM/
   helloacm: https://helloacm.com/teaching-kids-programming-rotate-a-2d-matrix-image-90-degree-anti-clockwise/
   practice: https://leetcode.com/problems/rotate-image/
+  related: [200, 55]
 ---
 
 Which reversal changes a clockwise matrix rotation into an anticlockwise one?

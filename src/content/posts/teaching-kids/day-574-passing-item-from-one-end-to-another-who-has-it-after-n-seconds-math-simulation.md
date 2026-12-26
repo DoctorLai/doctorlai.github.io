@@ -3,7 +3,7 @@ slug: teaching-kids-day-574-passing-item-from-one-end-to-another-who-has-it-afte
 title: "Passing Item From One End to Another (Who Has It After N Seconds: Math/Simulation)"
 description: "Passing an object down a line and back creates a repeating pattern."
 date: 2023-03-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Simulation, Periodic motion, Modular arithmetic, Direction changes]
 lesson:
   day: 574
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7210141542609224252
   helloacm: https://helloacm.com/teaching-kids-programming-passing-item-from-one-end-to-another-who-has-it-after-n-seconds/
   leetcode: https://leetcode.com/problems/pass-the-pillow/
+  related: [645, 504]
 ---
 
 Passing an object down a line and back creates a repeating pattern.

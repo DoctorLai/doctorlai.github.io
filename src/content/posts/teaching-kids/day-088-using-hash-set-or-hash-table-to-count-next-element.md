@@ -3,7 +3,7 @@ slug: teaching-kids-day-88-using-hash-set-or-hash-table-to-count-next-element
 title: "Using Hash Set or Hash Table to Count Next Element"
 description: "A set can answer a membership question without erasing the duplicates we need to count."
 date: 2021-02-15
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Hash sets, Membership tests, Frequency counting]
 lesson:
   day: 88
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1jb4y1R7bH/
   helloacm: https://helloacm.com/teaching-kids-programming-using-hash-set-or-hash-table-to-count-next-element/
   practice: https://leetcode.com/problems/counting-elements/
+  related: [289, 626, 639]
 ---
 
 A set can answer a membership question without erasing the duplicates we need to count.

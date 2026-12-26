@@ -3,7 +3,7 @@ slug: teaching-kids-day-385-min-number-of-steps-to-reduce-a-number-to-zero-greed
 title: "Min Number of Steps to Reduce a Number to Zero (Greedy, Math, Simulation Algorithm, Binary)"
 description: "The bits of a number tell us how many steps it takes to reach zero."
 date: 2022-01-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Binary numbers, Set bits, Simulation]
 lesson:
   day: 385
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7053875797987164686
   helloacm: https://helloacm.com/teaching-kids-programming-min-number-of-steps-to-reduce-a-number-to-zero/
   leetcode: https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+  related: [615, 79]
 ---
 
 The bits of a number tell us how many steps it takes to reach zero.

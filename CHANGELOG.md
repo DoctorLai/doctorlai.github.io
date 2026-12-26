@@ -6,6 +6,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- One to three related lessons under every [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) lesson, such as the same problem solved another way.
+
+## 2026-12-24
+
+### Added
+
 - [Just Here for the Soy Sauce: Coming 22nd in a Real-Time Bidding Contest](https://doctorlai.github.io/posts/2026/ipinyou-real-time-bidding-contest), on iPinYou's 2013 algorithm contest. The [letter confirming my result](https://doctorlai.github.io/images/ipinyou-contest/letter), both leaderboards and an AdSense screenshot are in [Images](https://doctorlai.github.io/images/).
 - A live demo link to the [What Is My IP](https://doctorlai.github.io/what-is-my-ip/) tutorial on the homepage, Projects page and Chinese profile.
 - [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [What Is My IP](https://doctorlai.github.io/what-is-my-ip/sitemap.xml) and [Prime Factorization](https://doctorlai.github.io/prime-factorization/sitemap.xml).

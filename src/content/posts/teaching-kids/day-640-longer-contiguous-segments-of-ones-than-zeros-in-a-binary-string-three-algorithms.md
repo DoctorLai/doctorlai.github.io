@@ -3,7 +3,7 @@ slug: teaching-kids-day-640-longer-contiguous-segments-of-ones-than-zeros-in-a-b
 title: "Longer Contiguous Segments of Ones than Zeros in a Binary String (Three Algorithms)"
 description: "The longest run can tell a different story from the total number of bits."
 date: 2023-10-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Strings, Binary strings, Run lengths, Consecutive ones]
 lesson:
   day: 640
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7296649712390799907
   helloacm: https://helloacm.com/teaching-kids-programming-longer-contiguous-segments-of-ones-than-zeros-in-a-binary-string-three-algorithms/
   leetcode: https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/
+  related: [132, 582]
 ---
 
 The longest run can tell a different story from the total number of bits.

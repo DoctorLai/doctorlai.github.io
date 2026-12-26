@@ -3,7 +3,7 @@ slug: teaching-kids-day-664-n-repeated-element-in-size-2n-array-math
 title: "N-Repeated Element in Size 2N Array (Math)"
 description: "Can the sum of the array reveal the value repeated n times?"
 date: 2024-02-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Arrays, Duplicate detection, Set sums]
 lesson:
   day: 664
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7335041399886676495
   helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-math/
   leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+  related: [662, 663, 666]
 ---
 
 Can the sum of the array reveal the value repeated n times?

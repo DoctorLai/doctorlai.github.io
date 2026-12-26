@@ -3,7 +3,7 @@ slug: teaching-kids-day-681-using-hash-map-to-count-the-right-triangles-in-a-bin
 title: "Using Hash Map to Count the Right Triangles in a Binary Matrix"
 description: "A right angle in a binary grid gives us two independent choices."
 date: 2024-05-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Right triangles, Binary matrices, Counting]
 lesson:
   day: 681
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/OhwnvDDAj
   helloacm: https://helloacm.com/teaching-kids-programming-using-hash-map-to-count-the-right-triangles-in-a-binary-matrix/
   leetcode: https://leetcode.com/problems/right-triangles/
+  related: [625, 512]
 ---
 
 A right angle in a binary grid gives us two independent choices.

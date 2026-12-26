@@ -3,7 +3,7 @@ slug: teaching-kids-day-703-range-sum-query-mutable-segment-tree-sqrt-decomposit
 title: "Range Sum Query (Mutable) Segment Tree / SQRT Decomposition / Brute Force / Prefix Sum"
 description: "How often do the numbers change between range-sum queries?"
 date: 2024-11-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Range sum queries, Segment trees, Square root decomposition]
 lesson:
   day: 703
@@ -14,6 +14,7 @@ lesson:
   weibo: https://weibo.com/1858482220/PmfOacxHF
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-range-sum-with-update-a-deep-dive-into-segment-tree-sqrt-decomposition-brute-force-prefix-sum/
   leetcode: https://leetcode.com/problems/range-sum-query-mutable/
+  related: [328, 38]
 ---
 
 How often do the numbers change between range-sum queries?

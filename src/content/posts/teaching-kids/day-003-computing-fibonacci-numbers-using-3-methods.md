@@ -3,7 +3,7 @@ slug: teaching-kids-day-3-computing-fibonacci-numbers-using-3-methods
 title: "Computing Fibonacci Numbers using 3 Methods"
 description: "The Fibonacci recurrence is short, but how much work does it do?"
 date: 2020-11-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Fibonacci numbers, Recursion, Memoization]
 lesson:
   day: 3
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1zz4y1k7CJ/
   helloacm: https://helloacm.com/teaching-kids-programming-computing-fibonacci-numbers-using-3-methods/
   leetcode: https://leetcode.com/problems/fibonacci-number/
+  related: [98, 319, 280]
 ---
 
 The Fibonacci recurrence is short, but how much work does it do?

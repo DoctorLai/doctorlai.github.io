@@ -3,7 +3,7 @@ slug: teaching-kids-day-619-faulty-keyboard-with-an-inverse-key-two-algorithms
 title: "Faulty Keyboard with an Inverse Key (Two Algorithms)"
 description: "An unusual keyboard reverses everything typed so far whenever it sees i."
 date: 2023-08-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Stacks and queues, String reversal, Deque, Simulation]
 lesson:
   day: 619
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7267674853518344716
   helloacm: https://helloacm.com/teaching-kids-programming-faulty-keyboard-with-an-inverse-key-two-algorithms/
   leetcode: https://leetcode.com/problems/faulty-keyboard/
+  related: [460, 285]
 ---
 
 An unusual keyboard reverses everything typed so far whenever it sees `i`.

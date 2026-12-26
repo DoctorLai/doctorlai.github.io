@@ -3,7 +3,7 @@ slug: teaching-kids-day-489-greatest-english-letter-in-upper-and-lower-case
 title: "Greatest English Letter in Upper and Lower Case"
 description: "We want the largest letter that appears in both cases, not simply the largest character code."
 date: 2022-06-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Character case, Strings, Hash sets]
 lesson:
   day: 489
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7112097847289643528
   helloacm: https://helloacm.com/teaching-kids-programming-greatest-english-letter-in-upper-and-lower-case/
   leetcode: https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/
+  related: [188, 72]
 ---
 
 We want the largest letter that appears in both cases, not simply the largest character code.

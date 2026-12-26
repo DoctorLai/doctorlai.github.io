@@ -3,7 +3,7 @@ slug: teaching-kids-day-128-algorithms-to-find-center-of-star-graph
 title: "Algorithms to Find Center of Star Graph"
 description: "Two edges can be enough to identify the centre of a star."
 date: 2021-03-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Star graphs, Vertex degree, Graph centre]
 lesson:
   day: 128
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1XK411c7i6/
   helloacm: https://helloacm.com/teaching-kids-programming-find-center-of-star-graph/
   leetcode: https://leetcode.com/problems/find-center-of-star-graph/
+  related: [273, 618]
 ---
 
 Two edges can be enough to identify the centre of a star.

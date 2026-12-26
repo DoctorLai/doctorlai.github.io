@@ -3,7 +3,7 @@ slug: teaching-kids-day-184-dynamic-programming-to-compute-minimum-number-of-coi
 title: "Dynamic Programming to Compute Minimum Number of Coins"
 description: "A small table can rescue a coin choice that looks good but costs too much."
 date: 2021-05-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Coin change, Unbounded knapsack, Tabulation]
 lesson:
   day: 184
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1q44y1r7gv/
   helloacm: https://helloacm.com/teaching-kids-programming-dynamic-programming-algorithm-to-compute-minimum-number-of-coins/
   practice: https://leetcode.com/problems/coin-change/
+  related: [163, 107, 363]
 ---
 
 A small table can rescue a coin choice that looks good but costs too much.

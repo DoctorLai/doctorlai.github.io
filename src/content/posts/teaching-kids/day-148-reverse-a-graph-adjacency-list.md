@@ -3,7 +3,7 @@ slug: teaching-kids-day-148-reverse-a-graph-adjacency-list
 title: "Reverse a Graph (Adjacency List)"
 description: "Reversing a directed graph exchanges the questions “where can I go?” and “who can reach me?”"
 date: 2021-04-16
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Directed graphs, Graph reversal, Adjacency lists]
 lesson:
   day: 148
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1H5411c7ai/
   helloacm: https://helloacm.com/teaching-kids-programming-reverse-a-graph/
   practice: https://leetcode.com/problems/all-paths-from-source-to-target/
+  related: [44, 267]
 ---
 
 Reversing a directed graph exchanges the questions “where can I go?” and “who can reach me?”

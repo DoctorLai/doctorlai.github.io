@@ -3,7 +3,7 @@ slug: teaching-kids-day-320-top-down-and-bottom-up-dynamic-programming-algorithm
 title: "Top Down and Bottom Up Dynamic Programming Algorithm to Type N letters on a 2-keys Keyboard"
 description: "How many key presses does it take to produce nine copies of a letter?"
 date: 2021-10-31
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Two Keys Keyboard, Minimum operations, Divisors]
 lesson:
   day: 320
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7025493172662829576
   helloacm: https://helloacm.com/teaching-kids-programming-top-down-and-bottom-up-dynamic-programming-algorithm-to-type-n-letters-on-a-2-keys-keyboard/
   leetcode: https://leetcode.com/problems/2-keys-keyboard/
+  related: [581, 107]
 ---
 
 How many key presses does it take to produce nine copies of a letter?

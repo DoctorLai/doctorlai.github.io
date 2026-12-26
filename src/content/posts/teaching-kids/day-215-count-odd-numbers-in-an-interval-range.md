@@ -3,7 +3,7 @@ slug: teaching-kids-day-215-count-odd-numbers-in-an-interval-range
 title: "Count Odd Numbers in an Interval Range"
 description: "Counting odd numbers in a range should take the same time for ten numbers or a million."
 date: 2021-06-22
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Odd numbers, Intervals, Integer division]
 lesson:
   day: 215
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1No4y1C78v/
   helloacm: https://helloacm.com/teaching-kids-programming-count-odd-numbers-in-an-interval-range/
   leetcode: https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/
+  related: [32, 344, 247]
 ---
 
 Counting odd numbers in a range should take the same time for ten numbers or a million.

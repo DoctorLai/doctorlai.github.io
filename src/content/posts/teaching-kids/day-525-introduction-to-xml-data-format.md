@@ -3,7 +3,7 @@ slug: teaching-kids-day-525-introduction-to-xml-data-format
 title: "Introduction to XML Data Format"
 description: "An XML document describes a hierarchy using opening and closing tags."
 date: 2022-10-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Data formats, XML, Elements, Hierarchical data]
 lesson:
   day: 525
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7150671318306783755
   helloacm: https://helloacm.com/teaching-kids-programming-introduction-to-xml-data-format/
   practice: https://leetcode.com/problems/tag-validator/
+  related: [522]
 ---
 
 An XML document describes a hierarchy using opening and closing tags.

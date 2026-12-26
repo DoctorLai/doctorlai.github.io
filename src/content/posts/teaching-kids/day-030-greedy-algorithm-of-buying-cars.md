@@ -3,7 +3,7 @@ slug: teaching-kids-day-30-greedy-algorithm-of-buying-cars
 title: "Greedy Algorithm of Buying Cars"
 description: "If every car counts equally, which car should we buy first?"
 date: 2020-12-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Greedy algorithms, Sorting, Budget constraints, Selection]
 lesson:
   day: 30
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1y64y1f7Xm/
   helloacm: https://helloacm.com/teaching-kids-programming-greedy-algorithm-of-buying-cars/
   practice: https://leetcode.com/problems/maximum-ice-cream-bars/
+  related: [597, 142]
 ---
 
 If every car counts equally, which car should we buy first?

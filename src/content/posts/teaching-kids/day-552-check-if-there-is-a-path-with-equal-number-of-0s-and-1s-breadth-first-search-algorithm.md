@@ -3,7 +3,7 @@ slug: teaching-kids-day-552-check-if-there-is-a-path-with-equal-number-of-0s-and
 title: "Check if There is a Path With Equal Number of 0's And 1's (Breadth First Search Algorithm)"
 description: "Why is a visited flag per grid cell insufficient for a balanced path?"
 date: 2023-01-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Grid paths, Breadth-first search, State tracking]
 lesson:
   day: 552
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7184807794925797946
   helloacm: https://helloacm.com/teaching-kids-programming-check-if-there-is-a-path-with-equal-number-of-0s-and-1s-breadth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/
+  related: [551]
 ---
 
 Why is a visited flag per grid cell insufficient for a balanced path?

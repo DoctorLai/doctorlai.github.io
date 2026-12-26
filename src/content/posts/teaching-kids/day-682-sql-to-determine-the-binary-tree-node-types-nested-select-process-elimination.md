@@ -3,7 +3,7 @@ slug: teaching-kids-day-682-sql-to-determine-the-binary-tree-node-types-nested-s
 title: "SQL to Determine the Binary Tree Node Types (Nested Select - Process Elimination)"
 description: "A table of node identifiers and parent identifiers contains enough information to classify each node."
 date: 2024-05-10
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, SQL, Binary trees, Subqueries, Node classification]
 lesson:
   day: 682
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/Oi3N5puzQ
   helloacm: https://helloacm.com/teaching-kids-programming-sql-to-determine-the-binary-tree-node-types-nested-select-process-elimination/
   leetcode: https://leetcode.com/problems/binary-tree-nodes/
+  related: [689, 517]
 ---
 
 A table of node identifiers and parent identifiers contains enough information to classify each node.

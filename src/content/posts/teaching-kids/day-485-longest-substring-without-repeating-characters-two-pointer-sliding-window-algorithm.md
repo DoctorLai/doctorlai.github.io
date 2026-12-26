@@ -3,7 +3,7 @@ slug: teaching-kids-day-485-longest-substring-without-repeating-characters-two-p
 title: "Longest Substring Without Repeating Characters (Two Pointer / Sliding Window Algorithm)"
 description: "What has to leave a window when a repeated letter arrives?"
 date: 2022-06-12
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Substrings, Distinct characters, Two pointers]
 lesson:
   day: 485
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7109220389498126855
   helloacm: https://helloacm.com/teaching-kids-programming-longest-substring-without-repeating-characters-two-pointer-sliding-window-algorithm/
   leetcode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+  related: [487, 281]
 ---
 
 What has to leave a window when a repeated letter arrives?

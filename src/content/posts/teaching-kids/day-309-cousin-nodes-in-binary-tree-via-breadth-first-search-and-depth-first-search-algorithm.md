@@ -3,7 +3,7 @@ slug: teaching-kids-day-309-cousin-nodes-in-binary-tree-via-breadth-first-search
 title: "Cousin Nodes in Binary Tree via Breadth First Search & Depth First Search Algorithm"
 description: "Cousins in a tree share a depth but have different parents."
 date: 2021-10-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Cousin nodes, Breadth-first search]
 lesson:
   day: 309
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7020549377030619684
   helloacm: https://helloacm.com/teaching-kids-programming-cousin-nodes-in-binary-tree-via-breadth-first-search-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/cousins-in-binary-tree/
+  related: [122, 484]
 ---
 
 Cousins in a tree share a depth but have different parents.

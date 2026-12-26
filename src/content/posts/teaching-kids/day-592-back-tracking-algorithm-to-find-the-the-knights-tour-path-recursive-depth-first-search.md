@@ -3,7 +3,7 @@ slug: teaching-kids-day-592-back-tracking-algorithm-to-find-the-the-knights-tour
 title: "Back Tracking Algorithm to Find the The Knight’s Tour Path (Recursive Depth First Search)"
 description: "A knight's tour must visit each square exactly once."
 date: 2023-05-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Knight's tour, Depth-first search, Chess]
 lesson:
   day: 592
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7232775806060069408
   helloacm: https://helloacm.com/teaching-kids-programming-back-tracking-algorithm-to-find-the-the-knights-tour-path-recursive-depth-first-search/
   leetcode: https://leetcode.com/problems/the-knights-tour/
+  related: [202, 31]
 ---
 
 A knight's tour must visit each square exactly once.

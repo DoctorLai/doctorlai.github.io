@@ -3,7 +3,7 @@ slug: teaching-kids-day-665-n-repeated-element-in-size-2n-array-random-algorithm
 title: "N-Repeated Element in Size 2N Array (Random Algorithm)"
 description: "How often will two randomly chosen positions show the same repeated value?"
 date: 2024-02-11
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Probability, Arrays, Duplicate detection, Random sampling]
 lesson:
   day: 665
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7337275368287502859
   helloacm: https://helloacm.com/teaching-kids-programming-n-repeated-element-in-size-2n-array-random-algorithm/
   leetcode: https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
+  related: [316, 664, 312]
 ---
 
 How often will two randomly chosen positions show the same repeated value?

@@ -3,7 +3,7 @@ slug: teaching-kids-day-494-count-unreachable-pairs-of-nodes-in-an-undirected-gr
 title: "Count Unreachable Pairs of Nodes in an Undirected Graph (Recursive Depth First Search Algorithm)"
 description: "Two vertices cannot reach one another exactly when they belong to different components."
 date: 2022-06-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Graphs, Connected components, Depth-first search, Pair counting]
 lesson:
   day: 494
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7115692321349304862
   helloacm: https://helloacm.com/teaching-kids-programming-count-unreachable-pairs-of-nodes-in-an-undirected-graph-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/count-unreachable-pairs-of-nodes-in-an-undirected-graph/
+  related: [495, 496]
 ---
 
 Two vertices cannot reach one another exactly when they belong to different components.

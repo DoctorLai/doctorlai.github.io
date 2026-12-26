@@ -3,7 +3,7 @@ slug: teaching-kids-day-86-recursive-algorithm-to-compute-the-maximum-depth-of-b
 title: "Recursive Algorithm to Compute the Maximum Depth of Binary Tree"
 description: "The depth of a tree depends on its longer branch."
 date: 2021-02-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree height, Recursion]
 lesson:
   day: 86
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1vo4y197tJ/
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-algorithm-to-compute-the-maximum-depth-of-the-binary-tree/
   practice: https://leetcode.com/problems/maximum-depth-of-binary-tree/
+  related: [87, 337, 397]
 ---
 
 The depth of a tree depends on its longer branch.

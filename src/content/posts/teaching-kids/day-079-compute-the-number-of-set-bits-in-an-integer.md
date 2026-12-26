@@ -3,7 +3,7 @@ slug: teaching-kids-day-79-compute-the-number-of-set-bits-in-an-integer
 title: "Compute the Number of Set Bits in an Integer"
 description: "How can we count the ones in a binary number without examining all its zeroes?"
 date: 2021-02-06
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Hamming weight, Set bits, Bitwise AND]
 lesson:
   day: 79
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1cU4y1x7G3/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-number-of-set-bits-in-an-integer/
   practice: https://leetcode.com/problems/number-of-1-bits/
+  related: [238, 103, 75]
 ---
 
 How can we count the ones in a binary number without examining all its zeroes?

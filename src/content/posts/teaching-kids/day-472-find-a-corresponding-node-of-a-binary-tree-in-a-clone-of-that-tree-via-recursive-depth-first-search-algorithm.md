@@ -3,7 +3,7 @@ slug: teaching-kids-day-472-find-a-corresponding-node-of-a-binary-tree-in-a-clon
 title: "Find a Corresponding Node of a Binary Tree in a Clone of That Tree via Recursive Depth First Search Algorithm"
 description: "How do we locate the copy of a particular node when several nodes share its value?"
 date: 2022-05-18
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Tree cloning, Depth-first search, Recursion]
 lesson:
   day: 472
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7099265851173372453
   helloacm: https://helloacm.com/teaching-kids-programming-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree-via-recursive-depth-first-search-algorithm/
   leetcode: https://leetcode.com/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/
+  related: [473, 474]
 ---
 
 How do we locate the copy of a particular node when several nodes share its value?

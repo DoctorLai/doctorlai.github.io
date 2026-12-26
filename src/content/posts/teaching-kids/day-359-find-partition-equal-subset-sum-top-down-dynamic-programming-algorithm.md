@@ -3,7 +3,7 @@ slug: teaching-kids-day-359-find-partition-equal-subset-sum-top-down-dynamic-pro
 title: "Find Partition Equal Subset Sum (Top Down Dynamic Programming Algorithm)"
 description: "An equal partition asks whether some subset reaches half the total."
 date: 2021-12-13
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Subset sum, Equal partition, Memoization]
 lesson:
   day: 359
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7041277947424014885
   helloacm: https://helloacm.com/teaching-kids-programming-find-partition-equal-subset-sum-top-down-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/partition-equal-subset-sum/
+  related: [360, 373, 141]
 ---
 
 An equal partition asks whether some subset reaches half the total.

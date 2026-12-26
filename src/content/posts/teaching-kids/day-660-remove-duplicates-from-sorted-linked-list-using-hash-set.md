@@ -3,7 +3,7 @@ slug: teaching-kids-day-660-remove-duplicates-from-sorted-linked-list-using-hash
 title: "Remove Duplicates from Sorted Linked List (Using Hash Set)"
 description: "A set can remove repeated list values even when matching nodes are not neighbours."
 date: 2024-01-21
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Linked lists, Duplicate removal, Hash sets]
 lesson:
   day: 660
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7329997925952520754
   helloacm: https://helloacm.com/teaching-kids-programming-remove-duplicates-from-sorted-linked-list-using-hash-set/
   leetcode: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
+  related: [659, 326]
 ---
 
 A set can remove repeated list values even when matching nodes are not neighbours.

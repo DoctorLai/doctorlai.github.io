@@ -3,7 +3,7 @@ slug: teaching-kids-day-680-the-cache-function-decorator-in-python
 title: "The @cache Function Decorator in Python"
 description: "What work does Python's @cache decorator save?"
 date: 2024-05-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Python, Decorators, Memoization, functools.cache]
 lesson:
   day: 680
@@ -15,6 +15,7 @@ lesson:
   weibo: https://weibo.com/1858482220/Oh4mZoYko
   helloacm: https://helloacm.com/teaching-kids-programming-the-cache-function-decorator-in-python/
   leetcode: https://leetcode.com/problems/fibonacci-number/
+  related: [98, 3]
 ---
 
 What work does Python's `@cache` decorator save?

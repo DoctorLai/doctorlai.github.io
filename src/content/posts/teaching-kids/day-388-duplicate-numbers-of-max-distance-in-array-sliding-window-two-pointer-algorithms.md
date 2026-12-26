@@ -3,7 +3,7 @@ slug: teaching-kids-day-388-duplicate-numbers-of-max-distance-in-array-sliding-w
 title: "Duplicate Numbers of Max Distance in Array (Sliding Window/Two Pointer Algorithms)"
 description: "How far back must we look for a nearby duplicate?"
 date: 2022-01-19
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Sliding window, Arrays, Duplicate detection, Two pointers]
 lesson:
   day: 388
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7055049281287225864
   helloacm: https://helloacm.com/teaching-kids-programming-duplicate-numbers-of-max-distance-in-array-sliding-window-two-pointer-algorithms/
   leetcode: https://leetcode.com/problems/contains-duplicate-ii/
+  related: [355, 485, 486]
 ---
 
 How far back must we look for a nearby duplicate?

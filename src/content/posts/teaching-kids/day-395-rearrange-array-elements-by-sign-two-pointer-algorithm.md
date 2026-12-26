@@ -3,7 +3,7 @@ slug: teaching-kids-day-395-rearrange-array-elements-by-sign-two-pointer-algorit
 title: "Rearrange Array Elements by Sign (Two Pointer Algorithm)"
 description: "Positive and negative numbers can take turns without changing order within either group."
 date: 2022-01-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Two pointers, Arrays, Alternating signs, Stable ordering]
 lesson:
   day: 395
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7058748077410091550
   helloacm: https://helloacm.com/teaching-kids-programming-rearrange-array-elements-by-sign-two-pointer-algorithm/
   leetcode: https://leetcode.com/problems/rearrange-array-elements-by-sign/
+  related: [401, 459]
 ---
 
 Positive and negative numbers can take turns without changing order within either group.

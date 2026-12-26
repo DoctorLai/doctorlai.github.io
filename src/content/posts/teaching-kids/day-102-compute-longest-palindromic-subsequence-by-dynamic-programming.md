@@ -3,7 +3,7 @@ slug: teaching-kids-day-102-compute-longest-palindromic-subsequence-by-dynamic-p
 title: "Compute Longest Palindromic Subsequence by Dynamic Programming"
 description: "A subsequence may skip letters, but it must preserve their order."
 date: 2021-03-01
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Palindromes, Subsequences, Interval DP]
 lesson:
   day: 102
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1xX4y1V7wt/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-longest-palindromic-subsequence-via-dynamic-programming-algorithm/
   practice: https://leetcode.com/problems/longest-palindromic-subsequence/
+  related: [455, 108, 650]
 ---
 
 A subsequence may skip letters, but it must preserve their order.

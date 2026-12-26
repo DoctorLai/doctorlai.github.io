@@ -3,7 +3,7 @@ slug: teaching-kids-day-295-maximal-perimeter-by-forming-a-rectangle-from-n-squa
 title: "Maximal Perimeter by Forming a Rectangle from N squares"
 description: "Which arrangement of six identical squares gives the longer outside boundary?"
 date: 2021-09-29
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Geometry, Rectangles, Perimeter, Factor pairs]
 lesson:
   day: 295
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1r64y187so/
   helloacm: https://helloacm.com/teaching-kids-programming-compute-the-maximal-perimeter-by-forming-a-rectangle-from-n-squares/
   practice: https://leetcode.com/problems/construct-the-rectangle/
+  related: [260, 294, 534]
 ---
 
 Which arrangement of six identical squares gives the longer outside boundary?

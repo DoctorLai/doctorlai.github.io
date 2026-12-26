@@ -3,7 +3,7 @@ slug: teaching-kids-day-162-sum-of-four-numbers-using-depth-first-search-algorit
 title: "Sum of Four Numbers using Depth First Search Algorithm"
 description: "Four Sum can be explored as a sequence of four decisions."
 date: 2021-04-30
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Backtracking, Four Sum, Depth-first search, Combinations]
 lesson:
   day: 162
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Zv411L7dm/
   helloacm: https://helloacm.com/teaching-kids-programming-sum-of-four-numbers-using-depth-first-search-algorithm/
   practice: https://leetcode.com/problems/4sum/
+  related: [164, 466]
 ---
 
 Four Sum can be explored as a sequence of four decisions.

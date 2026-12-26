@@ -3,7 +3,7 @@ slug: teaching-kids-day-313-divide-and-conquer-algorithm-explained-max-number-ru
 title: "Divide and Conquer Algorithm Explained (Max Number, Ruler Marker)"
 description: "Dividing a problem in half still leaves the question of how to combine the answers."
 date: 2021-10-23
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Divide and conquer, Array maximum, Comparison counting]
 lesson:
   day: 313
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7022398180197138952
   helloacm: https://helloacm.com/teaching-kids-programming-divide-and-conquer-algorithm-explained/
   practice: https://leetcode.com/problems/maximum-subarray/
+  related: [21, 284]
 ---
 
 Dividing a problem in half still leaves the question of how to combine the answers.

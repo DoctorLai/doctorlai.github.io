@@ -3,7 +3,7 @@ slug: teaching-kids-day-498-recursive-depth-first-search-algorithm-to-evaluate-t
 title: "Recursive Depth First Search Algorithm to Evaluate the Boolean Binary Tree"
 description: "A boolean expression can be evaluated by returning one truth value per subtree."
 date: 2022-07-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Trees, Boolean expressions, Binary trees, Depth-first search]
 lesson:
   day: 498
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7120899536507273736
   helloacm: https://helloacm.com/teaching-kids-programming-recursive-depth-first-search-algorithm-to-evaluate-the-boolean-binary-tree/
   leetcode: https://leetcode.com/problems/evaluate-boolean-binary-tree/
+  related: [287]
 ---
 
 A boolean expression can be evaluated by returning one truth value per subtree.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-230-multiples-of-3-and-7
 title: "Multiples of 3 and 7"
 description: "How many multiples of seven must we try when building a sum from threes and sevens?"
 date: 2021-07-07
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Number theory, Multiples, Divisibility, Linear combinations]
 lesson:
   day: 230
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV14h41167pF/
   helloacm: https://helloacm.com/teaching-kids-programming-multiples-of-3-and-7/
   practice: https://leetcode.com/problems/number-of-ways-to-buy-pens-and-pencils/
+  related: [588, 371]
 ---
 
 How many multiples of seven must we try when building a sum from threes and sevens?

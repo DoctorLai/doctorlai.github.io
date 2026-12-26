@@ -3,7 +3,7 @@ slug: teaching-kids-day-37-hexadecimal-numbers-conversion
 title: "Hexadecimal Numbers Conversion"
 description: "A hexadecimal digit is a short name for four binary digits."
 date: 2020-12-26
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Bit manipulation, Hexadecimal, Binary numbers, Base conversion]
 lesson:
   day: 37
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV165411H7jt/
   helloacm: https://helloacm.com/teaching-kids-programming-hexadecimal-numbers-conversion/
   practice: https://leetcode.com/problems/convert-a-number-to-hexadecimal/
+  related: [646, 35]
 ---
 
 A hexadecimal digit is a short name for four binary digits.

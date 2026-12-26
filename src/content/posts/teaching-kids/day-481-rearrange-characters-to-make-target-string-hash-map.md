@@ -3,7 +3,7 @@ slug: teaching-kids-day-481-rearrange-characters-to-make-target-string-hash-map
 title: "Rearrange Characters to Make Target String (Hash Map)"
 description: "Which letter limits the number of copies we can make of a word?"
 date: 2022-06-05
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Strings, Frequency counting, Character rearrangement]
 lesson:
   day: 481
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7105774633621651981
   helloacm: https://helloacm.com/teaching-kids-programming-rearrange-characters-to-make-target-string-hash-map/
   leetcode: https://leetcode.com/problems/rearrange-characters-to-make-target-string/
+  related: [239, 12]
 ---
 
 Which letter limits the number of copies we can make of a word?

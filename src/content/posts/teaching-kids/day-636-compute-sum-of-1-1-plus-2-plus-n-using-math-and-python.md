@@ -3,7 +3,7 @@ slug: teaching-kids-day-636-compute-sum-of-1-1-plus-2-plus-n-using-math-and-pyth
 title: "Compute Sum of 1/(1+2+..N) Using Math and Python"
 description: "The reciprocals of triangular numbers hide a telescoping sum."
 date: 2023-10-08
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Maths, Triangular numbers, Telescoping sums, Python]
 lesson:
   day: 636
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7290177016975295011
   helloacm: https://helloacm.com/teaching-kids-programming-compute-sum-of-1-12-n-using-math-and-python/
   practice: https://leetcode.com/problems/fraction-addition-and-subtraction/
+  related: [422, 17]
 ---
 
 The reciprocals of triangular numbers hide a telescoping sum.

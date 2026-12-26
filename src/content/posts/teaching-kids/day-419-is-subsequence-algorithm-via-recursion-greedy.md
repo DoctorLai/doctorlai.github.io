@@ -3,7 +3,7 @@ slug: teaching-kids-day-419-is-subsequence-algorithm-via-recursion-greedy
 title: "Is Subsequence Algorithm via Recursion (Greedy)"
 description: "A recursive subsequence test has two different reasons to stop."
 date: 2022-03-04
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Recursion, Subsequences, Strings, Greedy algorithms]
 lesson:
   day: 419
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7071376323918168613
   helloacm: https://helloacm.com/teaching-kids-programming-is-subsequence-algorithm-via-recursion-greedy/
   leetcode: https://leetcode.com/problems/is-subsequence/
+  related: [105]
 ---
 
 A recursive subsequence test has two different reasons to stop.

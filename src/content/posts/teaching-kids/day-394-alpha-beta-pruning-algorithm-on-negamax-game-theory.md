@@ -3,7 +3,7 @@ slug: teaching-kids-day-394-alpha-beta-pruning-algorithm-on-negamax-game-theory
 title: "Alpha Beta Pruning Algorithm on NegaMax (Game Theory)"
 description: "What happens to a search window when the player changes?"
 date: 2022-01-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Game theory, Negamax, Alpha-beta pruning, Search bounds]
 lesson:
   day: 394
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/i7058035403219010061
   helloacm: https://helloacm.com/teaching-kids-programming-alpha-beta-pruning-algorithm-on-negamax-game-theory/
   practice: https://leetcode.com/problems/predict-the-winner/
+  related: [392, 393, 391]
 ---
 
 What happens to a search window when the player changes?

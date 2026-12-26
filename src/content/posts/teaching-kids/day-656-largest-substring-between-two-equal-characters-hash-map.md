@@ -3,7 +3,7 @@ slug: teaching-kids-day-656-largest-substring-between-two-equal-characters-hash-
 title: "Largest Substring Between Two Equal Characters (Hash Map)"
 description: "How far apart can two copies of the same character be?"
 date: 2024-01-03
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Hash tables, Substrings, First occurrence, Index tracking]
 lesson:
   day: 656
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7322905423873638950
   helloacm: https://helloacm.com/teaching-kids-programming-largest-substring-between-two-equal-characters-hash-map/
   leetcode: https://leetcode.com/problems/largest-substring-between-two-equal-characters/
+  related: [657, 248]
 ---
 
 How far apart can two copies of the same character be?

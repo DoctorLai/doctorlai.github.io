@@ -3,7 +3,7 @@ slug: teaching-kids-day-594-find-max-number-of-uncrossed-lines-longest-common-su
 title: "Find Max Number of Uncrossed Lines (Longest Common Subsequence) via Bottom Up Dynamic Programming Algorithm"
 description: "An empty prefix makes the first row and column of the matching table easy."
 date: 2023-05-14
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Dynamic programming, Longest common subsequence, Tabulation, Prefix matching]
 lesson:
   day: 594
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7235619095553671736
   helloacm: https://helloacm.com/teaching-kids-programming-find-max-number-of-uncrossed-lines-longest-common-subsequence-via-bottom-up-dynamic-programming-algorithm/
   leetcode: https://leetcode.com/problems/uncrossed-lines/
+  related: [596, 593]
 ---
 
 An empty prefix makes the first row and column of the matching table easy.

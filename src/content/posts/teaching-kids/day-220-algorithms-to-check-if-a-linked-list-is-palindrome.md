@@ -3,7 +3,7 @@ slug: teaching-kids-day-220-algorithms-to-check-if-a-linked-list-is-palindrome
 title: "Algorithms to Check if a Linked List is Palindrome"
 description: "How can we compare the ends of a singly linked list when there are no backward links?"
 date: 2021-06-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Linked lists, Palindromes, Fast and slow pointers, List reversal]
 lesson:
   day: 220
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1Wh411Y7U2/
   helloacm: https://helloacm.com/teaching-kids-programming-algorithms-to-check-if-a-linked-list-is-palindrome/
   leetcode: https://leetcode.com/problems/palindrome-linked-list/
+  related: [40, 47, 8]
 ---
 
 How can we compare the ends of a singly linked list when there are no backward links?

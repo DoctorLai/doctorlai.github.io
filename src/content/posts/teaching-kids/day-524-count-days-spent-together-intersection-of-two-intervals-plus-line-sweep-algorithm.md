@@ -3,7 +3,7 @@ slug: teaching-kids-day-524-count-days-spent-together-intersection-of-two-interv
 title: "Count Days Spent Together (Intersection of Two Intervals + Line Sweep Algorithm)"
 description: "How do we count shared days when both endpoints are included?"
 date: 2022-09-28
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Interval intersection, Line sweep, Calendar dates]
 lesson:
   day: 524
@@ -14,6 +14,7 @@ lesson:
   xigua: https://www.ixigua.com/7149833449384346145
   helloacm: https://helloacm.com/teaching-kids-programming-count-days-spent-together-intersection-of-two-intervals-line-sweep-algorithm/
   leetcode: https://leetcode.com/problems/count-days-spent-together/
+  related: [36, 533, 367]
 ---
 
 How do we count shared days when both endpoints are included?

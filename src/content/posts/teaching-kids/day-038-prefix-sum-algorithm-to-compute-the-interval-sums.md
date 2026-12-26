@@ -3,7 +3,7 @@ slug: teaching-kids-day-38-prefix-sum-algorithm-to-compute-the-interval-sums
 title: "Prefix Sum Algorithm to Compute the Interval Sums"
 description: "How can we answer many range-sum questions after one pass?"
 date: 2020-12-27
-updated: 2026-12-20
+updated: 2026-12-26
 tags: [Teaching Kids Programming, Prefix sums, Range sum queries, Arrays, Preprocessing]
 lesson:
   day: 38
@@ -13,6 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV19a4y1J7RJ/
   helloacm: https://helloacm.com/teaching-kids-programming-prefix-sum-algorithm-to-compute-the-interval-sums/
   leetcode: https://leetcode.com/problems/running-sum-of-1d-array/
+  related: [155, 265, 277]
 ---
 
 How can we answer many range-sum questions after one pass?
