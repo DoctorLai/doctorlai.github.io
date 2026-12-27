@@ -6,13 +6,16 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- A Tutorial link for [Snake Game](https://doctorlai.github.io/SnakeGame/) on the homepage, Projects page and Chinese profile.
-- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the [Snake Game sitemap](https://doctorlai.github.io/SnakeGame/sitemap.xml).
+- [97 Applications, 107 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer), on my job search this autumn, with a [chart of the applications](https://doctorlai.github.io/images/job-search-2026).
+- A Tutorial link for [Video Download Helper](https://doctorlai.github.io/VideoDownloadHelper/) on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the [Video Download Helper sitemap](https://doctorlai.github.io/VideoDownloadHelper/sitemap.xml).
 
 ## 2026-12-27
 
 ### Added
 
+- A Tutorial link for [Snake Game](https://doctorlai.github.io/SnakeGame/) on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the [Snake Game sitemap](https://doctorlai.github.io/SnakeGame/sitemap.xml).
 - Tutorial and Docs links for my [web apps](https://doctorlai.github.io/projects) and for [Simple Steem Docker](https://doctorlai.github.io/simple-steem-docker/), on the homepage, Projects page and Chinese profile.
 - [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Hex Viewer](https://doctorlai.github.io/hex-viewer/sitemap.xml), [Markdown to HTML Converter](https://doctorlai.github.io/markdown-html-converter/sitemap.xml) and [Simple Steem Docker](https://doctorlai.github.io/simple-steem-docker/sitemap.xml).
 

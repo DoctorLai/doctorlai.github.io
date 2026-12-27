@@ -2,7 +2,7 @@
 title: '2,840 Days of LeetCode: Why Problem-Solving Skills Still Matter in the Age of AI'
 description: What a 2,840-day coding streak, recent interviews and Codeforces with my children taught me about why problem-solving skills still matter in the age of AI.
 date: 2026-12-10
-updated: 2026-12-26
+updated: 2026-12-27
 tags: [LeetCode, Codeforces, Algorithms, Competitive Programming, AI, Coding Interview]
 ---
 
@@ -26,7 +26,7 @@ _Leetcode longest daily streaks = 2384 Days._
 
 ## Is LeetCode Still Worth Doing in the Age of AI?
 
-Based on my interview experiences over the past two or three months, coding interviews are still very much alive in 2026.
+Based on [my interview experiences over the past two or three months](/posts/2026/97-applications-107-interviews-one-offer), coding interviews are still very much alive in 2026.
 
 Several leading technology companies continue to ask variations of LeetCode problems, while others have introduced AI-enabled live coding interviews. These typically involve being given an existing repository, quickly understanding its codebase, fixing bugs, implementing new features, and discussing how the solution could be deployed at scale.
 

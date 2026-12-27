@@ -178,6 +178,7 @@
   description: Chrome extension that helps download videos from some video sites.
   category: extensions
   demo: 'https://weibomiaopai.com/download-video-parser.php'
+  tutorial: 'https://doctorlai.github.io/VideoDownloadHelper/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/simple-video-download-hel/ilcdiicigjaccgipndigcenjieedjohj'
 
 - id: snake-game
