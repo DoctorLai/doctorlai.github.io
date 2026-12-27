@@ -4,9 +4,14 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- Tutorial and Docs links for my [web apps](https://doctorlai.github.io/projects) and for [Simple Steem Docker](https://doctorlai.github.io/simple-steem-docker/), on the homepage, Projects page and Chinese profile.
+- [/sitemap.xml](https://doctorlai.github.io/sitemap.xml) and [robots.txt](https://doctorlai.github.io/robots.txt) now also list the sitemaps for [Hex Viewer](https://doctorlai.github.io/hex-viewer/sitemap.xml), [Markdown to HTML Converter](https://doctorlai.github.io/markdown-html-converter/sitemap.xml) and [Simple Steem Docker](https://doctorlai.github.io/simple-steem-docker/sitemap.xml).
+
 ### Changed
 
-- Added a LinkedIn link to [A Light Introduction to AMD ROCm](https://doctorlai.github.io/posts/2026/introduction-to-amd-rocm).
+- [Project](https://doctorlai.github.io/projects) links that open a tutorial or documentation now say Tutorial or Docs instead of Live demo.
 
 ## 2026-12-26
 
@@ -21,6 +26,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- Added a LinkedIn link to [A Light Introduction to AMD ROCm](https://doctorlai.github.io/posts/2026/introduction-to-amd-rocm).
 - [Certifications](https://doctorlai.github.io/certifications) shows AMD and Google Cloud above the Microsoft certifications, and the homepage now lists them too.
 - [Just Here for the Soy Sauce](https://doctorlai.github.io/posts/2026/ipinyou-real-time-bidding-contest) now links to my longer HelloACM article, [Real-Time Bidding (RTB) Algorithms Explained](https://helloacm.com/real-time-bidding-rtb-algorithms-explained-my-experience-in-the-ipinyou-algorithm-competition/).
 

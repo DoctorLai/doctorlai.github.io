@@ -7,6 +7,8 @@
 #   description  one line (taken from the project's own GitHub description where there is one)
 #   category     web | extensions | steem | tools
 #   demo         optional live demo, when `url` points at the source code
+#   tutorial     optional tutorial, linked as "Tutorial"
+#   docs         optional documentation, linked as "Docs"
 #   source       optional source code, when `url` points at the live site
 #   chromeWebStore  optional Chrome Web Store listing for an extension
 #
@@ -24,13 +26,14 @@
   description: Steem posts backup.
   category: steem
   demo: 'https://doctorlai.github.io/steem-posts/'
+  docs: 'https://doctorlai.github.io/steem-posts/docs/'
 
 - id: steem-reblogger-service
   name: Steem Reblogger Service
   url: 'https://github.com/DoctorLai/SteemRebloggerService'
   description: Automatically reblog, upvote and comment on Steem posts with selected tags.
   category: steem
-  demo: 'https://doctorlai.github.io/SteemRebloggerService/'
+  docs: 'https://doctorlai.github.io/SteemRebloggerService/'
 
 - id: cut-picture
   name: Cut Picture
@@ -38,6 +41,7 @@
   description: Cut a picture into a grid, e.g. 3x3.
   category: web
   demo: 'https://doctorlai.github.io/cut-picture/'
+  tutorial: 'https://doctorlai.github.io/cut-picture/docs/'
 
 - id: sokoban-web
   name: A Sokoban Game
@@ -45,15 +49,15 @@
   description: Sokoban web game (推箱子网页游戏).
   category: web
   demo: 'https://doctorlai.github.io/sokoban-web/'
+  tutorial: 'https://doctorlai.github.io/sokoban-web/docs/'
 
 - id: steem-proxy-cloudflare
   name: Steem Proxy Node (Cloudflare Snippet)
   url: 'https://github.com/DoctorLai/steem-proxy-cloudflare'
   description: Steem proxy node via a Cloudflare Snippet.
   category: steem
-  demo:
-    - 'https://api2.steemyy.com'
-    - 'https://doctorlai.github.io/steem-proxy-cloudflare/'
+  demo: 'https://api2.steemyy.com'
+  tutorial: 'https://doctorlai.github.io/steem-proxy-cloudflare/'
 
 - id: hex-viewer
   name: Simple Hex Viewer
@@ -61,6 +65,7 @@
   description: Simple file viewer in hex.
   category: web
   demo: 'https://doctorlai.github.io/hex-viewer/'
+  tutorial: 'https://doctorlai.github.io/hex-viewer/docs/'
 
 - id: markdown-html-converter
   name: Markdown to HTML Converter
@@ -68,6 +73,7 @@
   description: A simple Markdown to HTML converter and preview tool in React.
   category: web
   demo: 'https://doctorlai.github.io/markdown-html-converter/'
+  tutorial: 'https://doctorlai.github.io/markdown-html-converter/docs/'
 
 - id: rot47-converter
   name: ROT47 Cipher Converter
@@ -75,6 +81,7 @@
   description: A simple ROT47 cipher in React.
   category: web
   demo: 'https://doctorlai.github.io/rot47-converter/'
+  tutorial: 'https://doctorlai.github.io/rot47-converter/docs/'
 
 - id: base64-converter
   name: Base64 Converter
@@ -82,6 +89,7 @@
   description: Base64 encoder/decoder with file support.
   category: web
   demo: 'https://doctorlai.github.io/base64-converter/'
+  tutorial: 'https://doctorlai.github.io/base64-converter/docs/'
 
 - id: yaml-json-converter
   name: YAML ↔ JSON Converter
@@ -89,21 +97,22 @@
   description: Convert between YAML and JSON.
   category: web
   demo: 'https://doctorlai.github.io/yaml-json-converter/'
+  tutorial: 'https://doctorlai.github.io/yaml-json-converter/docs/'
 
 - id: llm-telegram-bot
   name: LLM Telegram Bot
   url: 'https://github.com/DoctorLai/llm-telegram-bot'
   description: Simple Telegram bot to run LLM inference.
   category: tools
-  demo:
-    - 'https://t.me/justyy_llm_bot'
-    - 'https://doctorlai.github.io/llm-telegram-bot/'
+  demo: 'https://t.me/justyy_llm_bot'
+  tutorial: 'https://doctorlai.github.io/llm-telegram-bot/'
 
 - id: simple-steem-docker
   name: Simple Steem Docker Utility
   url: 'https://github.com/doctorlai/simple-steem-docker'
   description: A simple Steem Docker helper utility.
   category: steem
+  tutorial: 'https://doctorlai.github.io/simple-steem-docker/'
 
 - id: steem-load-balancer
   name: Steem Load Balancer
@@ -113,7 +122,7 @@
   demo:
     - 'https://api.steemyy.com'
     - 'https://steem.justyy.com'
-    - 'https://doctorlai.github.io/steem-load-balancer/'
+  tutorial: 'https://doctorlai.github.io/steem-load-balancer/'
 
 - id: awesome-steem
   name: Awesome Steem
@@ -127,35 +136,35 @@
   url: 'https://github.com/DoctorLai/health-checks'
   description: A simple health check tool.
   category: tools
-  demo: 'https://doctorlai.github.io/health-checks/'
+  tutorial: 'https://doctorlai.github.io/health-checks/'
 
 - id: similar-string
   name: Similar Score of Sentence String
   url: 'https://github.com/DoctorLai/SimilarString'
   description: Compute the similarity score between two strings.
   category: tools
-  demo: 'https://doctorlai.github.io/SimilarString/'
+  tutorial: 'https://doctorlai.github.io/SimilarString/'
 
 - id: pricefeed
   name: Steem Witness Price Feed Publishing Tool
   url: 'https://github.com/DoctorLai/pricefeed'
   description: Steem witness price feed publishing tool.
   category: steem
-  demo: 'https://doctorlai.github.io/pricefeed/'
+  tutorial: 'https://doctorlai.github.io/pricefeed/'
 
 - id: steem-witness-auto-switch
   name: Steem Witness Auto Switch
   url: 'https://github.com/DoctorLai/SteemWitnessAutoSwitch'
   description: Automatically switch the Steem witness node.
   category: steem
-  demo: 'https://doctorlai.github.io/SteemWitnessAutoSwitch/'
+  docs: 'https://doctorlai.github.io/SteemWitnessAutoSwitch/'
 
 - id: steemvbs
   name: SteemVBS Library
   url: 'https://github.com/DoctorLai/steemvbs'
   description: The first Steem library written in VBScript.
   category: steem
-  demo: 'https://doctorlai.github.io/steemvbs/'
+  docs: 'https://doctorlai.github.io/steemvbs/'
 
 - id: npm-libraries
   name: NPM Libraries
@@ -184,9 +193,8 @@
   url: 'https://github.com/DoctorLai/what-is-my-ip'
   description: Chrome extension that shows both local and public IP addresses.
   category: extensions
-  demo:
-    - 'https://helloacm.com/what-is-my-ip/'
-    - 'https://doctorlai.github.io/what-is-my-ip/'
+  demo: 'https://helloacm.com/what-is-my-ip/'
+  tutorial: 'https://doctorlai.github.io/what-is-my-ip/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/show-my-ip-addresses-exte/opljiobgnagdjikipnagigiacllolpaj'
 
 - id: logo-turtle
@@ -194,9 +202,8 @@
   url: 'https://github.com/DoctorLai/LogoTurtle'
   description: Logo programming (turtle graphics) in a Chrome extension.
   category: extensions
-  demo:
-    - 'https://steakovercooked.com/Software.Logo'
-    - 'https://doctorlai.github.io/LogoTurtle/'
+  demo: 'https://steakovercooked.com/Software.Logo'
+  tutorial: 'https://doctorlai.github.io/LogoTurtle/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/logo-turtle-graphics/dcoeaobaokbccdcnadncifmconllpihp'
 
 - id: simplified-traditional-chinese
@@ -219,7 +226,7 @@
   url: 'https://github.com/DoctorLai/simple-qr-code'
   description: Offline Chrome extension that turns the current page URL or selected text into a QR code.
   category: extensions
-  demo: 'https://doctorlai.github.io/simple-qr-code/'
+  tutorial: 'https://doctorlai.github.io/simple-qr-code/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/offline-qr-code-generator/kfhbhjigpkcbpmknfomdobahejfajado'
 
 - id: prime-factorization
@@ -228,31 +235,30 @@
   description: Integer prime factorization.
   category: web
   demo: 'https://doctorlai.github.io/prime-factorization/'
+  tutorial: 'https://doctorlai.github.io/prime-factorization/docs/'
 
 - id: cpp-coding-exercise
   name: C++ Coding Exercises
   url: 'https://github.com/DoctorLai/cpp-coding-exercise'
   description: C++ coding exercises and examples (C++20/23).
   category: tools
-  demo: 'https://doctorlai.github.io/cpp-coding-exercise/'
+  tutorial: 'https://doctorlai.github.io/cpp-coding-exercise/'
 
 - id: vbscript-obfuscator
   name: VBScript Obfuscator
   url: 'https://github.com/DoctorLai/VBScript_Obfuscator'
   description: A Windows command-line tool written in VBScript, with an online walkthrough.
   category: tools
-  demo:
-    - 'https://doctorlai.github.io/VBScript_Obfuscator/'
-    - 'https://isvbscriptdead.com/vbs-obfuscator/'
+  demo: 'https://isvbscriptdead.com/vbs-obfuscator/'
+  tutorial: 'https://doctorlai.github.io/VBScript_Obfuscator/'
 
 - id: php-logo-interpreter
   name: PHP Logo Interpreter
   url: 'https://github.com/DoctorLai/PHPLogoInterpreter'
   description: A Logo interpreter that uses PHP and GD to draw turtle graphics.
   category: tools
-  demo:
-    - 'https://doctorlai.github.io/PHPLogoInterpreter/'
-    - 'https://steakovercooked.com/Software.Logo'
+  demo: 'https://steakovercooked.com/Software.Logo'
+  tutorial: 'https://doctorlai.github.io/PHPLogoInterpreter/'
 
 - id: prompts
   name: Prompts
@@ -260,3 +266,4 @@
   description: A collection of prompts for AI image generation.
   category: tools
   demo: 'https://doctorlai.github.io/prompts/'
+  docs: 'https://doctorlai.github.io/prompts/docs/'

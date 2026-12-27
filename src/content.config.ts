@@ -99,6 +99,8 @@ const projects = defineCollection({
     category: z.enum(projectCategories.map((category) => category.id)),
     /** Live demo URL, or a list of them. */
     demo: z.union([z.url().transform((url) => [url]), z.array(z.url()).min(1)]).default([]),
+    tutorial: z.url().optional(),
+    docs: z.url().optional(),
     source: z.url().optional(),
     chromeWebStore: z.url({ protocol: /^https$/, hostname: /^chromewebstore\.google\.com$/ }).optional(),
   }),

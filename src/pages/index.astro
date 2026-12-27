@@ -165,17 +165,14 @@ const personJsonLd = JSON.stringify(person).replace(/</g, '\\u003c');
                   {project.data.name}
                 </ExternalLink>
                 <span>
-                  {project.data.description}
-                  {(project.data.demo.length > 0 || project.data.chromeWebStore) && (
-                    <>
-                      {' '}
-                      <ProjectLinks
-                        name={project.data.name}
-                        demos={project.data.demo}
-                        chromeWebStore={project.data.chromeWebStore}
-                      />
-                    </>
-                  )}
+                  {project.data.description}{' '}
+                  <ProjectLinks
+                    name={project.data.name}
+                    demos={project.data.demo}
+                    tutorial={project.data.tutorial}
+                    docs={project.data.docs}
+                    chromeWebStore={project.data.chromeWebStore}
+                  />
                 </span>
               </li>
             ))}

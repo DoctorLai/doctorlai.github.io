@@ -367,6 +367,7 @@ h3 {
 }
 
 .link-list .demo-link,
+.link-list .docs-link,
 .link-list .store-link {
   font-weight: 400;
   white-space: nowrap;

@@ -6,13 +6,19 @@ interface Props {
   /** Project name, used in the links' accessible names. */
   name: string;
   demos: readonly string[];
+  tutorial?: string;
+  docs?: string;
   chromeWebStore?: string;
   lang?: 'en' | 'zh-CN';
 }
 
-const { name, demos, chromeWebStore, lang } = Astro.props;
+const { name, demos, tutorial, docs, chromeWebStore, lang } = Astro.props;
 const chinese = lang === 'zh-CN';
 const demoLabel = chinese ? `${name} 在线演示` : `Live demo of ${name}`;
+const guides = [
+  { href: tutorial, text: chinese ? '教程' : 'Tutorial' },
+  { href: docs, text: chinese ? '文档' : 'Docs' },
+];
 ---
 
 {demos.length === 1 ? (
@@ -38,9 +44,20 @@ const demoLabel = chinese ? `${name} 在线演示` : `Live demo of ${name}`;
     </span>
   )
 )}
+{guides.map(
+  ({ href, text }) =>
+    href && (
+      <>
+        {' '}
+        <ExternalLink class="docs-link" href={href} aria-label={chinese ? `${name} ${text}` : `${text} for ${name}`}>
+          {text}
+        </ExternalLink>
+      </>
+    ),
+)}
 {chromeWebStore && (
   <>
-    {demos.length > 0 && ' '}
+    {' '}
     <ExternalLink
       class="store-link"
       href={chromeWebStore}

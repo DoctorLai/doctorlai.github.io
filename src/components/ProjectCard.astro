@@ -8,7 +8,7 @@ interface Props {
   project: CollectionEntry<'projects'>;
 }
 
-const { name, url, description, demo, source, chromeWebStore } = Astro.props.project.data;
+const { name, url, description, demo, tutorial, docs, source, chromeWebStore } = Astro.props.project.data;
 ---
 
 <li class="card">
@@ -17,7 +17,7 @@ const { name, url, description, demo, source, chromeWebStore } = Astro.props.pro
   </h3>
   <p class="card-text">{description}</p>
   <p class="card-footer">
-    <ProjectLinks name={name} demos={demo} chromeWebStore={chromeWebStore} />
+    <ProjectLinks name={name} demos={demo} tutorial={tutorial} docs={docs} chromeWebStore={chromeWebStore} />
     {source && (
       <ExternalLink href={source} aria-label={`Source code of ${name}`}>
         Source
