@@ -29,6 +29,7 @@ export const projectSitemaps = [
   '/SteemRebloggerService/sitemap.xml',
   '/SteemWitnessAutoSwitch/sitemap.xml',
   '/VBScript_Obfuscator/sitemap.xml',
+  '/VideoDownloadHelper/sitemap.xml',
   '/what-is-my-ip/sitemap.xml',
   '/yaml-json-converter/sitemap.xml',
 ].map((path) => {
