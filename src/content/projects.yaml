@@ -186,6 +186,7 @@
   description: A simple Snake game as a Chrome extension.
   category: extensions
   demo: 'https://helloacm.com/static/game/snake/'
+  tutorial: 'https://doctorlai.github.io/SnakeGame/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/simple-snake-game/fbbeckekbefhhmabpfjgpjobkmnfjbec'
 
 - id: what-is-my-ip
