@@ -21,6 +21,7 @@ export const projectSitemaps = [
   '/SimilarString/sitemap.xml',
   '/simple-qr-code/sitemap.xml',
   '/simple-steem-docker/sitemap.xml',
+  '/SnakeGame/sitemap.xml',
   '/sokoban-web/sitemap.xml',
   '/steem-load-balancer/sitemap.xml',
   '/steem-posts/sitemap.xml',
