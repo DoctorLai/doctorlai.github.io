@@ -146,8 +146,10 @@ before Astro adds them to its collections.
 - **Projects & links** – `src/content/projects.yaml`, grouped by `category` (`web`, `extensions`,
   `steem`, `tools`; see `projectCategories` in `src/data/profile.ts`) and shown in file order.
   `url` is the main link (usually the repository); `demo` adds a "Live demo" link, and can also
-  be a list of URLs, which are then labelled by host name. For a published Chrome extension, set
-  `chromeWebStore` to its listing URL to show a separate link on the home, projects and Chinese pages.
+  be a list of URLs, which are then labelled by host name. `tutorial` and `docs` add a "Tutorial" or
+  "Docs" link: use the one that fits the page, and keep `demo` for something visitors can try. For a
+  published Chrome extension, set `chromeWebStore` to its listing URL to show a separate link on the
+  home, projects and Chinese pages.
 - **Profile** (headline, contact links, skills, awards, teaching and problem-solving links,
   navigation) – `src/data/profile.ts`.
 - **Post comments** – set `comments.provider` in [`src/data/site.ts`](src/data/site.ts) and rebuild.
@@ -270,7 +272,7 @@ To add another project's sitemap, check that its URL returns an XML `<urlset>`, 
 homepage, a 404 or a nested `<sitemapindex>`. Add its case-sensitive path (for example,
 `'/awesome-steem/sitemap.xml',`) to `projectSitemaps` in [`src/data/site.ts`](src/data/site.ts).
 The build adds the URL to both indexes and `/robots.txt` without fetching the
-other repository's files. Adding a project demo alone does not advertise a sitemap.
+other repository's files. Adding a project link alone does not advertise a sitemap.
 
 ## Deployment
 

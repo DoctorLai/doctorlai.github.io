@@ -10,6 +10,8 @@ interface Project {
   name: string;
   url: string;
   demo?: string | string[];
+  tutorial?: string;
+  docs?: string;
   source?: string;
   chromeWebStore?: string;
 }
@@ -30,22 +32,30 @@ describe('home page', () => {
     }
   });
 
-  it.each(projects)('lists the project links for $name, opening in a new tab', ({ url, demo, chromeWebStore }) => {
-    const item = page('/')(`section[aria-labelledby="projects"] a[href="${url}"]`).closest('li');
-    for (const href of [url, demo ?? [], chromeWebStore ?? []].flat()) {
-      const link = item.find(`a[href="${href}"]`);
-      expect(link, href).toHaveLength(1);
-      expect(link.attr('target')).toBe('_blank');
-      expect(link.attr('rel')).toContain('noopener');
-    }
-  });
+  it.each(projects)(
+    'lists the project links for $name, opening in a new tab',
+    ({ url, demo, tutorial, docs, chromeWebStore }) => {
+      const item = page('/')(`section[aria-labelledby="projects"] a[href="${url}"]`).closest('li');
+      if (tutorial) expect(item.find(`a[href="${tutorial}"]`).text()).toBe('Tutorial');
+      if (docs) expect(item.find(`a[href="${docs}"]`).text()).toBe('Docs');
+      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], chromeWebStore ?? []].flat()) {
+        const link = item.find(`a[href="${href}"]`);
+        expect(link, href).toHaveLength(1);
+        expect(link.attr('target')).toBe('_blank');
+        expect(link.attr('rel')).toContain('noopener');
+      }
+    },
+  );
 
-  it('gives every live demo link a distinct accessible name', () => {
+  it('gives every demo, tutorial and docs link a distinct accessible name', () => {
     const $ = page('/');
-    const names = $('section[aria-labelledby="projects"] a.demo-link')
+    const names = $('section[aria-labelledby="projects"]')
+      .find('a.demo-link, a.docs-link')
       .map((_, link) => $(link).attr('aria-label'))
       .get();
-    expect(names).toHaveLength(projects.flatMap(({ demo }) => [demo ?? []].flat()).length);
+    expect(names).toHaveLength(
+      projects.flatMap(({ demo, tutorial, docs }) => [demo ?? [], tutorial ?? [], docs ?? []].flat()).length,
+    );
     expect(new Set(names).size).toBe(names.length);
   });
 
@@ -121,10 +131,10 @@ describe('/ch', () => {
     expect($('main a[href="/teaching-kids"] strong').text()).toBe(String(lessons));
   });
 
-  it('includes the project catalog, demos and selected publications', () => {
-    for (const { url, demo, chromeWebStore } of projects) {
+  it('includes the project catalog, demos, tutorials, docs and selected publications', () => {
+    for (const { url, demo, tutorial, docs, chromeWebStore } of projects) {
       const entry = $(`main a[href="${url}"]`).closest('li');
-      for (const href of [url, demo ?? [], chromeWebStore ?? []].flat()) {
+      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], chromeWebStore ?? []].flat()) {
         expect(entry.find(`a[href="${href}"]`), href).toHaveLength(1);
       }
     }
@@ -166,9 +176,9 @@ describe('/education', () => {
 });
 
 describe('/projects', () => {
-  it.each(projects)('has a card for $name with its links', ({ url, demo, source, chromeWebStore }) => {
+  it.each(projects)('has a card for $name with its links', ({ url, demo, tutorial, docs, source, chromeWebStore }) => {
     const card = page('/projects')(`.card h3 a[href="${url}"]`).closest('li');
-    for (const href of [url, demo ?? [], source ?? [], chromeWebStore ?? []].flat()) {
+    for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], source ?? [], chromeWebStore ?? []].flat()) {
       expect(card.find(`a[href="${href}"]`), href).toHaveLength(1);
     }
   });
