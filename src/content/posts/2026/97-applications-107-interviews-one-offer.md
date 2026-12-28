@@ -66,6 +66,8 @@ Most took two hours, but one took three. It had about 30 multiple-choice questio
 
 **Don't rush your applications.** More than half of mine never got to a first round. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
 
+**Make the most of LinkedIn Premium.** I was lucky enough to get a one-month trial. I think it led to a few interview invitations, though it's hard to say how many I'd have received without it.
+
 **Save your first choices for last.** If you can, give yourself a few interviews to warm up before you meet the companies you'd most like to join. You'll get some practice and a bit more time to prepare.
 
 **Practise telling stories about your work.** I passed all three technical rounds at one company and still didn't get the job. They said I was technically strong but hadn't shown enough collaboration skills. Part of the art of storytelling is knowing which details to share and when. That takes practice.
