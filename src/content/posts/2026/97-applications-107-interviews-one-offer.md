@@ -42,7 +42,23 @@ So I did beat the odds at the company with no headcount. I just didn't get a job
 
 I calculated the pass rates using the 95 rounds with a clear result. For the other 11, the feedback was inconclusive or I never heard back. If I count all 11 as failures, my overall pass rate drops to 62%. "Everything else" includes machine learning, Linux and hiring manager interviews.
 
+Passing 19 screening calls didn't mean I had 19 technical interviews lined up. In most cases, a pass just meant the recruiter would send my CV to the hiring manager, who could still decide I wasn't the right fit.
+
+Twice, a recruiter ended the call by promising to move my application forward. Both times, I heard nothing for five or six weeks. When I finally heard back, the answer was no.
+
+One recruiter wrote after a few weeks to apologise for the delay. The role had been put on hold, so my application wouldn't go any further.
+
 Coding was my strongest technical area, as I'd hoped after [more than 2,800 days of LeetCode](/posts/2026/2840-days-of-leetcode). Of the five main interview types, my lowest pass rate was in project deep dives, where I had to talk about my own work. The numbers are small, though, so a few different results could change the order.
+
+## What did the companies tell me?
+
+Three companies gave me much the same feedback. They thought I was a very capable software engineer, but they wanted to see more evidence that I'd built customer-facing products in my current role.
+
+I can see their point. At Microsoft Research, my customers are researchers. Most of my work involves building tools for their experiments and helping them turn ideas into working prototypes. Still, I did wonder: couldn't they have worked that out from [my CV](/hello#microsoft-research-cambridge--senior-software-engineer) before inviting me for an interview?
+
+At two companies, the answer wasn't a flat no. Both put me forward for roles on other teams where they thought I'd be a better fit.
+
+In two of the nine final rounds that ended in a no, the companies offered the jobs to candidates whose experience they felt was a closer match. I suspect my [five and a half years in research](/posts/2026/five-and-a-half-years-at-microsoft), away from customer-facing product work, played a part in those decisions. That's my interpretation, though.
 
 ## What were the coding rounds like?
 
