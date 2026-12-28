@@ -6,6 +6,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- Explained [why passing a recruiter screening didn't guarantee a technical interview](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail).
 - Added [the feedback I heard in interviews](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#what-did-the-companies-tell-me) about my research work and how it matched the roles I applied for.
 
 ## 2026-12-28
