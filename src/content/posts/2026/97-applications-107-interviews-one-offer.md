@@ -3,7 +3,7 @@ title: 97 Applications, 106 Interviews, One Offer
 description: I passed 69% of my interviews over three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
 date: 2026-12-27
 updated: 2026-12-28
-tags: [Career, Coding Interview, System Design, LeetCode, Software Engineering]
+tags: [Career, Job Search, Coding Interview, System Design, LeetCode, Software Engineering]
 ---
 
 I passed 69% of my interviews this autumn. After 97 job applications, that got me one offer.
@@ -46,11 +46,11 @@ Coding was my best technical round, as I'd hope after [more than 2,800 days of L
 
 Only two rounds were AI-enabled coding, where you're allowed to use AI. You get an unfamiliar codebase, then find and fix a bug, add some features and discuss some optimisation algorithms. Some other rounds were similar, but without AI.
 
-Four companies asked variants of LeetCode hard questions. Years ago, medium was enough. Those rounds are still a bit like an open-book exam, though, because you can prepare with a few weeks of intensive LeetCode. AI-enabled rounds are more about your overall understanding of computer science, from algorithms to debugging and problem solving.
+Four companies asked variants of LeetCode hard questions. Years ago, medium was enough. Those rounds are still a bit like an open-book exam, though, because you can prepare with a few weeks of intensive LeetCode. AI-enabled rounds are more about your overall understanding of computer science, from algorithms to debugging and [problem solving](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters).
 
 The format varied too. Some rounds started with a long problem statement to read. In one final round, I had to code on a whiteboard. Another company sent me a link to a public repo in advance, and we then spent an hour and a half pair programming on it. That should have been open book too, but I somehow missed the link!
 
-> LeetCode is still useful, as long as you use it to study and understand data structures and algorithms.
+> LeetCode is still useful, as long as you use it to study and understand [data structures and algorithms](/teaching-kids).
 
 ## Six online assessments
 
@@ -68,7 +68,7 @@ Most took two hours, but one took three. It had about 30 multiple-choice questio
 
 **Practise telling stories about your work.** One company passed me in all three technical rounds and still turned me down. It said I was strong technically but hadn't shown enough collaboration. Feedback from two other companies pointed the same way.
 
-After more than seven years of LeetCode, I've learnt that telling a good story can be harder than writing good code. So instead of another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed because of it?
+After [more than seven years of LeetCode](/posts/2026/weekend-coffee-and-coding-at-costa), I've learnt that telling a good story can be harder than writing good code. So instead of another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed because of it?
 
 **Don't feel frustrated by rejections.** Interviews are sometimes quite subjective, and it's a two-way selection process: you're choosing the company too.
 

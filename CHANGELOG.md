@@ -4,6 +4,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Changed
+
+- [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a Job Search tag and three more links.
+
 ### Fixed
 
 - [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft) now gives the date I accepted the Voluntary Exit Offer, 6 November 2026.
