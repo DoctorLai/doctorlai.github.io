@@ -214,6 +214,7 @@
   description: Convert between Simplified Chinese (zh-CN/GB2312) and Traditional Chinese (zh-TW/Big5).
   category: extensions
   demo: 'https://justyy.com/tools/chinese-converter/'
+  tutorial: 'https://doctorlai.github.io/Simplified-and-Traditional-Chinese/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/simplifiedtraditional-chi/olpihmabpjpllgmahlgiakkgaccigpfo'
 
 - id: steemtools

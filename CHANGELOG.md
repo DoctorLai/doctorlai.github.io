@@ -4,6 +4,11 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- A Tutorial link for the [Simplified & Traditional Chinese Converter](https://doctorlai.github.io/Simplified-and-Traditional-Chinese/) on the homepage, Projects page and Chinese profile.
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [converter's sitemap](https://doctorlai.github.io/Simplified-and-Traditional-Chinese/sitemap.xml).
+
 ### Changed
 
 - Added [my excuse for taking two keyboards to Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa#the-green-ac).
