@@ -56,3 +56,5 @@ One company passed me in all three technical rounds and still turned me down. It
 After more than seven years of LeetCode, I've learnt that telling a good story can be harder than writing good code. So instead of another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed because of it?
 
 It's been a hard three months, with plenty of hope, disappointment and self-doubt. But it only takes one yes. In 2027, I'll be writing code somewhere new.
+
+_[LinkedIn post](https://www.linkedin.com/posts/doctorlai_softwareengineering-jobsearch-codinginterview-share-7543102665350598656-GLK7/)_
