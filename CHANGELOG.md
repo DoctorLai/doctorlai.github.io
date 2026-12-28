@@ -6,16 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
-- [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a Job Search tag and three more links.
-
-### Fixed
-
-- [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft) now gives the date I accepted the Voluntary Exit Offer, 6 November 2026.
+- Clarified how I calculated my [interview pass rates](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) and expanded [my advice](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) on talking about teamwork and handling rejection.
 
 ## 2026-12-28
 
 ### Changed
 
+- [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a Job Search tag and three more links.
 - [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a new section on what the coding rounds were like. It also has three more tips: improve your CV before you apply, leave the companies you want most until last, and don't feel frustrated by rejections.
 - [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) now says that we've reached Day 776, and links to [how far behind the videos are](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube).
 - More of my [posts](https://doctorlai.github.io/posts/) link to each other. Twelve lessons now link to one of my other posts, and 31 suggest one more related lesson.
@@ -23,7 +20,8 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Fixed
 
-- The same post and its [chart](https://doctorlai.github.io/images/job-search-2026) now say that more than half of the applications never got to a first round. They wrongly said never got a reply.
+- [Joining My Dream Company: Microsoft!](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft) now gives the date I accepted the Voluntary Exit Offer, 6 November 2026.
+- The job search post and its [chart](https://doctorlai.github.io/images/job-search-2026) now say that more than half of the applications never got to a first round. They previously said I never got a reply.
 - The post now counts 106 interviews, not 107, because I'd listed one recruiter call twice. I also corrected three other results and the date of my last interview, 18 December.
 
 ## 2026-12-27
