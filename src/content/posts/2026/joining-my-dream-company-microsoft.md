@@ -29,4 +29,4 @@ _In August 2021, I wrote a longer account in Chinese of how I joined Microsoft R
 
 ## Update: 16 December 2026
 
-I've decided to accept Microsoft's generous Voluntary Exit Offer (VEO). My last day at Microsoft will be 31 December 2026, after [five and a half years](/posts/2026/five-and-a-half-years-at-microsoft). I've since written about [my job search](/posts/2026/97-applications-107-interviews-one-offer).
+On 6 November 2026, I accepted Microsoft's generous Voluntary Exit Offer (VEO). My last day at Microsoft will be 31 December 2026, after [five and a half years](/posts/2026/five-and-a-half-years-at-microsoft). I've since written about [my job search](/posts/2026/97-applications-107-interviews-one-offer).
