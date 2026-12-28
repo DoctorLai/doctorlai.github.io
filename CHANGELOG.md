@@ -4,9 +4,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Changed
+### Added
 
-- Added a note about [my one-month LinkedIn Premium trial](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) to my job search post.
+- A Tutorial link for [SteemTools](https://doctorlai.github.io/SteemTools/) on the homepage, Projects page and Chinese profile.
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemTools sitemap](https://doctorlai.github.io/SteemTools/sitemap.xml).
 
 ## 2026-12-28
 
@@ -17,6 +18,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- Added a note about [my one-month LinkedIn Premium trial](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) to my job search post.
 - Added [my excuse for taking two keyboards to Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa#the-green-ac).
 - Updated [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#where-did-97-applications-go) to note that seven of my 13 final rounds were with big-name companies. I also added a tip on [asking for feedback](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) and using it to prepare for the next interview.
 - Clarified how I calculated my [interview pass rates](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) and expanded [my advice](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) on talking about teamwork and handling rejection.

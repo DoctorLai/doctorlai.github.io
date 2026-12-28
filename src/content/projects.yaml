@@ -222,6 +222,7 @@
   url: 'https://github.com/doctorlai/steemtools'
   description: Handy Steem tools that run as a Chrome extension.
   category: steem
+  tutorial: 'https://doctorlai.github.io/SteemTools/'
   chromeWebStore: 'https://chromewebstore.google.com/detail/steem-tools/emjfpeecopppojbhkigjjmcahbfahhbn'
 
 - id: simple-qr-code
