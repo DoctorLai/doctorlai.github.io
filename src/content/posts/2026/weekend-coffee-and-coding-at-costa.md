@@ -2,7 +2,7 @@
 title: 'Weekend Coffee and Coding at Costa: A Hobby for Life'
 description: After nearly eight years of solving coding problems every day, I still look forward to my Sunday walk to Costa and a green “Accepted” on my iPad.
 date: 2026-12-21
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [LeetCode, Algorithms, Coding Interview, AI, Costa Coffee]
 ---
 
@@ -28,7 +28,7 @@ All I needed was a cheap Bluetooth keyboard and my phone turned sideways.
 
 If you zoom in, you can see I was solving *[Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/)*. And the book I was using to prop up my phone? *[Cracking the Coding Interview](https://www.crackingthecodinginterview.com/)*.
 
-I've [solved at least one problem a day since 2 March 2019](/posts/2026/2840-days-of-leetcode). Over the years I've got better at spotting a familiar algorithm in an unfamiliar problem. These days I rarely get nervous about the coding round of an interview. There's very little cramming to do when I've already been practising for nearly eight years.
+I've [solved at least one problem a day since 2 March 2019](/posts/2026/2840-days-of-leetcode). Over the years I've got better at spotting a familiar algorithm in an unfamiliar problem. These days I rarely get nervous about [the coding round of an interview](/posts/2026/97-applications-107-interviews-one-offer#what-were-the-coding-rounds-like). There's very little cramming to do when I've already been practising for nearly eight years.
 
 ## The green AC
 

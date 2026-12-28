@@ -8,6 +8,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 - [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a new section on what the coding rounds were like. It also has three more tips: improve your CV before you apply, leave the companies you want most until last, and don't feel frustrated by rejections.
 - [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) now says that we've reached Day 776, and links to [how far behind the videos are](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube).
+- More of my [posts](https://doctorlai.github.io/posts/) link to each other. Twelve lessons now link to one of my other posts, and 31 suggest one more related lesson.
 
 ### Fixed
 

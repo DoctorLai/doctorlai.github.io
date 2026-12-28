@@ -3,7 +3,7 @@ slug: teaching-kids-day-538-compound-interests-and-eulers-number-math-constant-e
 title: "Compound Interests and Euler's number (Math Constant E)"
 description: "How much difference does the compounding interval make when the nominal annual rate stays fixed?"
 date: 2022-11-14
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Maths, Compound interest, Euler's number, Exponential growth]
 lesson:
   day: 538
@@ -31,3 +31,5 @@ print([round((1 + 1 / n) ** n, 4) for n in periods])  # [2.0, 2.25, 2.4414, 2.61
 ```
 
 Start with 100 coins and split the year in two. The first payment adds 50 coins. The second adds 75 because the first 50 coins now earn interest too. Those extra 25 coins explain the difference from annual payment.
+
+Learning can compound too, which is one reason I [solve a coding problem every day](/posts/2026/2840-days-of-leetcode#the-power-of-compounding).

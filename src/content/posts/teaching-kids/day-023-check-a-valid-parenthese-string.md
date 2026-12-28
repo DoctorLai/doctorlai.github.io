@@ -3,7 +3,7 @@ slug: teaching-kids-day-23-check-a-valid-parenthese-string
 title: "Check a Valid Parenthese String"
 description: "The last bracket opened must be the first one closed."
 date: 2020-12-12
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Stacks and queues, Balanced brackets, Strings, Stacks]
 lesson:
   day: 23
@@ -13,7 +13,7 @@ lesson:
   bilibili: https://www.bilibili.com/video/BV1yy4y1S7dB/
   helloacm: https://helloacm.com/teaching-kids-programming-check-a-valid-parenthese-string/
   leetcode: https://leetcode.com/problems/valid-parentheses/
-  related: [25, 24]
+  related: [25, 24, 209]
 ---
 
 The last bracket opened must be the first one closed.

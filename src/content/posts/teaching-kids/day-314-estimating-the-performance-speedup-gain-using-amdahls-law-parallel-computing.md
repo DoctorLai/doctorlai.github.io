@@ -3,7 +3,7 @@ slug: teaching-kids-day-314-estimating-the-performance-speedup-gain-using-amdahl
 title: "Estimating the Performance Speedup (Gain) using Amdahls Law (Parallel Computing)"
 description: "Why can four processors fail to make a task four times faster?"
 date: 2021-10-24
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Maths, Amdahl's law, Parallel computing, Speedup]
 lesson:
   day: 314
@@ -31,3 +31,5 @@ print([20 + 80 / p for p in workers])  # [100.0, 60.0, 40.0, 30.0, 25.0]
 ```
 
 Even with enough workers to finish the parallel part instantly, the original 20 seconds of sequential work would remain. Dividing 100 by 20 gives a speedup ceiling of five for this job.
+
+Slow memory can hold workers up too. On simple sums over a very long array, a GPU can spend [nearly all its time waiting for data](/posts/2026/introduction-to-amd-rocm#why-is-the-gpu-waiting).

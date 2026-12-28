@@ -218,7 +218,7 @@ Set `related` to the days of the one to three most relevant lessons, such as the
 another way or an idea this one builds on. The post lists them below the notes. The build fails if a
 day is repeated, not published or the lesson's own. Add a new lesson to the `related` list of an
 older one too, so that readers can find it from there. In the notes, link one or two words or
-phrases to lessons that explain them and are not already in `related`.
+phrases to lessons or other posts that explain them and are not already in `related`.
 
 The post player, links and `/teaching-kids` index all use this front matter. The build does
 not fetch the external archive. The index lists all days on one page and works without
