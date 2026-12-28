@@ -4,15 +4,16 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- A Tutorial link for [SteemTools](https://doctorlai.github.io/SteemTools/) on the homepage, Projects page and Chinese profile.
-- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemTools sitemap](https://doctorlai.github.io/SteemTools/sitemap.xml).
+- Added [the feedback I heard in interviews](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#what-did-the-companies-tell-me) about my research work and how it matched the roles I applied for.
 
 ## 2026-12-28
 
 ### Added
 
+- A Tutorial link for [SteemTools](https://doctorlai.github.io/SteemTools/) on the homepage, Projects page and Chinese profile.
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemTools sitemap](https://doctorlai.github.io/SteemTools/sitemap.xml).
 - A Tutorial link for the [Simplified & Traditional Chinese Converter](https://doctorlai.github.io/Simplified-and-Traditional-Chinese/) on the homepage, Projects page and Chinese profile.
 - Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [converter's sitemap](https://doctorlai.github.io/Simplified-and-Traditional-Chinese/sitemap.xml).
 
