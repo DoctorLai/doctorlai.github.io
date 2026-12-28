@@ -1,16 +1,18 @@
 ---
 title: 97 Applications, 106 Interviews, One Offer
-description: I passed 69% of my interviews over three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
+description: I had 106 interviews in three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
 date: 2026-12-27
 updated: 2026-12-28
 tags: [Career, Job Search, Coding Interview, System Design, LeetCode, Software Engineering]
 ---
 
-I passed 69% of my interviews this autumn. After 97 job applications, that got me one offer.
+This autumn, I passed 69% of the interview rounds with a clear outcome. After 97 job applications, that got me one offer.
 
-I'm [leaving Microsoft](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) on 31 December, and I've spent the past three months looking for my next job. The roles ranged from Senior to Staff and Principal. Between 29 September and 18 December I had 106 interviews, from recruiter calls to final rounds. That's more than one a day, even counting weekends. With extras such as preparation and feedback calls, my calendar had 123 events.
+I'm [leaving Microsoft](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) on 31 December, and I've spent the past three months looking for my next job. I applied for senior, staff and principal engineering roles.
 
-I'm a Software Engineer, so of course I kept track of them all.
+Between 29 September and 18 December, I had 106 interviews, from recruiter calls to final rounds. That's more than one a day, even counting weekends. Including preparation and feedback calls, I had 123 job-related events on my calendar.
+
+I'm a software engineer, so of course I kept a spreadsheet.
 
 ## Where did 97 applications go?
 
@@ -18,11 +20,11 @@ I'm a Software Engineer, so of course I kept track of them all.
 
 More than half never got to a first round. Of the 40 that did, 32 got as far as a technical interview and 13 reached the final round.
 
-Nine of those 13 ended in a no, and I'm still waiting to hear about two. I passed the other two. One made me an offer. The other told me it had no headcount at the moment, even though I'd passed six rounds.
+For nine of those 13, the answer was no. I'm still waiting to hear back about two. I passed the other two final rounds. One company made me an offer. The other told me it had no headcount at the moment, even though I'd passed six rounds.
 
 ## Why isn't 69% enough?
 
-Because you have to keep passing. Getting the same result [several times in a row](/posts/teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three-dices-math) is much harder than getting it once. With a 69% chance each time, I'd pass two rounds in a row about 48% of the time. For six in a row, it's only 11%.
+Because you have to keep passing. Suppose the rounds are independent and I have a 69% chance of passing each one. My chances of passing [several times in a row](/posts/teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three-dices-math) drop to about 48% for two rounds and just 11% for six.
 
 So I did beat the odds at the company with no headcount. I just didn't get a job out of it!
 
@@ -38,39 +40,39 @@ So I did beat the odds at the company with no headcount. I just didn't get a job
 | Everything else | 29% | 2 | 5 | 9 |
 | **All** | **69%** | **66** | **29** | **106** |
 
-The other 11 had no clear result, for example because I never heard back, so they're not in the pass rates. If I count them as failures, the total drops to 62%. "Everything else" includes machine learning, Linux and hiring manager interviews.
+I calculated the pass rates using the 95 rounds with a clear result. For the other 11, the feedback was inconclusive or I never heard back. If I count all 11 as failures, my overall pass rate drops to 62%. "Everything else" includes machine learning, Linux and hiring manager interviews.
 
-Coding was my best technical round, as I'd hope after [more than 2,800 days of LeetCode](/posts/2026/2840-days-of-leetcode). The weakest of the main rounds was the project deep dive, where you talk about your own work. These are small numbers, though, so a few different results would change the order.
+Coding was my strongest technical area, as I'd hoped after [more than 2,800 days of LeetCode](/posts/2026/2840-days-of-leetcode). Of the five main interview types, my lowest pass rate was in project deep dives, where I had to talk about my own work. The numbers are small, though, so a few different results could change the order.
 
 ## What were the coding rounds like?
 
-Only two rounds were AI-enabled coding, where you're allowed to use AI. You get an unfamiliar codebase, then find and fix a bug, add some features and discuss some optimisation algorithms. Some other rounds were similar, but without AI.
+Only two of my 31 coding rounds were AI-enabled. In both, I had to find and fix a bug in an unfamiliar codebase, add a few features and discuss optimisation algorithms. Some of the other rounds were much the same, but without AI.
 
-Four companies asked variants of LeetCode hard questions. Years ago, medium was enough. Those rounds are still a bit like an open-book exam, though, because you can prepare with a few weeks of intensive LeetCode. AI-enabled rounds are more about your overall understanding of computer science, from algorithms to debugging and [problem solving](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters).
+Four companies asked me to solve variations on LeetCode Hard problems. Years ago, I could get by with Medium problems. LeetCode-style interviews still feel a bit like an open-book exam to me, though. You can prepare for them with a few weeks of intensive practice. The AI-enabled rounds tested my understanding of computer science more broadly, from algorithms to debugging and [problem solving](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters).
 
-The format varied too. Some rounds started with a long problem statement to read. In one final round, I had to code on a whiteboard. Another company sent me a link to a public repo in advance, and we then spent an hour and a half pair programming on it. That should have been open book too, but I somehow missed the link!
+In some rounds, I had to read a long problem statement before I could start coding. In one final round, I wrote code on a whiteboard. Another company even sent me a link to the public repo we'd use for a 90-minute pair programming session. That should have been an open-book exam too, but I somehow missed the link!
 
 > LeetCode is still useful, as long as you use it to study and understand [data structures and algorithms](/teaching-kids).
 
 ## Six online assessments
 
-I also took six online assessments (OAs), the timed tests you do on your own. They're not in the numbers above. I passed two, failed three and am still waiting to hear about the last one. That's 40% of the five with a result, well below my 74% in live coding interviews.
+I also took six online assessments (OAs), timed tests you do on your own. They're not in the numbers above. I passed two, failed three and am still waiting for one result. That's a 40% pass rate for the five with a clear result, well below my 74% in live coding interviews.
 
-Five were on HackerRank and one was on Codility. All of them allowed only one screen. The Codility one also needed my camera on and monitored my screen, and some of the HackerRank ones wanted the camera on too.
+Five were on HackerRank and one was on Codility. All six limited me to one screen. I had to keep my camera on for the Codility test and some of the HackerRank tests. Codility also monitored my screen.
 
-Most took two hours, but one took three. It had about 30 multiple-choice questions and just one coding problem. Some of the questions needed Kubernetes, Bash scripting and AWS commands. You won't pick those up from LeetCode!
+Most took two hours, but one took three. It had about 30 multiple-choice questions and just one coding problem. Some of the questions covered Kubernetes, Bash scripting and AWS commands. You won't pick those up from LeetCode!
 
 ## My advice
 
-**Don't rush your applications.** More than half of mine never got to a first round. Use AI to improve your CV before you start sending it out. I recommend taking the time to tailor each application to the specific role and company. For the same companies, you can apply multiple times if the roles are different, but make sure each application is customised.
+**Don't rush your applications.** More than half of mine never got to a first round. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
 
-**Leave the companies you want most until last.** You need a few interviews to warm up, so use the others as practice. Postpone the ones you really want for as long as you can, and use the extra time to prepare.
+**Save your first choices for last.** If you can, give yourself a few interviews to warm up before you meet the companies you'd most like to join. You'll get some practice and a bit more time to prepare.
 
-**Practise telling stories about your work.** One company passed me in all three technical rounds and still turned me down. It said I was strong technically but hadn't shown enough collaboration. Feedback from two other companies pointed the same way.
+**Practise telling stories about your work.** I passed all three technical rounds at one company and still didn't get the job. They said I was technically strong but hadn't shown enough collaboration skills. Part of the art of storytelling is knowing which details to share and when. That takes practice.
 
-After [more than seven years of LeetCode](/posts/2026/weekend-coffee-and-coding-at-costa), I've learnt that telling a good story can be harder than writing good code. So instead of another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed because of it?
+After [more than seven years of LeetCode](/posts/2026/weekend-coffee-and-coding-at-costa), I've learnt that telling a good story can be harder than writing good code. So instead of solving another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed as a result?
 
-**Don't feel frustrated by rejections.** Interviews are sometimes quite subjective, and it's a two-way selection process: you're choosing the company too.
+**Don't let rejection get you down.** Interviews can be subjective, and they work both ways: you're choosing the company too. Sometimes it's not the right fit, and that's okay. Other times, it's just bad luck.
 
 It's been a hard three months, with plenty of hope, disappointment and self-doubt. But it only takes one yes. In 2027, I'll be writing code somewhere new.
 
