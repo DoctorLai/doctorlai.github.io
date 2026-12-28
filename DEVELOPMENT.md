@@ -188,10 +188,10 @@ is then used as the URL instead of the path.
 
 Every published post is listed under `/posts/` (grouped by year, with links to jump between years)
 and in the RSS feed, and gets links to the newer and older post at its bottom. Posts are sorted by
-`date`, not by folder. Each tag gets a page at `/posts/tags/<tag>`; symbols are spelled out in the
-URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and `c-sharp`. Set `draft: true` to
-preview a post with `npm run dev` without publishing it. Add each post image to the
-[gallery](#images) before publishing. Link one to three relevant posts in the text.
+`date`, not by folder. A post can have up to six tags. Each tag gets a page at `/posts/tags/<tag>`;
+symbols are spelled out in the URL so that `C`, `C++` and `C#` become `c`, `c-plus-plus` and
+`c-sharp`. Set `draft: true` to preview a post with `npm run dev` without publishing it. Add each
+post image to the [gallery](#images) before publishing. Link one to three relevant posts in the text.
 
 No post or gallery source file may be named `index.md`, even with a `slug:` override. The resolved
 entry ID must not end in an `index` segment or be a page path such as `page/2`, post IDs must not
@@ -204,7 +204,7 @@ Each lesson is a regular post in `src/content/posts/teaching-kids/`. Copy
 [Day 1](src/content/posts/teaching-kids/day-001-recursion-in-five-minutes.md) and set
 `slug: teaching-kids-day-<number>-<title>` so the public URL stays directly under `/posts/`.
 Use the English video title and recording date. Put `Teaching Kids Programming` first in `tags`,
-then the main topic and up to three more specific tags. The main topics populate the topic menu.
+then the main topic and up to four more specific tags. The main topics populate the topic menu.
 Write the lesson notes in the body and use `updated` for later revisions.
 
 The public index links to the [English table](https://zhihua-lai.com/teaching/). For both titles,
