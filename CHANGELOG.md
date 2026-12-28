@@ -6,12 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
-- Clarified how I calculated my [interview pass rates](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) and expanded [my advice](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) on talking about teamwork and handling rejection.
+- Updated [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#where-did-97-applications-go) to note that seven of my 13 final rounds were with big-name companies. I also added a tip on [asking for feedback](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) and using it to prepare for the next interview.
 
 ## 2026-12-28
 
 ### Changed
 
+- Clarified how I calculated my [interview pass rates](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) and expanded [my advice](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) on talking about teamwork and handling rejection.
 - [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a Job Search tag and three more links.
 - [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a new section on what the coding rounds were like. It also has three more tips: improve your CV before you apply, leave the companies you want most until last, and don't feel frustrated by rejections.
 - [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) now says that we've reached Day 776, and links to [how far behind the videos are](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube).

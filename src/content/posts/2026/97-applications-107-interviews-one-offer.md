@@ -18,7 +18,7 @@ I'm a software engineer, so of course I kept a spreadsheet.
 
 [![Bar chart of my job search: of 97 applications, 40 reached a first round, 32 reached a technical interview, 13 reached the final round, 2 passed it and 1 led to an offer.](../../images/job-search-2026.png)](/images/job-search-2026)
 
-More than half never got to a first round. Of the 40 that did, 32 got as far as a technical interview and 13 reached the final round.
+More than half never got to a first round. Of the 40 that did, 32 led to a technical interview. I reached the final round for 13 roles, seven of them at big-name companies.
 
 For nine of those 13, the answer was no. I'm still waiting to hear back about two. I passed the other two final rounds. One company made me an offer. The other told me it had no headcount at the moment, even though I'd passed six rounds.
 
@@ -71,6 +71,8 @@ Most took two hours, but one took three. It had about 30 multiple-choice questio
 **Practise telling stories about your work.** I passed all three technical rounds at one company and still didn't get the job. They said I was technically strong but hadn't shown enough collaboration skills. Part of the art of storytelling is knowing which details to share and when. That takes practice.
 
 After [more than seven years of LeetCode](/posts/2026/weekend-coffee-and-coding-at-costa), I've learnt that telling a good story can be harder than writing good code. So instead of solving another 100 LeetCode problems, I'd rehearse ten stories about my own work. What did I decide? Who did I work with? What changed as a result?
+
+**Ask for feedback whenever you can.** Some companies turned me down without saying why, and others never got back to me at all. A few gave me feedback over the phone but not in writing. It's still worth asking, "What's one thing I could have done better?" Even a short answer can give you something specific to practise. Try it in your next interview, then ask again. Interviews are a great opportunity to learn, even if you don't get the job.
 
 **Don't let rejection get you down.** Interviews can be subjective, and they work both ways: you're choosing the company too. Sometimes it's not the right fit, and that's okay. Other times, it's just bad luck.
 
