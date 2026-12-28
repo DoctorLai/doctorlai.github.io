@@ -3,7 +3,7 @@ slug: teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three
 title: "Probability of Two Sixes in a Row when Rolling Three Dices (Math)"
 description: "Two overlapping chances to roll consecutive sixes are not independent."
 date: 2022-02-21
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Probability, Dice, Overlapping events, Inclusion-exclusion]
 lesson:
   day: 412
@@ -32,3 +32,5 @@ print(sum(a == b == 6 or b == c == 6 for a, b, c in rolls))  # 11
 ```
 
 Look at the middle roll first. It has to be a six. Of the 36 possibilities for the outside rolls, 25 have no six at all. That leaves eleven successful triples without counting the overlap separately.
+
+Needing the same result several times in a row is also [what makes job interviews so hard](/posts/2026/97-applications-107-interviews-one-offer#why-isnt-69-enough).

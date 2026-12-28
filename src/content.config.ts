@@ -132,7 +132,7 @@ const posts = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    tags: z.array(z.string()).default([]),
+    tags: z.array(z.string()).max(6, 'Use at most six tags').default([]),
     lesson: lesson
       .refine(({ day, related }) => new Set([day, ...related]).size === related.length + 1, {
         path: ['related'],

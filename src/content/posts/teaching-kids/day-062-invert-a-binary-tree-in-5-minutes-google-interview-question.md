@@ -3,7 +3,7 @@ slug: teaching-kids-day-62-invert-a-binary-tree-in-5-minutes-google-interview-qu
 title: "Invert a Binary Tree in 5 Minutes (Google Interview Question)"
 description: "A tree mirror needs more than one swap at the root."
 date: 2021-01-20
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Trees, Binary trees, Tree inversion, Recursion]
 lesson:
   day: 62
@@ -37,3 +37,5 @@ print(mirror(mirror(tree)) == tree)  # True
 ```
 
 The mirror keeps each node at the [same depth](/posts/teaching-kids-day-86-recursive-algorithm-to-compute-the-maximum-depth-of-binary-tree). A leaf reached by going left, right, right should now be reached by going right, left, left. The value at the root never moves.
+
+This is a classic interview question, but [the coding rounds I had in 2026](/posts/2026/97-applications-107-interviews-one-offer#what-were-the-coding-rounds-like) were often harder.

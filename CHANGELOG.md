@@ -6,6 +6,19 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a new section on what the coding rounds were like. It also has three more tips: improve your CV before you apply, leave the companies you want most until last, and don't feel frustrated by rejections.
+- [Teaching Kids Programming](https://doctorlai.github.io/teaching-kids) now says that we've reached Day 776, and links to [how far behind the videos are](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube).
+- More of my [posts](https://doctorlai.github.io/posts/) link to each other. Twelve lessons now link to one of my other posts, and 31 suggest one more related lesson.
+
+### Fixed
+
+- The same post and its [chart](https://doctorlai.github.io/images/job-search-2026) now say that more than half of the applications never got to a first round. They wrongly said never got a reply.
+- The post now counts 106 interviews, not 107, because I'd listed one recruiter call twice. I also corrected three other results and the date of my last interview, 18 December.
+
+## 2026-12-28
+
+### Changed
+
 - Added a LinkedIn link to [97 Applications, 107 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer).
 
 ## 2026-12-27

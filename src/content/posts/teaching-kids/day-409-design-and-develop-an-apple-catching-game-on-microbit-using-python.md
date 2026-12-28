@@ -3,7 +3,7 @@ slug: teaching-kids-day-409-design-and-develop-an-apple-catching-game-on-microbi
 title: "Design and Develop an Apple Catching Game on Microbit using Python"
 description: "What state does a five-column apple-catching game need?"
 date: 2022-02-17
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, micro:bit, Python, Game loop, Button input]
 lesson:
   day: 409
@@ -15,7 +15,7 @@ lesson:
   helloacm: https://helloacm.com/teaching-kids-programming-design-and-develop-an-apple-catching-game-on-microbit-using-python/
   justyy: https://justyy.com/archives/31381
   practice: https://leetcode.com/problems/walking-robot-simulation/
-  related: [410, 408]
+  related: [410, 408, 418]
 ---
 
 What [state](/posts/teaching-kids-day-390-define-tic-tac-toe-using-game-theory-terminologies) does a five-column apple-catching game need?

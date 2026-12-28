@@ -6,7 +6,7 @@ title: Post title
 description: One-sentence summary, shown in the post list, RSS feed and search results.
 date: 2026-12-31
 # updated: 2027-01-15
-tags: [notes]
+tags: [notes] # at most six
 # draft: true   # preview locally; the post and its draft-only media are omitted from the site build
 ---
 

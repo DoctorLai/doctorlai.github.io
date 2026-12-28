@@ -3,7 +3,7 @@ slug: teaching-kids-day-304-introduction-to-probability-and-naive-bayes-theorem-
 title: "Introduction to Probability and Naive Bayes Theorem (Math)"
 description: "A positive test is easier to interpret if we count the possibilities."
 date: 2021-10-12
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Probability, Bayes' theorem, Conditional probability, Base rates]
 lesson:
   day: 304
@@ -26,3 +26,5 @@ The fraction `8/17` answers a different question from `8/10`. A naive Bayes mode
 Try putting the same clue on the box twice. The second copy adds no information, yet [multiplying the two probabilities](/posts/teaching-kids-day-365-multiple-strange-coin-flips-toss-top-down-dynamic-programming-algorithm-knapsack-variant) as if they were independent would give the clue too much weight.
 
 Remove the nine misleading clues from the example. Now every box with a clue contains a prize, even though two prizes still have no clue. Changing one conditional probability need not change the other.
+
+Naive Bayes can also estimate [how likely someone is to click on an ad](/posts/2026/ipinyou-real-time-bidding-contest#one-function-to-write), using clues such as the day of the week and the browser.

@@ -3,7 +3,7 @@ slug: teaching-kids-day-49-binary-search-algorithm-to-compute-the-square-root
 title: "Binary Search Algorithm to Compute the Square Root"
 description: "An integer square root need not have a square equal to the input."
 date: 2021-01-07
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Binary search, Integer square root, Perfect squares, Boundary search]
 lesson:
   day: 49
@@ -32,3 +32,5 @@ print(r, r * r <= n < (r + 1) ** 2)  # 5 True
 ```
 
 For 99, the two bounds are `9² = 81` and `10² = 100`. Although 10 is much closer to the real root, the integer square root is 9 because the rule is to round down.
+
+If a number above 1 isn't prime, it has a factor between 2 and its square root. That's why a [test for primes](/posts/2026/optimising-prime-testing) can stop there.

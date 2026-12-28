@@ -3,7 +3,7 @@ title: 'Is 1,000,003 Prime? Trial Division with 6k ± 1'
 description: How a Python primality test can get the same answer with 334 remainder checks instead of 1,000,001, and why 49 is a useful test case.
 date: 2026-12-15
 updated: 2026-12-26
-tags: [Algorithms, Number Theory, Prime Numbers, Python, Competitive Programming, LeetCode, Teaching]
+tags: [Algorithms, Number Theory, Prime Numbers, Python, LeetCode, Teaching]
 ---
 
 Yes, **1,000,003 is prime**. That makes it a useful example for counting how much work a primality test does. If I try dividing by every integer from 2 to 1,000,002, I never find a divisor that lets me stop early.

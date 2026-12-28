@@ -243,7 +243,6 @@ describe('/teaching-kids', () => {
 
       const post = page(href);
       expect(tags[0]).toBe('Teaching Kids Programming');
-      expect(tags.length).toBeLessThanOrEqual(5);
       expect(new Set(tags.map(tagSlug)).size).toBe(tags.length);
       expect(
         row

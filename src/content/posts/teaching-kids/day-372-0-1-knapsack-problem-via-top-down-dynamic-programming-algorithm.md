@@ -3,7 +3,7 @@ slug: teaching-kids-day-372-0-1-knapsack-problem-via-top-down-dynamic-programmin
 title: "0/1 Knapsack Problem via Top Down Dynamic Programming Algorithm"
 description: "A 0/1 knapsack decision uses each item at most once."
 date: 2021-12-27
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Teaching Kids Programming, Dynamic programming, 0/1 knapsack, Recursion, Memoization]
 lesson:
   day: 372
@@ -26,3 +26,5 @@ Cache the best result by next item and remaining capacity. Advance to the next i
 Consider two calls that both have capacity 3 left. One may still have a valuable weight-three item available while the other has already passed it. This is why the remaining capacity alone is not a [suitable cache key](/posts/teaching-kids-day-680-the-cache-function-decorator-in-python).
 
 In the zeros-and-ones exercise each string has two costs. Choosing `001` uses two of our zeroes and one of our ones. A remaining budget of three characters tells us too little to decide whether that string fits.
+
+Spending a fixed budget on [online ads](/posts/2026/ipinyou-real-time-bidding-contest) is a similar problem, except that we have to decide on each ad before seeing the next.
