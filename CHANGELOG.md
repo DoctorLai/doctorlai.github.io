@@ -4,6 +4,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Changed
+
+- Added a note about [my one-month LinkedIn Premium trial](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) to my job search post.
+
+## 2026-12-28
+
 ### Added
 
 - A Tutorial link for the [Simplified & Traditional Chinese Converter](https://doctorlai.github.io/Simplified-and-Traditional-Chinese/) on the homepage, Projects page and Chinese profile.
@@ -12,11 +18,6 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Changed
 
 - Added [my excuse for taking two keyboards to Costa](https://doctorlai.github.io/posts/2026/weekend-coffee-and-coding-at-costa#the-green-ac).
-
-## 2026-12-28
-
-### Changed
-
 - Updated [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#where-did-97-applications-go) to note that seven of my 13 final rounds were with big-name companies. I also added a tip on [asking for feedback](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) and using it to prepare for the next interview.
 - Clarified how I calculated my [interview pass rates](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) and expanded [my advice](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) on talking about teamwork and handling rejection.
 - [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer) has a Job Search tag and three more links.
