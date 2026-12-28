@@ -40,7 +40,7 @@ That's the bit I'd still want to do even if I knew I'd never have another coding
 
 [![A blue-backlit mechanical keyboard in front of my iPad and its white keyboard, with a travel mug beside them at Costa.](../../images/costa-mechanical-keyboard.jpg)](/images/costa-mechanical-keyboard)
 
-I've recently upgraded to a mechanical keyboard that works over USB or Bluetooth. Yes, the iPad in the photo already has a keyboard.
+I've recently upgraded to a mechanical keyboard that works over USB or Bluetooth. Yes, the iPad in the photo already has a keyboard. The way I see it, the spare eliminates a [single point of failure](https://helloacm.com/avoid-single-point-of-failures-by-introducing-multiple-master-backup-reader-node-on-steem-bot-applications/).
 
 I can see myself doing this for the rest of my life. My biggest running expense is probably still the coffee and croissants, and most weeks I bring the coffee.
 
