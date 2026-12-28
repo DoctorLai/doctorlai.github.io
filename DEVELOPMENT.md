@@ -223,6 +223,8 @@ phrases to lessons that explain them and are not already in `related`.
 The post player, links and `/teaching-kids` index all use this front matter. The build does
 not fetch the external archive. The index lists all days on one page and works without
 JavaScript; JavaScript adds search by day, title or topic tag and a topic filter.
+The latest day taught, which is ahead of the videos, is written by hand in
+`src/pages/teaching-kids.astro`.
 
 ### Images
 
