@@ -188,6 +188,9 @@ const first = lessons.at(-1);
     gap: 1.4rem;
     padding: 1.4rem 0;
     border-bottom: 1px solid var(--border);
+    /* Skip layout for the hundreds of rows that are off screen, using their typical height. */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 9rem;
   }
 
   li:target {
@@ -245,6 +248,7 @@ const first = lessons.at(-1);
     li:not([hidden]) {
       grid-template-columns: minmax(0, 1fr);
       gap: 0.7rem;
+      contain-intrinsic-size: auto 16rem;
     }
 
     .day {
