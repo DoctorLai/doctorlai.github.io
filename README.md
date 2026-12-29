@@ -29,6 +29,8 @@ The site includes a portfolio, [blog](https://doctorlai.github.io/posts/),
 as [HTML](https://doctorlai.github.io/hello) and [PDF](https://doctorlai.github.io/hello.pdf).
 This README also serves as the [site documentation](https://doctorlai.github.io/docs).
 
+[Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) about this repository.
+
 ## Run locally
 
 Use Node.js 22.23.4 or later in the 22.x line and npm. The `.nvmrc` file selects Node 22.
@@ -107,11 +109,12 @@ To write a post, copy `src/content/posts/_template.md` to a file such as
 to preview it locally without publishing it. Files committed to this public repository are still
 public, including drafts.
 
-Google AdSense is off by default. In `src/data/site.ts`, `adsense.enabled` is the global switch.
+Google AdSense is on. In `src/data/site.ts`, set `adsense.enabled` to `false` to turn it off everywhere.
 The default `whitelist: ['/posts/*', '/docs/*']` covers [posts](https://doctorlai.github.io/posts/),
-[documentation](https://doctorlai.github.io/docs) and all pages under both paths.
-When enabled, an empty or omitted whitelist allows all eligible pages. The `blacklist` always wins.
-Review the [privacy policy](https://doctorlai.github.io/privacy) and consent settings before enabling ads.
+[documentation](https://doctorlai.github.io/docs) and all pages under both paths. The default
+`blacklist: ['/posts/tags/*']` leaves out tag pages, and always wins over the whitelist.
+An empty or omitted whitelist allows all eligible pages.
+If you change these settings, update the [privacy policy](https://doctorlai.github.io/privacy) and check your AdSense consent message.
 
 See the [developer guide](https://github.com/DoctorLai/doctorlai.github.io/blob/main/DEVELOPMENT.md)
 for the content schemas, PDF settings, image and lesson links, comments, advertising and sitemaps.
