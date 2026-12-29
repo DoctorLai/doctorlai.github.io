@@ -1,4 +1,7 @@
-import { beforeAll, describe, expect, it } from 'vitest';
+import { chromium, type Browser } from 'playwright-core';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { cvPdfSettings } from '../../src/data/site';
+import { printCv, type CvPdfSettings } from '../../src/integrations/cv-pdf';
 import { assertBuilt, page, read, readSource } from './dist';
 
 beforeAll(assertBuilt);
@@ -41,6 +44,57 @@ describe('/hello (CV from README.md)', () => {
     );
     expect(pdf.startsWith('%PDF-')).toBe(true);
     expect(urls.filter((url) => !targets.has(new URL(url).href))).toEqual([]);
+  });
+
+  describe('PDF layout', () => {
+    let browser: Browser;
+    beforeAll(async () => {
+      browser = await chromium.launch();
+    });
+    afterAll(() => browser.close());
+
+    it('changes pagination without resizing the CV on screen', async () => {
+      const tab = await browser.newPage();
+      // A Letter sheet with one-inch margins has 648pt of usable height.
+      await tab.setContent(`<body style="margin:0"><div class="markdown-body">${'Line<br>'.repeat(50)}</div></body>`);
+      const cv = tab.locator('.markdown-body');
+      const screen = await cv.boundingBox();
+      const pages = async (settings: CvPdfSettings) => {
+        const pdf = await printCv(tab, settings);
+        return pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length;
+      };
+      const normal: CvPdfSettings = {
+        ...cvPdfSettings,
+        format: 'Letter',
+        landscape: false,
+        marginsMm: { top: 25.4, right: 25.4, bottom: 25.4, left: 25.4 },
+        scalePercent: 100,
+        fontSizePt: 12,
+        lineHeight: 1.5,
+      };
+      const compact = { ...normal, fontSizePt: 10, lineHeight: 1.2 };
+      const largerMargins = { ...compact, marginsMm: { ...compact.marginsMm, top: 38.1, bottom: 38.1 } };
+      expect(await pages(normal)).toBe(2);
+      expect(await pages(compact)).toBe(1);
+      expect(await pages(largerMargins)).toBe(2);
+      expect(await pages({ ...largerMargins, scalePercent: 90 })).toBe(1);
+      expect(await cv.boundingBox()).toEqual(screen);
+    });
+
+    it('wraps the headline cells when the printed row would otherwise be clipped', async () => {
+      const tab = await browser.newPage();
+      await tab.setContent(`
+        <article class="markdown-body" style="width: 240px">
+          <table style="display: block; max-width: 100%; overflow: auto">
+            <tr><td>Engineering</td><td>Infrastructure</td><td>Development</td><td>Systems</td></tr>
+          </table>
+        </article>`);
+      await printCv(tab, { ...cvPdfSettings, fontSizePt: 14 });
+      const overflows = () => tab.locator('table').evaluate((table) => table.scrollWidth > table.clientWidth);
+      expect(await overflows()).toBe(true);
+      await tab.emulateMedia({ media: 'print' });
+      expect(await overflows()).toBe(false);
+    });
   });
 
   it('shows the name heading that the Jekyll-era `.markdown-body > h1:first-of-type` rule would hide', () => {
