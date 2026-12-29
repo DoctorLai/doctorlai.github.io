@@ -7,7 +7,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Added
 
 - [Site documentation](https://doctorlai.github.io/docs) with setup, build, test and deployment instructions, also shown on the repository's front page.
-- A whitelist and blacklist for choosing which pages can load Google AdSense. Ads remain off, with only the [posts archive](https://doctorlai.github.io/posts/) selected if enabled.
+- A whitelist and blacklist for choosing which pages can load Google AdSense. Ads remain off. The default whitelist covers the [posts](https://doctorlai.github.io/posts/) and [documentation](https://doctorlai.github.io/docs) sections.
 
 ### Changed
 

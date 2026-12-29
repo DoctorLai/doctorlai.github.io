@@ -99,7 +99,7 @@ export const adsense: PageRules & { client: string } = {
   /** Publisher ID (`ca-pub-` and digits). `public/ads.txt` must list the same ID, as `pub-…`. */
   client: 'ca-pub-5311181282559050',
   /** Empty or omitted allows all eligible pages. Use '/posts/*' to include the whole section. */
-  whitelist: ['/posts/'],
+  whitelist: ['/posts/*', '/docs/*'],
   /** Exclusions always win, even when the same path is whitelisted. */
   blacklist: [],
 };

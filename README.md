@@ -89,7 +89,8 @@ to preview it locally without publishing it. Files committed to this public repo
 public, including drafts.
 
 Google AdSense is off by default. In `src/data/site.ts`, `adsense.enabled` is the global switch.
-The initial `whitelist: ['/posts/']` selects only the first page of the [posts archive](https://doctorlai.github.io/posts/).
+The default `whitelist: ['/posts/*', '/docs/*']` covers [posts](https://doctorlai.github.io/posts/),
+[documentation](https://doctorlai.github.io/docs) and all pages under both paths.
 When enabled, an empty or omitted whitelist allows all eligible pages. The `blacklist` always wins.
 Review the [privacy policy](https://doctorlai.github.io/privacy) and consent settings before enabling ads.
 

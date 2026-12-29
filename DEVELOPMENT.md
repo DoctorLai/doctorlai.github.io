@@ -182,11 +182,13 @@ pages. A non-empty whitelist restricts ads to matching pages. A `blacklist` matc
 Omitting `blacklist` is the same as setting it to `[]`.
 
 Use case-sensitive site paths, not full URLs, queries or fragments. `/posts`, `/posts/` and
-`/posts/index.html` match the same page. End a path with `/*` to include a whole section.
+`/posts/index.html` match the same page. End a path with `/*` to match that page and everything
+below it. The default whitelist, `['/posts/*', '/docs/*']`, covers the posts archive, every post
+and tag page, and `/docs`.
 
 | `whitelist`    | `blacklist`              | Eligible pages when enabled                                                        |
 | -------------- | ------------------------ | ---------------------------------------------------------------------------------- |
-| `['/posts/']`  | `[]`                     | Only the first posts archive page (the initial configuration)                      |
+| `['/posts/']`  | `[]`                     | Only the first posts archive page                                                  |
 | `[]`           | `['/hello', '/privacy']` | All eligible pages except the CV and privacy policy                                |
 | `['/posts/*']` | `['/posts/tags/*']`      | The archive, later pages and individual posts, including lessons, but no tag pages |
 
