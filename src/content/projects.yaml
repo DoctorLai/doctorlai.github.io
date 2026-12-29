@@ -271,3 +271,11 @@
   category: tools
   demo: 'https://doctorlai.github.io/prompts/'
   docs: 'https://doctorlai.github.io/prompts/docs/'
+
+- id: chinese-pinyin
+  name: Chinese to Pinyin
+  url: 'https://github.com/DoctorLai/chinese_pinyin'
+  description: Convert Chinese to Pinyin in Node.js, the browser or the terminal.
+  category: tools
+  demo: 'https://doctorlai.github.io/chinese_pinyin/'
+  docs: 'https://doctorlai.github.io/chinese_pinyin/docs.html'

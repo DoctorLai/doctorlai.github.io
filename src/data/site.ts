@@ -21,6 +21,7 @@ export const cvPdfSettings = {
 export const projectSitemaps = [
   '/awesome-steem/sitemap.xml',
   '/base64-converter/sitemap.xml',
+  '/chinese_pinyin/sitemap.xml',
   '/cpp-coding-exercise/sitemap.xml',
   '/cut-picture/sitemap.xml',
   '/health-checks/sitemap.xml',
