@@ -5,7 +5,7 @@ import Pager from '../../components/Pager.astro';
 import PostComments from '../../components/PostComments.astro';
 import RelatedLessons from '../../components/RelatedLessons.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPosts } from '../../lib/content';
+import { getImages, getPosts } from '../../lib/content';
 import { formatDate, formatDuration, toIsoDate } from '../../lib/dates';
 import { adjacentEntries, readingTimeMinutes, relatedLessons, tagSlug } from '../../lib/posts';
 
@@ -32,9 +32,14 @@ const keywords = lesson ? [...post.data.tags, lesson.titleZh] : post.data.tags;
 const { Content, headings } = await render(post);
 const sections = headings.filter((heading) => heading.depth === 2);
 const minutes = readingTimeMinutes(post.body ?? '');
+// Preview the first picture, written as [![Alt text](file)](/images/id), or the lesson's video.
+const pictureId = /\)\]\(\/images\/([^)#]+)\)/.exec(post.body ?? '')?.[1];
+const preview = lesson
+  ? `https://i.ytimg.com/vi/${lesson.youtube}/hqdefault.jpg`
+  : (await getImages()).find(({ id }) => id === pictureId)?.data.image;
 ---
 
-<BaseLayout title={title} description={description} keywords={keywords} type="article">
+<BaseLayout title={title} description={description} keywords={keywords} type="article" preview={preview}>
   <Fragment slot="head">
     <meta property="article:published_time" content={post.data.date.toISOString()} />
     {post.data.updated && <meta property="article:modified_time" content={post.data.updated.toISOString()} />}

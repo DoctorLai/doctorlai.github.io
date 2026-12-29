@@ -307,7 +307,8 @@ relative path and link it to its gallery page. For example, from a post in `2026
 ```
 
 In the gallery caption, link back to each post that uses the image. The site tests check
-both directions and that the post and gallery page display the same image.
+both directions and that the post and gallery page display the same image. The first picture in a
+post is also its preview when someone shares the link. Lessons use their video thumbnail instead.
 
 Production builds exclude `draft: true` posts and gallery entries before collecting their images.
 Media used by a **published** entry still ships, as does anything in `public/`. Drafts are not

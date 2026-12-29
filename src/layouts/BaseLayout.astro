@@ -1,4 +1,6 @@
 ---
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
 import '../styles/global.css';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -15,6 +17,8 @@ interface Props {
   /** Pin the light colour scheme (used by the CV and the other original markdown pages). */
   lightOnly?: boolean;
   type?: 'website' | 'article' | 'profile';
+  /** Picture shown when the page is shared: a gallery image, or the URL of one on another site. */
+  preview?: ImageMetadata | string;
   /** Pages without content, such as the 404 page, opt out regardless of the site rules. */
   ads?: boolean;
 }
@@ -26,6 +30,7 @@ const {
   lang = 'en',
   lightOnly = false,
   type = 'website',
+  preview,
   ads = true,
 } = Astro.props;
 const path = canonicalPath(Astro.url.pathname);
@@ -33,6 +38,11 @@ const chinese = lang === 'zh-CN';
 const canonicalUrl = new URL(path, Astro.site).href;
 const pageTitle = path === '/' || title.includes(profile.name) ? title : `${title} · ${profile.fullName}`;
 const pageKeywords = [profile.name, ...(keywords?.length ? keywords : [title])].join(', ');
+// Social sites need a JPEG or PNG. Astro does not convert SVGs by default, so those have no preview.
+const previewUrl =
+  !preview || typeof preview === 'string'
+    ? preview
+    : preview.format !== 'svg' && (await getImage({ src: preview, width: 1200, format: 'jpg' })).src;
 const adsenseScript =
   ads && isEnabledForPage(Astro.url.pathname, adsense)
     ? `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`
@@ -66,6 +76,7 @@ const adsenseScript =
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
+    {previewUrl && <meta property="og:image" content={new URL(previewUrl, Astro.site).href} />}
     <meta name="twitter:card" content="summary" />
     {adsenseScript && <script is:inline async src={adsenseScript} crossorigin="anonymous"></script>}
     <slot name="head" />
