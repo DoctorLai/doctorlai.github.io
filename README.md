@@ -102,8 +102,8 @@ for the content schemas, PDF settings, image and lesson links, comments, adverti
 The [Pages workflow](https://github.com/DoctorLai/doctorlai.github.io/blob/main/.github/workflows/pages.yml)
 checks pull requests and attaches the generated CV PDF for review. A successful build on `main`
 deploys `dist/` to GitHub Pages. A weekly rebuild keeps date-sensitive content up to date.
-For a fork, choose **GitHub Actions** as the Pages source and review the site origin and integrations
-in `src/data/site.ts` before publishing.
+For a fork, choose **GitHub Actions** as the Pages source. Before publishing, review the site origin
+and integrations in `src/data/site.ts`, and replace this site's Google tag in `public/ga.js`.
 
 See [Contributing](https://github.com/DoctorLai/doctorlai.github.io/blob/main/CONTRIBUTING.md)
 and the [changelog](https://doctorlai.github.io/changes). The site software is under the
