@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-23-check-a-valid-parenthese-string
-title: "Check a Valid Parenthese String"
+title: "Check a Valid Parentheses String"
 description: "The last bracket opened must be the first one closed."
 date: 2020-12-12
 updated: 2026-12-28

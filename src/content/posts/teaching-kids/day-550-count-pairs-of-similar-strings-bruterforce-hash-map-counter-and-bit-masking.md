@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-550-count-pairs-of-similar-strings-bruterforce-hash-map-counter-and-bit-masking
-title: "Count Pairs Of Similar Strings (Bruterforce, Hash Map / Counter and Bit masking)"
+title: "Count Pairs Of Similar Strings (Bruteforce, Hash Map / Counter and Bit masking)"
 description: "Two words are similar here when they use the same set of letters."
 date: 2022-12-28
 updated: 2026-12-26
