@@ -6,22 +6,30 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- An [Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) link in the [site documentation](https://doctorlai.github.io/docs).
+- Links to posts, lessons and [images](https://doctorlai.github.io/images/) now come with a preview picture when shared.
+- The "Page not found" page links to the [posts](https://doctorlai.github.io/posts/).
 
 ### Changed
 
-- Turned Google AdSense back on for [posts](https://doctorlai.github.io/posts/) and the [documentation](https://doctorlai.github.io/docs), but not on tag pages. The [privacy policy](https://doctorlai.github.io/privacy) explains its cookies and how to opt out of personalised ads.
+- Code samples have better contrast, especially the comments in dark mode.
+- The [lesson list](https://doctorlai.github.io/teaching-kids) renders faster, which helps most on phones.
+
+### Fixed
+
+- Typos in the titles of 11 programming lessons. Their addresses are unchanged.
 
 ## 2026-12-29
 
 ### Added
 
+- An [Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) link in the [site documentation](https://doctorlai.github.io/docs).
 - [Site documentation](https://doctorlai.github.io/docs) with setup, build, test and deployment instructions, also shown on the repository's front page.
-- A whitelist and blacklist for choosing which pages can load Google AdSense. Ads remain off. The default whitelist covers the [posts](https://doctorlai.github.io/posts/) and [documentation](https://doctorlai.github.io/docs) sections.
+- A whitelist and blacklist for choosing which pages can load Google AdSense.
 - The build now lets me adjust the paper size, margins, scale, font size and spacing of [my CV PDF](https://doctorlai.github.io/hello.pdf) without changing the [web version](https://doctorlai.github.io/hello).
 
 ### Changed
 
+- Turned Google AdSense back on for [posts](https://doctorlai.github.io/posts/) and the [documentation](https://doctorlai.github.io/docs), but not on tag pages. The [privacy policy](https://doctorlai.github.io/privacy) explains its cookies and how to opt out of personalised ads.
 - Moved the CV source to `resume.md`. The [web CV](https://doctorlai.github.io/hello) and [PDF](https://doctorlai.github.io/hello.pdf) keep their existing addresses.
 
 ## 2026-12-28

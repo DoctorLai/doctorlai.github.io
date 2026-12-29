@@ -62,11 +62,12 @@ jobs:
 
       # Posts the coverage summary on the pull request and in the job summary, also when tests fail.
       # The thresholds are enforced by `npm run check`, so problems posting the report (such as the
-      # read-only token of pull requests from forks) never fail the build.
+      # read-only token of pull requests from forks) never fail the build. Pinned to a commit because
+      # this third-party action can write to pull requests; Dependabot keeps it up to date.
       - name: Report coverage
         if: always() && hashFiles('coverage/coverage-summary.json') != ''
         continue-on-error: true
-        uses: davelosert/vitest-coverage-report-action@v2
+        uses: davelosert/vitest-coverage-report-action@74c2d9210b4fc44c84d8213f61d7ec99837b7aa0 # v2.13.2
 
       - name: Upload site
         if: github.event_name != 'pull_request'

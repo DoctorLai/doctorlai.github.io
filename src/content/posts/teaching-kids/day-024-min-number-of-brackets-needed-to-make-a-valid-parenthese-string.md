@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-24-min-number-of-brackets-needed-to-make-a-valid-parenthese-string
-title: "Min Number of Brackets Needed to Make a Valid Parenthese String"
+title: "Min Number of Brackets Needed to Make a Valid Parentheses String"
 description: "An unmatched closing parenthesis tells us exactly when an insertion is unavoidable."
 date: 2020-12-13
 updated: 2026-12-26

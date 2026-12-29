@@ -29,6 +29,7 @@ const posts = markdownEntries<Post>('src/content/posts');
 const images = markdownEntries<Image>('src/content/images');
 
 const POST_LINKS = '.post-list :is(h2, h3) > a';
+const PREVIEW = 'meta[property="og:image"]';
 
 function listingPaths(first: string): string[] {
   const paths = new Set<string>();
@@ -260,6 +261,7 @@ describe('/teaching-kids', () => {
       expect(post('meta[name="description"]').attr('content')).toContain(titleZh);
       expect(post('meta[name="keywords"]').attr('content')).toContain(titleZh);
       expect(post('article iframe').attr('src')).toBe(`https://www.youtube-nocookie.com/embed/${youtube}`);
+      expect(post(PREVIEW).attr('content')).toBe(`https://i.ytimg.com/vi/${youtube}/hqdefault.jpg`);
       expect(post(`article a[href="/teaching-kids#day-${day}"]`)).toHaveLength(1);
       expect(
         post('.related a')
@@ -292,6 +294,16 @@ describe('images', () => {
     }
   });
 
+  it('previews a shared article with its first picture', () => {
+    const articles = listingLinks('/posts/', POST_LINKS).filter(({ href }) => page(href)('article .prose img').length);
+    expect(articles.length).toBeGreaterThan(0);
+    for (const { href } of articles) {
+      const $ = page(href);
+      const first = $('article .prose img').first().closest('a').attr('href')!;
+      expect($(PREVIEW).attr('content'), href).toBe(page(first)(PREVIEW).attr('content'));
+    }
+  });
+
   it('dates neighbouring images in the pager as on their own pages', () => {
     for (const { href } of listingLinks('/images/', '.gallery a', '.caption strong')) {
       const $ = page(href);
@@ -310,6 +322,9 @@ describe('images', () => {
     expect(image.attr('srcset')).toBeTruthy();
     expect(image.attr('width')).toBeTruthy();
     expect(image.attr('height')).toBeTruthy();
+    const preview = new URL($(PREVIEW).attr('content')!);
+    expect(preview.origin).toBe(SITE);
+    expect(resolve(preview.pathname)?.file).toMatch(/\.jpg$/);
     if (YEAR_MONTH_PATTERN.test(date)) {
       const time = $('.article-header time');
       expect(time.attr('datetime')).toBe(date);

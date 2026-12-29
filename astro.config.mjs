@@ -49,7 +49,7 @@ export default defineConfig({
       hastPlugins: [pipeRows({ files: [cvFile] })],
     }),
     shikiConfig: {
-      themes: { light: 'github-light', dark: 'github-dark' },
+      themes: { light: 'github-light-default', dark: 'github-dark-default' },
     },
   },
 });

@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-314-estimating-the-performance-speedup-gain-using-amdahls-law-parallel-computing
-title: "Estimating the Performance Speedup (Gain) using Amdahls Law (Parallel Computing)"
+title: "Estimating the Performance Speedup (Gain) using Amdahl's Law (Parallel Computing)"
 description: "Why can four processors fail to make a task four times faster?"
 date: 2021-10-24
 updated: 2026-12-28

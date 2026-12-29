@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-25-enhanced-valid-parenthese-string-algorithm-using-a-stack
-title: "Enhanced Valid Parenthese String Algorithm using a Stack"
+title: "Enhanced Valid Parentheses String Algorithm using a Stack"
 description: "Can a stack tell us which closing bracket we expect next?"
 date: 2020-12-14
 updated: 2026-12-26

@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-592-back-tracking-algorithm-to-find-the-the-knights-tour-path-recursive-depth-first-search
-title: "Back Tracking Algorithm to Find the The Knight’s Tour Path (Recursive Depth First Search)"
+title: "Back Tracking Algorithm to Find the Knight’s Tour Path (Recursive Depth First Search)"
 description: "A knight's tour must visit each square exactly once."
 date: 2023-05-08
 updated: 2026-12-26

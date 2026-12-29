@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-430-compute-the-number-of-consecutive-ones-less-than-k-using-top-down-dynamic-programming-algorithm-recursion-plus-memoziation
-title: "Compute the Number of Consecutive Ones Less than K using Top Down Dynamic Programming Algorithm (Recursion + Memoziation)"
+title: "Compute the Number of Consecutive Ones Less than K using Top Down Dynamic Programming Algorithm (Recursion + Memoization)"
 description: "Counting possible win records requires remembering only the current streak."
 date: 2022-03-25
 updated: 2026-12-26

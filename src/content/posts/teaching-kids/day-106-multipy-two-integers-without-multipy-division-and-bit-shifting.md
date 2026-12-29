@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-106-multipy-two-integers-without-multipy-division-and-bit-shifting
-title: "Multipy Two Integers Without Multipy - Division & Bit Shifting"
+title: "Multiply Two Integers Without Multiply - Division & Bit Shifting"
 description: "Can we multiply using addition and subtraction alone?"
 date: 2021-03-05
 updated: 2026-12-26

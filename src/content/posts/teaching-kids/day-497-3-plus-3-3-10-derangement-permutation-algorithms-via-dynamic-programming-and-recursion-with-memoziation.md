@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-497-3-plus-3-3-10-derangement-permutation-algorithms-via-dynamic-programming-and-recursion-with-memoziation
-title: "(!3+3)*!3=10 – Derangement Permutation Algorithms via Dynamic Programming and Recursion with Memoziation"
+title: "(!3+3)*!3=10 – Derangement Permutation Algorithms via Dynamic Programming and Recursion with Memoization"
 description: "What does the exclamation mark mean when it appears before a number?"
 date: 2022-07-13
 updated: 2026-12-26

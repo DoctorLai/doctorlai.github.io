@@ -1,6 +1,6 @@
 ---
 slug: teaching-kids-day-477-break-a-string-into-words-word-break-via-recursion-with-memoziation-top-down-dynamic-programming-algorithm
-title: "Break a String into Words (Word Break) via Recursion with Memoziation - Top Down Dynamic Programming Algorithm"
+title: "Break a String into Words (Word Break) via Recursion with Memoization - Top Down Dynamic Programming Algorithm"
 description: "A word that matches the beginning of a string can still lead to a dead end."
 date: 2022-05-29
 updated: 2026-12-26
