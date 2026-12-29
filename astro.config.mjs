@@ -10,7 +10,7 @@ import { pipeRows } from './src/lib/pipe-rows';
 
 const outDir = new URL('./dist/', import.meta.url);
 /** The CV, published at /hello. */
-const cvFile = fileURLToPath(new URL('./README.md', import.meta.url));
+const cvFile = fileURLToPath(new URL('./resume.md', import.meta.url));
 
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({

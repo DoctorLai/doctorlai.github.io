@@ -7,7 +7,7 @@ package-lock.json
 
 # Content is kept exactly as written: the CV and the other original pages are published as they
 # are, and adding a post or an image should never fail CI over formatting.
-README.md
+resume.md
 notes.md
 ch.md
 microsoft-certifications.md

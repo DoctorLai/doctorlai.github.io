@@ -1,5 +1,5 @@
 /**
- * Site-wide profile data for the portfolio pages. Everything here comes from the CV (README.md,
+ * Site-wide profile data for the portfolio pages. Everything here comes from the CV (resume.md,
  * published unchanged at /hello). Longer, frequently edited content lives in `src/content/`.
  */
 import { toIsoDate } from '../lib/dates';
