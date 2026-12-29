@@ -65,6 +65,7 @@ export const projectDescriptionsZh: Record<string, string> = {
   'vbscript-obfuscator': 'Windows 命令行 VBScript 混淆工具',
   'php-logo-interpreter': '用 PHP 和 GD 实现的 Logo 解释器',
   prompts: 'AI 图像生成提示词集',
+  'chinese-pinyin': '将汉字转成拼音，支持 Node.js、浏览器和终端',
 };
 
 export const certificationNamesZh: Record<string, string> = {
