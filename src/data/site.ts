@@ -10,7 +10,7 @@ export const cvPdfSettings = {
   scalePercent: 100,
   marginsMm: { top: 12, right: 12, bottom: 12, left: 12 },
   fontSizePt: 12,
-  lineHeight: 1.5,
+  lineHeight: 1,
   blockGapPt: 12,
   listItemGapPt: 3,
   sectionGapPt: 18,
