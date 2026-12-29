@@ -29,6 +29,8 @@ The site includes a portfolio, [blog](https://doctorlai.github.io/posts/),
 as [HTML](https://doctorlai.github.io/hello) and [PDF](https://doctorlai.github.io/hello.pdf).
 This README also serves as the [site documentation](https://doctorlai.github.io/docs).
 
+[Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) about this repository.
+
 ## Run locally
 
 Use Node.js 22.23.4 or later in the 22.x line and npm. The `.nvmrc` file selects Node 22.
