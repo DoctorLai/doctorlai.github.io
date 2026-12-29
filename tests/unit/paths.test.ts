@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { canonicalPath, isCurrentSection, isExternalUrl } from '../../src/lib/paths';
+import { canonicalPath, isCurrentSection, isEnabledForPage, isExternalUrl } from '../../src/lib/paths';
 
 describe('canonicalPath', () => {
   it.each([
@@ -28,6 +28,44 @@ describe('isCurrentSection', () => {
   it('only matches the home page for /', () => {
     expect(isCurrentSection('/', '/')).toBe(true);
     expect(isCurrentSection('/hello.html', '/')).toBe(false);
+  });
+});
+
+describe('isEnabledForPage', () => {
+  it('keeps the global switch authoritative', () => {
+    expect(isEnabledForPage('/posts/', { enabled: false, whitelist: ['/posts/'] })).toBe(false);
+    expect(isEnabledForPage('/', { enabled: false })).toBe(false);
+  });
+
+  it('allows all pages except exclusions when the whitelist is empty or omitted', () => {
+    expect(isEnabledForPage('/index.html', { enabled: true })).toBe(true);
+    expect(isEnabledForPage('/posts/example.html', { enabled: true, whitelist: [] })).toBe(true);
+    expect(isEnabledForPage('/hello.html', { enabled: true, blacklist: ['/hello'] })).toBe(false);
+  });
+
+  it('matches exact pages across URL forms without including nested pages', () => {
+    const rules = { enabled: true, whitelist: ['/', '/posts/', '/docs'] };
+    expect(isEnabledForPage('/index.html', rules)).toBe(true);
+    expect(isEnabledForPage('/posts', rules)).toBe(true);
+    expect(isEnabledForPage('/posts/index.html', rules)).toBe(true);
+    expect(isEnabledForPage('/docs.html', rules)).toBe(true);
+    expect(isEnabledForPage('/posts/page/2/index.html', rules)).toBe(false);
+    expect(isEnabledForPage('/posts/example', rules)).toBe(false);
+  });
+
+  it('lets the blacklist override exact and section matches', () => {
+    const rules = {
+      enabled: true,
+      whitelist: ['/posts/*', '/posts/tags/', '/docs'],
+      blacklist: ['/posts/tags/*', '/docs'],
+    };
+    expect(isEnabledForPage('/posts/', rules)).toBe(true);
+    expect(isEnabledForPage('/posts/2026/example.html', rules)).toBe(true);
+    expect(isEnabledForPage('/posts-old', rules)).toBe(false);
+    expect(isEnabledForPage('/posts/tags/', rules)).toBe(false);
+    expect(isEnabledForPage('/posts/tags/astro', rules)).toBe(false);
+    expect(isEnabledForPage('/docs', rules)).toBe(false);
+    expect(isEnabledForPage('/posts/', { enabled: true, blacklist: ['/*'] })).toBe(false);
   });
 });
 

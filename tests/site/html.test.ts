@@ -2,6 +2,7 @@ import { runInNewContext } from 'node:vm';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { navigation } from '../../src/data/profile';
 import { adsense, comments, projectSitemaps } from '../../src/data/site';
+import { isEnabledForPage } from '../../src/lib/paths';
 import { assertBuilt, builtFiles, isPublicFile, isRedirectPage, page, read, readYaml, resolve, SITE } from './dist';
 import { load } from './dom';
 
@@ -93,11 +94,12 @@ describe.each(contentPages)('%s', (file) => {
     expect($('img:not([alt])')).toHaveLength(0);
   });
 
-  it('loads the AdSense script in <head> when ads are on, except on the 404 page, and links to the privacy policy', () => {
+  it('respects AdSense page rules and links to the privacy policy', () => {
     const $ = page(file);
     const scripts = $('script[src*="googlesyndication.com"]');
     expect($('footer a[href="/privacy"]')).toHaveLength(1);
-    if (!adsense.enabled || file === '/404.html') {
+    const optedOut = file === '/404.html' || (file === '/posts/index.html' && !$('.post-list li').length);
+    if (optedOut || !isEnabledForPage(file, adsense)) {
       expect(scripts).toHaveLength(0);
       return;
     }

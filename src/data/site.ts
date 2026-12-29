@@ -1,4 +1,5 @@
-/** Site-wide settings. The CV content lives in README.md. */
+/** Site-wide settings. The CV content lives in resume.md. */
+import type { PageRules } from '../lib/paths';
 
 export const siteOrigin = 'https://doctorlai.github.io';
 
@@ -92,12 +93,24 @@ if (comments.provider === 'disqus' && !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i
   throw new Error('src/data/site.ts: set comments.disqusShortname to your Disqus shortname, not a URL.');
 }
 
-export const adsense = {
-  /** When enabled, loads the Google AdSense script on every page except the 404 page. */
+export const adsense: PageRules & { client: string } = {
+  /** Review PRIVACY.md and consent settings before enabling. */
   enabled: false,
   /** Publisher ID (`ca-pub-` and digits). `public/ads.txt` must list the same ID, as `pub-…`. */
   client: 'ca-pub-5311181282559050',
+  /** Empty or omitted allows all eligible pages. Use '/posts/*' to include the whole section. */
+  whitelist: ['/posts/'],
+  /** Exclusions always win, even when the same path is whitelisted. */
+  blacklist: [],
 };
+
+for (const list of ['whitelist', 'blacklist'] as const) {
+  for (const rule of adsense[list] ?? []) {
+    if (!/^\/(?:[^/*?#\s]+\/)*(?:[^/*?#\s]+|\*)?$/.test(rule)) {
+      throw new Error(`src/data/site.ts: adsense.${list} expects paths like /posts/ or /posts/*, got "${rule}".`);
+    }
+  }
+}
 
 if (adsense.enabled && !/^ca-pub-\d+$/.test(adsense.client)) {
   throw new Error(
