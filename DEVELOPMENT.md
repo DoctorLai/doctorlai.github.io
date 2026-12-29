@@ -3,7 +3,8 @@
 The site is a static [Astro](https://astro.build) site, published to GitHub Pages by
 [`.github/workflows/pages.yml`](.github/workflows/pages.yml). [README.md](README.md) is the
 project guide on GitHub and at `/docs`. [resume.md](resume.md) is the CV at `/hello`.
-Use absolute links to the site or GitHub in the README so they work in both places.
+Use absolute links to the site or GitHub in the README so they work in both places. Keep its badges
+between the `badges` comments: `/docs` leaves them out, so the site loads no third-party images.
 
 The site software is released under the [MIT License](LICENSE). Third-party material, including
 the certificates shown in the gallery, retains its original rights.

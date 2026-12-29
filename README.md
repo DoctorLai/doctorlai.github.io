@@ -1,5 +1,24 @@
 # doctorlai.github.io
 
+<!-- badges -->
+
+[![Build, test and deploy](https://github.com/DoctorLai/doctorlai.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/DoctorLai/doctorlai.github.io/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/github/license/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io/blob/main/LICENSE)
+
+<details>
+<summary>Repository activity and languages</summary>
+
+[![Last commit](https://img.shields.io/github/last-commit/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io/graphs/commit-activity)
+[![Open issues](https://img.shields.io/github/issues/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io/issues)
+[![Open pull requests](https://img.shields.io/github/issues-pr/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io/pulls)
+[![Repository size](https://img.shields.io/github/repo-size/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io)
+[![Top language](https://img.shields.io/github/languages/top/DoctorLai/doctorlai.github.io)](https://github.com/DoctorLai/doctorlai.github.io)
+
+</details>
+
+<!-- /badges -->
+
 This repository builds [Zhihua Lai's website](https://doctorlai.github.io/) with
 [Astro](https://astro.build/) and TypeScript. GitHub Pages serves the generated HTML, images,
 feeds and PDF. There is no application server or database to run.

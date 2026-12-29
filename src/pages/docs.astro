@@ -1,6 +1,9 @@
 ---
-import { Content } from '../../README.md';
+import { compiledContent } from '../../README.md';
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+// The badges are for GitHub. Browsers would request them from third parties here, even while folded.
+const guide = (await compiledContent()).replace(/<!-- badges -->.*<!-- \/badges -->\s*/s, '');
 ---
 
 <BaseLayout
@@ -8,8 +11,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   description="How to run, build and test doctorlai.github.io, edit the content and deploy to GitHub Pages."
 >
   <article class="article">
-    <div class="prose">
-      <Content />
-    </div>
+    <div class="prose" set:html={guide} />
   </article>
 </BaseLayout>

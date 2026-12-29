@@ -47,6 +47,10 @@ describe('routes', () => {
     ).toEqual(headings);
   });
 
+  it('leaves the README badges out of /docs, so it loads no third-party images', () => {
+    expect(page('/docs')('img[src^="http"]')).toHaveLength(0);
+  });
+
   // The old Jekyll site served these pages both with and without `.html`; links to either keep working.
   it.each(['/hello', '/microsoft-certifications', '/notes', '/ch'])('serves %s with and without .html', (path) => {
     expect(resolve(path)).toEqual({ file: `${path}.html`, redirect: false });
