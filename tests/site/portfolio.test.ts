@@ -98,12 +98,14 @@ describe('home page', () => {
 });
 
 describe('navigation', () => {
-  it('places Source immediately before the CV PDF and links to the changelog in the footer', () => {
+  it('places Source immediately before the CV PDF and links to the docs and changelog in the footer', () => {
     const $ = page('/');
     const source = $(`footer a[href="${siteRepository}"]`);
     expect(source).toHaveLength(1);
     expect(source.text()).toBe('Source');
     expect(source.closest('li').next().find('a').attr('href')).toBe('/hello.pdf');
+    expect($('footer a[href="/docs"]').text()).toBe('Docs');
+    expect(page('/ch')('footer a[href="/docs"]').text()).toBe('文档');
     expect($('footer a[href="/changes"]').text()).toBe('CHANGES');
   });
 

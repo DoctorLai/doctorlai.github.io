@@ -1,0 +1,15 @@
+---
+import { Content } from '../../README.md';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Site documentation"
+  description="How to run, build and test doctorlai.github.io, edit the content and deploy to GitHub Pages."
+>
+  <article class="article">
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>
