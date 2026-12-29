@@ -7,7 +7,8 @@ Thanks for helping! This is the personal website of Zhihua Lai, so the most usef
 1. Install Node.js 22.23.4 or later in the 22.x line (`nvm install` uses [`.nvmrc`](.nvmrc)) and run `npm ci`.
 2. Run `npm run dev` and open http://localhost:4321.
 
-[DEVELOPMENT.md](DEVELOPMENT.md) explains how the site is organised and how to edit each kind of content.
+The [README](README.md) is also published at [/docs](https://doctorlai.github.io/docs).
+Edit [resume.md](resume.md) for the CV. [DEVELOPMENT.md](DEVELOPMENT.md) explains how to edit the rest of the site.
 
 ## Before opening a pull request
 

@@ -7,15 +7,15 @@ import { assertBuilt, page, read, readSource } from './dist';
 beforeAll(assertBuilt);
 
 /** The CV used to be the home page and must look the same at /hello. */
-describe('/hello (CV from README.md)', () => {
-  const readme = readSource('README.md');
+describe('/hello (CV from resume.md)', () => {
+  const resume = readSource('resume.md');
   const normalise = (text: string) => text.replace(/\*\*/g, '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim();
   // Allows one level of parentheses inside URLs, e.g. Wikipedia's `Magik_(programming_language)`.
-  const urls = [...readme.matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)].map((match) => match[1]);
+  const urls = [...resume.matchAll(/\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)].map((match) => match[1]);
 
-  it('keeps every heading of README.md, in order', () => {
+  it('keeps every heading of resume.md, in order', () => {
     const $ = page('/hello');
-    const expected = [...readme.matchAll(/^#{1,6}\s+(.+)$/gm)].map((match) => normalise(match[1]));
+    const expected = [...resume.matchAll(/^#{1,6}\s+(.+)$/gm)].map((match) => normalise(match[1]));
     const rendered = $('.markdown-body')
       .find('h1, h2, h3, h4, h5, h6')
       .map((_, heading) => normalise($(heading).text()))
@@ -23,7 +23,7 @@ describe('/hello (CV from README.md)', () => {
     expect(rendered).toEqual(expected);
   });
 
-  it('keeps every link of README.md', () => {
+  it('keeps every link of resume.md', () => {
     const $ = page('/hello');
     const hrefs = new Set(
       $('.markdown-body a')
@@ -34,7 +34,7 @@ describe('/hello (CV from README.md)', () => {
     expect(urls.filter((url) => !hrefs.has(url))).toEqual([]);
   });
 
-  it('is printed to /hello.pdf with every link of README.md still clickable', () => {
+  it('is printed to /hello.pdf with every link of resume.md still clickable', () => {
     const pdf = read('/hello.pdf');
     // Link targets are PDF strings, which escape `(`, `)` and `\` with a backslash.
     const targets = new Set(
@@ -105,7 +105,7 @@ describe('/hello (CV from README.md)', () => {
 
   it('renders the pipe-separated headline and contact lines as tables, as Jekyll did', () => {
     const $ = page('/hello');
-    const pipeLines = readme.split('\n').filter((line) => line.includes('|') && !line.trimStart().startsWith('|'));
+    const pipeLines = resume.split('\n').filter((line) => line.includes('|') && !line.trimStart().startsWith('|'));
     const tables = $('.markdown-body table');
 
     expect(pipeLines.length).toBeGreaterThan(0);

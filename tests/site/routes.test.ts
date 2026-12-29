@@ -7,6 +7,7 @@ describe('routes', () => {
   it.each([
     '/',
     '/hello',
+    '/docs',
     '/changes',
     '/experiences',
     '/education',
@@ -32,14 +33,22 @@ describe('routes', () => {
     expect(resolve(path)).toMatchObject({ redirect: false });
   });
 
-  it('publishes the sections of CHANGELOG.md in order at /changes', () => {
-    const headings = [...readSource('CHANGELOG.md').matchAll(/^## (.+)$/gm)].map((match) => match[1].trim());
-    const $ = page('/changes');
+  it.each([
+    ['README.md', '/docs'],
+    ['CHANGELOG.md', '/changes'],
+  ])('publishes the sections of %s in order at %s', (source, path) => {
+    const headings = [...readSource(source).matchAll(/^## (.+)$/gm)].map((match) => match[1].trim());
+    const $ = page(path);
+    expect(headings.length).toBeGreaterThan(0);
     expect(
       $('main h2')
         .map((_, heading) => $(heading).text())
         .get(),
     ).toEqual(headings);
+  });
+
+  it('leaves the README badges out of /docs, so it loads no third-party images', () => {
+    expect(page('/docs')('img[src^="http"]')).toHaveLength(0);
   });
 
   // The old Jekyll site served these pages both with and without `.html`; links to either keep working.

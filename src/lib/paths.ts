@@ -28,6 +28,23 @@ export function isCurrentSection(pathname: string, href: string): boolean {
   return current === target || current.startsWith(`${target}/`);
 }
 
+export interface PageRules {
+  enabled: boolean;
+  whitelist?: readonly string[];
+  blacklist?: readonly string[];
+}
+
+/** Match a single page, or a section and its descendants for rules ending in `/*`. */
+export function isEnabledForPage(pathname: string, { enabled, whitelist = [], blacklist = [] }: PageRules): boolean {
+  if (!enabled) return false;
+  const current = trimTrailingSlash(canonicalPath(pathname));
+  const matches = (rule: string) => {
+    if (rule.endsWith('/*')) return rule === '/*' || isCurrentSection(pathname, rule.slice(0, -2));
+    return current === trimTrailingSlash(canonicalPath(rule));
+  };
+  return !blacklist.some(matches) && (whitelist.length === 0 || whitelist.some(matches));
+}
+
 /** True for absolute (`https://…`) and protocol-relative (`//…`) URLs. */
 export function isExternalUrl(href: string): boolean {
   return /^(?:[a-z][a-z\d+.-]*:)?\/\//i.test(href);

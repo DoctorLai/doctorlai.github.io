@@ -1,8 +1,10 @@
 # Developing doctorlai.github.io
 
 The site is a static [Astro](https://astro.build) site, published to GitHub Pages by
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml). `README.md` is the CV itself: the
-file is published as-is at `/hello`, so the developer notes live here.
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml). [README.md](README.md) is the
+project guide on GitHub and at `/docs`. [resume.md](resume.md) is the CV at `/hello`.
+Use absolute links to the site or GitHub in the README so they work in both places. Keep its badges
+between the `badges` comments: `/docs` leaves them out, so the site loads no third-party images.
 
 The site software is released under the [MIT License](LICENSE). Third-party material, including
 the certificates shown in the gallery, retains its original rights.
@@ -12,7 +14,8 @@ the certificates shown in the gallery, retains its original rights.
 | URL                                                             | Source                                                   |
 | --------------------------------------------------------------- | -------------------------------------------------------- |
 | `/`                                                             | `src/pages/index.astro` (portfolio home)                 |
-| `/hello`                                                        | `README.md` (the CV, rendered as on the old Jekyll site) |
+| `/docs`                                                         | `README.md` (the repository guide)                       |
+| `/hello`                                                        | `resume.md` (the CV, rendered as on the old Jekyll site) |
 | `/hello.pdf`, `/hello/pdf`                                      | `src/integrations/cv-pdf.ts` (see [CV PDF](#cv-pdf))     |
 | `/experiences`                                                  | `src/content/experiences/**/*.md`                        |
 | `/education`                                                    | `src/content/education.yaml`                             |
@@ -72,14 +75,15 @@ and then `npm start`. Pull request checks upload the printed PDF as the `hello.p
 | `npm run typecheck` | Type-check without building                                                           |
 | `npm run check`     | CI checks: `format:check`, `lint` and `coverage` (includes build and tests)           |
 
-Prettier skips the four legacy Markdown pages and `src/content/` (see [`.prettierignore`](.prettierignore)).
-It still checks `CHANGELOG.md` and `PRIVACY.md`. Coverage is measured on `src/lib/`, except `content.ts`,
+Prettier skips the four legacy Markdown pages, including `resume.md`, and `src/content/`
+(see [`.prettierignore`](.prettierignore)). It checks `README.md`, `CHANGELOG.md` and
+`PRIVACY.md`. Coverage is measured on `src/lib/`, except `content.ts`,
 which needs Astro's `astro:content` module. The site tests check the built pages. CI posts the
 coverage report as a pull request comment when permissions allow.
 
 The site tests check every page in `dist/` the way GitHub Pages serves it: internal links and
 `#anchors` resolve (without relying on redirects), the CV keeps every heading and link of
-`README.md`, every project, publication, certification, CPD event, post and image is published, the RSS feed
+`resume.md`, every project, publication, certification, CPD event, post and image is published, the RSS feed
 only links to existing pages, and each content page has one `h1`, a title, a description, keywords and a
 canonical URL. The site-wide sitemap omits redirects and the 404 page.
 
@@ -114,16 +118,16 @@ Unknown front matter and YAML fields fail the build, including a misspelling of 
 such as `draf`. The build also checks the source filenames and resolved URLs of posts and images
 before Astro adds them to its collections.
 
-- **CV** – edit `README.md`. Single-line paragraphs containing `|` (the headline and contact
+- **CV** – edit `resume.md`. Single-line paragraphs containing `|` (the headline and contact
   lines) are shown as table rows, exactly as Jekyll did. Adjust the [PDF layout](#cv-pdf) separately.
 - **Certifications** – add one row per exam code in `microsoft-certifications.md`, using the name shown
   on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
   AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
-  `README.md` by hand. The exam table on `/ch` uses the same records as `/certifications`;
+  `resume.md` by hand. The exam table on `/ch` uses the same records as `/certifications`;
   add the Chinese name to `certificationNamesZh`. Certifications from other issuers, such as AMD, are
   `otherCertifications` in `src/data/profile.ts`, newest first, with `earned` as the `YYYY-MM-DD`
   issue date and an optional `post` to link from the card. The site lists them and their issuers
-  from there; add them to `README.md` and `notes.md` by hand. When Microsoft announces that an exam
+  from there; add them to `resume.md` and `notes.md` by hand. When Microsoft announces that an exam
   will retire (see its
   [exam retirement page](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams)),
   add the exam code and date to `src/content/certification-retirements.yaml`. `/certifications`
@@ -136,7 +140,7 @@ before Astro adds them to its collections.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
   `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
   optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (`'YYYY-MM'`;
-  omit it to show "Present"). The body holds the highlights. Keep the dates in `README.md` and
+  omit it to show "Present"). The body holds the highlights. Keep the dates in `resume.md` and
   `notes.md` in sync by hand.
 - **Education** – `src/content/education.yaml`, shown in file order (most recent first). A degree's
   optional `documents` list links to published gallery entries by ID (e.g. `education/phd-certificate`).
@@ -160,14 +164,7 @@ before Astro adds them to its collections.
   Set the provider to `none` to omit the widget, or `disqus` and set `comments.disqusShortname`
   to the registered shortname, not the full domain. Switching providers does not migrate comments.
   Review [the privacy policy](PRIVACY.md) before changing providers.
-- **Ads** – `adsense.enabled` in `src/data/site.ts` is `false`. Before re-enabling Google AdSense,
-  update [the privacy policy](PRIVACY.md). When enabled, the site loads the script on every page
-  except the 404 page and the tests check that `public/ads.txt` lists the configured publisher ID.
-  Before serving ads in the EEA, UK or Switzerland, publish a European regulations message in
-  AdSense under **Privacy & messaging**. From one of those regions, check on the live site that a
-  new visitor can decline and that a visitor who consented can withdraw consent using Google's
-  [Privacy and cookie settings link](https://support.google.com/adsense/answer/10959060).
-  The static build cannot check the AdSense account settings.
+- **Ads** – configure [AdSense](#adsense) in `src/data/site.ts`. Ads are off by default.
 - **Analytics** – every page loads [`public/ga.js`](public/ga.js), which loads the Google tag
   `GTM-NXB4B4HT` (Google Analytics). It skips pages served over plain HTTP, so `npm run dev` and
   `npm start` are not counted. Other sites can load the same tag with
@@ -177,6 +174,33 @@ before Astro adds them to its collections.
   settings off in Google Analytics, and keep [the privacy policy](PRIVACY.md) up to date. In the
   EEA, analytics cookies generally need consent first; a consent banner can be added in Google Tag
   Manager without changing this repository.
+
+### AdSense
+
+Edit `adsense` in [`src/data/site.ts`](src/data/site.ts) and rebuild. With `enabled: false`,
+no page loads AdSense. With `enabled: true`, an empty or omitted `whitelist` allows all eligible
+pages. A non-empty whitelist restricts ads to matching pages. A `blacklist` match always wins.
+Omitting `blacklist` is the same as setting it to `[]`.
+
+Use case-sensitive site paths, not full URLs, queries or fragments. `/posts`, `/posts/` and
+`/posts/index.html` match the same page. End a path with `/*` to match that page and everything
+below it. The default whitelist, `['/posts/*', '/docs/*']`, covers the posts archive, every post
+and tag page, and `/docs`.
+
+| `whitelist`    | `blacklist`              | Eligible pages when enabled                                                        |
+| -------------- | ------------------------ | ---------------------------------------------------------------------------------- |
+| `['/posts/']`  | `[]`                     | Only the first posts archive page                                                  |
+| `[]`           | `['/hello', '/privacy']` | All eligible pages except the CV and privacy policy                                |
+| `['/posts/*']` | `['/posts/tags/*']`      | The archive, later pages and individual posts, including lessons, but no tag pages |
+
+The 404 page, redirects and an empty posts archive never load AdSense. The tests check the
+generated pages and verify that `public/ads.txt` lists the configured publisher ID when enabled.
+
+Before enabling ads, update [the privacy policy](PRIVACY.md). Before serving ads in the EEA,
+UK or Switzerland, publish a European regulations message under **Privacy & messaging** in AdSense.
+Check on the live site that visitors can decline and withdraw consent using Google's
+[Privacy and cookie settings link](https://support.google.com/adsense/answer/10959060).
+The static build cannot check the AdSense account settings.
 
 ### CV PDF
 
@@ -190,15 +214,15 @@ the browser's print dialogue. GitHub Pages serves a static file, so URL paramete
 | `marginsMm`           | `12` on each side | Set `top`, `right`, `bottom` and `left` separately in millimetres.       |
 | `scalePercent`        | `100`             | Scale all content from 10% to 200%, leaving the paper margins unchanged. |
 | `fontSizePt`          | `12`              | Body text size in points before scaling. Headings scale with it.         |
-| `lineHeight`          | `1.5`             | Body line spacing as a multiple of the font size. `1` is single spacing. |
+| `lineHeight`          | `1`               | Body line spacing as a multiple of the font size. `1` is single spacing. |
 | `blockGapPt`          | `12`              | Space after headings, paragraphs, lists and tables.                      |
 | `listItemGapPt`       | `3`               | Space between consecutive list items.                                    |
 | `sectionGapPt`        | `18`              | Space before headings and on either side of horizontal rules.            |
 | `printBackground`     | `true`            | Include background colours and images.                                   |
 
 Use a positive font size, a line height of at least `1` and non-negative margins and gaps.
-With the December 2026 CV, changing only `lineHeight` to `1.4` reduced a local A4 build from
-eight pages to seven. Changing only `scalePercent` to `85` gave six pages. For five pages
+With the December 2026 CV, the single-spaced layout above produced six A4 pages locally.
+Changing only `lineHeight` to `1.4` gave seven pages and `1.5` gave eight. For five pages
 at 100% scale, replace the settings block with:
 
 ```ts

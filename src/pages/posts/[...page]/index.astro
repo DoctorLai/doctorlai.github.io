@@ -23,7 +23,7 @@ export async function getStaticPaths() {
 const { items: posts, pagination, title, years, tags } = Astro.props;
 ---
 
-<BaseLayout title={title} description="Posts and notes by Zhihua Lai.">
+<BaseLayout title={title} description="Posts and notes by Zhihua Lai." ads={posts.length > 0}>
   <header class="page-header">
     <h1>Posts</h1>
     <p>
