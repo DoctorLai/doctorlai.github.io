@@ -8,6 +8,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 - An [Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) link in the [site documentation](https://doctorlai.github.io/docs).
 
+### Changed
+
+- Turned Google AdSense back on for [posts](https://doctorlai.github.io/posts/) and the [documentation](https://doctorlai.github.io/docs), but not on tag pages. The [privacy policy](https://doctorlai.github.io/privacy) explains its cookies and how to opt out of personalised ads.
+
 ## 2026-12-29
 
 ### Added

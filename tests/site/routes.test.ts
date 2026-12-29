@@ -47,7 +47,7 @@ describe('routes', () => {
     ).toEqual(headings);
   });
 
-  it('leaves the README badges out of /docs, so it loads no third-party images', () => {
+  it('leaves the README badges, which load from third parties, out of /docs', () => {
     expect(page('/docs')('img[src^="http"]')).toHaveLength(0);
   });
 

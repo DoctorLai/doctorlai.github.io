@@ -94,14 +94,14 @@ if (comments.provider === 'disqus' && !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i
 }
 
 export const adsense: PageRules & { client: string } = {
-  /** Review PRIVACY.md and consent settings before enabling. */
-  enabled: false,
+  /** Global switch. PRIVACY.md says which pages show ads, so update it with any change here. */
+  enabled: true,
   /** Publisher ID (`ca-pub-` and digits). `public/ads.txt` must list the same ID, as `pub-…`. */
   client: 'ca-pub-5311181282559050',
   /** Empty or omitted allows all eligible pages. Use '/posts/*' to include the whole section. */
   whitelist: ['/posts/*', '/docs/*'],
   /** Exclusions always win, even when the same path is whitelisted. */
-  blacklist: [],
+  blacklist: ['/posts/tags/*'],
 };
 
 for (const list of ['whitelist', 'blacklist'] as const) {

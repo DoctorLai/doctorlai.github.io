@@ -4,7 +4,7 @@ The site is a static [Astro](https://astro.build) site, published to GitHub Page
 [`.github/workflows/pages.yml`](.github/workflows/pages.yml). [README.md](README.md) is the
 project guide on GitHub and at `/docs`. [resume.md](resume.md) is the CV at `/hello`.
 Use absolute links to the site or GitHub in the README so they work in both places. Keep its badges
-between the `badges` comments: `/docs` leaves them out, so the site loads no third-party images.
+between the `badges` comments: `/docs` leaves them out, so browsers don't request them from shields.io.
 
 The site software is released under the [MIT License](LICENSE). Third-party material, including
 the certificates shown in the gallery, retains its original rights.
@@ -164,7 +164,7 @@ before Astro adds them to its collections.
   Set the provider to `none` to omit the widget, or `disqus` and set `comments.disqusShortname`
   to the registered shortname, not the full domain. Switching providers does not migrate comments.
   Review [the privacy policy](PRIVACY.md) before changing providers.
-- **Ads** – configure [AdSense](#adsense) in `src/data/site.ts`. Ads are off by default.
+- **Ads** – configure [AdSense](#adsense) in `src/data/site.ts`. Ads are on for posts and `/docs`.
 - **Analytics** – every page loads [`public/ga.js`](public/ga.js), which loads the Google tag
   `GTM-NXB4B4HT` (Google Analytics). It skips pages served over plain HTTP, so `npm run dev` and
   `npm start` are not counted. Other sites can load the same tag with
@@ -184,20 +184,20 @@ Omitting `blacklist` is the same as setting it to `[]`.
 
 Use case-sensitive site paths, not full URLs, queries or fragments. `/posts`, `/posts/` and
 `/posts/index.html` match the same page. End a path with `/*` to match that page and everything
-below it. The default whitelist, `['/posts/*', '/docs/*']`, covers the posts archive, every post
-and tag page, and `/docs`.
+below it. The first row shows the current settings.
 
-| `whitelist`    | `blacklist`              | Eligible pages when enabled                                                        |
-| -------------- | ------------------------ | ---------------------------------------------------------------------------------- |
-| `['/posts/']`  | `[]`                     | Only the first posts archive page                                                  |
-| `[]`           | `['/hello', '/privacy']` | All eligible pages except the CV and privacy policy                                |
-| `['/posts/*']` | `['/posts/tags/*']`      | The archive, later pages and individual posts, including lessons, but no tag pages |
+| `whitelist`               | `blacklist`              | Eligible pages when enabled                                                     |
+| ------------------------- | ------------------------ | ------------------------------------------------------------------------------- |
+| `['/posts/*', '/docs/*']` | `['/posts/tags/*']`      | The posts archive, every post, including lessons, and `/docs`, but no tag pages |
+| `['/posts/']`             | `[]`                     | Only the first posts archive page                                               |
+| `[]`                      | `['/hello', '/privacy']` | All eligible pages except the CV and privacy policy                             |
 
 The 404 page, redirects and an empty posts archive never load AdSense. The tests check the
 generated pages and verify that `public/ads.txt` lists the configured publisher ID when enabled.
 
-Before enabling ads, update [the privacy policy](PRIVACY.md). Before serving ads in the EEA,
-UK or Switzerland, publish a European regulations message under **Privacy & messaging** in AdSense.
+[The privacy policy](PRIVACY.md) says which pages show ads, so update it with any change here.
+Before serving ads in the EEA, UK or Switzerland, publish a European regulations message under
+**Privacy & messaging** in AdSense.
 Check on the live site that visitors can decline and withdraw consent using Google's
 [Privacy and cookie settings link](https://support.google.com/adsense/answer/10959060).
 The static build cannot check the AdSense account settings.

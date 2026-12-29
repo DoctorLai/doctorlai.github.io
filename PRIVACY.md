@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Last updated: 22 December 2026_
+_Last updated: 29 December 2026_
 
 This policy explains what happens to your data when you visit [doctorlai.github.io](https://doctorlai.github.io), the personal website of Zhihua Lai.
 
@@ -9,7 +9,7 @@ This policy explains what happens to your data when you visit [doctorlai.github.
 - The site has no accounts of its own. You can use GitHub to comment on individual posts.
 - It uses Google Analytics to count visits, which stores cookies in your browser. You can opt out.
 - It is hosted on GitHub Pages, which receives your IP address when it serves a page.
-- The site does not run its own ads. Embedded YouTube videos may show ads.
+- Posts and the documentation page show ads from Google AdSense, which uses cookies. You can opt out of personalised ads. Embedded YouTube videos may also show ads.
 
 ## Hosting
 
@@ -23,9 +23,14 @@ The site uses [Google Analytics](https://marketingplatform.google.com/about/anal
 
 ## Advertising
 
-This site no longer loads Google AdSense. If you visited while ads were enabled, you can clear any remaining advertising cookies in your browser settings.
+The [list of posts](https://doctorlai.github.io/posts/), individual posts and the [documentation page](https://doctorlai.github.io/docs) use [Google AdSense](https://adsense.google.com/) to show ads.
 
-If ads are turned back on, third-party vendors, including Google and its partners, will use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/) or, in Europe, at [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
+- Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
+- Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.
+- You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com/). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/) or, in Europe, at [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
+- If Google shows you a consent message, use it to choose whether to allow personalised ads. Where the **Privacy and cookie settings** link appears at the bottom of the page, you can use it to change or withdraw consent. If you cannot find it, [contact me](#contact).
+
+Google explains how it uses information from the sites that show its ads in [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
 ## Comments
 
