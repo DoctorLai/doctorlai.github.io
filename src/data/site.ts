@@ -1,6 +1,20 @@
-/** Site-wide settings that are not part of the CV. */
+/** Site-wide settings. The CV content lives in README.md. */
 
 export const siteOrigin = 'https://doctorlai.github.io';
+
+/** Print settings for /hello.pdf only. See DEVELOPMENT.md for a more compact layout. */
+export const cvPdfSettings = {
+  format: 'A4',
+  landscape: false,
+  printBackground: true,
+  scalePercent: 100,
+  marginsMm: { top: 12, right: 12, bottom: 12, left: 12 },
+  fontSizePt: 12,
+  lineHeight: 1,
+  blockGapPt: 12,
+  listItemGapPt: 3,
+  sectionGapPt: 18,
+} as const;
 
 /** Other GitHub Pages repositories on this host. Add a sitemap file, not a homepage or sitemap index. */
 export const projectSitemaps = [

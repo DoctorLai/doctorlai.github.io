@@ -12,7 +12,8 @@ the certificates shown in the gallery, retains its original rights.
 | URL                                                             | Source                                                   |
 | --------------------------------------------------------------- | -------------------------------------------------------- |
 | `/`                                                             | `src/pages/index.astro` (portfolio home)                 |
-| `/hello`, `/hello/pdf`                                          | `README.md` (the CV, rendered as on the old Jekyll site) |
+| `/hello`                                                        | `README.md` (the CV, rendered as on the old Jekyll site) |
+| `/hello.pdf`, `/hello/pdf`                                      | `src/integrations/cv-pdf.ts` (see [CV PDF](#cv-pdf))     |
 | `/experiences`                                                  | `src/content/experiences/**/*.md`                        |
 | `/education`                                                    | `src/content/education.yaml`                             |
 | `/publication`                                                  | `src/content/publications.yaml`                          |
@@ -114,7 +115,7 @@ such as `draf`. The build also checks the source filenames and resolved URLs of 
 before Astro adds them to its collections.
 
 - **CV** – edit `README.md`. Single-line paragraphs containing `|` (the headline and contact
-  lines) are shown as table rows, exactly as Jekyll did.
+  lines) are shown as table rows, exactly as Jekyll did. Adjust the [PDF layout](#cv-pdf) separately.
 - **Certifications** – add one row per exam code in `microsoft-certifications.md`, using the name shown
   on Microsoft Learn. The homepage and `/certifications` count each exam code once, so AI-900 and
   AI-901 count separately even though they share a credential URL. Update the total and selected credentials in
@@ -176,6 +177,46 @@ before Astro adds them to its collections.
   settings off in Google Analytics, and keep [the privacy policy](PRIVACY.md) up to date. In the
   EEA, analytics cookies generally need consent first; a consent banner can be added in Google Tag
   Manager without changing this repository.
+
+### CV PDF
+
+Edit `cvPdfSettings` in [`src/data/site.ts`](src/data/site.ts), run `npm run build` and open
+`dist/hello.pdf`. The settings apply only to the generated PDF. They don't change `/hello` or
+the browser's print dialogue. GitHub Pages serves a static file, so URL parameters won't change it.
+
+| Setting               | Default           | Effect                                                                   |
+| --------------------- | ----------------- | ------------------------------------------------------------------------ |
+| `format`, `landscape` | `'A4'`, `false`   | Paper size (A0 to A6, Letter, Legal, Tabloid or Ledger) and orientation. |
+| `marginsMm`           | `12` on each side | Set `top`, `right`, `bottom` and `left` separately in millimetres.       |
+| `scalePercent`        | `100`             | Scale all content from 10% to 200%, leaving the paper margins unchanged. |
+| `fontSizePt`          | `12`              | Body text size in points before scaling. Headings scale with it.         |
+| `lineHeight`          | `1.5`             | Body line spacing as a multiple of the font size. `1` is single spacing. |
+| `blockGapPt`          | `12`              | Space after headings, paragraphs, lists and tables.                      |
+| `listItemGapPt`       | `3`               | Space between consecutive list items.                                    |
+| `sectionGapPt`        | `18`              | Space before headings and on either side of horizontal rules.            |
+| `printBackground`     | `true`            | Include background colours and images.                                   |
+
+Use a positive font size, a line height of at least `1` and non-negative margins and gaps.
+With the December 2026 CV, changing only `lineHeight` to `1.4` reduced a local A4 build from
+eight pages to seven. Changing only `scalePercent` to `85` gave six pages. For five pages
+at 100% scale, replace the settings block with:
+
+```ts
+export const cvPdfSettings = {
+  format: 'A4',
+  landscape: false,
+  printBackground: true,
+  scalePercent: 100,
+  marginsMm: { top: 10, right: 10, bottom: 10, left: 10 },
+  fontSizePt: 10.5,
+  lineHeight: 1.25,
+  blockGapPt: 6,
+  listItemGapPt: 1,
+  sectionGapPt: 9,
+} as const;
+```
+
+Page breaks depend on the text and installed fonts. Check the PDF after each change.
 
 ### Posts
 
