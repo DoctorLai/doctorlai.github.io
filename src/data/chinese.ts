@@ -70,6 +70,7 @@ export const projectDescriptionsZh: Record<string, string> = {
 };
 
 export const certificationNamesZh: Record<string, string> = {
+  'AB-620': 'AI 智能体构建者（助理级）',
   'SC-500': '云与 AI 安全工程师（助理级）',
   'SC-200': '安全运营分析师（助理级）',
   'DP-300': 'Azure 数据库管理员（助理级）',

@@ -11,6 +11,7 @@ Each exam code counts separately. AI-900 and AI-901 have different pass dates bu
 
 | Code   | Domain   | Name                                                     | Certification Number | Earned-on Date     |
 |--------|----------|----------------------------------------------------------|----------------------|--------------------|
+| AB-620 | AI, Copilot Studio, Power Platform | **AI Agent Builder Associate** | [B11Q0B-5D41AC](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2b3b61b828c8249b) | December 30, 2026 |
 | SC-500 | Security, Cloud, AI | **Cloud and AI Security Engineer Associate** | [7E4DXA-9F5FBC](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2f6f5b37a9effda3) | December 15, 2026 |
 | SC-200 | Security, Azure     | **Security Operations Analyst Associate**                                  | [A17A7F-5C0O3E](https://learn.microsoft.com/en-us/users/zhihualai/credentials/ece995a7fc5e1d68) | December 9, 2026 |
 | DP-300 | Database, Azure     | **Azure Database Administrator Associate**                                  | [43C945-67J80A](https://learn.microsoft.com/en-us/users/zhihualai/credentials/5d25717b9d1a24e9) | December 5, 2026 |
