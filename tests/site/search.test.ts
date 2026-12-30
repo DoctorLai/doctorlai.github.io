@@ -69,9 +69,23 @@ describe('/search', () => {
     await tab.getByText('1 result', { exact: true }).waitFor();
   });
 
-  it('says when nothing matches', async () => {
-    await search('"qwertyuiop zxcvbnm"');
-    expect(await status()).toContain('No results');
+  it('keeps the first page and reports a failed download when loading more results', async () => {
+    await search('recursion');
+    const first = await links();
+    await tab.route('**/pagefind/fragment/*', (route) => route.abort(), { times: 1 });
+    await more().click();
+    await tab.getByText(/Reload the page/).waitFor();
+    expect(await links()).toEqual(first);
+    expect(await more().isVisible()).toBe(false);
+  });
+
+  it('clears the previous results on edit and wraps a long unmatched query', async () => {
+    await search('recursion');
+    expect(await more().isVisible()).toBe(true);
+    await tab.getByLabel('Search this site').fill(`"${'qwertyuiop'.repeat(20)} zxcvbnm"`);
+    expect(await more().isVisible()).toBe(false);
     expect(await links()).toEqual([]);
+    await tab.getByText(/^No results/).waitFor();
+    expect(await tab.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });
 });

@@ -67,6 +67,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   const more = document.querySelector<HTMLButtonElement>('main button')!;
   const template = document.querySelector<HTMLTemplateElement>('main template')!;
   let results: Result[] = [];
+  let requestId = 0;
 
   function render({ url, excerpt, meta }: Page) {
     const item = template.content.cloneNode(true) as DocumentFragment;
@@ -77,46 +78,46 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     return item;
   }
 
-  async function show(found: Result[], limit: number) {
-    const query = input.value;
-    const pages = await Promise.all(found.slice(0, limit).map((result) => result.data()));
-    if (query !== input.value) return;
-    results = found;
-    list.replaceChildren(...pages.map(render));
-    more.hidden = found.length <= limit;
-    status.textContent = found.length
-      ? `${found.length} ${found.length === 1 ? 'result' : 'results'}`
-      : `No results for “${query.trim()}”. Check the spelling or try fewer words.`;
-  }
+  async function search(offset = 0) {
+    // Pagefind debounces queries, but their result downloads can finish out of order.
+    const id = ++requestId;
+    const query = input.value.trim();
+    more.hidden = true;
+    if (offset === 0) list.replaceChildren();
+    status.textContent = query ? 'Searching…' : '';
+    if (!query) return;
 
-  async function search() {
-    const query = input.value;
-    if (!query.trim()) {
-      list.replaceChildren();
-      more.hidden = true;
-      status.textContent = '';
-      return;
-    }
-    if (!list.children.length) status.textContent = 'Searching…';
     try {
-      const pagefind: Pagefind = await import(/* @vite-ignore */ bundle);
-      const found = await pagefind.debouncedSearch(searchTerm(query));
-      if (found && query === input.value) await show(found.results, pageSize);
-    } catch {
+      if (offset === 0) {
+        const pagefind: Pagefind = await import(/* @vite-ignore */ bundle);
+        if (id !== requestId) return;
+        const found = await pagefind.debouncedSearch(searchTerm(query));
+        if (!found || id !== requestId) return;
+        results = found.results;
+      }
+
+      const batch = results.slice(offset, offset + pageSize);
+      const pages = await Promise.all(batch.map((result) => result.data()));
+      if (id !== requestId) return;
+      list.append(...pages.map(render));
+      more.hidden = list.childElementCount >= results.length;
+      status.textContent = results.length
+        ? `${results.length} ${results.length === 1 ? 'result' : 'results'}`
+        : `No results for “${query}”. Check the spelling or try fewer words.`;
+      if (offset > 0) list.children[offset]?.querySelector('a')?.focus();
+    } catch (error) {
+      if (id !== requestId) return;
+      console.error('Could not load search results', error);
       status.textContent = import.meta.env.DEV
         ? 'The search index is only built for production. Run `npm run build`, then `npm start`.'
-        : 'Search could not be loaded. Reload the page to try again.';
+        : 'Could not load search results. Reload the page to try again.';
     }
   }
 
-  input.addEventListener('input', search);
+  input.addEventListener('input', () => search());
   // When a visitor comes back from a result, browsers may restore the text just after this event.
   addEventListener('load', () => setTimeout(search));
-  more.addEventListener('click', async () => {
-    const shown = list.children.length;
-    await show(results, shown + pageSize);
-    list.children[shown]?.querySelector('a')!.focus();
-  });
+  more.addEventListener('click', () => search(list.childElementCount));
 </script>
 
 <style>
@@ -145,6 +146,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     color: var(--fg-muted);
   }
 
+  output,
   .post-list {
     max-width: 48rem;
     overflow-wrap: anywhere;

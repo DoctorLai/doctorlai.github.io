@@ -1,6 +1,6 @@
 /**
- * Pagefind matches whole words, but Chinese is written without spaces, so the index separates its
- * characters. An invisible word joiner marks each added space for `joinChinese` to remove.
+ * Separate Chinese characters so Pagefind can match phrases inside a longer run of text.
+ * An invisible word joiner marks each added space for `joinChinese` to remove.
  */
 export function splitChinese(html: string): string {
   // Links and emphasis can start or end in the middle of a Chinese phrase.

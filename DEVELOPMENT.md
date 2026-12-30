@@ -247,19 +247,19 @@ Page breaks depend on the text and installed fonts. Check the PDF after each cha
 ### Search
 
 After each build, [`src/integrations/search-index.ts`](src/integrations/search-index.ts) uses
-[Pagefind](https://pagefind.app/) to write an index of the pages to `dist/pagefind/`. `/search`
-loads the parts it needs, so searches run in the browser without a server or another website.
+[Pagefind](https://pagefind.app/) to write an index of the pages to `dist/pagefind/`. On `/search`,
+the browser downloads the parts of the index it needs from this site and searches them locally.
 New posts, lessons and images are included automatically.
 
 To leave a page out, add it to `searchBlacklist` in [`src/data/site.ts`](src/data/site.ts), using the
 same path rules as [AdSense](#adsense). The changelog and the lists of posts, tags and images are left
-out because they repeat what other pages say. Titles and post tags are searched too, but excerpts only
-show the page's text. To keep a repeated block out of the excerpts, add its CSS selector to
-`excludeSelectors` in the integration.
+out because they repeat what other pages say. To exclude repeated text from the index and excerpts,
+add its CSS selector to `excludeSelectors` in the integration. Pagefind still searches metadata
+such as page titles and post tags.
 
-Pagefind matches whole words, and Chinese is written without spaces.
-[`src/lib/search.ts`](src/lib/search.ts) therefore separates the characters in the index and in
-queries, and joins them again in the results.
+Pagefind can match word prefixes. To find a phrase anywhere in a Chinese title,
+[`src/lib/search.ts`](src/lib/search.ts) separates Chinese characters in the index and in queries,
+then removes the added spaces in the results.
 
 ### Posts
 
