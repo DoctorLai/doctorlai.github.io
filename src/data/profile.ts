@@ -194,6 +194,7 @@ export const navigation: NavItem[] = [
   { label: 'Posts', href: '/posts/', collection: 'posts' },
   { label: 'Images', href: '/images/', collection: 'images' },
   { label: 'CV', href: '/hello' },
+  { label: 'Search', href: '/search' },
 ];
 
 /** Monogram used for the logo and the home page avatar, e.g. `ZL`. */

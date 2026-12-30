@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 import { projectSitemaps, siteOrigin } from './src/data/site';
 import { cvPdf } from './src/integrations/cv-pdf';
+import { searchIndex } from './src/integrations/search-index';
 import { pipeRows } from './src/lib/pipe-rows';
 
 const outDir = new URL('./dist/', import.meta.url);
@@ -36,6 +37,7 @@ export default defineConfig({
       },
     }),
     cvPdf(),
+    searchIndex(),
   ],
   redirects: {
     '/experience': '/experiences',

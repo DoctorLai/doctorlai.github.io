@@ -28,6 +28,7 @@ the certificates shown in the gallery, retains its original rights.
 | `/images/`, `/images/<slug>`                                    | `src/content/images/**/*.md` and the images next to them |
 | `/microsoft-certifications`, `/notes`                           | `microsoft-certifications.md`, `notes.md`                |
 | `/ch`                                                           | `src/pages/ch.astro`, `ch.md` and shared portfolio data  |
+| `/search`                                                       | `src/pages/search.astro` (see [Search](#search))         |
 | `/changes`                                                      | `CHANGELOG.md`                                           |
 | `/privacy`                                                      | `PRIVACY.md` (linked from the footer of every page)      |
 | `/ga.js`                                                        | `public/ga.js` (Google Analytics, see below)             |
@@ -58,8 +59,9 @@ The tools also support 24.16 or later in the 24.x line, and 26.3 or newer; see `
 The build prints the CV with Playwright's headless Chromium. Install it once, and again after
 `playwright-core` is updated, with `npx playwright-core install --only-shell chromium`. On Debian
 or Ubuntu, add `--with-deps` to install the system libraries and an emoji font. `npm run dev`
-serves the HTML CV but not the generated PDF. To check `/hello/pdf` locally, run `npm run build`
-and then `npm start`. Pull request checks upload the printed PDF as the `hello.pdf` artifact.
+serves the HTML CV but not the generated PDF or the search index. To check `/hello/pdf` or `/search`
+locally, run `npm run build` and then `npm start`. Pull request checks upload the printed PDF as the
+`hello.pdf` artifact.
 
 | Command             | What it does                                                                          |
 | ------------------- | ------------------------------------------------------------------------------------- |
@@ -242,6 +244,23 @@ export const cvPdfSettings = {
 
 Page breaks depend on the text and installed fonts. Check the PDF after each change.
 
+### Search
+
+After each build, [`src/integrations/search-index.ts`](src/integrations/search-index.ts) uses
+[Pagefind](https://pagefind.app/) to write an index of the pages to `dist/pagefind/`. On `/search`,
+the browser downloads the parts of the index it needs from this site and searches them locally.
+New posts, lessons and images are included automatically.
+
+To leave a page out, add it to `searchBlacklist` in [`src/data/site.ts`](src/data/site.ts), using the
+same path rules as [AdSense](#adsense). The changelog and the lists of posts, tags and images are left
+out because they repeat what other pages say. To exclude repeated text from the index and excerpts,
+add its CSS selector to `excludeSelectors` in the integration. Pagefind still searches metadata
+such as page titles and post tags.
+
+Pagefind can match word prefixes. To find a phrase anywhere in a Chinese title,
+[`src/lib/search.ts`](src/lib/search.ts) separates Chinese characters in the index and in queries,
+then removes the added spaces in the results.
+
 ### Posts
 
 Copy `src/content/posts/_template.md` to a new `.md` file under `src/content/posts/`. Posts can
@@ -323,7 +342,8 @@ the Posts and Images links only appear in the navigation once there is something
 Add the Markdown file and a [changelog entry](CHANGELOG.md) on a branch and open a pull request.
 CI builds the site and runs the tests, so an invalid front matter field, a clashing URL or a broken
 internal link shows up as a failed check. After a successful build on `main`, the workflow deploys
-the site to GitHub Pages. The post archive, tag listings, RSS feed and sitemaps update automatically.
+the site to GitHub Pages. The post archive, tag listings, search, RSS feed and sitemaps update
+automatically.
 
 ## Sitemaps
 

@@ -5,7 +5,7 @@ import '../styles/global.css';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { profile } from '../data/profile';
-import { adsense } from '../data/site';
+import { adsense, searchBlacklist } from '../data/site';
 import { canonicalPath, isEnabledForPage } from '../lib/paths';
 
 interface Props {
@@ -47,6 +47,7 @@ const adsenseScript =
   ads && isEnabledForPage(Astro.url.pathname, adsense)
     ? `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`
     : undefined;
+const searchable = isEnabledForPage(Astro.url.pathname, { enabled: true, blacklist: searchBlacklist });
 ---
 
 <!doctype html>
@@ -86,7 +87,12 @@ const adsenseScript =
       {chinese ? '跳到正文' : 'Skip to content'}
     </a>
     <Header chinese={chinese} />
-    <main id="main" class="container">
+    <main
+      id="main"
+      class="container"
+      data-pagefind-body={searchable || undefined}
+      data-pagefind-meta={searchable ? `title:${title}` : undefined}
+    >
       <slot />
     </main>
     <Footer chinese={chinese} />

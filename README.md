@@ -25,8 +25,10 @@ feeds and PDF. There is no application server or database to run.
 
 The site includes a portfolio, [blog](https://doctorlai.github.io/posts/),
 [programming lessons](https://doctorlai.github.io/teaching-kids) and
-[image gallery](https://doctorlai.github.io/images/). The CV lives in `resume.md` and is available
-as [HTML](https://doctorlai.github.io/hello) and [PDF](https://doctorlai.github.io/hello.pdf).
+[image gallery](https://doctorlai.github.io/images/), with a
+[search page](https://doctorlai.github.io/search) for all of them. The CV lives in `resume.md`
+and is available as [HTML](https://doctorlai.github.io/hello) and
+[PDF](https://doctorlai.github.io/hello.pdf).
 This README also serves as the [site documentation](https://doctorlai.github.io/docs).
 
 [Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) about this repository.
@@ -45,7 +47,8 @@ npm run dev
 ```
 
 Skip `nvm install` if you already have a supported Node.js version. Open `http://localhost:4321`.
-The development server reloads on edits and shows draft posts and images. It does not generate the CV PDF.
+The development server reloads on edits and shows draft posts and images. It does not generate the CV PDF
+or the search index.
 
 ## Build and preview
 
@@ -67,8 +70,8 @@ npm start
 ```
 
 `npm run build` runs `astro check` and generates the static site in `dist/`. `npm start` serves
-that build at `http://localhost:4321`. Check `/hello.pdf` here, or open `dist/hello.pdf` directly.
-Rebuild after editing the source. Don't edit `dist/` by hand.
+that build at `http://localhost:4321`. Check `/search` and `/hello.pdf` here, or open
+`dist/hello.pdf` directly. Rebuild after editing the source. Don't edit `dist/` by hand.
 
 ## Tests and checks
 
@@ -87,7 +90,7 @@ the production build and Vitest with coverage. For a smaller check, use one of t
 | `npm run format:check`              | Prettier checks; use `npm run format` to format files     |
 
 The site tests in `tests/site/` check the output as GitHub Pages serves it, including links,
-section anchors, the CV, post and image listings, RSS and sitemaps. Coverage must reach 80%
+section anchors, the CV, search, post and image listings, RSS and sitemaps. Coverage must reach 80%
 for statements, branches, functions and lines in `src/lib/`, excluding `content.ts`, which
 depends on Astro's content collections.
 

@@ -19,6 +19,7 @@ describe('routes', () => {
     '/posts/',
     '/posts/tags/',
     '/images/',
+    '/search',
     '/404.html',
     '/rss.xml',
     '/sitemap.xml',
