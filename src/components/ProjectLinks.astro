@@ -8,16 +8,18 @@ interface Props {
   demos: readonly string[];
   tutorial?: string;
   docs?: string;
+  npm?: string;
   chromeWebStore?: string;
   lang?: 'en' | 'zh-CN';
 }
 
-const { name, demos, tutorial, docs, chromeWebStore, lang } = Astro.props;
+const { name, demos, tutorial, docs, npm, chromeWebStore, lang } = Astro.props;
 const chinese = lang === 'zh-CN';
 const demoLabel = chinese ? `${name} 在线演示` : `Live demo of ${name}`;
-const guides = [
+const resources = [
   { href: tutorial, text: chinese ? '教程' : 'Tutorial' },
   { href: docs, text: chinese ? '文档' : 'Docs' },
+  { href: npm, text: chinese ? 'npm 包' : 'npm package' },
 ];
 ---
 
@@ -44,7 +46,7 @@ const guides = [
     </span>
   )
 )}
-{guides.map(
+{resources.map(
   ({ href, text }) =>
     href && (
       <>

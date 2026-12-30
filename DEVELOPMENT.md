@@ -154,7 +154,7 @@ before Astro adds them to its collections.
   be a list of URLs, which are then labelled by host name. `tutorial` and `docs` add a "Tutorial" or
   "Docs" link: use the one that fits the page, and keep `demo` for something visitors can try. For a
   published Chrome extension, set `chromeWebStore` to its listing URL to show a separate link on the
-  home, projects and Chinese pages.
+  home, projects and Chinese pages. For an npm package, set `npm` to its page on `www.npmjs.com`.
 - **Profile** (headline, contact links, skills, awards, teaching and problem-solving links,
   navigation) – `src/data/profile.ts`.
 - **Post comments** – set `comments.provider` in [`src/data/site.ts`](src/data/site.ts) and rebuild.

@@ -12,6 +12,7 @@ interface Project {
   demo?: string | string[];
   tutorial?: string;
   docs?: string;
+  npm?: string;
   source?: string;
   chromeWebStore?: string;
 }
@@ -34,11 +35,12 @@ describe('home page', () => {
 
   it.each(projects)(
     'lists the project links for $name, opening in a new tab',
-    ({ url, demo, tutorial, docs, chromeWebStore }) => {
+    ({ url, demo, tutorial, docs, npm, chromeWebStore }) => {
       const item = page('/')(`section[aria-labelledby="projects"] a[href="${url}"]`).closest('li');
       if (tutorial) expect(item.find(`a[href="${tutorial}"]`).text()).toBe('Tutorial');
       if (docs) expect(item.find(`a[href="${docs}"]`).text()).toBe('Docs');
-      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], chromeWebStore ?? []].flat()) {
+      if (npm) expect(item.find(`a[href="${npm}"]`).text()).toBe('npm package');
+      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], npm ?? [], chromeWebStore ?? []].flat()) {
         const link = item.find(`a[href="${href}"]`);
         expect(link, href).toHaveLength(1);
         expect(link.attr('target')).toBe('_blank');
@@ -47,14 +49,15 @@ describe('home page', () => {
     },
   );
 
-  it('gives every demo, tutorial and docs link a distinct accessible name', () => {
+  it('gives every demo, tutorial, docs and npm link a distinct accessible name', () => {
     const $ = page('/');
     const names = $('section[aria-labelledby="projects"]')
       .find('a.demo-link, a.docs-link')
       .map((_, link) => $(link).attr('aria-label'))
       .get();
     expect(names).toHaveLength(
-      projects.flatMap(({ demo, tutorial, docs }) => [demo ?? [], tutorial ?? [], docs ?? []].flat()).length,
+      projects.flatMap(({ demo, tutorial, docs, npm }) => [demo ?? [], tutorial ?? [], docs ?? [], npm ?? []].flat())
+        .length,
     );
     expect(new Set(names).size).toBe(names.length);
   });
@@ -134,9 +137,9 @@ describe('/ch', () => {
   });
 
   it('includes the project catalog, demos, tutorials, docs and selected publications', () => {
-    for (const { url, demo, tutorial, docs, chromeWebStore } of projects) {
+    for (const { url, demo, tutorial, docs, npm, chromeWebStore } of projects) {
       const entry = $(`main a[href="${url}"]`).closest('li');
-      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], chromeWebStore ?? []].flat()) {
+      for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], npm ?? [], chromeWebStore ?? []].flat()) {
         expect(entry.find(`a[href="${href}"]`), href).toHaveLength(1);
       }
     }
@@ -178,12 +181,23 @@ describe('/education', () => {
 });
 
 describe('/projects', () => {
-  it.each(projects)('has a card for $name with its links', ({ url, demo, tutorial, docs, source, chromeWebStore }) => {
-    const card = page('/projects')(`.card h3 a[href="${url}"]`).closest('li');
-    for (const href of [url, demo ?? [], tutorial ?? [], docs ?? [], source ?? [], chromeWebStore ?? []].flat()) {
-      expect(card.find(`a[href="${href}"]`), href).toHaveLength(1);
-    }
-  });
+  it.each(projects)(
+    'has a card for $name with its links',
+    ({ url, demo, tutorial, docs, npm, source, chromeWebStore }) => {
+      const card = page('/projects')(`.card h3 a[href="${url}"]`).closest('li');
+      for (const href of [
+        url,
+        demo ?? [],
+        tutorial ?? [],
+        docs ?? [],
+        npm ?? [],
+        source ?? [],
+        chromeWebStore ?? [],
+      ].flat()) {
+        expect(card.find(`a[href="${href}"]`), href).toHaveLength(1);
+      }
+    },
+  );
 });
 
 describe('/publication', () => {

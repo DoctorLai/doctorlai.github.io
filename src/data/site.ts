@@ -38,6 +38,7 @@ export const projectSitemaps = [
   '/simple-qr-code/sitemap.xml',
   '/simple-steem-docker/sitemap.xml',
   '/Simplified-and-Traditional-Chinese/sitemap.xml',
+  '/simulated_annealling/sitemap.xml',
   '/SnakeGame/sitemap.xml',
   '/sokoban-web/sitemap.xml',
   '/steem-load-balancer/sitemap.xml',

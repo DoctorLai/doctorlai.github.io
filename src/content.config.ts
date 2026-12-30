@@ -103,6 +103,7 @@ const projects = defineCollection({
     docs: z.url().optional(),
     source: z.url().optional(),
     chromeWebStore: z.url({ protocol: /^https$/, hostname: /^chromewebstore\.google\.com$/ }).optional(),
+    npm: z.url({ protocol: /^https$/, hostname: /^www\.npmjs\.com$/ }).optional(),
   }),
 });
 
