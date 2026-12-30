@@ -186,11 +186,11 @@ Use case-sensitive site paths, not full URLs, queries or fragments. `/posts`, `/
 `/posts/index.html` match the same page. End a path with `/*` to match that page and everything
 below it. The first row shows the current settings.
 
-| `whitelist`               | `blacklist`              | Eligible pages when enabled                                                     |
-| ------------------------- | ------------------------ | ------------------------------------------------------------------------------- |
-| `['/posts/*', '/docs/*']` | `['/posts/tags/*']`      | The posts archive, every post, including lessons, and `/docs`, but no tag pages |
-| `['/posts/']`             | `[]`                     | Only the first posts archive page                                               |
-| `[]`                      | `['/hello', '/privacy']` | All eligible pages except the CV and privacy policy                             |
+| `whitelist`               | `blacklist`                                     | Eligible pages when enabled                                                    |
+| ------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------ |
+| `['/posts/*', '/docs/*']` | `['/posts/', '/posts/page/*', '/posts/tags/*']` | Every post, including lessons, and `/docs`, but no lists of posts or tag pages |
+| `['/posts/']`             | `[]`                                            | Only the first posts archive page                                              |
+| `[]`                      | `['/hello', '/privacy']`                        | All eligible pages except the CV and privacy policy                            |
 
 The 404 page, redirects and an empty posts archive never load AdSense. The tests check the
 generated pages and verify that `public/ads.txt` lists the configured publisher ID when enabled.

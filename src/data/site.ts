@@ -103,7 +103,7 @@ export const adsense: PageRules & { client: string } = {
   /** Empty or omitted allows all eligible pages. Use '/posts/*' to include the whole section. */
   whitelist: ['/posts/*', '/docs/*'],
   /** Exclusions always win, even when the same path is whitelisted. */
-  blacklist: ['/posts/tags/*'],
+  blacklist: ['/posts/', '/posts/page/*', '/posts/tags/*'],
 };
 
 for (const list of ['whitelist', 'blacklist'] as const) {
