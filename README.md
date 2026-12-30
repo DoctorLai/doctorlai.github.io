@@ -112,7 +112,8 @@ public, including drafts.
 Google AdSense is on. In `src/data/site.ts`, set `adsense.enabled` to `false` to turn it off everywhere.
 The default `whitelist: ['/posts/*', '/docs/*']` covers [posts](https://doctorlai.github.io/posts/),
 [documentation](https://doctorlai.github.io/docs) and all pages under both paths. The default
-`blacklist: ['/posts/tags/*']` leaves out tag pages, and always wins over the whitelist.
+`blacklist: ['/posts/', '/posts/page/*', '/posts/tags/*']` leaves out the lists of posts and tag
+pages, and always wins over the whitelist.
 An empty or omitted whitelist allows all eligible pages.
 If you change these settings, update the [privacy policy](https://doctorlai.github.io/privacy) and check your AdSense consent message.
 

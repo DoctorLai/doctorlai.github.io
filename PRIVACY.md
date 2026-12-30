@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Last updated: 29 December 2026_
+_Last updated: 30 December 2026_
 
 This policy explains what happens to your data when you visit [doctorlai.github.io](https://doctorlai.github.io), the personal website of Zhihua Lai.
 
@@ -23,7 +23,7 @@ The site uses [Google Analytics](https://marketingplatform.google.com/about/anal
 
 ## Advertising
 
-The [list of posts](https://doctorlai.github.io/posts/), individual posts and the [documentation page](https://doctorlai.github.io/docs) use [Google AdSense](https://adsense.google.com/) to show ads.
+Individual posts and the [documentation page](https://doctorlai.github.io/docs) use [Google AdSense](https://adsense.google.com/) to show ads.
 
 - Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
 - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.

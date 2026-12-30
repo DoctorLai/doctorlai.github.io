@@ -4,6 +4,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Changed
+
+- The [lists of posts](https://doctorlai.github.io/posts/) no longer show ads. Individual posts and the [documentation](https://doctorlai.github.io/docs) still do.
+
+## 2026-12-30
+
 ### Added
 
 - [Simulated Annealing](https://doctorlai.github.io/simulated_annealling/) on the homepage, Projects page and Chinese profile, with a live demo and [docs](https://doctorlai.github.io/simulated_annealling/docs.html).
