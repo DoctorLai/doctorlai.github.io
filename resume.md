@@ -203,6 +203,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 - **[AZ-305 — Azure Solutions Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/175fea2345b64cbc)**
 - **[SC-100 — Cybersecurity Architect [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/96fdec261f1b4304)**
 - **[AZ-400 — DevOps Engineer [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/510e848d686f15ce)**
+- **[AZ-401 — Agentic DevOps Engineer [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6a0e1014b5edbe22)**
 - **[MS-102 — Microsoft 365 Administrator [Expert]](https://learn.microsoft.com/en-us/users/zhihualai/credentials/6d03220147720411)**
 - **[AZ-104 — Azure Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/265ff2a66b4af88f)**
 - **[AZ-204 — Azure Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/7f88b726d3e912c3)**
@@ -225,7 +226,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 36 Microsoft certifications (by exam code):**
+**Full list of 37 Microsoft certifications (by exam code):**
 
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
