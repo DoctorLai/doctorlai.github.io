@@ -291,3 +291,12 @@
   demo: 'https://doctorlai.github.io/simulated_annealling/'
   docs: 'https://doctorlai.github.io/simulated_annealling/docs.html'
   npm: 'https://www.npmjs.com/package/simulated_annealling'
+
+- id: zh-cn-zh-tw
+  name: Simplified & Traditional Chinese Library
+  url: 'https://github.com/DoctorLai/zh_cn_zh_tw'
+  description: Convert between Simplified (zh-CN) and Traditional Chinese (zh-TW) in Node.js, the browser or the terminal.
+  category: tools
+  demo: 'https://doctorlai.github.io/zh_cn_zh_tw/'
+  docs: 'https://doctorlai.github.io/zh_cn_zh_tw/docs.html'
+  npm: 'https://www.npmjs.com/package/zh_cn_zh_tw'

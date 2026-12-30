@@ -67,6 +67,7 @@ export const projectDescriptionsZh: Record<string, string> = {
   prompts: 'AI 图像生成提示词集',
   'chinese-pinyin': '将汉字转成拼音，支持 Node.js、浏览器和终端',
   'simulated-annealing': '用模拟退火求解路线规划等优化问题',
+  'zh-cn-zh-tw': '按词语进行简繁转换，支持 Node.js、浏览器和终端',
 };
 
 export const certificationNamesZh: Record<string, string> = {
