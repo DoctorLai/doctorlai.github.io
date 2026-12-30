@@ -9,6 +9,7 @@
 #   demo         optional live demo, when `url` points at the source code
 #   tutorial     optional tutorial, linked as "Tutorial"
 #   docs         optional documentation, linked as "Docs"
+#   npm          optional package page on www.npmjs.com, linked as "npm package"
 #   source       optional source code, when `url` points at the live site
 #   chromeWebStore  optional Chrome Web Store listing for an extension
 #
@@ -206,6 +207,7 @@
   category: extensions
   demo: 'https://steakovercooked.com/Software.Logo'
   tutorial: 'https://doctorlai.github.io/LogoTurtle/'
+  npm: 'https://www.npmjs.com/package/logoturtle'
   chromeWebStore: 'https://chromewebstore.google.com/detail/logo-turtle-graphics/dcoeaobaokbccdcnadncifmconllpihp'
 
 - id: simplified-traditional-chinese
@@ -279,3 +281,13 @@
   category: tools
   demo: 'https://doctorlai.github.io/chinese_pinyin/'
   docs: 'https://doctorlai.github.io/chinese_pinyin/docs.html'
+  npm: 'https://www.npmjs.com/package/chinese_pinyin'
+
+- id: simulated-annealing
+  name: Simulated Annealing
+  url: 'https://github.com/DoctorLai/simulated_annealling'
+  description: Find good solutions to optimisation problems, such as planning a route, in Node.js or the browser.
+  category: tools
+  demo: 'https://doctorlai.github.io/simulated_annealling/'
+  docs: 'https://doctorlai.github.io/simulated_annealling/docs.html'
+  npm: 'https://www.npmjs.com/package/simulated_annealling'

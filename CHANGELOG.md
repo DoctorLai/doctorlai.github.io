@@ -6,13 +6,16 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [Chinese to Pinyin](https://doctorlai.github.io/chinese_pinyin/) on the homepage, Projects page and Chinese profile, with a live demo and [docs](https://doctorlai.github.io/chinese_pinyin/docs.html).
-- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [Chinese to Pinyin sitemap](https://doctorlai.github.io/chinese_pinyin/sitemap.xml).
+- [Simulated Annealing](https://doctorlai.github.io/simulated_annealling/) on the homepage, Projects page and Chinese profile, with a live demo and [docs](https://doctorlai.github.io/simulated_annealling/docs.html).
+- npm package links for [Chinese to Pinyin](https://www.npmjs.com/package/chinese_pinyin), [LogoTurtle](https://www.npmjs.com/package/logoturtle) and [Simulated Annealing](https://www.npmjs.com/package/simulated_annealling).
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [Simulated Annealing sitemap](https://doctorlai.github.io/simulated_annealling/sitemap.xml).
 
 ## 2026-12-29
 
 ### Added
 
+- [Chinese to Pinyin](https://doctorlai.github.io/chinese_pinyin/) on the homepage, Projects page and Chinese profile, with a live demo and [docs](https://doctorlai.github.io/chinese_pinyin/docs.html).
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [Chinese to Pinyin sitemap](https://doctorlai.github.io/chinese_pinyin/sitemap.xml).
 - Links to posts, lessons and [images](https://doctorlai.github.io/images/) now come with a preview picture when shared.
 - The "Page not found" page links to the [posts](https://doctorlai.github.io/posts/).
 - An [Ask DeepWiki](https://deepwiki.com/DoctorLai/doctorlai.github.io) link in the [site documentation](https://doctorlai.github.io/docs).
