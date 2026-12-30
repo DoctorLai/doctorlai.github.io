@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Search"
+  description="Search the posts, lessons, projects, publications and images on this site, in English or Chinese. 站内搜索，支持中英文。"
+  keywords={['search', 'posts', 'lessons', 'projects', '站内搜索']}
+>
+  <header class="page-header">
+    <h1>Search</h1>
+    <p>
+      Find posts, lessons, projects and other pages, in English or Chinese. Put quotes around an exact phrase, such as
+      "binary search tree".
+    </p>
+  </header>
+
+  <div role="search">
+    <label for="query">Search this site</label>
+    <input id="query" type="search" autofocus />
+  </div>
+  <noscript>
+    <p>
+      Search needs JavaScript. You can still browse the <a href="/posts/">posts</a> and{' '}
+      <a href="/teaching-kids">lessons</a>.
+    </p>
+  </noscript>
+  <output></output>
+  <ol class="post-list"></ol>
+  <button class="button" type="button" hidden>
+    Show more results
+  </button>
+
+  <template>
+    <li>
+      <h2>
+        <a></a>
+      </h2>
+      <p></p>
+    </li>
+  </template>
+</BaseLayout>
+
+<script>
+  import { joinChinese, searchTerm } from '../lib/search';
+
+  interface Page {
+    url: string;
+    /** Escaped by Pagefind, with `<mark>` around each match. */
+    excerpt: string;
+    meta: { title: string };
+  }
+  interface Result {
+    data(): Promise<Page>;
+  }
+  interface Pagefind {
+    /** Resolves to null when a newer search replaces this one. */
+    debouncedSearch(term: string): Promise<{ results: Result[] } | null>;
+  }
+
+  const pageSize = 10;
+  // The build writes this file after bundling the scripts, so load it by address.
+  const bundle = '/pagefind/pagefind.js';
+  const input = document.querySelector<HTMLInputElement>('#query')!;
+  const status = document.querySelector('main output')!;
+  const list = document.querySelector('main ol')!;
+  const more = document.querySelector<HTMLButtonElement>('main button')!;
+  const template = document.querySelector<HTMLTemplateElement>('main template')!;
+  let results: Result[] = [];
+
+  function render({ url, excerpt, meta }: Page) {
+    const item = template.content.cloneNode(true) as DocumentFragment;
+    const link = item.querySelector('a')!;
+    link.href = url;
+    link.textContent = joinChinese(meta.title);
+    item.querySelector('p')!.innerHTML = joinChinese(excerpt);
+    return item;
+  }
+
+  async function show(found: Result[], limit: number) {
+    const query = input.value;
+    const pages = await Promise.all(found.slice(0, limit).map((result) => result.data()));
+    if (query !== input.value) return;
+    results = found;
+    list.replaceChildren(...pages.map(render));
+    more.hidden = found.length <= limit;
+    status.textContent = found.length
+      ? `${found.length} ${found.length === 1 ? 'result' : 'results'}`
+      : `No results for “${query.trim()}”. Check the spelling or try fewer words.`;
+  }
+
+  async function search() {
+    const query = input.value;
+    if (!query.trim()) {
+      list.replaceChildren();
+      more.hidden = true;
+      status.textContent = '';
+      return;
+    }
+    if (!list.children.length) status.textContent = 'Searching…';
+    try {
+      const pagefind: Pagefind = await import(/* @vite-ignore */ bundle);
+      const found = await pagefind.debouncedSearch(searchTerm(query));
+      if (found && query === input.value) await show(found.results, pageSize);
+    } catch {
+      status.textContent = import.meta.env.DEV
+        ? 'The search index is only built for production. Run `npm run build`, then `npm start`.'
+        : 'Search could not be loaded. Reload the page to try again.';
+    }
+  }
+
+  input.addEventListener('input', search);
+  // When a visitor comes back from a result, browsers may restore the text just after this event.
+  addEventListener('load', () => setTimeout(search));
+  more.addEventListener('click', async () => {
+    const shown = list.children.length;
+    await show(results, shown + pageSize);
+    list.children[shown]?.querySelector('a')!.focus();
+  });
+</script>
+
+<style>
+  label {
+    font-weight: 600;
+  }
+
+  input {
+    display: block;
+    margin-top: 0.3rem;
+    width: 100%;
+    max-width: 48rem;
+    height: 2.75rem;
+    padding: 0.5rem;
+    font: 1rem var(--font-sans);
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+
+  output {
+    display: block;
+    min-height: 1.6em;
+    margin-top: 1rem;
+    color: var(--fg-muted);
+  }
+
+  .post-list {
+    max-width: 48rem;
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  button[hidden] {
+    display: none;
+  }
+
+  p :global(mark) {
+    background: var(--highlight-soft);
+    color: inherit;
+    font-weight: 600;
+  }
+</style>

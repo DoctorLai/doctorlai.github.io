@@ -78,7 +78,7 @@ const preview = lesson
         <span>{minutes} min read</span>
         {lesson && <span>{formatDuration(lesson.seconds)} video</span>}
         {post.data.tags.length > 0 && (
-          <ul class="chips" aria-label="Tags">
+          <ul class="chips" aria-label="Tags" data-pagefind-meta="tags">
             {post.data.tags.map((tag) => (
               <li>
                 <a class="chip" href={`/posts/tags/${tagSlug(tag)}`}>

@@ -8,6 +8,7 @@ export const navigationZh: Record<string, string> = {
   '/posts/': '文章',
   '/images/': '图片',
   '/hello': '简历',
+  '/search': '搜索',
 };
 
 export const rolesZh: Record<string, { role: string; summary: string }> = {

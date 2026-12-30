@@ -63,6 +63,18 @@ export const projectSitemaps = [
   return url.href;
 });
 
+/** Pages that /search leaves out. The changelog and the lists only repeat what other pages say. */
+export const searchBlacklist = [
+  '/404',
+  '/search',
+  '/changes',
+  '/posts/',
+  '/posts/page/*',
+  '/posts/tags/*',
+  '/images/',
+  '/images/page/*',
+];
+
 /** Items per page of each listing. Page one keeps the listing's original URL. */
 export const itemsPerPage = {
   posts: 20, // /posts/ and each /posts/tags/<tag>
