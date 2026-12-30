@@ -6,12 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [Search](https://doctorlai.github.io/search) finds posts, lessons, projects and other pages, in English or Chinese.
+- [AZ-401 — Agentic DevOps Engineer Expert](https://doctorlai.github.io/certifications#az-401), earned on 30 December 2026.
 
 ## 2026-12-30
 
 ### Added
 
+- [Search](https://doctorlai.github.io/search) finds posts, lessons, projects and other pages, in English or Chinese.
 - Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemVBS sitemap](https://doctorlai.github.io/steemvbs/sitemap.xml).
 - [AB-620 — AI Agent Builder Associate](https://doctorlai.github.io/certifications#ab-620), earned on 30 December 2026.
 - [Goodbye, Microsoft. Hello, CoreWeave!](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave), my farewell to colleagues at Microsoft Research Cambridge.
