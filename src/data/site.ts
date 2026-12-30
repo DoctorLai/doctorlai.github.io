@@ -51,6 +51,7 @@ export const projectSitemaps = [
   '/VideoDownloadHelper/sitemap.xml',
   '/what-is-my-ip/sitemap.xml',
   '/yaml-json-converter/sitemap.xml',
+  '/zh_cn_zh_tw/sitemap.xml',
 ].map((path) => {
   const url = new URL(path, siteOrigin);
   if (url.origin !== siteOrigin || url.pathname !== path || !/^\/[^/]+\/.+\.xml(?:\.gz)?$/.test(path)) {

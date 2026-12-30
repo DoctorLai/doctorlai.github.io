@@ -13,12 +13,13 @@ const htmlFiles = builtFiles().filter((file) => file.endsWith('.html') && !isPub
 const contentPages = htmlFiles.filter((file) => !isRedirectPage(page(file)));
 
 // Other repositories publish their own GitHub Pages sites under this origin (e.g. /sokoban-web/),
-// so links to them from projects or the navigation are external to this build.
+// so links to those in the projects, sitemaps or navigation are external to this build.
 const projectSites = new Set(
   [
     ...readYaml<{ url: string; demo?: string | string[]; tutorial?: string; docs?: string }[]>(
       'src/content/projects.yaml',
     ).flatMap(({ url, demo, tutorial, docs }) => [url, demo, tutorial, docs].flat()),
+    ...projectSitemaps,
     ...navigation.map((item) => item.href),
   ]
     .filter((url): url is string => url?.startsWith(`${SITE}/`) ?? false)
