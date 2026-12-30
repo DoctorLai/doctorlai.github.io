@@ -46,6 +46,7 @@ export const projectSitemaps = [
   '/steem-proxy-cloudflare/sitemap.xml',
   '/SteemRebloggerService/sitemap.xml',
   '/SteemTools/sitemap.xml',
+  '/steemvbs/sitemap.xml',
   '/SteemWitnessAutoSwitch/sitemap.xml',
   '/VBScript_Obfuscator/sitemap.xml',
   '/VideoDownloadHelper/sitemap.xml',
