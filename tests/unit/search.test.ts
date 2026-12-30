@@ -2,24 +2,15 @@ import { describe, expect, it } from 'vitest';
 import { joinChinese, searchTerm, splitChinese } from '../../src/lib/search';
 
 describe('splitChinese', () => {
-  /** The words Pagefind finds, without the word joiners that mark the added spaces. */
-  const words = (html: string) =>
-    splitChinese(html)
-      .replace(/<[^>]*>/g, '')
-      .replaceAll('\u2060', '')
-      .split(' ');
-
+  // `|` stands for each space that it adds, together with the word joiner that marks it.
   it.each([
-    ['学习Python课程', ['学', '习', 'Python', '课', '程']],
-    ['链表，队列 (stack)', ['链', '表', '，', '队', '列', '(stack)']],
-    ['讲到了<a href="/x">停机</a>问题', ['讲', '到', '了', '停', '机', '问', '题']],
-    ['Plain English text', ['Plain', 'English', 'text']],
+    ['学习Python课程', '学|习|Python|课|程'],
+    ['链表，队列 (stack)', '链|表|，|队|列 (stack)'],
+    ['讲到了<a href="/x">停机</a>问题', '讲|到|了|<a href="/x">停|机|</a>问|题'],
+    // Pagefind ends the sentence at a paragraph, so nothing is added there.
+    ['<p>树</p><p>A tree</p>', '<p>树</p><p>A tree</p>'],
   ])('separates the characters of %s', (html, expected) => {
-    expect(words(html)).toEqual(expected);
-  });
-
-  it('leaves the end of a paragraph alone, so that Pagefind can end the sentence there', () => {
-    expect(splitChinese('<p>树</p><p>A tree</p>')).toBe('<p>树</p><p>A tree</p>');
+    expect(splitChinese(html).replaceAll('\u2060 ', '|')).toBe(expected);
   });
 });
 
