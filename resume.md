@@ -10,7 +10,7 @@
 
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **UK ILR**
 
-- **Version:** 20 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
+- **Version:** 30 December 2026 · **Latest:** [https://doctorlai.github.io](https://doctorlai.github.io)
 - **LinkedIn:** [https://www.linkedin.com/in/doctorlai](https://www.linkedin.com/in/doctorlai)
 - **Microsoft Research Profile:** [Archived on 12 December 2026](https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/)
 - **ORCID iD:** [https://orcid.org/0009-0005-6429-7194](https://orcid.org/0009-0005-6429-7194)
@@ -212,6 +212,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 - **[SC-300 — Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/bde9e682aaa316bc)**
 - **[SC-500 — Cloud and AI Security Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2f6f5b37a9effda3)**
 - **[AB-100 — Agentic AI Business Solutions Architect](https://learn.microsoft.com/en-us/users/zhihualai/credentials/54ea77333c601c1f)**
+- **[AB-620 — AI Agent Builder Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/2b3b61b828c8249b)**
 - **[AI-102 — Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/272a443f697946e0)**
 - **[AI-103 — Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/8ea8289f33cb583e)**
 - **[AI-200 — Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-us/users/zhihualai/credentials/cf63639c66f72d2b)**
@@ -224,7 +225,7 @@ Final Project: *[Chinese Chess](https://steakovercooked.com/Application/delphi.c
 
 Additional Microsoft certifications include Azure, AI, security, GitHub, Power Platform, and data credentials.
 
-**Full list of 35 Microsoft certifications (by exam code):**
+**Full list of 36 Microsoft certifications (by exam code):**
 
 [https://doctorlai.github.io/microsoft-certifications](https://doctorlai.github.io/microsoft-certifications)
 
