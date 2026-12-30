@@ -10,6 +10,10 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 - npm package links for [Chinese to Pinyin](https://www.npmjs.com/package/chinese_pinyin), [LogoTurtle](https://www.npmjs.com/package/logoturtle) and [Simulated Annealing](https://www.npmjs.com/package/simulated_annealling).
 - Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [Simulated Annealing sitemap](https://doctorlai.github.io/simulated_annealling/sitemap.xml).
 
+### Changed
+
+- Added more about [my coding rounds](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#what-were-the-coding-rounds-like) and [one very close decision](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#what-did-the-companies-tell-me) to my job search post.
+
 ## 2026-12-29
 
 ### Added

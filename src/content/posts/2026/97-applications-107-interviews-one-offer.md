@@ -2,7 +2,7 @@
 title: 97 Applications, 106 Interviews, One Offer
 description: I had 106 interviews in three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
 date: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 tags: [Career, Job Search, Coding Interview, System Design, LeetCode, Software Engineering]
 ---
 
@@ -56,15 +56,19 @@ Three companies gave me much the same feedback. They thought I was a very capabl
 
 I can see their point. At Microsoft Research, my customers are researchers. Most of my work involves building tools for their experiments and helping them turn ideas into working prototypes. Still, I did wonder: couldn't they have worked that out from [my CV](/hello#microsoft-research-cambridge--senior-software-engineer) before inviting me for an interview?
 
+One role was for a forward deployed engineer (FDE), who works directly with customers. I was upfront that I didn't have that experience, and they appreciated my honesty. They told me that some candidates cook up stories, but they can tell. Instead of passing or failing me on each round, they combined all the feedback into an overall score. It was very, very close: I was right on the borderline.
+
 At two companies, the answer wasn't a flat no. Both put me forward for roles on other teams where they thought I'd be a better fit.
 
 In two of the nine final rounds that ended in a no, the companies offered the jobs to candidates whose experience they felt was a closer match. I suspect my [five and a half years in research](/posts/2026/five-and-a-half-years-at-microsoft), away from customer-facing product work, played a part in those decisions. That's my interpretation, though.
 
 ## What were the coding rounds like?
 
-Only two of my 31 coding rounds were AI-enabled. In both, I had to find and fix a bug in an unfamiliar codebase, add a few features and discuss optimisation algorithms. Some of the other rounds were much the same, but without AI.
+Only two of my 31 coding rounds were AI-enabled, and I passed them both. Each time, I had to find and fix a bug in an unfamiliar codebase, add a few features and discuss optimisation algorithms. Some of the other rounds were much the same, but without AI.
 
 Four companies asked me to solve variations on LeetCode Hard problems. Years ago, I could get by with Medium problems. LeetCode-style interviews still feel a bit like an open-book exam to me, though. You can prepare for them with a few weeks of intensive practice. The AI-enabled rounds tested my understanding of computer science more broadly, from algorithms to debugging and [problem solving](/posts/2026/2840-days-of-leetcode#ai-can-write-code-but-thinking-still-matters).
+
+Coding rounds often aren't just about coding any more. In many of mine, we ended by discussing how to optimise the algorithm or deploy it at scale.
 
 In some rounds, I had to read a long problem statement before I could start coding. In one final round, I wrote code on a whiteboard. Another company even sent me a link to the public repo we'd use for a 90-minute pair programming session. That should have been an open-book exam too, but I somehow missed the link!
 
