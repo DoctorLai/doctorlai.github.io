@@ -6,12 +6,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
-- [AB-620 — AI Agent Builder Associate](https://doctorlai.github.io/certifications#ab-620), earned on 30 December 2026.
+- Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemVBS sitemap](https://doctorlai.github.io/steemvbs/sitemap.xml).
 
 ## 2026-12-30
 
 ### Added
 
+- [AB-620 — AI Agent Builder Associate](https://doctorlai.github.io/certifications#ab-620), earned on 30 December 2026.
 - [Goodbye, Microsoft. Hello, CoreWeave!](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave), my farewell to colleagues at Microsoft Research Cambridge.
 - [Simplified & Traditional Chinese Library](https://doctorlai.github.io/zh_cn_zh_tw/) on the homepage, Projects page and Chinese profile, with a live demo, [docs](https://doctorlai.github.io/zh_cn_zh_tw/docs.html) and an [npm package](https://www.npmjs.com/package/zh_cn_zh_tw).
 - Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [library's sitemap](https://doctorlai.github.io/zh_cn_zh_tw/sitemap.xml).
