@@ -15,7 +15,7 @@ const MONTHS = [
   'December',
 ] as const;
 
-/** Matches `YYYY-MM`, the format used for experience start/end dates. */
+/** Matches a month without a specific day (`YYYY-MM`). */
 export const YEAR_MONTH_PATTERN = /^(\d{4})-(0[1-9]|1[0-2])$/;
 
 /** Parses `YYYY-MM` into its parts; throws on anything else so bad content fails the build. */
@@ -32,16 +32,27 @@ export function formatYearMonth(value: string, style: 'long' | 'short' = 'long')
   return `${style === 'short' ? name.slice(0, 3) : name} ${year}`;
 }
 
-/** `('2021-07', undefined)` -> `July 2021 – Present`. */
-export function formatPeriod(start: string, end?: string | null, style: 'long' | 'short' = 'long'): string {
-  return `${formatYearMonth(start, style)} – ${end ? formatYearMonth(end, style) : 'Present'}`;
+/** A month-only start is effective from the first day of that month. */
+export function hasStarted(start: string, now: Date = new Date()): boolean {
+  return start <= toIsoDate(now);
 }
 
-/** Whole years elapsed between a `YYYY-MM` month and `now`, e.g. `2010-09` -> 16 in December 2026. */
+export function formatPeriod(
+  start: string,
+  end?: string | null,
+  style: 'long' | 'short' = 'long',
+  now: Date = new Date(),
+): string {
+  const from = YEAR_MONTH_PATTERN.test(start) ? formatYearMonth(start, style) : formatDate(new Date(start), style);
+  if (!end && !hasStarted(start, now)) return `From ${from}`;
+  return `${from} – ${end ? formatYearMonth(end, style) : 'Present'}`;
+}
+
+/** Whole years elapsed since a `YYYY-MM` or `YYYY-MM-DD` start. */
 export function fullYearsSince(start: string, now: Date = new Date()): number {
-  const { year, month } = parseYearMonth(start);
-  const elapsedMonths = (now.getUTCFullYear() - year) * 12 + (now.getUTCMonth() + 1 - month);
-  return Math.max(0, Math.floor(elapsedMonths / 12));
+  const { year } = parseYearMonth(start.slice(0, 7));
+  const beforeAnniversary = toIsoDate(now).slice(5) < start.slice(5);
+  return Math.max(0, now.getUTCFullYear() - year - (beforeAnniversary ? 1 : 0));
 }
 
 const longDate = new Intl.DateTimeFormat('en-GB', {
@@ -50,10 +61,11 @@ const longDate = new Intl.DateTimeFormat('en-GB', {
   year: 'numeric',
   timeZone: 'UTC',
 });
+const shortDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
 
 /** `2026-12-10` -> `10 December 2026`. */
-export function formatDate(date: Date): string {
-  return longDate.format(date);
+export function formatDate(date: Date, style: 'long' | 'short' = 'long'): string {
+  return (style === 'short' ? shortDate : longDate).format(date);
 }
 
 /** Video running time in minutes and seconds. */

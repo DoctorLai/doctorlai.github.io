@@ -59,10 +59,6 @@ export const profile = {
   name: 'Zhihua Lai',
   fullName: 'Zhihua Lai, PhD',
   role: 'Senior Software Engineer',
-  employer: {
-    name: 'Microsoft Research Cambridge',
-    url: 'https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/',
-  },
   headline: [
     'Distributed Systems',
     'Platform & DevOps Engineering',
@@ -74,13 +70,13 @@ export const profile = {
   /** Written the same way as in the CV to keep it away from naive scrapers. */
   email: 'dr.zhihua.lai [AT] gmail.com',
   description:
-    'Zhihua Lai, PhD — Senior Software Engineer at Microsoft Research Cambridge working across AI/ML infrastructure, high-performance systems, robotics, cloud infrastructure and 5G/6G networking.',
+    'Zhihua Lai, PhD — Senior Software Engineer on CoreWeave’s Physical AI Team in London from 4 January 2027. Previously at Microsoft Research Cambridge and AWS.',
   intro: [
-    'I enable researchers to move rapidly from idea to working prototype by solving the engineering, infrastructure, and tooling problems around their research. My work spans eBPF in C, performance-critical C++, C#, Android, ROS2 robotics, and Embedded Rust on ESP32.',
-    'More recently, I have focused on AI/ML tooling at Microsoft Research, building systems that simplify experiment submission, execution, and infrastructure management across Microsoft compute platforms.',
+    'From 4 January 2027, I’m a Senior Software Engineer on CoreWeave’s Physical AI Team in London, working on AI infrastructure.',
+    'At Microsoft Research Cambridge, I helped researchers build prototypes and run machine learning experiments. My work spanned eBPF in C, performance-critical C++, C#, Android, ROS 2 robotics and embedded Rust on ESP32.',
   ],
   summary: [
-    'Senior Software Engineer at Microsoft Research Cambridge, working across AI/ML infrastructure, high-performance systems, robotics, cloud infrastructure, and 5G/6G networking',
+    'Senior Software Engineer at Microsoft Research Cambridge (2021–2026): AI/ML infrastructure, high-performance systems, robotics and 5G/6G networking',
     'Former AWS engineer and Day-1 contributor to Amazon S3 Object Lambda',
     'Former General Electric Staff Software Engineer, contributing to the Smallworld GIS platform and Magik programming language',
     'PhD in Computer Science, with research and publications in wireless systems and algorithms',

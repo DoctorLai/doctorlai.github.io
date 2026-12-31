@@ -6,7 +6,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import certificationsMarkdown from '../../microsoft-certifications.md?raw';
 import { profile } from '../data/profile';
 import { parseCertificationsMarkdown, type Certification } from './certifications';
-import { parseYearMonth, toIsoDate } from './dates';
+import { toIsoDate } from './dates';
 import { assertRoutableEntries, isPublished, sortNewestFirst } from './posts';
 
 /** Drafts show up while running `npm run dev`, never in `npm run build`. */
@@ -24,15 +24,10 @@ export async function getImages(): Promise<CollectionEntry<'images'>[]> {
   return sortNewestFirst(images.filter((image) => isPublished(image, includeDrafts)));
 }
 
-function monthIndex(value: string): number {
-  const { year, month } = parseYearMonth(value);
-  return year * 12 + month;
-}
-
 /** Roles, most recent first. */
 export async function getExperiences(): Promise<CollectionEntry<'experiences'>[]> {
   const roles = await getCollection('experiences');
-  return roles.sort((a, b) => monthIndex(b.data.start) - monthIndex(a.data.start));
+  return roles.sort((a, b) => b.data.start.localeCompare(a.data.start));
 }
 
 /** Degrees in the order of `education.yaml`. */

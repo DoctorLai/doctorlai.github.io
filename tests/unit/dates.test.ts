@@ -20,6 +20,14 @@ describe('formatPeriod', () => {
     expect(formatPeriod('2021-07', undefined, 'short')).toBe('Jul 2021 – Present');
   });
 
+  it('does not show Present before the exact start day in UTC', () => {
+    const before = new Date('2027-01-03T23:59:59Z');
+    const start = new Date('2027-01-04T00:00:00Z');
+    expect(formatPeriod('2027-01-04', undefined, 'long', before)).toBe('From 4 January 2027');
+    expect(formatPeriod('2027-01-04', undefined, 'short', start)).toBe('4 Jan 2027 – Present');
+    expect(formatPeriod('2027-01', undefined, 'short', before)).toBe('Jan 2027 – Present');
+  });
+
   it('formats short month names', () => {
     expect(formatYearMonth('2018-12', 'short')).toBe('Dec 2018');
   });
@@ -34,6 +42,11 @@ describe('fullYearsSince', () => {
 
   it('never returns a negative number', () => {
     expect(fullYearsSince('2030-01', new Date(Date.UTC(2026, 0, 1)))).toBe(0);
+  });
+
+  it('waits for the anniversary when the exact day is known', () => {
+    expect(fullYearsSince('2027-01-04', new Date('2028-01-03'))).toBe(0);
+    expect(fullYearsSince('2027-01-04', new Date('2028-01-04'))).toBe(1);
   });
 });
 

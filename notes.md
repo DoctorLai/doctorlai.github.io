@@ -8,14 +8,16 @@ Zhihua Lai (PhD)
 ==========
 🏠 Cambridge, UK | 📧 dr.zhihua.lai [AT] gmail.com | 📞 +44 (0)7939 518997 | **ILR(UK)**
 
-- **Version** 24-September-2026 - Not Recommend, use this instead: [https://doctorlai.github.io/](https://doctorlai.github.io/)
+- **Version** 31 December 2026 · See my [current CV](https://doctorlai.github.io/hello).
 - **Source** [https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md](https://github.com/DoctorLai/doctorlai.github.io/blob/main/notes.md)
 - Microsoft Research Profile: [Archived on 12 December 2026](https://web.archive.org/web/20261212065000/https://www.microsoft.com/en-us/research/people/zhihualai/)
 - Linkedin: [https://www.linkedin.com/in/doctorlai/](https://www.linkedin.com/in/doctorlai/)
 - Github: [https://github.com/doctorlai](https://github.com/doctorlai)
 - Github Microsoft: [https://github.com/doctorlai-msrc](https://github.com/doctorlai-msrc)
 
-I am currently a Senior Software Engineer in [Microsoft Research Cambridge](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/). As an engineer in the Research Organization, I help researchers rapidly prototype ideas from 0 to 1. I’ve contributed across a broad technical spectrum, from low-level systems programming (eBPF in C) and performance-critical C++ components to app development in C#, Android (Java/Kotlin), robotics (ROS2), & Embedded Rust, e.g. ESP32. **Recently I have been working on the AI tooling for the researchers in MSR**.
+From 4 January 2027, I’m a **Senior Software Engineer** on the **Physical AI Team** at [CoreWeave](https://www.coreweave.com/) in London, UK.
+
+As a Senior Software Engineer at [Microsoft Research Cambridge](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/), I helped researchers prototype ideas and built tools for running machine learning experiments. I worked on eBPF in C, performance-critical C++ components, C#, Android (Java/Kotlin), robotics (ROS2) and embedded Rust on ESP32.
 
 During the employment with Amazon, I have contributed to development of several large scale distributed applications in the domain of AWS (Amazon Web Services) e.g. [S3 Simple Secure Storage](https://aws.amazon.com/s3/). I have worked from Day 1 at [S3 Object Lambda](https://aws.amazon.com/s3/features/object-lambda/) and witnessed the [successful launch](https://aws.amazon.com/blogs/aws/introducing-amazon-s3-object-lambda-use-your-code-to-process-data-as-it-is-being-retrieved-from-s3/) of it (Mar-18-2021).
 
@@ -46,6 +48,9 @@ Google Cloud Certified
 
 Job Experience
 --------------
+**Senior Software Engineer** at ***CoreWeave (London, UK)***\
+From 4 January 2027: Physical AI Team, AI infrastructure.
+
 **Senior Software Engineer** at ***Microsoft (Cambridge, UK)*** 
 2021/07 to 2026/12: [Intelligent Networked Systems](https://www.microsoft.com/en-us/research/group/ins/), [Microsoft Research Cambridge](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/)
 

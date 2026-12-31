@@ -7,7 +7,7 @@ import { certificationNamesZh, projectDescriptionsZh, rolesZh } from '../data/ch
 import { otherIssuers, profile, projectCategories } from '../data/profile';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCertifications, getExperiences, getPosts, getProjects, getPublications } from '../lib/content';
-import { toIsoDate } from '../lib/dates';
+import { hasStarted, toIsoDate, YEAR_MONTH_PATTERN } from '../lib/dates';
 import { PAPER_TYPES } from '../lib/publications';
 
 const [roles, posts, projects, publications] = await Promise.all([
@@ -31,7 +31,7 @@ const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'long', timeZone: 'UT
 
 <BaseLayout
   title={`赖智华 · ${profile.name} · 中文简介`}
-  description="赖智华，常居英国剑桥的软件工程师、计算机科学博士。这里记录了我的工作经历、无线通信研究、开源项目、专业认证和教孩子编程的故事。"
+  description="赖智华，常居英国剑桥的高级软件工程师、计算机科学博士。2027 年 1 月 4 日起在伦敦的 CoreWeave Physical AI 团队工作。这里记录了我的工作经历、无线通信研究、开源项目、专业认证和教孩子编程的故事。"
   keywords={['赖智华', '软件工程', '分布式系统', '机器学习基础设施', '无线通信', '开源项目', '微软认证', '教娃编程']}
   lang="zh-CN"
   type="profile"
@@ -92,14 +92,18 @@ const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'long', timeZone: 'UT
               · {rolesZh[id]?.role ?? data.role}
             </h3>
             <p class="when">
-              <time datetime={data.start}>{month.format(new Date(data.start))}</time>
+              <time datetime={data.start}>
+                {(YEAR_MONTH_PATTERN.test(data.start) ? month : date).format(new Date(data.start))}
+              </time>
               {data.end ? (
                 <>
                   {' '}
                   至 <time datetime={data.end}>{month.format(new Date(data.end))}</time>
                 </>
-              ) : (
+              ) : hasStarted(data.start) ? (
                 '至今'
+              ) : (
+                '起'
               )}
             </p>
             <p>{rolesZh[id]?.summary ?? data.summary}</p>

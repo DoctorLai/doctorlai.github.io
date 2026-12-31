@@ -8,18 +8,13 @@ import { formatPeriod } from '../lib/dates';
 const roles = await Promise.all(
   (await getExperiences()).map(async (role) => ({ role, Content: (await render(role)).Content })),
 );
+const companies = new Intl.ListFormat('en-GB').format(roles.map(({ role }) => role.data.company));
 ---
 
-<BaseLayout
-  title="Experience"
-  description="Professional experience of Zhihua Lai at Microsoft Research, Amazon Web Services, General Electric and Ranplan Wireless."
->
+<BaseLayout title="Experience" description={`Professional experience of Zhihua Lai at ${companies}.`}>
   <header class="page-header">
     <h1>Experience</h1>
-    <p>
-      Systems, infrastructure and research engineering at Microsoft Research, Amazon Web Services, General Electric and
-      Ranplan Wireless.
-    </p>
+    <p>Systems, infrastructure and research engineering at {companies}.</p>
   </header>
 
   {roles.map(({ role, Content }) => (
