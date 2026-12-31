@@ -4,9 +4,9 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Changed
+### Added
 
-- Updated [my job search figures](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#a-call-on-31-december) and [chart](https://doctorlai.github.io/images/job-search-2026) after a recruiter called on 31 December. I passed a third final round but still had one offer.
+- [Thank You to the Food Lab at Microsoft Research Cambridge](https://doctorlai.github.io/posts/2026/thank-you-to-the-food-lab-at-microsoft-research-cambridge), about the breakfast I ordered 75 times in 2026 and the extra egg I got on 15 December.
 
 ## 2026-12-31
 
@@ -16,6 +16,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Changed
 
+- Updated [my job search figures](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#a-call-on-31-december) and [chart](https://doctorlai.github.io/images/job-search-2026) after a recruiter called on 31 December. I passed a third final round but still had one offer.
 - [Goodbye, Microsoft. Hello, CoreWeave!](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave) now links to [my farewell on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7544355712479432704/).
 - My [CV](https://doctorlai.github.io/hello), [work history](https://doctorlai.github.io/experiences#coreweave) and [Chinese profile](https://doctorlai.github.io/ch) now list my role as Senior Software Engineer on CoreWeave’s Physical AI Team in London from 4 January 2027.
 
