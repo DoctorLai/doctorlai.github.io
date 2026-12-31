@@ -33,4 +33,4 @@ print(sum(a == b == 6 or b == c == 6 for a, b, c in rolls))  # 11
 
 Look at the middle roll first. It has to be a six. Of the 36 possibilities for the outside rolls, 25 have no six at all. That leaves eleven successful triples without counting the overlap separately.
 
-Needing the same result several times in a row is also [what makes job interviews so hard](/posts/2026/97-applications-107-interviews-one-offer#why-isnt-69-enough).
+Needing the same result several times in a row is also [what makes job interviews so hard](/posts/2026/97-applications-107-interviews-one-offer#why-isnt-70-enough).
