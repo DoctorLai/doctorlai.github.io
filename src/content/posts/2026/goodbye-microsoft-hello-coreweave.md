@@ -20,8 +20,8 @@ Thank you all for being part of my journey and for making my time at Microsoft s
 
 Please do stay in touch!
 
-- LinkedIn: [https://www.linkedin.com/in/doctorlai/](https://www.linkedin.com/in/doctorlai/)
-- Personal website: [https://doctorlai.github.io/](https://doctorlai.github.io/)
+- [LinkedIn profile](https://www.linkedin.com/in/doctorlai/)
+- [Personal website](https://doctorlai.github.io/)
 
 Wishing you and your families a very Happy New Year and all the best for 2027 and beyond!
 
@@ -34,3 +34,5 @@ Zhihua
 
 <figcaption>My last day at Microsoft Research Cambridge, 31 December 2026.</figcaption>
 </figure>
+
+_[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7544355712479432704/)_
