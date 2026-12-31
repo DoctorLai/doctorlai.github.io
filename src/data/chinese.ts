@@ -12,10 +12,14 @@ export const navigationZh: Record<string, string> = {
 };
 
 export const rolesZh: Record<string, { role: string; summary: string }> = {
+  coreweave: {
+    role: '高级软件工程师',
+    summary: '在英国伦敦的 Physical AI 团队从事 AI 基础设施方面的工作。',
+  },
   microsoft: {
     role: '高级软件工程师',
     summary:
-      '在微软剑桥研究院的 Intelligent Networked Systems 团队开发机器学习实验工具和 GPU 推理服务，参与 5G/6G、eBPF 和机器人项目。我还用 Rust 编写固件，把机械夹爪接入 ROS 2。',
+      '曾在微软剑桥研究院的 Intelligent Networked Systems 团队开发机器学习实验工具和 GPU 推理服务，参与 5G/6G、eBPF 和机器人项目。我还用 Rust 编写固件，把机械夹爪接入 ROS 2。',
   },
   aws: {
     role: '软件开发工程师（L5）',

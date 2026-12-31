@@ -28,8 +28,8 @@ const experiences = defineCollection({
     team: z.string().optional(),
     teamUrl: z.url().optional(),
     location: z.string(),
-    start: yearMonth,
-    /** Leave out for the current role ("Present"). */
+    start: z.union([yearMonth, z.iso.date()]),
+    /** Without an end date, the role shows "Present" once it starts. */
     end: yearMonth.optional(),
     /** One-line summary used on the home page timeline. */
     summary: z.string(),

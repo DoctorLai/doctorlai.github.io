@@ -140,10 +140,11 @@ before Astro adds them to its collections.
   learning events, use a unique `id`, `date` and `title`. Events are grouped by year, newest
   first.
 - **Experience** – one file per role in `src/content/experiences/`. Front matter: `company`,
-  `role`, `location`, `start` (`'YYYY-MM'`) and `summary` (one line, for the home page), plus
-  optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end` (`'YYYY-MM'`;
-  omit it to show "Present"). The body holds the highlights. Keep the dates in `resume.md` and
-  `notes.md` in sync by hand.
+  `role`, `location`, `start` (`'YYYY-MM'` or `'YYYY-MM-DD'`) and `summary` (one line for the home
+  page), plus optional `companyUrl`, `team`, `teamUrl`, `tech` (technical areas) and `end`
+  (`'YYYY-MM'`). Without `end`, the first build on or after the start date (UTC) shows “Present”
+  and lists the employer in the homepage's structured data. The body holds the highlights.
+  Keep `resume.md` and `notes.md` in sync by hand.
 - **Education** – `src/content/education.yaml`, shown in file order (most recent first). A degree's
   optional `documents` list links to published gallery entries by ID (e.g. `education/phd-certificate`).
   `/education` uses their gallery titles and keeps the documents in the order listed.

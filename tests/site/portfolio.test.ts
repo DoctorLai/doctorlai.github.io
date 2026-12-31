@@ -97,6 +97,12 @@ describe('home page', () => {
     const person = JSON.parse($('script[type="application/ld+json"]').text());
     expect(person).toMatchObject({ '@context': 'https://schema.org', '@type': 'Person', url: `${SITE}/` });
     expect(person.sameAs.every((url: string) => url.startsWith('https://'))).toBe(true);
+
+    const experience = page('/experiences');
+    const current = experience('article.role')
+      .filter((_, role) => experience(role).find('.when').text().endsWith('Present'))
+      .first();
+    expect(person.worksFor?.name).toBe(current.find('.role-org strong').text().trim() || undefined);
   });
 });
 

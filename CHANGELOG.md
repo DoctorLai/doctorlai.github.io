@@ -4,14 +4,15 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- [AZ-401 — Agentic DevOps Engineer Expert](https://doctorlai.github.io/certifications#az-401), earned on 30 December 2026.
+- My [CV](https://doctorlai.github.io/hello), [work history](https://doctorlai.github.io/experiences#coreweave) and [Chinese profile](https://doctorlai.github.io/ch) now list my role as Senior Software Engineer on CoreWeave’s Physical AI Team in London from 4 January 2027.
 
 ## 2026-12-30
 
 ### Added
 
+- [AZ-401 — Agentic DevOps Engineer Expert](https://doctorlai.github.io/certifications#az-401), earned on 30 December 2026.
 - [Search](https://doctorlai.github.io/search) finds posts, lessons, projects and other pages, in English or Chinese.
 - Both sitemap indexes and [robots.txt](https://doctorlai.github.io/robots.txt) now list the [SteemVBS sitemap](https://doctorlai.github.io/steemvbs/sitemap.xml).
 - [AB-620 — AI Agent Builder Associate](https://doctorlai.github.io/certifications#ab-620), earned on 30 December 2026.
