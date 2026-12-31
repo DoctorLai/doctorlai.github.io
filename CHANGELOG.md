@@ -4,11 +4,15 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Changed
+
+- [Goodbye, Microsoft. Hello, CoreWeave!](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave) now links to [my farewell on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7544355712479432704/).
+
+## 2026-12-31
+
 ### Added
 
 - A [photo of my badges and lanyards](https://doctorlai.github.io/images/last-day-at-microsoft) on my last day at Microsoft Research Cambridge, also in my [farewell post](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave).
-
-## 2026-12-31
 
 ### Changed
 
