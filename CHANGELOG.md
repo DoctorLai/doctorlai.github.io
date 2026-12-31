@@ -4,6 +4,12 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Added
+
+- A [photo of my badges and lanyards](https://doctorlai.github.io/images/last-day-at-microsoft) on my last day at Microsoft Research Cambridge, also in my [farewell post](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave).
+
+## 2026-12-31
+
 ### Changed
 
 - My [CV](https://doctorlai.github.io/hello), [work history](https://doctorlai.github.io/experiences#coreweave) and [Chinese profile](https://doctorlai.github.io/ch) now list my role as Senior Software Engineer on CoreWeave’s Physical AI Team in London from 4 January 2027.
