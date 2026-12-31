@@ -2,29 +2,39 @@
 title: 97 Applications, 106 Interviews, One Offer
 description: I had 106 interviews in three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
 date: 2026-12-27
-updated: 2026-12-30
+updated: 2026-12-31
 tags: [Career, Job Search, Coding Interview, System Design, LeetCode, Software Engineering]
 ---
 
-This autumn, I passed 69% of the interview rounds with a clear outcome. After 97 job applications, that got me one offer.
+This autumn, I passed 70% of the interview rounds with a clear outcome. After 97 job applications, that got me one offer.
 
-I'm [leaving Microsoft](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) on 31 December, and I've spent the past three months looking for my next job. I applied for senior, staff and principal engineering roles.
+I spent the three months before [leaving Microsoft](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) on 31 December looking for my next job. I applied for senior, staff and principal engineering roles.
 
-Between 29 September and 18 December, I had 106 interviews, from recruiter calls to final rounds. That's more than one a day, even counting weekends. Including preparation and feedback calls, I had 123 job-related events on my calendar.
+Between 29 September and 18 December, I had 106 interviews, from recruiter screenings to final rounds. That's more than one a day, even counting weekends. Including preparation and feedback calls, I had 124 job-related events on my calendar by 31 December.
 
 I'm a software engineer, so of course I kept a spreadsheet.
 
 ## Where did 97 applications go?
 
-[![Bar chart of my job search: of 97 applications, 40 reached a first round, 32 reached a technical interview, 13 reached the final round, 2 passed it and 1 led to an offer.](../../images/job-search-2026.png)](/images/job-search-2026)
+[![Bar chart of my job search: of 97 applications, 40 reached a first round, 32 reached a technical interview, 13 reached the final round, 3 passed it and 1 led to an offer.](../../images/job-search-2026.png)](/images/job-search-2026)
 
 More than half never got to a first round. Of the 40 that did, 32 led to a technical interview. I reached the final round for 13 roles, seven of them at big-name companies.
 
-For nine of those 13, the answer was no. I'm still waiting to hear back about two. I passed the other two final rounds. One company made me an offer. The other told me it had no headcount at the moment, even though I'd passed six rounds.
+Of those 13, nine ended in a no and I'm still waiting for one result. I passed the other three final rounds. One company made me an offer. Another told me it had no headcount, even though I'd passed all six rounds.
 
-## Why isn't 69% enough?
+### A call on 31 December
 
-Because you have to keep passing. Suppose the rounds are independent and I have a 69% chance of passing each one. My chances of passing [several times in a row](/posts/teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three-dices-math) drop to about 48% for two rounds and just 11% for six.
+On [my last day at Microsoft](/posts/2026/goodbye-microsoft-hello-coreweave), the recruiter from the third company called. I'd passed the final stage, which covered system design and a deep dive into one of my projects.
+
+The team felt there were gaps in my knowledge of hardware and on-premises infrastructure. They were considering making me an offer at Member of Technical Staff (MTS) rather than Senior MTS. At that company, MTS is equivalent to senior engineer and Senior MTS to staff engineer.
+
+They had two openings and were still interviewing other candidates. So that was my third final-round pass, but it wasn't a second offer.
+
+I asked how long the result would be valid. At Meta, for example, my understanding is that interview results are valid for 12 months. The recruiter said this company treated each application separately. My pass wouldn't carry over to another role, but there was no cooling-off period either. I could apply for several roles there at the same time.
+
+## Why isn't 70% enough?
+
+Because you have to keep passing. Suppose the rounds are independent and I have a 70% chance of passing each one. My chances of passing [several times in a row](/posts/teaching-kids-day-412-probability-of-two-sixes-in-a-row-when-rolling-three-dices-math) drop to 49% for two rounds and about 12% for six.
 
 So I did beat the odds at the company with no headcount. I just didn't get a job out of it!
 
@@ -32,15 +42,17 @@ So I did beat the odds at the company with no headcount. I just didn't get a job
 
 | Interview | Pass rate | Passed | Failed | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Recruiter call | 79% | 19 | 5 | 26 |
+| Recruiter screening | 79% | 19 | 5 | 26 |
 | Coding | 74% | 20 | 7 | 31 |
-| System design | 71% | 10 | 4 | 16 |
+| System design | 73% | 11 | 4 | 16 |
 | Behavioural | 67% | 4 | 2 | 7 |
 | Project deep dive | 65% | 11 | 6 | 17 |
 | Everything else | 29% | 2 | 5 | 9 |
-| **All** | **69%** | **66** | **29** | **106** |
+| **All** | **70%** | **67** | **29** | **106** |
 
-I calculated the pass rates using the 95 rounds with a clear result. For the other 11, the feedback was inconclusive or I never heard back. If I count all 11 as failures, my overall pass rate drops to 62%. "Everything else" includes machine learning, Linux and hiring manager interviews.
+I counted the combined system design and project deep dive once, under system design. The call on 31 December was feedback, not another interview.
+
+I calculated the pass rates using the 96 rounds with a clear result. For the other 10, the feedback was inconclusive or I never heard back. If I count all 10 as failures, my overall pass rate drops to 63%. "Everything else" includes machine learning, Linux and hiring manager interviews.
 
 Passing 19 screening calls didn't mean I had 19 technical interviews lined up. In most cases, a pass just meant the recruiter would send my CV to the hiring manager, who could still decide I wasn't the right fit.
 
