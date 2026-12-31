@@ -2,6 +2,7 @@
 title: Goodbye, Microsoft. Hello, CoreWeave!
 description: After five and a half years at Microsoft Research Cambridge, I leave on 31 December 2026 and join CoreWeave on 4 January 2027 to work on AI infrastructure.
 date: 2026-12-30
+updated: 2026-12-31
 tags: [Microsoft, Microsoft Research, CoreWeave, AI Infrastructure, Career]
 ---
 
@@ -26,3 +27,10 @@ Wishing you and your families a very Happy New Year and all the best for 2027 an
 
 With heartfelt gratitude,\
 Zhihua
+
+<figure>
+
+[![Three Microsoft badges, two lanyards and a corporate card laid out on a closed laptop.](../../images/last-day-at-microsoft.jpg)](/images/last-day-at-microsoft)
+
+<figcaption>My last day at Microsoft Research Cambridge, 31 December 2026.</figcaption>
+</figure>
