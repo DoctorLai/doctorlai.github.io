@@ -2,7 +2,7 @@
 title: 'Teaching Kids Programming: Day 774 on the Whiteboard, Day 711 on YouTube'
 description: The boys and I have reached Day 774. My video editing is 63 lessons behind, and the last one I uploaded was about the halting problem.
 date: 2026-12-19
-updated: 2026-12-28
+updated: 2027-01-01
 tags: [Teaching Kids Programming, LeetCode, Maths]
 ---
 
@@ -21,6 +21,8 @@ I wrote up [the two circled cases on the whiteboard](/posts/2026/optimising-prim
 The dates in my new [Teaching Kids Programming index](/teaching-kids) are the dates of the lessons. We recorded Day 711 on 22 June 2025, nearly 18 months ago.
 
 Of all the topics for my uploads to stop on, it had to be [the halting problem](/posts/teaching-kids-day-711-the-halting-problem-paradox).
+
+**1 January 2027:** [ChatGPT has reviewed my queueing system](/posts/2027/i-asked-chatgpt-to-roast-me#an-unbounded-queue). Apparently, writing a blog post about the backlog doesn't count as clearing it.
 
 _[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7540204098222989312/) · Related reading: [30 Days of Codeforces: Will I Ever Run Out of Problems?](/posts/2026/30-days-of-codeforces)_
 
