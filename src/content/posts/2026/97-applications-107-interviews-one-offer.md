@@ -2,13 +2,15 @@
 title: 97 Applications, 106 Interviews, One Offer
 description: I had 106 interviews in three months and got one job offer. Here are the numbers, the maths behind them and my advice for other job hunters.
 date: 2026-12-27
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Career, Job Search, Coding Interview, System Design, LeetCode, Software Engineering]
 ---
 
 This autumn, I passed 70% of the interview rounds with a clear outcome. After 97 job applications, that got me one offer.
 
 I spent the three months before [leaving Microsoft](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) on 31 December looking for my next job. I applied for senior, staff and principal engineering roles.
+
+I was notified of my layoff on 22 September and had 45 days to apply for internal transfers. On 6 November, I decided to accept a [Voluntary Exit Offer (VEO)](/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) rather than take an internal transfer opportunity for a Frontier AI FDE role in London. My final day was 31 December.
 
 Between 29 September and 18 December, I had 106 interviews, from recruiter screenings to final rounds. That's more than one a day, even counting weekends. Including preparation and feedback calls, I had 124 job-related events on my calendar by 31 December.
 
@@ -96,7 +98,7 @@ Most took two hours, but one took three. It had about 30 multiple-choice questio
 
 ## My advice
 
-**Don't rush your applications.** More than half of mine never got to a first round. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
+**Don't rush your applications.** More than half of mine never got to a first round. I admit I was a bit lazy: I sent the same [CV](https://doctorlai.github.io/hello.pdf) with every application and didn't tailor it. I was also struggling to fit it on one page, so I removed the header and footer and reduced the margins to save space. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
 
 **Make the most of LinkedIn Premium.** I was lucky enough to get a one-month trial. I think it led to a few interview invitations, though it's hard to say how many I'd have received without it.
 
@@ -111,5 +113,7 @@ After [more than seven years of LeetCode](/posts/2026/weekend-coffee-and-coding-
 **Don't let rejection get you down.** Interviews can be subjective, and they work both ways: you're choosing the company too. Sometimes it's not the right fit, and that's okay. Other times, it's just bad luck.
 
 It's been a hard three months, with plenty of hope, disappointment and self-doubt. But it only takes one yes. In 2027, I'll be writing code somewhere new.
+
+_This post was also published on [helloacm.com](https://helloacm.com/97-applications-106-interviews-one-offer-three-months-of-job-hunting-as-a-software-engineer/) and [97 份求职申请，106 场面试，1 个 Offer —— 我的三个月求职之路](https://justyy.com/archives/73263)._
 
 _[LinkedIn post](https://www.linkedin.com/posts/doctorlai_softwareengineering-jobsearch-codinginterview-share-7543102665350598656-GLK7/)_
