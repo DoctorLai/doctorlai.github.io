@@ -98,7 +98,7 @@ Most took two hours, but one took three. It had about 30 multiple-choice questio
 
 ## My advice
 
-**Don't rush your applications.** More than half of mine never got to a first round. I admit I was a bit lazy: I sent the same [CV](https://doctorlai.github.io/hello.pdf) with every application and didn't tailor it. I was also struggling to squeeze it onto one page, but I think that's fine. I removed the header and footer and reduced the margins. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
+**Don't rush your applications.** More than half of mine never got to a first round. I admit I was a bit lazy: I sent the same [CV](https://doctorlai.github.io/hello.pdf) with every application and didn't tailor it. I was also struggling to fit it on one page, so I removed the header and footer and reduced the margins to save space. Use AI to help improve your CV before you send it out. It's fine to apply for several jobs at the same company, but tailor each application to the role.
 
 **Make the most of LinkedIn Premium.** I was lucky enough to get a one-month trial. I think it led to a few interview invitations, though it's hard to say how many I'd have received without it.
 
