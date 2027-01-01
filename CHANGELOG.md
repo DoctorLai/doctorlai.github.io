@@ -4,14 +4,21 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
-### Added
+### Changed
 
-- [Thank You to the Food Lab at Microsoft Research Cambridge](https://doctorlai.github.io/posts/2026/thank-you-to-the-food-lab-at-microsoft-research-cambridge), about the breakfast I ordered 75 times in 2026 and the extra egg I got on 15 December.
+- Expanded [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) with my layoff timeline, VEO decision and CV approach, and linked the VEO to [my Microsoft post update](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026). The post is also available on [HelloACM](https://helloacm.com/97-applications-106-interviews-one-offer-three-months-of-job-hunting-as-a-software-engineer/) and [JustYY](https://justyy.com/archives/73263).
+
+## 2027-01-01
+
+### Changed
+
+- Expanded [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) with my layoff timeline, VEO decision, single-CV approach and one-page formatting notes. It now links to the VEO update in [my Microsoft post](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) and to its versions on [HelloACM](https://helloacm.com/97-applications-106-interviews-one-offer-three-months-of-job-hunting-as-a-software-engineer/) and [JustYY](https://justyy.com/archives/73263).
 
 ## 2026-12-31
 
 ### Added
 
+- [Thank You to the Food Lab at Microsoft Research Cambridge](https://doctorlai.github.io/posts/2026/thank-you-to-the-food-lab-at-microsoft-research-cambridge), about the breakfast I ordered 75 times in 2026 and the extra egg I got on 15 December.
 - A [photo of my badges and lanyards](https://doctorlai.github.io/images/last-day-at-microsoft) on my last day at Microsoft Research Cambridge, also in my [farewell post](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave).
 
 ### Changed
