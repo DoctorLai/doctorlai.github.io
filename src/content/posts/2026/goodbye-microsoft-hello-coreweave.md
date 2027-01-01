@@ -35,4 +35,4 @@ Zhihua
 <figcaption>My last day at Microsoft Research Cambridge, 31 December 2026.</figcaption>
 </figure>
 
-_[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7544355712479432704/)_
+_[LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7544355712479432704/)_ and also reposted to _[Last Day at Microsoft](https://steemit.com/blog/@justyy/last-day-at-microsoft)_
