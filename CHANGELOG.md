@@ -11,6 +11,7 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 ### Changed
 
 - My posts on [2,840 days of LeetCode](https://doctorlai.github.io/posts/2026/2840-days-of-leetcode) and [63 unedited videos](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube) now link to ChatGPT's verdicts on my disaster recovery plan and my video queue.
+- My post [Goodbye, Microsoft. Hello, CoreWeave!](/posts/2026/goodbye-microsoft-hello-coreweave) now links to [Last Day at Microsoft](https://steemit.com/blog/@justyy/last-day-at-microsoft)
 
 ## 2027-01-01
 
