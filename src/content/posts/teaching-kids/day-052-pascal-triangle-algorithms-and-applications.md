@@ -3,7 +3,7 @@ slug: teaching-kids-day-52-pascal-triangle-algorithms-and-applications
 title: "Pascal Triangle Algorithms and Applications"
 description: "Each interior number in Pascal's triangle has two parents."
 date: 2021-01-10
-updated: 2026-12-26
+updated: 2027-01-02
 tags: [Teaching Kids Programming, Combinatorics, Pascal's triangle, Binomial coefficients, Recurrence relations]
 lesson:
   day: 52
@@ -31,3 +31,5 @@ print([a + b for a, b in zip([0] + row, row + [0])])  # [1, 4, 6, 4, 1]
 ```
 
 Add the entries of each row. The totals go 1, 2, 4, 8 and 16 because every old entry contributes to two new positions, including the two entries at the ends.
+
+Try drawing the first 32 rows with a dot for each odd number and a space for each even one. Can you see [the Sierpinski triangle](/posts/2027/what-a-1983-computer-could-draw#the-sierpinski-triangle)?
