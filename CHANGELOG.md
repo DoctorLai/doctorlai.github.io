@@ -6,17 +6,18 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ### Added
 
+- [Using Codex with ChatGPT Plus in VS Code over Remote SSH](https://doctorlai.github.io/posts/2027/codex-chatgpt-plus-vs-code-remote-ssh), about forwarding port 1455 to my Intel NUC, with screenshots of the [model picker](https://doctorlai.github.io/images/codex/vs-code-models) and [five-hour and weekly usage limits](https://doctorlai.github.io/images/codex/plus-usage).
+
+## 2027-01-01
+
+### Added
+
 - [I Asked ChatGPT to Roast Me Based on Our Chat History](https://doctorlai.github.io/posts/2027/i-asked-chatgpt-to-roast-me), with the [cover illustration](https://doctorlai.github.io/images/chatgpt-roasted-me). Apparently I write release notes for my life.
 
 ### Changed
 
 - My posts on [2,840 days of LeetCode](https://doctorlai.github.io/posts/2026/2840-days-of-leetcode) and [63 unedited videos](https://doctorlai.github.io/posts/2026/day-774-on-the-whiteboard-day-711-on-youtube) now link to ChatGPT's verdicts on my disaster recovery plan and my video queue.
-- My post [Goodbye, Microsoft. Hello, CoreWeave!](/posts/2026/goodbye-microsoft-hello-coreweave) now links to [Last Day at Microsoft](https://steemit.com/blog/@justyy/last-day-at-microsoft)
-
-## 2027-01-01
-
-### Changed
-
+- My post [Goodbye, Microsoft. Hello, CoreWeave!](https://doctorlai.github.io/posts/2026/goodbye-microsoft-hello-coreweave) now links to [Last Day at Microsoft](https://steemit.com/blog/@justyy/last-day-at-microsoft).
 - Expanded [my job search post](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#my-advice) with my layoff timeline, VEO decision, single-CV approach and one-page formatting notes. It now links to the VEO update in [my Microsoft post](https://doctorlai.github.io/posts/2026/joining-my-dream-company-microsoft#update-16-december-2026) and to its versions on [HelloACM](https://helloacm.com/97-applications-106-interviews-one-offer-three-months-of-job-hunting-as-a-software-engineer/) and [JustYY](https://justyy.com/archives/73263).
 
 ## 2026-12-31
