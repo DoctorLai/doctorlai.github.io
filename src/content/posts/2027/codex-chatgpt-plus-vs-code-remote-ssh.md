@@ -2,7 +2,7 @@
 title: Using Codex with ChatGPT Plus in VS Code over Remote SSH
 description: How I forwarded port 1455 to my Intel NUC 8 to sign in to Codex from VS Code, and where I check my five-hour and weekly usage limits.
 date: 2027-01-02
-tags: [Codex, ChatGPT, VS Code, SSH, AI]
+tags: [Codex, ChatGPT, VS Code, SSH, AI, GitHub Copilot]
 ---
 
 I could edit this website on my Intel NUC 8 over SSH, but I couldn't finish signing in to Codex. The problem was that my browser and Codex had different ideas about where `localhost` was.
@@ -65,6 +65,12 @@ Someone suggested I try **GPT-6.2 Sol** instead of Astra. That's also [OpenAI's 
 
 I tried **GPT-6.2 Sol** for a small task: adding a few sentences to this post. That edit used **9% of my five-hour allowance** and **2% of my weekly allowance**. It was a smaller job than writing the first draft, so these figures aren't a like-for-like comparison with Astra.
 
+### How does GitHub Copilot Fusion choose a model?
+
 Back at Microsoft, I used to reach for the most powerful model in the GitHub Copilot picker. If GPT-6.3 Astra or Claude Opus 5.6 was on the list, I'd pick it, even for a one-line change.
 
-I'd seen **Fusion** in the picker and assumed it was a kind of load balancer. It turns out [GitHub Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion) is a model router, not a model in its own right. It considers what the task needs as well as which models are available. **Standard** picks one model to do the job. **High** and **Max** can bring in other models to check a draft or hand the work to a stronger model if the first pass isn't good enough. It isn't just spreading requests around; it's deciding how much help the task needs.
+I'd seen **Fusion** in the picker and assumed it was a kind of load balancer. It turns out [GitHub Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion) chooses both which model to use and how to tackle the task.
+
+At **Standard**, Fusion picks one available model suited to the job. At **High** or **Max**, it can ask other models to review a draft or hand the work to a stronger model if the first pass isn't good enough.
+
+_On Steemit: [First time trying Codex in Visual Studio Code](https://steemit.com/blog/@justyy/first-time-trying-codex-in-visual-studio-code)._

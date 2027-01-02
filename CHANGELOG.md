@@ -4,6 +4,13 @@ Notable changes to [doctorlai.github.io](https://doctorlai.github.io). The site 
 
 ## Latest changes
 
+### Changed
+
+- Expanded [97 Applications, 106 Interviews, One Offer](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#how-many-rounds-did-i-have-to-get-through) with on-site interviews, cooling-off periods, [HR and behavioural questions](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#why-hadnt-i-been-promoted), an [extra C++ round](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#two-rounds-in-python-then-one-in-c) and [AI in system design interviews](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#could-i-use-ai-in-system-design-interviews). The [pass rate table](https://doctorlai.github.io/posts/2026/97-applications-107-interviews-one-offer#which-ones-did-i-fail) now shows the 10 unclear outcomes.
+- Added a GitHub Copilot tag and a link to [my first impressions on Steemit](https://steemit.com/blog/@justyy/first-time-trying-codex-in-visual-studio-code) to my [Codex guide](https://doctorlai.github.io/posts/2027/codex-chatgpt-plus-vs-code-remote-ssh#how-does-github-copilot-fusion-choose-a-model).
+
+## 2027-01-02
+
 ### Added
 
 - [Using Codex with ChatGPT Plus in VS Code over Remote SSH](https://doctorlai.github.io/posts/2027/codex-chatgpt-plus-vs-code-remote-ssh), about forwarding port 1455 to my Intel NUC, with screenshots of the [model picker](https://doctorlai.github.io/images/codex/vs-code-models) and [five-hour and weekly usage limits](https://doctorlai.github.io/images/codex/plus-usage).
